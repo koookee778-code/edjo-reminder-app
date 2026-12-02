@@ -168,16 +168,25 @@ class EdjoStreamService : Service() {
             return
         }
         if (type == "voice_reply") {
+            val taskId = json.optString("taskId")
             val replyText = json.optString("replyText")
+            val clipId = json.optString("clipId")
             val b64 = json.optString("audioBase64")
-            val bytes = if (b64.isNotBlank()) runCatching { Base64.decode(b64, Base64.DEFAULT) }.getOrNull() else null
-            val ev = LiveVoiceReply(
-                taskId = json.optString("taskId"),
-                replyText = replyText,
-                audioBytes = bytes,
-                endCall = json.optBoolean("endCall", false)
-            )
-            StreamStatus.voiceReplies.tryEmit(ev)
+            val endCall = json.optBoolean("endCall", false)
+            scope.launch {
+                val bytes = when {
+                    clipId.isNotBlank() -> {
+                        val url = ApiClient.activeUrl(this@EdjoStreamService)
+                        val token = Prefs.deviceToken(this@EdjoStreamService)
+                        if (url.isNotBlank() && token.isNotBlank()) ApiClient.fetchClipBytes(url, token, clipId) else null
+                    }
+                    b64.isNotBlank() -> runCatching { Base64.decode(b64, Base64.DEFAULT) }.getOrNull()
+                    else -> null
+                }
+                StreamStatus.voiceReplies.tryEmit(
+                    LiveVoiceReply(taskId = taskId, replyText = replyText, audioBytes = bytes, endCall = endCall)
+                )
+            }
             if (!StreamStatus.callActive && replyText.isNotBlank()) {
                 val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
                 val notif = NotificationCompat.Builder(this, CH_REMINDER)

@@ -222,6 +222,22 @@ object ApiClient {
         }
     }
 
+    suspend fun fetchClipBytes(serverUrl: String, token: String, clipId: String): ByteArray? =
+        withContext(Dispatchers.IO) {
+            try {
+                val req = Request.Builder()
+                    .url("${serverUrl.trimEnd('/')}/companion/clip/$clipId")
+                    .addHeader("Authorization", "Bearer $token")
+                    .get()
+                    .build()
+                http.newCall(req).execute().use { res ->
+                    if (!res.isSuccessful) null else res.body?.bytes()
+                }
+            } catch (_: Exception) {
+                null
+            }
+        }
+
     suspend fun synthesizeTts(serverUrl: String, token: String, text: String, voice: String = "abdullah"): ByteArray? =
         withContext(Dispatchers.IO) {
             try {
