@@ -123,17 +123,6 @@ class CallActivity : ComponentActivity() {
                 var lastReply by remember { mutableStateOf(if (isIncoming) openingLine else "") }
                 val deliveredTaskIds = remember { mutableSetOf<String>() }
 
-                fun handleLiveVoiceReply(reply: LiveVoiceReply) {
-                    if (reply.taskId.isNotBlank() && !deliveredTaskIds.add(reply.taskId)) return
-                    if (callPhase == "connected") {
-                        waitingAsyncTask = false
-                        if (!isHearingSpeech && !isProcessing) {
-                            lastReply = reply.replyText
-                            playAudioWithStatus(reply.audioBytes, reply.endCall)
-                        }
-                    }
-                }
-
                 fun applySpeaker(on: Boolean) {
                     val am = getSystemService(Context.AUDIO_SERVICE) as? AudioManager
                     am?.mode = AudioManager.MODE_IN_COMMUNICATION
@@ -171,6 +160,17 @@ class CallActivity : ComponentActivity() {
                         }
                     } else if (endAfter) {
                         finish()
+                    }
+                }
+
+                fun handleLiveVoiceReply(reply: LiveVoiceReply) {
+                    if (reply.taskId.isNotBlank() && !deliveredTaskIds.add(reply.taskId)) return
+                    if (callPhase == "connected") {
+                        waitingAsyncTask = false
+                        if (!isHearingSpeech && !isProcessing) {
+                            lastReply = reply.replyText
+                            playAudioWithStatus(reply.audioBytes, reply.endCall)
+                        }
                     }
                 }
 
