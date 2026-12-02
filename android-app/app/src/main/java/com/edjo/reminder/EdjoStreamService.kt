@@ -70,19 +70,22 @@ class EdjoStreamService : Service() {
 
     private fun connectLoop() {
         scope.launch {
+            var retryDelayMs = 4000L
             while (running) {
                 val url = Prefs.serverUrl(this@EdjoStreamService)
                 val token = Prefs.deviceToken(this@EdjoStreamService)
                 if (url.isBlank() || token.isBlank()) {
                     StreamStatus.connected.value = false
-                    StreamStatus.lastSyncMessage.value = "في انتظار الربط بكود التفعيل"
+                    StreamStatus.lastSyncMessage.value = "في انتظار الربط بتوكن التفعيل"
                     delay(4000)
                     continue
                 }
 
-                ApiClient.syncStatus(url, token)?.let { list ->
-                    Prefs.saveEvents(this@EdjoStreamService, list)
+                val synced = ApiClient.syncStatus(url, token)
+                if (synced != null) {
+                    Prefs.saveEvents(this@EdjoStreamService, synced)
                     StreamStatus.eventsVersion.value++
+                    retryDelayMs = 4000L
                 }
 
                 val latch = kotlinx.coroutines.CompletableDeferred<Unit>()
@@ -95,6 +98,7 @@ class EdjoStreamService : Service() {
                     req,
                     object : EventSourceListener() {
                         override fun onOpen(eventSource: EventSource, response: Response) {
+                            retryDelayMs = 4000L
                             StreamStatus.connected.value = true
                             StreamStatus.lastSyncMessage.value = "متصل لحظياً بسيرفر Edjo"
                         }
@@ -105,18 +109,20 @@ class EdjoStreamService : Service() {
 
                         override fun onClosed(eventSource: EventSource) {
                             StreamStatus.connected.value = false
+                            StreamStatus.lastSyncMessage.value = "السيرفر مغلق أو غير متاح — جاري المحاولة..."
                             latch.complete(Unit)
                         }
 
                         override fun onFailure(eventSource: EventSource, t: Throwable?, response: Response?) {
                             StreamStatus.connected.value = false
-                            StreamStatus.lastSyncMessage.value = "إعادة الاتصال بالسيرفر..."
+                            StreamStatus.lastSyncMessage.value = "السيرفر مغلق أو غير متاح حالياً"
                             latch.complete(Unit)
                         }
                     }
                 )
                 latch.await()
-                delay(4000)
+                delay(retryDelayMs)
+                retryDelayMs = (retryDelayMs * 2).coerceAtMost(20_000L)
             }
         }
     }

@@ -29,6 +29,38 @@ object ApiClient {
 
     private val JSON_MEDIA = "application/json; charset=utf-8".toMediaType()
 
+    /** Decode a unified EDJO1.<base64url> pairing token into (serverUrl, code). */
+    fun decodePairingToken(raw: String): Pair<String, String>? {
+        val trimmed = raw.trim()
+        if (!trimmed.startsWith("EDJO1.")) return null
+        return try {
+            val bytes = Base64.decode(trimmed.substring(6), Base64.URL_SAFE or Base64.NO_PADDING or Base64.NO_WRAP)
+            val json = JSONObject(String(bytes, Charsets.UTF_8))
+            val url = json.optString("u").trim().trimEnd('/')
+            val code = json.optString("c").trim()
+            if (url.startsWith("http") && code.isNotBlank()) url to code else null
+        } catch (_: Exception) {
+            null
+        }
+    }
+
+    suspend fun checkHealth(serverUrl: String): Boolean = withContext(Dispatchers.IO) {
+        try {
+            val client = http.newBuilder().connectTimeout(4, TimeUnit.SECONDS).readTimeout(4, TimeUnit.SECONDS).build()
+            val req = Request.Builder().url("${serverUrl.trim().trimEnd('/')}/health").get().build()
+            client.newCall(req).execute().use { it.isSuccessful }
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    private fun friendlyNetworkError(e: Exception): String = when (e) {
+        is java.net.ConnectException,
+        is java.net.UnknownHostException,
+        is java.net.SocketTimeoutException -> "السيرفر مغلق أو غير متاح حالياً — تأكد من تشغيل Edjo على جهازك"
+        else -> e.message ?: "خطأ في الاتصال بالسيرفر"
+    }
+
     suspend fun pair(serverUrl: String, code: String, deviceName: String): PairResult = withContext(Dispatchers.IO) {
         try {
             val cleanUrl = serverUrl.trim().trimEnd('/')
@@ -48,7 +80,7 @@ object ApiClient {
                 }
             }
         } catch (e: Exception) {
-            PairResult(ok = false, error = e.message ?: "خطأ في الاتصال بالسيرفر")
+            PairResult(ok = false, error = friendlyNetworkError(e))
         }
     }
 
@@ -147,7 +179,7 @@ object ApiClient {
                     }
                 }
             } catch (e: Exception) {
-                VoiceTurnResult(ok = false, error = e.message ?: "فشل إرسال الصوت")
+                VoiceTurnResult(ok = false, error = friendlyNetworkError(e))
             }
         }
 
@@ -176,7 +208,7 @@ object ApiClient {
                     }
                 }
             } catch (e: Exception) {
-                VoiceTurnResult(ok = false, error = e.message ?: "خطأ في الاتصال")
+                VoiceTurnResult(ok = false, error = friendlyNetworkError(e))
             }
         }
 }

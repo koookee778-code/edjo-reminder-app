@@ -81,17 +81,40 @@ class CallActivity : ComponentActivity() {
                 val preset = remember { presetById(Prefs.themeId(this@CallActivity)) }
                 val scope = rememberCoroutineScope()
 
-                var callPhase by remember { mutableStateOf(if (isIncoming) "ringing" else "connected") }
+                var callPhase by remember { mutableStateOf(if (isIncoming) "ringing" else "checking") }
                 var callSeconds by remember { mutableIntStateOf(0) }
                 var isRecording by remember { mutableStateOf(false) }
                 var isProcessing by remember { mutableStateOf(false) }
                 var statusLabel by remember {
                     mutableStateOf(
-                        if (isIncoming) "مكالمة واردة..." else "متصل بـ Edjo — اضغط المايك للتحدث"
+                        if (isIncoming) "مكالمة واردة..." else "جاري الاتصال بسيرفر Edjo..."
                     )
                 }
                 var lastTranscript by remember { mutableStateOf("") }
                 var lastReply by remember { mutableStateOf(if (!isIncoming) "" else openingLine) }
+
+                LaunchedEffect(Unit) {
+                    if (!isIncoming) {
+                        val url = Prefs.serverUrl(this@CallActivity)
+                        val token = Prefs.deviceToken(this@CallActivity)
+                        if (url.isBlank() || token.isBlank()) {
+                            callPhase = "offline"
+                            statusLabel = "التطبيق غير مربوط بسيرفر!"
+                            GentleAudio.playOfflineTone()
+                        } else {
+                            val alive = ApiClient.checkHealth(url)
+                            if (alive) {
+                                callPhase = "connected"
+                                statusLabel = "متصل بـ Edjo — اضغط المايك للتحدث"
+                            } else {
+                                callPhase = "offline"
+                                statusLabel = "السيرفر مغلق أو غير متاح حالياً"
+                                lastReply = "جهاز الكمبيوتر أو سيرفر Edjo مغلق دلوقتي. شغّل Edjo وحاول ترن تاني."
+                                GentleAudio.playOfflineTone()
+                            }
+                        }
+                    }
+                }
 
                 LaunchedEffect(callPhase) {
                     if (callPhase == "connected") {
@@ -276,6 +299,25 @@ class CallActivity : ComponentActivity() {
                                     Text("رد", color = preset.textPrimary, fontSize = 14.sp)
                                 }
                             }
+                        } else if (callPhase == "offline" || callPhase == "checking") {
+                            Column(
+                                modifier = Modifier.fillMaxWidth().padding(bottom = 20.dp),
+                                horizontalAlignment = Alignment.CenterHorizontally
+                            ) {
+                                FilledIconButton(
+                                    onClick = { finish() },
+                                    colors = IconButtonDefaults.filledIconButtonColors(containerColor = Color(0xFFFF3B30)),
+                                    modifier = Modifier.size(70.dp)
+                                ) {
+                                    Icon(Icons.Rounded.CallEnd, contentDescription = "إغلاق", tint = Color.White, modifier = Modifier.size(30.dp))
+                                }
+                                Spacer(Modifier.height(8.dp))
+                                Text(
+                                    if (callPhase == "offline") "مغلق / غير متاح — إغلاق" else "إلغاء",
+                                    color = preset.textPrimary,
+                                    fontSize = 14.sp
+                                )
+                            }
                         } else {
                             Row(
                                 modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp),
@@ -330,7 +372,11 @@ class CallActivity : ComponentActivity() {
                                                                 statusLabel = "اضغط المايك واتكلم تاني"
                                                             }
                                                         } else {
-                                                            statusLabel = "تعذر الرد: ${res.error}"
+                                                            statusLabel = res.error
+                                                            if (res.error.contains("مغلق")) {
+                                                                callPhase = "offline"
+                                                                GentleAudio.playOfflineTone()
+                                                            }
                                                         }
                                                     }
                                                 }

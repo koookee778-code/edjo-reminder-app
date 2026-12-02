@@ -40,6 +40,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
+        val deepToken = intent?.data?.getQueryParameter("token").orEmpty()
         val deepUrl = intent?.data?.getQueryParameter("url").orEmpty()
         val deepCode = intent?.data?.getQueryParameter("code").orEmpty()
 
@@ -63,6 +64,7 @@ class MainActivity : ComponentActivity() {
                     if (!paired) {
                         PairingScreen(
                             preset = preset,
+                            initialToken = deepToken,
                             initialUrl = deepUrl.ifBlank { Prefs.serverUrl(this@MainActivity) },
                             initialCode = deepCode,
                             onPaired = {
@@ -113,11 +115,14 @@ class MainActivity : ComponentActivity() {
     @Composable
     private fun PairingScreen(
         preset: AppleGlassPreset,
+        initialToken: String,
         initialUrl: String,
         initialCode: String,
         onPaired: () -> Unit,
         onOpenOverlayPerm: () -> Unit
     ) {
+        var unifiedToken by remember { mutableStateOf(initialToken) }
+        var showManual by remember { mutableStateOf(initialToken.isBlank() && initialUrl.isNotBlank() && initialCode.isNotBlank()) }
         var serverUrl by remember { mutableStateOf(initialUrl) }
         var code by remember { mutableStateOf(initialCode) }
         var loading by remember { mutableStateOf(false) }
@@ -140,30 +145,44 @@ class MainActivity : ComponentActivity() {
 
             item {
                 AppleGlassCard(preset = preset) {
-                    Text("ربط التطبيق بسيرفر Edjo", color = preset.textPrimary, fontSize = 18.sp, fontWeight = FontWeight.SemiBold)
+                    Text("ربط سريع بمفتاح واحد", color = preset.textPrimary, fontSize = 18.sp, fontWeight = FontWeight.SemiBold)
                     Spacer(Modifier.height(6.dp))
                     Text(
-                        "اطلب من إدجو على الواتساب \"عايز رابط تطبيق التذكير\" وهيديك رابط السيرفر وكود التفعيل.",
+                        "انسخ رسالة التوكن اللي بعتها إدجو على الواتساب والصقها هنا مرة واحدة بس.",
                         color = preset.textSecondary,
                         fontSize = 13.sp
                     )
                     Spacer(Modifier.height(14.dp))
                     OutlinedTextField(
-                        value = serverUrl,
-                        onValueChange = { serverUrl = it },
-                        label = { Text("رابط السيرفر (Server URL)") },
-                        placeholder = { Text("https://....app.lhr.life") },
+                        value = unifiedToken,
+                        onValueChange = { unifiedToken = it.trim() },
+                        label = { Text("توكن الربط (EDJO1...)") },
+                        placeholder = { Text("الصق التوكن هنا...") },
                         singleLine = true,
                         modifier = Modifier.fillMaxWidth()
                     )
-                    Spacer(Modifier.height(10.dp))
-                    OutlinedTextField(
-                        value = code,
-                        onValueChange = { code = it.uppercase() },
-                        label = { Text("كود التفعيل (مثال: EDJO-7K9P)") },
-                        singleLine = true,
-                        modifier = Modifier.fillMaxWidth()
-                    )
+                    Spacer(Modifier.height(6.dp))
+                    TextButton(onClick = { showManual = !showManual }) {
+                        Text(if (showManual) "إخفاء الإدخال اليدوي" else "أو إدخال رابط السيرفر والكود يدوياً", color = preset.accent, fontSize = 12.sp)
+                    }
+                    if (showManual) {
+                        OutlinedTextField(
+                            value = serverUrl,
+                            onValueChange = { serverUrl = it },
+                            label = { Text("رابط السيرفر (Server URL)") },
+                            placeholder = { Text("https://....app.lhr.life") },
+                            singleLine = true,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                        Spacer(Modifier.height(8.dp))
+                        OutlinedTextField(
+                            value = code,
+                            onValueChange = { code = it.uppercase() },
+                            label = { Text("كود التفعيل (مثال: EDJO-7K9P)") },
+                            singleLine = true,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
                     if (errMsg.isNotBlank()) {
                         Spacer(Modifier.height(8.dp))
                         Text(errMsg, color = Color(0xFFFF453A), fontSize = 13.sp)
@@ -172,17 +191,24 @@ class MainActivity : ComponentActivity() {
                     Button(
                         enabled = !loading,
                         onClick = {
-                            if (serverUrl.isBlank() || code.isBlank()) {
-                                errMsg = "اكتب رابط السيرفر وكود التفعيل أولاً"
+                            val decoded = if (unifiedToken.isNotBlank()) ApiClient.decodePairingToken(unifiedToken) else null
+                            val targetUrl = decoded?.first ?: serverUrl.trim()
+                            val targetCode = decoded?.second ?: code.trim()
+                            if (unifiedToken.isNotBlank() && decoded == null) {
+                                errMsg = "صيغة التوكن غير صحيحة — انسخ رسالة التوكن بالكامل من الواتساب"
+                                return@Button
+                            }
+                            if (targetUrl.isBlank() || targetCode.isBlank()) {
+                                errMsg = "الصق توكن الربط (EDJO1...) أولاً"
                                 return@Button
                             }
                             loading = true
                             errMsg = ""
                             scope.launch {
-                                val res = ApiClient.pair(serverUrl, code, Build.MODEL ?: "Android")
+                                val res = ApiClient.pair(targetUrl, targetCode, Build.MODEL ?: "Android")
                                 loading = false
                                 if (res.ok) {
-                                    Prefs.savePairing(this@MainActivity, serverUrl, res.deviceToken, res.agentName)
+                                    Prefs.savePairing(this@MainActivity, targetUrl, res.deviceToken, res.agentName)
                                     onPaired()
                                 } else {
                                     errMsg = res.error

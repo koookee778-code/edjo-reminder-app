@@ -122,4 +122,49 @@ object GentleAudio {
         }
         player = null
     }
+
+    /** Gentle soft descending 3-tone indicator when server is offline / unreachable. */
+    fun playOfflineTone() {
+        Thread {
+            try {
+                val sampleRate = 22050
+                val notes = listOf(480.0 to 0.16, 380.0 to 0.22)
+                val totalSamples = notes.sumOf { (it.second * sampleRate).toInt() }
+                val pcm = ShortArray(totalSamples)
+                var offset = 0
+                for ((freq, dur) in notes) {
+                    val count = (dur * sampleRate).toInt()
+                    for (i in 0 until count) {
+                        val t = i.toDouble() / sampleRate
+                        val env = exp(-t * 8.0) * (1.0 - exp(-t * 100.0))
+                        pcm[offset + i] = (sin(2.0 * PI * freq * t) * env * 10000.0).toInt().toShort()
+                    }
+                    offset += count
+                }
+                val track = AudioTrack.Builder()
+                    .setAudioAttributes(
+                        AudioAttributes.Builder()
+                            .setUsage(AudioAttributes.USAGE_VOICE_COMMUNICATION)
+                            .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+                            .build()
+                    )
+                    .setAudioFormat(
+                        AudioFormat.Builder()
+                            .setEncoding(AudioFormat.ENCODING_PCM_16BIT)
+                            .setSampleRate(sampleRate)
+                            .setChannelMask(AudioFormat.CHANNEL_OUT_MONO)
+                            .build()
+                    )
+                    .setBufferSizeInBytes(pcm.size * 2)
+                    .setTransferMode(AudioTrack.MODE_STATIC)
+                    .build()
+                track.write(pcm, 0, pcm.size)
+                track.play()
+                Thread.sleep(450)
+                track.stop()
+                track.release()
+            } catch (_: Exception) {
+            }
+        }.start()
+    }
 }
