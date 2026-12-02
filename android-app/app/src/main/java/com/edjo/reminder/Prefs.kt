@@ -4,15 +4,31 @@ import android.content.Context
 import org.json.JSONArray
 import org.json.JSONObject
 
+data class ActionChoice(val id: String, val label: String)
+
 data class ReminderItem(
     val id: String,
     val kind: String,
     val title: String,
     val body: String,
     val openingLine: String = "",
-    val snoozeMinutes: Int = 10,
+    val snoozeMinutes: Int = 5,
+    val mandatory: Boolean = false,
+    val triggerAtMs: Long = 0L,
+    val repeatDaily: Boolean = false,
+    val actions: List<ActionChoice> = emptyList(),
     val createdAt: String = "",
     val status: String = "pending"
+)
+
+data class OfflineAlarmItem(
+    val id: String,
+    val title: String,
+    val body: String,
+    val triggerAtMs: Long,
+    val repeatDaily: Boolean,
+    val mandatory: Boolean,
+    val snoozeMinutes: Int
 )
 
 object Prefs {
@@ -23,10 +39,11 @@ object Prefs {
     fun serverUrl(ctx: Context): String = sp(ctx).getString("server_url", "") ?: ""
     fun deviceToken(ctx: Context): String = sp(ctx).getString("device_token", "") ?: ""
     fun agentName(ctx: Context): String = sp(ctx).getString("agent_name", "Edjo") ?: "Edjo"
-    fun themeId(ctx: Context): String = sp(ctx).getString("theme_id", "obsidian") ?: "obsidian"
-    fun overlayAlpha(ctx: Context): Float = sp(ctx).getFloat("overlay_alpha", 0.86f)
+    fun themeId(ctx: Context): String = sp(ctx).getString("theme_id", "midnight") ?: "midnight"
+    fun overlayAlpha(ctx: Context): Float = sp(ctx).getFloat("overlay_alpha", 0.90f)
     fun gentleToneEnabled(ctx: Context): Boolean = sp(ctx).getBoolean("gentle_tone", true)
-    fun voiceGender(ctx: Context): String = sp(ctx).getString("voice_gender", "male") ?: "male"
+    fun activeVoice(ctx: Context): String = sp(ctx).getString("active_voice", "abdullah") ?: "abdullah"
+    fun permissionsGatePassed(ctx: Context): Boolean = sp(ctx).getBoolean("perms_gate_passed", false)
 
     fun isPaired(ctx: Context): Boolean = serverUrl(ctx).isNotBlank() && deviceToken(ctx).isNotBlank()
 
@@ -43,24 +60,55 @@ object Prefs {
     }
 
     fun setThemeId(ctx: Context, id: String) = sp(ctx).edit().putString("theme_id", id).apply()
-    fun setOverlayAlpha(ctx: Context, alpha: Float) = sp(ctx).edit().putFloat("overlay_alpha", alpha.coerceIn(0.45f, 0.98f)).apply()
+    fun setOverlayAlpha(ctx: Context, alpha: Float) = sp(ctx).edit().putFloat("overlay_alpha", alpha.coerceIn(0.55f, 0.98f)).apply()
     fun setGentleToneEnabled(ctx: Context, on: Boolean) = sp(ctx).edit().putBoolean("gentle_tone", on).apply()
-    fun setVoiceGender(ctx: Context, v: String) = sp(ctx).edit().putString("voice_gender", v).apply()
+    fun setActiveVoice(ctx: Context, v: String) = sp(ctx).edit().putString("active_voice", v.ifBlank { "abdullah" }).apply()
+    fun setPermissionsGatePassed(ctx: Context, ok: Boolean) = sp(ctx).edit().putBoolean("perms_gate_passed", ok).apply()
+
+    fun parseItem(o: JSONObject): ReminderItem {
+        val actionsArr = o.optJSONArray("actions")
+        val actions = if (actionsArr != null) {
+            (0 until actionsArr.length()).mapNotNull { idx ->
+                val a = actionsArr.optJSONObject(idx) ?: return@mapNotNull null
+                ActionChoice(a.optString("id"), a.optString("label"))
+            }
+        } else emptyList()
+        return ReminderItem(
+            id = o.optString("id"),
+            kind = o.optString("kind", "reminder"),
+            title = o.optString("title", "تذكير Edjo"),
+            body = o.optString("body", ""),
+            openingLine = o.optString("openingLine", ""),
+            snoozeMinutes = o.optInt("snoozeMinutes", 5),
+            mandatory = o.optBoolean("mandatory", false),
+            triggerAtMs = o.optLong("triggerAtMs", 0L),
+            repeatDaily = o.optBoolean("repeatDaily", false),
+            actions = actions,
+            createdAt = o.optString("createdAt", ""),
+            status = o.optString("status", "pending")
+        )
+    }
+
+    fun toJson(it: ReminderItem): JSONObject = JSONObject().apply {
+        put("id", it.id)
+        put("kind", it.kind)
+        put("title", it.title)
+        put("body", it.body)
+        put("openingLine", it.openingLine)
+        put("snoozeMinutes", it.snoozeMinutes)
+        put("mandatory", it.mandatory)
+        put("triggerAtMs", it.triggerAtMs)
+        put("repeatDaily", it.repeatDaily)
+        put("createdAt", it.createdAt)
+        put("status", it.status)
+        put("actions", JSONArray().apply {
+            it.actions.forEach { a -> put(JSONObject().put("id", a.id).put("label", a.label)) }
+        })
+    }
 
     fun saveEvents(ctx: Context, items: List<ReminderItem>) {
         val arr = JSONArray()
-        items.take(40).forEach {
-            arr.put(JSONObject().apply {
-                put("id", it.id)
-                put("kind", it.kind)
-                put("title", it.title)
-                put("body", it.body)
-                put("openingLine", it.openingLine)
-                put("snoozeMinutes", it.snoozeMinutes)
-                put("createdAt", it.createdAt)
-                put("status", it.status)
-            })
-        }
+        items.take(40).forEach { arr.put(toJson(it)) }
         sp(ctx).edit().putString("events_json", arr.toString()).apply()
     }
 
@@ -75,17 +123,61 @@ object Prefs {
         val raw = sp(ctx).getString("events_json", null) ?: return emptyList()
         return try {
             val arr = JSONArray(raw)
+            (0 until arr.length()).map { parseItem(arr.getJSONObject(it)) }
+        } catch (_: Exception) {
+            emptyList()
+        }
+    }
+
+    fun saveOfflineAlarm(ctx: Context, alarm: OfflineAlarmItem) {
+        val cur = loadOfflineAlarms(ctx).filterNot { it.id == alarm.id }.toMutableList()
+        cur.add(0, alarm)
+        val arr = JSONArray()
+        cur.take(25).forEach { a ->
+            arr.put(JSONObject().apply {
+                put("id", a.id)
+                put("title", a.title)
+                put("body", a.body)
+                put("triggerAtMs", a.triggerAtMs)
+                put("repeatDaily", a.repeatDaily)
+                put("mandatory", a.mandatory)
+                put("snoozeMinutes", a.snoozeMinutes)
+            })
+        }
+        sp(ctx).edit().putString("offline_alarms_json", arr.toString()).apply()
+    }
+
+    fun removeOfflineAlarm(ctx: Context, id: String) {
+        val cur = loadOfflineAlarms(ctx).filterNot { it.id == id }
+        val arr = JSONArray()
+        cur.forEach { a ->
+            arr.put(JSONObject().apply {
+                put("id", a.id)
+                put("title", a.title)
+                put("body", a.body)
+                put("triggerAtMs", a.triggerAtMs)
+                put("repeatDaily", a.repeatDaily)
+                put("mandatory", a.mandatory)
+                put("snoozeMinutes", a.snoozeMinutes)
+            })
+        }
+        sp(ctx).edit().putString("offline_alarms_json", arr.toString()).apply()
+    }
+
+    fun loadOfflineAlarms(ctx: Context): List<OfflineAlarmItem> {
+        val raw = sp(ctx).getString("offline_alarms_json", null) ?: return emptyList()
+        return try {
+            val arr = JSONArray(raw)
             (0 until arr.length()).map { i ->
                 val o = arr.getJSONObject(i)
-                ReminderItem(
+                OfflineAlarmItem(
                     id = o.optString("id"),
-                    kind = o.optString("kind", "reminder"),
                     title = o.optString("title"),
                     body = o.optString("body"),
-                    openingLine = o.optString("openingLine"),
-                    snoozeMinutes = o.optInt("snoozeMinutes", 10),
-                    createdAt = o.optString("createdAt"),
-                    status = o.optString("status", "pending")
+                    triggerAtMs = o.optLong("triggerAtMs"),
+                    repeatDaily = o.optBoolean("repeatDaily", false),
+                    mandatory = o.optBoolean("mandatory", true),
+                    snoozeMinutes = o.optInt("snoozeMinutes", 5)
                 )
             }
         } catch (_: Exception) {

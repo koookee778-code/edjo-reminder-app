@@ -1,6 +1,8 @@
 package com.edjo.reminder
 
 import android.Manifest
+import android.app.AlarmManager
+import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
@@ -20,12 +22,14 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.LayoutDirection
@@ -35,7 +39,16 @@ import androidx.core.content.ContextCompat
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
-    private val requestPermissions = registerForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { }
+    private var permRefreshTick = mutableIntStateOf(0)
+
+    private val requestPermissions = registerForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) {
+        permRefreshTick.intValue++
+    }
+
+    override fun onResume() {
+        super.onResume()
+        permRefreshTick.intValue++
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -43,12 +56,6 @@ class MainActivity : ComponentActivity() {
         val deepToken = intent?.data?.getQueryParameter("token").orEmpty()
         val deepUrl = intent?.data?.getQueryParameter("url").orEmpty()
         val deepCode = intent?.data?.getQueryParameter("code").orEmpty()
-
-        val perms = mutableListOf(Manifest.permission.RECORD_AUDIO)
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-            perms.add(Manifest.permission.POST_NOTIFICATIONS)
-        }
-        requestPermissions.launch(perms.toTypedArray())
 
         if (Prefs.isPaired(this)) {
             startForegroundStream()
@@ -59,9 +66,32 @@ class MainActivity : ComponentActivity() {
                 var themeId by remember { mutableStateOf(Prefs.themeId(this@MainActivity)) }
                 val preset = presetById(themeId)
                 var paired by remember { mutableStateOf(Prefs.isPaired(this@MainActivity)) }
+                val tick by permRefreshTick
+                val allCoreGranted = remember(tick) { hasCorePermissions() }
+                var gatePassed by remember { mutableStateOf(Prefs.permissionsGatePassed(this@MainActivity) && allCoreGranted) }
 
-                AppleGlassBackdrop(preset) {
-                    if (!paired) {
+                ProGlassBackdrop(preset) {
+                    if (!gatePassed) {
+                        PermissionsGateScreen(
+                            preset = preset,
+                            refreshTick = tick,
+                            onGrantNotifications = {
+                                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                                    requestPermissions.launch(arrayOf(Manifest.permission.POST_NOTIFICATIONS))
+                                }
+                            },
+                            onGrantMic = {
+                                requestPermissions.launch(arrayOf(Manifest.permission.RECORD_AUDIO))
+                            },
+                            onGrantOverlay = { openOverlaySettings() },
+                            onGrantExactAlarm = { openExactAlarmSettings() },
+                            onGrantBattery = { openBatteryOptimization() },
+                            onContinue = {
+                                Prefs.setPermissionsGatePassed(this@MainActivity, true)
+                                gatePassed = true
+                            }
+                        )
+                    } else if (!paired) {
                         PairingScreen(
                             preset = preset,
                             initialToken = deepToken,
@@ -70,8 +100,7 @@ class MainActivity : ComponentActivity() {
                             onPaired = {
                                 paired = true
                                 startForegroundStream()
-                            },
-                            onOpenOverlayPerm = { openOverlaySettings() }
+                            }
                         )
                     } else {
                         MainDashboard(
@@ -80,8 +109,7 @@ class MainActivity : ComponentActivity() {
                                 Prefs.setThemeId(this@MainActivity, id)
                                 themeId = id
                             },
-                            onOpenOverlayPerm = { openOverlaySettings() },
-                            onOpenBatterySettings = { openBatteryOptimization() },
+                            onOpenPermissions = { gatePassed = false },
                             onUnpair = {
                                 Prefs.clearPairing(this@MainActivity)
                                 stopService(Intent(this@MainActivity, EdjoStreamService::class.java))
@@ -94,6 +122,28 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    private fun hasNotificationsPerm(): Boolean =
+        Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU ||
+            ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED
+
+    private fun hasMicPerm(): Boolean =
+        ContextCompat.checkSelfPermission(this, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED
+
+    private fun hasOverlayPerm(): Boolean = Settings.canDrawOverlays(this)
+
+    private fun hasExactAlarmPerm(): Boolean {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) return true
+        val am = getSystemService(Context.ALARM_SERVICE) as AlarmManager
+        return am.canScheduleExactAlarms()
+    }
+
+    private fun hasBatteryExempt(): Boolean {
+        val pm = getSystemService(POWER_SERVICE) as PowerManager
+        return pm.isIgnoringBatteryOptimizations(packageName)
+    }
+
+    private fun hasCorePermissions(): Boolean = hasNotificationsPerm() && hasMicPerm() && hasOverlayPerm()
+
     private fun startForegroundStream() {
         val svc = Intent(this, EdjoStreamService::class.java)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) startForegroundService(svc) else startService(svc)
@@ -105,6 +155,14 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    private fun openExactAlarmSettings() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            runCatching {
+                startActivity(Intent(Settings.ACTION_REQUEST_SCHEDULE_EXACT_ALARM, Uri.parse("package:$packageName")))
+            }
+        }
+    }
+
     private fun openBatteryOptimization() {
         val pm = getSystemService(POWER_SERVICE) as PowerManager
         if (!pm.isIgnoringBatteryOptimizations(packageName)) {
@@ -113,13 +171,165 @@ class MainActivity : ComponentActivity() {
     }
 
     @Composable
+    private fun PermissionsGateScreen(
+        preset: ProGlassPreset,
+        refreshTick: Int,
+        onGrantNotifications: () -> Unit,
+        onGrantMic: () -> Unit,
+        onGrantOverlay: () -> Unit,
+        onGrantExactAlarm: () -> Unit,
+        onGrantBattery: () -> Unit,
+        onContinue: () -> Unit
+    ) {
+        val notifOk = remember(refreshTick) { hasNotificationsPerm() }
+        val overlayOk = remember(refreshTick) { hasOverlayPerm() }
+        val micOk = remember(refreshTick) { hasMicPerm() }
+        val alarmOk = remember(refreshTick) { hasExactAlarmPerm() }
+        val batteryOk = remember(refreshTick) { hasBatteryExempt() }
+        val coreReady = notifOk && overlayOk && micOk
+
+        LazyColumn(
+            modifier = Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding().padding(20.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            item {
+                Spacer(Modifier.height(8.dp))
+                Text("إعداد الصلاحيات المطلوبة", color = preset.textPrimary, fontSize = 28.sp, fontWeight = FontWeight.Bold)
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    "عشان تطبيق تذكير Edjo يشتغل بكفاءة زي Truecaller (مستطيل عائم + مكالمات + منبه الفجر بدون نت)، لازم توافق على الصلاحيات التالية:",
+                    color = preset.textSecondary,
+                    fontSize = 13.sp
+                )
+            }
+
+            item {
+                PermCard(
+                    preset = preset,
+                    icon = Icons.Rounded.NotificationsActive,
+                    title = "إذن الإشعارات والتنبيهات التفاعلية",
+                    why = "لعرض تذكيرات الدواء والدروس، والأسئلة التفاعلية بأزرار (نعم / لا / عام / خاص) وإشعارات انتهاء المهام.",
+                    granted = notifOk,
+                    required = true,
+                    onClick = onGrantNotifications
+                )
+            }
+            item {
+                PermCard(
+                    preset = preset,
+                    icon = Icons.Rounded.Layers,
+                    title = "الظهور فوق التطبيقات (Overlay)",
+                    why = "لعرض مستطيل التذكير العائم في أعلى الشاشة فوق أي تطبيق زي Truecaller، وشاشة المكالمة الفورية.",
+                    granted = overlayOk,
+                    required = true,
+                    onClick = onGrantOverlay
+                )
+            }
+            item {
+                PermCard(
+                    preset = preset,
+                    icon = Icons.Rounded.Mic,
+                    title = "إذن الميكروفون",
+                    why = "عشان تقدر تتكلم مع إدجو لايف في المكالمات الصوتية عبر Groq وتديه أوامر مباشرة.",
+                    granted = micOk,
+                    required = true,
+                    onClick = onGrantMic
+                )
+            }
+            item {
+                PermCard(
+                    preset = preset,
+                    icon = Icons.Rounded.Alarm,
+                    title = "المنبهات الدقيقة (بدون إنترنت)",
+                    why = "لتشغيل منبهات صلاة الفجر والتذكيرات الإجبارية في ثوانيها حتى لو الإنترنت فاصل أو السيرفر مقفول.",
+                    granted = alarmOk,
+                    required = false,
+                    onClick = onGrantExactAlarm
+                )
+            }
+            item {
+                PermCard(
+                    preset = preset,
+                    icon = Icons.Rounded.BatteryChargingFull,
+                    title = "استثناء البطارية (عدم الإيقاف بالخلفية)",
+                    why = "عشان جلسة السيرفر ما تفصلش أبداً ويوصلّك أي رن أو إشعار والموبايل مقفول.",
+                    granted = batteryOk,
+                    required = false,
+                    onClick = onGrantBattery
+                )
+            }
+
+            item {
+                Spacer(Modifier.height(6.dp))
+                Button(
+                    enabled = coreReady,
+                    onClick = onContinue,
+                    colors = ButtonDefaults.buttonColors(containerColor = preset.accent),
+                    shape = RoundedCornerShape(16.dp),
+                    modifier = Modifier.fillMaxWidth().height(52.dp)
+                ) {
+                    Text(
+                        if (coreReady) "متابعة إلى التطبيق" else "فعّل الصلاحيات الثلاثة الأساسية أولاً",
+                        color = Color.White,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+                Spacer(Modifier.height(12.dp))
+            }
+        }
+    }
+
+    @Composable
+    private fun PermCard(
+        preset: ProGlassPreset,
+        icon: ImageVector,
+        title: String,
+        why: String,
+        granted: Boolean,
+        required: Boolean,
+        onClick: () -> Unit
+    ) {
+        ProGlassCard(preset = preset) {
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Surface(
+                    shape = CircleShape,
+                    color = (if (granted) Color(0xFF1ED760) else preset.accent).copy(alpha = 0.20f),
+                    modifier = Modifier.size(40.dp)
+                ) {
+                    Box(contentAlignment = Alignment.Center) {
+                        Icon(icon, null, tint = if (granted) Color(0xFF1ED760) else preset.accent)
+                    }
+                }
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(title, color = preset.textPrimary, fontWeight = FontWeight.Bold, fontSize = 15.sp)
+                    Text(if (required) "إلزامي" else "موصى به جداً", color = preset.accent, fontSize = 11.sp)
+                }
+                if (granted) {
+                    Text("مفعل ✅", color = Color(0xFF1ED760), fontWeight = FontWeight.Bold, fontSize = 13.sp)
+                } else {
+                    Button(
+                        onClick = onClick,
+                        colors = ButtonDefaults.buttonColors(containerColor = preset.accent),
+                        shape = RoundedCornerShape(12.dp),
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp)
+                    ) {
+                        Text("منح الإذن", color = Color.White, fontSize = 12.sp)
+                    }
+                }
+            }
+            Spacer(Modifier.height(8.dp))
+            Text(why, color = preset.textSecondary, fontSize = 12.sp, lineHeight = 18.sp)
+        }
+    }
+
+    @Composable
     private fun PairingScreen(
-        preset: AppleGlassPreset,
+        preset: ProGlassPreset,
         initialToken: String,
         initialUrl: String,
         initialCode: String,
-        onPaired: () -> Unit,
-        onOpenOverlayPerm: () -> Unit
+        onPaired: () -> Unit
     ) {
         var unifiedToken by remember { mutableStateOf(initialToken) }
         var showManual by remember { mutableStateOf(initialToken.isBlank() && initialUrl.isNotBlank() && initialCode.isNotBlank()) }
@@ -134,21 +344,17 @@ class MainActivity : ComponentActivity() {
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
             item {
-                Spacer(Modifier.height(12.dp))
+                Spacer(Modifier.height(14.dp))
                 Text("تذكير Edjo", color = preset.textPrimary, fontSize = 32.sp, fontWeight = FontWeight.Bold)
-                Text(
-                    "ثيمات أبل الشفافة • تذكيرات عائمة • مكالمات صوتية عبر Groq",
-                    color = preset.textSecondary,
-                    fontSize = 14.sp
-                )
+                Text("نسخة احترافية • تنبيهات تروكولر العائمة • مكالمات صوتية عبر Groq", color = preset.textSecondary, fontSize = 13.sp)
             }
 
             item {
-                AppleGlassCard(preset = preset) {
-                    Text("ربط سريع بمفتاح واحد", color = preset.textPrimary, fontSize = 18.sp, fontWeight = FontWeight.SemiBold)
+                ProGlassCard(preset = preset) {
+                    Text("ربط مباشر بمفتاح واحد", color = preset.textPrimary, fontSize = 18.sp, fontWeight = FontWeight.Bold)
                     Spacer(Modifier.height(6.dp))
                     Text(
-                        "انسخ رسالة التوكن اللي بعتها إدجو على الواتساب والصقها هنا مرة واحدة بس.",
+                        "انسخ رسالة التوكن المستقلة اللي بعتها إدجو على الواتساب والصقها هنا مرة واحدة.",
                         color = preset.textSecondary,
                         fontSize = 13.sp
                     )
@@ -163,14 +369,13 @@ class MainActivity : ComponentActivity() {
                     )
                     Spacer(Modifier.height(6.dp))
                     TextButton(onClick = { showManual = !showManual }) {
-                        Text(if (showManual) "إخفاء الإدخال اليدوي" else "أو إدخال رابط السيرفر والكود يدوياً", color = preset.accent, fontSize = 12.sp)
+                        Text(if (showManual) "إخفاء الإدخال اليدوي" else "إدخال يدوي (الرابط + الكود)", color = preset.accent, fontSize = 12.sp)
                     }
                     if (showManual) {
                         OutlinedTextField(
                             value = serverUrl,
                             onValueChange = { serverUrl = it },
-                            label = { Text("رابط السيرفر (Server URL)") },
-                            placeholder = { Text("https://....app.lhr.life") },
+                            label = { Text("رابط السيرفر") },
                             singleLine = true,
                             modifier = Modifier.fillMaxWidth()
                         )
@@ -178,7 +383,7 @@ class MainActivity : ComponentActivity() {
                         OutlinedTextField(
                             value = code,
                             onValueChange = { code = it.uppercase() },
-                            label = { Text("كود التفعيل (مثال: EDJO-7K9P)") },
+                            label = { Text("كود التفعيل") },
                             singleLine = true,
                             modifier = Modifier.fillMaxWidth()
                         )
@@ -195,7 +400,7 @@ class MainActivity : ComponentActivity() {
                             val targetUrl = decoded?.first ?: serverUrl.trim()
                             val targetCode = decoded?.second ?: code.trim()
                             if (unifiedToken.isNotBlank() && decoded == null) {
-                                errMsg = "صيغة التوكن غير صحيحة — انسخ رسالة التوكن بالكامل من الواتساب"
+                                errMsg = "صيغة التوكن غير صحيحة — انسخ التوكن بالكامل من الواتساب"
                                 return@Button
                             }
                             if (targetUrl.isBlank() || targetCode.isBlank()) {
@@ -224,60 +429,45 @@ class MainActivity : ComponentActivity() {
                     }
                 }
             }
-
-            item {
-                AppleGlassCard(preset = preset) {
-                    Text("صلاحيات الظهور والمكالمات", color = preset.textPrimary, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
-                    Spacer(Modifier.height(8.dp))
-                    OutlinedButton(
-                        onClick = onOpenOverlayPerm,
-                        shape = RoundedCornerShape(14.dp),
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Text("تفعيل الظهور فوق التطبيقات (Overlay)")
-                    }
-                }
-            }
         }
     }
 
     @Composable
     private fun MainDashboard(
-        preset: AppleGlassPreset,
+        preset: ProGlassPreset,
         onThemeChanged: (String) -> Unit,
-        onOpenOverlayPerm: () -> Unit,
-        onOpenBatterySettings: () -> Unit,
+        onOpenPermissions: () -> Unit,
         onUnpair: () -> Unit
     ) {
         var tab by remember { mutableIntStateOf(0) }
         val connected by StreamStatus.connected.collectAsState()
         val statusMsg by StreamStatus.lastSyncMessage.collectAsState()
         val evVersion by StreamStatus.eventsVersion.collectAsState()
+        val voiceVersion by StreamStatus.voiceVersion.collectAsState()
         val events = remember(evVersion) { Prefs.loadEvents(this@MainActivity) }
         val scope = rememberCoroutineScope()
 
         Scaffold(
             containerColor = Color.Transparent,
             bottomBar = {
-                NavigationBar(containerColor = preset.cardFill) {
-                    NavigationBarItem(
-                        selected = tab == 0,
-                        onClick = { tab = 0 },
-                        icon = { Icon(Icons.Rounded.NotificationsActive, null) },
-                        label = { Text("التذكيرات") }
-                    )
-                    NavigationBarItem(
-                        selected = tab == 1,
-                        onClick = { tab = 1 },
-                        icon = { Icon(Icons.Rounded.Mic, null) },
-                        label = { Text("أمر لـ Edjo") }
-                    )
-                    NavigationBarItem(
-                        selected = tab == 2,
-                        onClick = { tab = 2 },
-                        icon = { Icon(Icons.Rounded.Palette, null) },
-                        label = { Text("الثيمات") }
-                    )
+                Box(
+                    modifier = Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 16.dp, vertical = 10.dp)
+                ) {
+                    Surface(
+                        shape = RoundedCornerShape(28.dp),
+                        color = if (preset.isDark) Color(0xE6101E38) else Color(0xF5FFFFFF),
+                        border = BorderStroke(1.dp, preset.cardBorder),
+                        shadowElevation = 10.dp
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth().padding(vertical = 8.dp, horizontal = 8.dp),
+                            horizontalArrangement = Arrangement.SpaceEvenly
+                        ) {
+                            BottomTabItem(preset, "الرئيسية", Icons.Rounded.NotificationsActive, tab == 0) { tab = 0 }
+                            BottomTabItem(preset, "الأوامر", Icons.Rounded.Mic, tab == 1) { tab = 1 }
+                            BottomTabItem(preset, "الأصوات والثيم", Icons.Rounded.Tune, tab == 2) { tab = 2 }
+                        }
+                    }
                 }
             }
         ) { inner ->
@@ -291,33 +481,33 @@ class MainActivity : ComponentActivity() {
                     onCallEdjo = {
                         startActivity(Intent(this@MainActivity, CallActivity::class.java).apply {
                             putExtra("incoming", false)
-                            putExtra("reason", "مكالمة صوتية مع Edjo عبر Groq")
+                            putExtra("reason", "مكالمة صوتية مباشرة مع Edjo")
                         })
                     },
                     onTestOverlay = {
-                        if (!Settings.canDrawOverlays(this@MainActivity)) {
-                            onOpenOverlayPerm()
-                        } else {
-                            startService(Intent(this@MainActivity, OverlayReminderService::class.java).apply {
-                                putExtra("event_id", "local_test")
-                                putExtra("kind", "medicine")
-                                putExtra("title", "ميعاد الدواء 💊")
-                                putExtra("body", "معاد الجرعة اليومية — ثيم أبل الزجاجي شغال!")
-                                putExtra("snooze_minutes", 10)
-                            })
-                        }
-                    },
-                    onTestIncomingCall = {
-                        startActivity(Intent(this@MainActivity, CallActivity::class.java).apply {
-                            putExtra("incoming", true)
-                            putExtra("reason", "تذكير مهم من Edjo (معاينة)")
-                            putExtra("opening_line", "أهلاً يا ميدو! أنا برن عليك أفكرك بميعادك دلوقتي.")
+                        startService(Intent(this@MainActivity, OverlayReminderService::class.java).apply {
+                            putExtra("event_id", "local_test")
+                            putExtra("kind", "ask")
+                            putExtra("title", "سؤال تفاعلي من Edjo")
+                            putExtra("body", "بحثت عن المطاعم القريبة — تحب أعمل بحث أعمق على خرائط جوجل؟")
+                            putExtra("actions_json", """[{"id":"yes","label":"نعم، بحث أعمق"},{"id":"no","label":"لا"}]""")
                         })
                     },
-                    onAck = { id, act ->
+                    onTestMandatoryCall = {
+                        startActivity(Intent(this@MainActivity, CallActivity::class.java).apply {
+                            putExtra("incoming", true)
+                            putExtra("mandatory", true)
+                            putExtra("snooze_minutes", 5)
+                            putExtra("reason", "تذكير صلاة الفجر (إجباري)")
+                            putExtra("opening_line", "أهلاً يا ميدو، حان الآن موعد صلاة الفجر، قم توضأ وصلي.")
+                        })
+                    },
+                    onAck = { id, act, actId, actLabel ->
                         scope.launch {
-                            ApiClient.ack(Prefs.serverUrl(this@MainActivity), Prefs.deviceToken(this@MainActivity), id, act)
-                            val updated = Prefs.loadEvents(this@MainActivity).map { if (it.id == id) it.copy(status = act) else it }
+                            ApiClient.ack(Prefs.serverUrl(this@MainActivity), Prefs.deviceToken(this@MainActivity), id, act, null, actId, actLabel)
+                            val updated = Prefs.loadEvents(this@MainActivity).map {
+                                if (it.id == id) it.copy(status = actLabel ?: act) else it
+                            }
                             Prefs.saveEvents(this@MainActivity, updated)
                             StreamStatus.eventsVersion.value++
                         }
@@ -326,12 +516,12 @@ class MainActivity : ComponentActivity() {
 
                 1 -> QuickCommandTab(preset = preset, modifier = Modifier.padding(inner))
 
-                2 -> ThemesSettingsTab(
+                2 -> VoicesAndThemesTab(
                     preset = preset,
                     modifier = Modifier.padding(inner),
+                    voiceVersion = voiceVersion,
                     onThemeChanged = onThemeChanged,
-                    onOpenOverlayPerm = onOpenOverlayPerm,
-                    onOpenBatterySettings = onOpenBatterySettings,
+                    onOpenPermissions = onOpenPermissions,
                     onUnpair = onUnpair
                 )
             }
@@ -339,22 +529,47 @@ class MainActivity : ComponentActivity() {
     }
 
     @Composable
+    private fun BottomTabItem(
+        preset: ProGlassPreset,
+        label: String,
+        icon: ImageVector,
+        selected: Boolean,
+        onClick: () -> Unit
+    ) {
+        val fg = if (selected) Color.White else preset.textSecondary
+        Surface(
+            shape = RoundedCornerShape(20.dp),
+            color = if (selected) preset.accent else Color.Transparent,
+            modifier = Modifier.clickable(onClick = onClick)
+        ) {
+            Row(
+                modifier = Modifier.padding(horizontal = 16.dp, vertical = 9.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Icon(icon, null, tint = fg, modifier = Modifier.size(18.dp))
+                Spacer(Modifier.width(6.dp))
+                Text(label, color = fg, fontSize = 12.sp, fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium)
+            }
+        }
+    }
+
+    @Composable
     private fun HomeTab(
-        preset: AppleGlassPreset,
+        preset: ProGlassPreset,
         modifier: Modifier,
         connected: Boolean,
         statusMsg: String,
         events: List<ReminderItem>,
         onCallEdjo: () -> Unit,
         onTestOverlay: () -> Unit,
-        onTestIncomingCall: () -> Unit,
-        onAck: (String, String) -> Unit
+        onTestMandatoryCall: () -> Unit,
+        onAck: (String, String, String?, String?) -> Unit
     ) {
         LazyColumn(
-            modifier = modifier.fillMaxSize().padding(horizontal = 16.dp),
+            modifier = modifier.fillMaxSize().statusBarsPadding().padding(horizontal = 16.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-            item { Spacer(Modifier.height(8.dp)) }
+            item { Spacer(Modifier.height(6.dp)) }
             item {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -367,73 +582,82 @@ class MainActivity : ComponentActivity() {
                     }
                     Surface(
                         shape = CircleShape,
-                        color = (if (connected) Color(0xFF30D158) else Color(0xFFFF9F0A)).copy(alpha = 0.22f),
-                        border = BorderStroke(1.dp, if (connected) Color(0xFF30D158) else Color(0xFFFF9F0A))
+                        color = (if (connected) Color(0xFF1ED760) else Color(0xFFFF9500)).copy(alpha = 0.22f),
+                        border = BorderStroke(1.dp, if (connected) Color(0xFF1ED760) else Color(0xFFFF9500))
                     ) {
-                        Row(
-                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            Box(
-                                Modifier.size(8.dp).background(if (connected) Color(0xFF30D158) else Color(0xFFFF9F0A), CircleShape)
-                            )
+                        Row(modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Box(Modifier.size(8.dp).background(if (connected) Color(0xFF1ED760) else Color(0xFFFF9500), CircleShape))
                             Spacer(Modifier.width(6.dp))
-                            Text(
-                                if (connected) "متصل" else "جاري الربط",
-                                color = preset.textPrimary,
-                                fontSize = 12.sp,
-                                fontWeight = FontWeight.SemiBold
-                            )
+                            Text(if (connected) "متصل" else "غير متصل", color = preset.textPrimary, fontSize = 12.sp, fontWeight = FontWeight.Bold)
                         }
                     }
                 }
             }
 
             item {
-                AppleGlassCard(preset = preset) {
-                    Text("اتصال صوتي مباشر", color = preset.textPrimary, fontSize = 18.sp, fontWeight = FontWeight.SemiBold)
+                ProGlassCard(preset = preset) {
+                    Text("اتصال تروكولر صوتي مباشر", color = preset.textPrimary, fontSize = 18.sp, fontWeight = FontWeight.Bold)
                     Spacer(Modifier.height(4.dp))
-                    Text("اتكلم مع Edjo مباشرة باستخدام Groq وأدواته حتى بدون واتساب", color = preset.textSecondary, fontSize = 13.sp)
+                    Text(
+                        "اتكلم مع إدجو لايف بسرعة فائقة بصوت ${Prefs.activeVoice(this@MainActivity)} العربي عبر Groq",
+                        color = preset.textSecondary,
+                        fontSize = 13.sp
+                    )
                     Spacer(Modifier.height(12.dp))
                     Button(
                         onClick = onCallEdjo,
-                        shape = RoundedCornerShape(18.dp),
+                        shape = RoundedCornerShape(16.dp),
                         colors = ButtonDefaults.buttonColors(containerColor = preset.secondaryAccent),
                         modifier = Modifier.fillMaxWidth().height(50.dp)
                     ) {
                         Icon(Icons.Rounded.Call, null, tint = Color.White)
                         Spacer(Modifier.width(8.dp))
-                        Text("اتصل بـ Edjo الآن", color = Color.White, fontWeight = FontWeight.Bold)
+                        Text("اتصل بـ Edjo الآن", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 15.sp)
                     }
                     Spacer(Modifier.height(10.dp))
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         OutlinedButton(
                             onClick = onTestOverlay,
                             shape = RoundedCornerShape(14.dp),
+                            border = BorderStroke(1.dp, preset.cardBorder),
                             modifier = Modifier.weight(1f)
                         ) {
-                            Text("تجربة مستطيل عائم", fontSize = 12.sp)
+                            Text("معاينة عائم تفاعلي", color = preset.textPrimary, fontSize = 12.sp)
                         }
                         OutlinedButton(
-                            onClick = onTestIncomingCall,
+                            onClick = onTestMandatoryCall,
                             shape = RoundedCornerShape(14.dp),
+                            border = BorderStroke(1.dp, preset.cardBorder),
                             modifier = Modifier.weight(1f)
                         ) {
-                            Text("تجربة رنة واردة", fontSize = 12.sp)
+                            Text("معاينة منبه إجباري", color = preset.textPrimary, fontSize = 12.sp)
                         }
                     }
                 }
             }
 
             item {
-                Text("التذكيرات والتنبيهات الأخيرة", color = preset.textPrimary, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
+                val offlineAlarms = Prefs.loadOfflineAlarms(this@MainActivity)
+                if (offlineAlarms.isNotEmpty()) {
+                    ProGlassCard(preset = preset) {
+                        Text("منبهات أوفلاين نشطة (${offlineAlarms.size})", color = preset.secondaryAccent, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                        Spacer(Modifier.height(4.dp))
+                        offlineAlarms.take(3).forEach { a ->
+                            Text("⏰ ${a.title} — ${a.body}", color = preset.textPrimary, fontSize = 12.sp)
+                        }
+                    }
+                }
+            }
+
+            item {
+                Text("التذكيرات والأسئلة التفاعلية", color = preset.textPrimary, fontSize = 16.sp, fontWeight = FontWeight.Bold)
             }
 
             if (events.isEmpty()) {
                 item {
-                    AppleGlassCard(preset = preset) {
+                    ProGlassCard(preset = preset) {
                         Text(
-                            "لا توجد تذكيرات مسجلة بعد. اطلب من Edjo يظبطلك تذكير دواء أو متابعة قناة أو ميعاد، وهينور هنا وفي المستطيل العائم!",
+                            "لا توجد تنبيهات بعد. قُل لإدجو مثلاً: \"صحيني أصلي الفجر إجباري\" أو \"فكرني بميعاد الدرس\".",
                             color = preset.textSecondary,
                             fontSize = 13.sp
                         )
@@ -441,10 +665,10 @@ class MainActivity : ComponentActivity() {
                 }
             } else {
                 items(events, key = { it.id }) { ev ->
-                    AppleGlassCard(preset = preset) {
+                    ProGlassCard(preset = preset) {
                         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                             Text(ev.title, color = preset.textPrimary, fontWeight = FontWeight.Bold, fontSize = 15.sp)
-                            Text(ev.status, color = preset.accent, fontSize = 12.sp)
+                            Text(ev.status, color = preset.accent, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
                         }
                         if (ev.body.isNotBlank()) {
                             Spacer(Modifier.height(4.dp))
@@ -453,41 +677,52 @@ class MainActivity : ComponentActivity() {
                         if (ev.status == "pending") {
                             Spacer(Modifier.height(10.dp))
                             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                OutlinedButton(onClick = { onAck(ev.id, "snoozed") }, shape = RoundedCornerShape(12.dp)) {
-                                    Text("تأجيل ${ev.snoozeMinutes}د", fontSize = 12.sp)
-                                }
-                                OutlinedButton(onClick = { onAck(ev.id, "dismissed") }, shape = RoundedCornerShape(12.dp)) {
-                                    Text("إغلاق", fontSize = 12.sp)
+                                if (ev.actions.isNotEmpty()) {
+                                    ev.actions.forEachIndexed { idx, act ->
+                                        Button(
+                                            onClick = { onAck(ev.id, "action", act.id, act.label) },
+                                            colors = ButtonDefaults.buttonColors(
+                                                containerColor = if (idx == 0) preset.accent else preset.cardFill
+                                            ),
+                                            shape = RoundedCornerShape(12.dp),
+                                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp)
+                                        ) {
+                                            Text(act.label, color = Color.White, fontSize = 12.sp)
+                                        }
+                                    }
+                                } else {
+                                    OutlinedButton(onClick = { onAck(ev.id, "snoozed", null, null) }, shape = RoundedCornerShape(12.dp)) {
+                                        Text("تأجيل ${ev.snoozeMinutes}د", color = preset.textPrimary, fontSize = 12.sp)
+                                    }
+                                    OutlinedButton(onClick = { onAck(ev.id, "dismissed", null, null) }, shape = RoundedCornerShape(12.dp)) {
+                                        Text(if (ev.mandatory) "قمت ✅" else "إغلاق", color = preset.textPrimary, fontSize = 12.sp)
+                                    }
                                 }
                             }
                         }
                     }
                 }
             }
-            item { Spacer(Modifier.height(12.dp)) }
+            item { Spacer(Modifier.height(14.dp)) }
         }
     }
 
     @Composable
-    private fun QuickCommandTab(preset: AppleGlassPreset, modifier: Modifier) {
+    private fun QuickCommandTab(preset: ProGlassPreset, modifier: Modifier) {
         var input by remember { mutableStateOf("") }
         var reply by remember { mutableStateOf("") }
         var busy by remember { mutableStateOf(false) }
         val scope = rememberCoroutineScope()
 
-        Column(modifier = modifier.fillMaxSize().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Column(modifier = modifier.fillMaxSize().statusBarsPadding().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Text("أمر مباشر لـ Edjo", color = preset.textPrimary, fontSize = 24.sp, fontWeight = FontWeight.Bold)
-            AppleGlassCard(preset = preset) {
-                Text(
-                    "اكتب تذكير، طلب متابعة موقع/قناة، أو أي مهمة — Edjo هينفذها ويرد عليك صوت وكتابة.",
-                    color = preset.textSecondary,
-                    fontSize = 13.sp
-                )
+            ProGlassCard(preset = preset) {
+                Text("نفذ مهام، جدولة، أو تغيير الصوت مباشرة بدون واتساب", color = preset.textSecondary, fontSize = 13.sp)
                 Spacer(Modifier.height(10.dp))
                 OutlinedTextField(
                     value = input,
                     onValueChange = { input = it },
-                    label = { Text("مثال: فكرني كل يوم الساعة 9 بالدواء") },
+                    label = { Text("مثال: صحيني لصلاة الفجر الساعة 5:05 إجباري") },
                     modifier = Modifier.fillMaxWidth()
                 )
                 Spacer(Modifier.height(10.dp))
@@ -500,27 +735,27 @@ class MainActivity : ComponentActivity() {
                                 Prefs.serverUrl(this@MainActivity),
                                 Prefs.deviceToken(this@MainActivity),
                                 input,
-                                Prefs.voiceGender(this@MainActivity)
+                                Prefs.activeVoice(this@MainActivity)
                             )
                             busy = false
                             if (res.ok) {
                                 reply = res.replyText
                                 res.audioBytes?.let { GentleAudio.playMp3Bytes(this@MainActivity, it) }
                             } else {
-                                reply = "خطأ: ${res.error}"
+                                reply = res.error
                             }
                         }
                     },
                     colors = ButtonDefaults.buttonColors(containerColor = preset.accent),
                     shape = RoundedCornerShape(14.dp),
-                    modifier = Modifier.fillMaxWidth()
+                    modifier = Modifier.fillMaxWidth().height(48.dp)
                 ) {
                     if (busy) CircularProgressIndicator(color = Color.White, modifier = Modifier.size(20.dp))
                     else Text("إرسال وتنفيذ", color = Color.White, fontWeight = FontWeight.Bold)
                 }
             }
             if (reply.isNotBlank()) {
-                AppleGlassCard(preset = preset) {
+                ProGlassCard(preset = preset) {
                     Text("رد Edjo:", color = preset.accent, fontWeight = FontWeight.Bold)
                     Spacer(Modifier.height(4.dp))
                     Text(reply, color = preset.textPrimary, fontSize = 14.sp)
@@ -530,95 +765,151 @@ class MainActivity : ComponentActivity() {
     }
 
     @Composable
-    private fun ThemesSettingsTab(
-        preset: AppleGlassPreset,
+    private fun VoicesAndThemesTab(
+        preset: ProGlassPreset,
         modifier: Modifier,
+        voiceVersion: Int,
         onThemeChanged: (String) -> Unit,
-        onOpenOverlayPerm: () -> Unit,
-        onOpenBatterySettings: () -> Unit,
+        onOpenPermissions: () -> Unit,
         onUnpair: () -> Unit
     ) {
         var alpha by remember { mutableFloatStateOf(Prefs.overlayAlpha(this@MainActivity)) }
         var gentle by remember { mutableStateOf(Prefs.gentleToneEnabled(this@MainActivity)) }
-        var voice by remember { mutableStateOf(Prefs.voiceGender(this@MainActivity)) }
+        var voices by remember { mutableStateOf(ApiClient.DEFAULT_VOICES) }
+        var activeVoice by remember(voiceVersion) { mutableStateOf(Prefs.activeVoice(this@MainActivity)) }
+        var testingVoiceId by remember { mutableStateOf("") }
+        val scope = rememberCoroutineScope()
+
+        LaunchedEffect(Unit) {
+            val url = Prefs.serverUrl(this@MainActivity)
+            val token = Prefs.deviceToken(this@MainActivity)
+            if (url.isNotBlank() && token.isNotBlank()) {
+                val (cur, list) = ApiClient.fetchVoices(url, token)
+                activeVoice = cur
+                Prefs.setActiveVoice(this@MainActivity, cur)
+                if (list.isNotEmpty()) voices = list
+            }
+        }
 
         LazyColumn(
-            modifier = modifier.fillMaxSize().padding(16.dp),
+            modifier = modifier.fillMaxSize().statusBarsPadding().padding(horizontal = 16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             item {
-                Text("ثيمات أبل الشفافة والإعدادات", color = preset.textPrimary, fontSize = 22.sp, fontWeight = FontWeight.Bold)
+                Spacer(Modifier.height(6.dp))
+                Text("الأصوات العربية والمظهر", color = preset.textPrimary, fontSize = 24.sp, fontWeight = FontWeight.Bold)
             }
+
             item {
-                AppleGlassCard(preset = preset) {
-                    Text("اختر ثيم التطبيق والنافذة العائمة", color = preset.textPrimary, fontWeight = FontWeight.SemiBold)
-                    Spacer(Modifier.height(8.dp))
-                    APPLE_GLASS_PRESETS.forEach { p ->
-                        Row(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .clickable { onThemeChanged(p.id) }
-                                .padding(vertical = 8.dp),
-                            verticalAlignment = Alignment.CenterVertically
+                ProGlassCard(preset = preset) {
+                    Text("أصوات Groq العربية للمكالمات", color = preset.textPrimary, fontWeight = FontWeight.Bold, fontSize = 16.sp)
+                    Spacer(Modifier.height(4.dp))
+                    Text("الافتراضي: عبدالله — يمكنك التجربة والتبديل فوراً أو طلب ذلك من إدجو", color = preset.textSecondary, fontSize = 12.sp)
+                    Spacer(Modifier.height(10.dp))
+                    voices.forEach { v ->
+                        val isSelected = activeVoice == v.id
+                        Surface(
+                            shape = RoundedCornerShape(14.dp),
+                            color = if (isSelected) preset.accent.copy(alpha = 0.24f) else Color.Transparent,
+                            border = BorderStroke(1.dp, if (isSelected) preset.accent else preset.cardBorder.copy(alpha = 0.35f)),
+                            modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp).clickable {
+                                activeVoice = v.id
+                                Prefs.setActiveVoice(this@MainActivity, v.id)
+                                scope.launch {
+                                    ApiClient.setVoice(Prefs.serverUrl(this@MainActivity), Prefs.deviceToken(this@MainActivity), v.id)
+                                }
+                            }
                         ) {
-                            Box(Modifier.size(20.dp).background(p.accent, CircleShape))
-                            Spacer(Modifier.width(10.dp))
-                            Text(p.labelAr, color = preset.textPrimary, modifier = Modifier.weight(1f))
-                            RadioButton(selected = preset.id == p.id, onClick = { onThemeChanged(p.id) })
+                            Row(
+                                modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 10.dp),
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                Column(Modifier.weight(1f)) {
+                                    Text(v.nameAr, color = preset.textPrimary, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                                    Text(if (v.gender == "male") "صوت رجالي • Groq Arabic" else "صوت نسائي • Groq Arabic", color = preset.textSecondary, fontSize = 11.sp)
+                                }
+                                OutlinedButton(
+                                    enabled = testingVoiceId != v.id,
+                                    onClick = {
+                                        testingVoiceId = v.id
+                                        scope.launch {
+                                            val bytes = ApiClient.synthesizeTts(
+                                                Prefs.serverUrl(this@MainActivity),
+                                                Prefs.deviceToken(this@MainActivity),
+                                                v.sampleText,
+                                                v.id
+                                            )
+                                            testingVoiceId = ""
+                                            if (bytes != null) GentleAudio.playMp3Bytes(this@MainActivity, bytes)
+                                        }
+                                    },
+                                    shape = RoundedCornerShape(10.dp),
+                                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 4.dp)
+                                ) {
+                                    Icon(Icons.AutoMirrored.Rounded.VolumeUp, null, tint = preset.textPrimary, modifier = Modifier.size(16.dp))
+                                    Spacer(Modifier.width(4.dp))
+                                    Text(if (testingVoiceId == v.id) "..." else "تجربة", color = preset.textPrimary, fontSize = 12.sp)
+                                }
+                            }
                         }
                     }
+                }
+            }
+
+            item {
+                ProGlassCard(preset = preset) {
+                    Text("ثيم التطبيق والمستطيل العائم", color = preset.textPrimary, fontWeight = FontWeight.Bold, fontSize = 16.sp)
                     Spacer(Modifier.height(8.dp))
+                    PRO_GLASS_PRESETS.forEach { p ->
+                        val selected = preset.id == p.id
+                        Surface(
+                            shape = RoundedCornerShape(12.dp),
+                            color = if (selected) p.accent.copy(alpha = 0.22f) else Color.Transparent,
+                            modifier = Modifier.fillMaxWidth().padding(vertical = 3.dp).clickable { onThemeChanged(p.id) }
+                        ) {
+                            Row(Modifier.padding(horizontal = 10.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically) {
+                                Box(Modifier.size(18.dp).background(p.accent, CircleShape))
+                                Spacer(Modifier.width(10.dp))
+                                Text(p.labelAr, color = preset.textPrimary, modifier = Modifier.weight(1f), fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal)
+                                if (selected) Text("مفعل ✓", color = preset.accent, fontWeight = FontWeight.Bold, fontSize = 12.sp)
+                            }
+                        }
+                    }
+                    Spacer(Modifier.height(10.dp))
                     Text("شفافية المستطيل العائم (${(alpha * 100).toInt()}%)", color = preset.textSecondary, fontSize = 13.sp)
                     Slider(
                         value = alpha,
-                        onValueChange = {
-                            alpha = it
-                            Prefs.setOverlayAlpha(this@MainActivity, it)
-                        },
-                        valueRange = 0.45f..0.96f
+                        onValueChange = { alpha = it; Prefs.setOverlayAlpha(this@MainActivity, it) },
+                        valueRange = 0.55f..0.98f,
+                        colors = SliderDefaults.colors(thumbColor = preset.accent, activeTrackColor = preset.accent)
                     )
-                }
-            }
-            item {
-                AppleGlassCard(preset = preset) {
                     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                        Text("نغمة تنبيه هادئة (غير مزعجة)", color = preset.textPrimary, modifier = Modifier.weight(1f))
-                        Switch(checked = gentle, onCheckedChange = {
-                            gentle = it
-                            Prefs.setGentleToneEnabled(this@MainActivity, it)
-                        })
-                    }
-                    Spacer(Modifier.height(8.dp))
-                    Text("صوت Edjo في المكالمات:", color = preset.textSecondary, fontSize = 13.sp)
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        FilterChip(selected = voice == "male", onClick = {
-                            voice = "male"; Prefs.setVoiceGender(this@MainActivity, "male")
-                        }, label = { Text("مصري (رجل)") })
-                        FilterChip(selected = voice == "female", onClick = {
-                            voice = "female"; Prefs.setVoiceGender(this@MainActivity, "female")
-                        }, label = { Text("مصري (سيدة)") })
+                        Text("نغمة تنبيه هادئة", color = preset.textPrimary, modifier = Modifier.weight(1f))
+                        Switch(
+                            checked = gentle,
+                            onCheckedChange = { gentle = it; Prefs.setGentleToneEnabled(this@MainActivity, it) },
+                            colors = SwitchDefaults.colors(checkedThumbColor = Color.White, checkedTrackColor = preset.accent)
+                        )
                     }
                 }
             }
+
             item {
-                AppleGlassCard(preset = preset) {
-                    Text("الصلاحيات والاتصال", color = preset.textPrimary, fontWeight = FontWeight.SemiBold)
+                ProGlassCard(preset = preset) {
+                    Text("الصلاحيات والاتصال بالسيرفر", color = preset.textPrimary, fontWeight = FontWeight.Bold)
                     Spacer(Modifier.height(8.dp))
-                    OutlinedButton(onClick = onOpenOverlayPerm, modifier = Modifier.fillMaxWidth()) {
-                        Text(if (Settings.canDrawOverlays(this@MainActivity)) "صلاحية الظهور فوق الشاشة: مفعلة ✅" else "تفعيل الظهور فوق التطبيقات")
-                    }
-                    Spacer(Modifier.height(6.dp))
-                    OutlinedButton(onClick = onOpenBatterySettings, modifier = Modifier.fillMaxWidth()) {
-                        Text("السماح بالعمل في الخلفية بدون توقف")
+                    OutlinedButton(onClick = onOpenPermissions, shape = RoundedCornerShape(12.dp), modifier = Modifier.fillMaxWidth()) {
+                        Text("مراجعة وإدارة جميع أذونات التطبيق", color = preset.textPrimary)
                     }
                     Spacer(Modifier.height(6.dp))
                     Text("السيرفر: ${Prefs.serverUrl(this@MainActivity)}", color = preset.textSecondary, fontSize = 12.sp)
-                    Spacer(Modifier.height(8.dp))
+                    Spacer(Modifier.height(6.dp))
                     TextButton(onClick = onUnpair) {
-                        Text("إلغاء ربط الجهاز وإدخال كود جديد", color = Color(0xFFFF453A))
+                        Text("إلغاء الربط وإدخال توكن جديد", color = Color(0xFFFF453A))
                     }
                 }
             }
+            item { Spacer(Modifier.height(14.dp)) }
         }
     }
 }

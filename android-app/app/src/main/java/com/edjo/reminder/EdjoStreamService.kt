@@ -10,6 +10,7 @@ import android.os.Build
 import android.os.IBinder
 import android.provider.Settings
 import androidx.core.app.NotificationCompat
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -28,6 +29,7 @@ object StreamStatus {
     val connected = MutableStateFlow(false)
     val lastSyncMessage = MutableStateFlow("غير متصل")
     val eventsVersion = MutableStateFlow(0)
+    val voiceVersion = MutableStateFlow(0)
 }
 
 class EdjoStreamService : Service() {
@@ -54,8 +56,8 @@ class EdjoStreamService : Service() {
         )
         val notif = NotificationCompat.Builder(this, CH_SERVICE)
             .setSmallIcon(android.R.drawable.ic_lock_idle_alarm)
-            .setContentTitle("تذكير Edjo متصل")
-            .setContentText("جاهز لاستقبال التذكيرات والمكالمات من إدجو")
+            .setContentTitle("تذكير Edjo نشط")
+            .setContentText("متصل لاستقبال التنبيهات والمكالمات والمنبهات")
             .setContentIntent(openIntent)
             .setOngoing(true)
             .build()
@@ -81,14 +83,22 @@ class EdjoStreamService : Service() {
                     continue
                 }
 
-                val synced = ApiClient.syncStatus(url, token)
-                if (synced != null) {
-                    Prefs.saveEvents(this@EdjoStreamService, synced)
+                val snap = ApiClient.syncStatus(url, token)
+                if (snap != null) {
+                    Prefs.setActiveVoice(this@EdjoStreamService, snap.activeVoice)
+                    Prefs.saveEvents(this@EdjoStreamService, snap.events)
+                    StreamStatus.voiceVersion.value++
                     StreamStatus.eventsVersion.value++
+                    snap.events.filter { it.triggerAtMs > 0L && it.status == "pending" }.forEach { ev ->
+                        AlarmScheduler.schedule(
+                            this@EdjoStreamService,
+                            OfflineAlarmItem(ev.id, ev.title, ev.body, ev.triggerAtMs, ev.repeatDaily, ev.mandatory, ev.snoozeMinutes)
+                        )
+                    }
                     retryDelayMs = 4000L
                 }
 
-                val latch = kotlinx.coroutines.CompletableDeferred<Unit>()
+                val latch = CompletableDeferred<Unit>()
                 val req = Request.Builder()
                     .url("${url.trimEnd('/')}/companion/events")
                     .addHeader("Authorization", "Bearer $token")
@@ -109,7 +119,7 @@ class EdjoStreamService : Service() {
 
                         override fun onClosed(eventSource: EventSource) {
                             StreamStatus.connected.value = false
-                            StreamStatus.lastSyncMessage.value = "السيرفر مغلق أو غير متاح — جاري المحاولة..."
+                            StreamStatus.lastSyncMessage.value = "السيرفر مغلق أو غير متاح — إعادة المحاولة..."
                             latch.complete(Unit)
                         }
 
@@ -128,25 +138,40 @@ class EdjoStreamService : Service() {
     }
 
     private fun handleServerEvent(type: String, data: String) {
-        if (type == "connected") return
         val json = runCatching { JSONObject(data) }.getOrNull() ?: return
-        val item = ReminderItem(
-            id = json.optString("id"),
-            kind = json.optString("kind", "reminder"),
-            title = json.optString("title", "تذكير Edjo"),
-            body = json.optString("body", ""),
-            openingLine = json.optString("openingLine", ""),
-            snoozeMinutes = json.optInt("snoozeMinutes", 10),
-            createdAt = json.optString("createdAt", ""),
-            status = json.optString("status", "pending")
-        )
+        if (type == "connected") {
+            val v = json.optString("activeVoice")
+            if (v.isNotBlank()) {
+                Prefs.setActiveVoice(this, v)
+                StreamStatus.voiceVersion.value++
+            }
+            return
+        }
+        if (type == "voice_changed") {
+            val v = json.optString("voiceId")
+            if (v.isNotBlank()) {
+                Prefs.setActiveVoice(this, v)
+                StreamStatus.voiceVersion.value++
+            }
+            return
+        }
+
+        val item = Prefs.parseItem(json)
         Prefs.addOrUpdateEvent(this, item)
         StreamStatus.eventsVersion.value++
+
+        if (item.triggerAtMs > System.currentTimeMillis()) {
+            AlarmScheduler.schedule(
+                this,
+                OfflineAlarmItem(item.id, item.title, item.body, item.triggerAtMs, item.repeatDaily, item.mandatory, item.snoozeMinutes)
+            )
+            if (type == "schedule_alarm") return
+        }
 
         if (type == "incoming_call" || item.kind == "call") {
             launchIncomingCall(item)
         } else {
-            showReminderNotification(item)
+            showInteractiveNotification(item)
             if (Settings.canDrawOverlays(this)) {
                 startService(
                     Intent(this, OverlayReminderService::class.java).apply {
@@ -155,6 +180,8 @@ class EdjoStreamService : Service() {
                         putExtra("title", item.title)
                         putExtra("body", item.body)
                         putExtra("snooze_minutes", item.snoozeMinutes)
+                        putExtra("mandatory", item.mandatory)
+                        putExtra("actions_json", Prefs.toJson(item).optJSONArray("actions")?.toString() ?: "[]")
                     }
                 )
             }
@@ -166,6 +193,8 @@ class EdjoStreamService : Service() {
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP)
             putExtra("event_id", item.id)
             putExtra("incoming", true)
+            putExtra("mandatory", item.mandatory)
+            putExtra("snooze_minutes", item.snoozeMinutes)
             putExtra("reason", item.body.ifBlank { "مكالمة واردة من Edjo" })
             putExtra("opening_line", item.openingLine.ifBlank { "أهلاً يا ميدو، بفكرك بـ ${item.body}" })
         }
@@ -175,7 +204,7 @@ class EdjoStreamService : Service() {
         val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
         val notif = NotificationCompat.Builder(this, CH_CALL)
             .setSmallIcon(android.R.drawable.sym_call_incoming)
-            .setContentTitle("مكالمة من Edjo")
+            .setContentTitle(if (item.mandatory) "منبه إجباري من Edjo" else "مكالمة واردة من Edjo")
             .setContentText(item.body.ifBlank { "مكالمة صوتية" })
             .setPriority(NotificationCompat.PRIORITY_MAX)
             .setCategory(NotificationCompat.CATEGORY_CALL)
@@ -186,29 +215,75 @@ class EdjoStreamService : Service() {
         runCatching { startActivity(callIntent) }
     }
 
-    private fun showReminderNotification(item: ReminderItem) {
+    private fun showInteractiveNotification(item: ReminderItem) {
         val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
         val openPending = PendingIntent.getActivity(
             this, item.id.hashCode(), Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE
         )
-        val notif = NotificationCompat.Builder(this, CH_REMINDER)
+        val builder = NotificationCompat.Builder(this, CH_REMINDER)
             .setSmallIcon(android.R.drawable.ic_popup_reminder)
             .setContentTitle(item.title)
             .setContentText(item.body)
             .setStyle(NotificationCompat.BigTextStyle().bigText(item.body))
             .setPriority(NotificationCompat.PRIORITY_HIGH)
             .setContentIntent(openPending)
-            .setAutoCancel(true)
-            .build()
-        nm.notify(item.id.hashCode(), notif)
+            .setAutoCancel(!item.mandatory)
+            .setOngoing(item.mandatory)
+
+        if (item.actions.isNotEmpty()) {
+            item.actions.take(3).forEachIndexed { idx, act ->
+                val actIntent = Intent(this, ActionReceiver::class.java).apply {
+                    putExtra("event_id", item.id)
+                    putExtra("action_type", "action")
+                    putExtra("action_id", act.id)
+                    putExtra("action_label", act.label)
+                    putExtra("title", item.title)
+                    putExtra("body", item.body)
+                }
+                val pi = PendingIntent.getBroadcast(
+                    this,
+                    (item.id + act.id + idx).hashCode(),
+                    actIntent,
+                    PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+                )
+                builder.addAction(0, act.label, pi)
+            }
+        } else {
+            val doneIntent = Intent(this, ActionReceiver::class.java).apply {
+                putExtra("event_id", item.id)
+                putExtra("action_type", "dismissed")
+                putExtra("title", item.title)
+                putExtra("body", item.body)
+                putExtra("mandatory", item.mandatory)
+            }
+            val snoozeIntent = Intent(this, ActionReceiver::class.java).apply {
+                putExtra("event_id", item.id)
+                putExtra("action_type", "snoozed")
+                putExtra("snooze_minutes", item.snoozeMinutes)
+                putExtra("title", item.title)
+                putExtra("body", item.body)
+                putExtra("mandatory", item.mandatory)
+            }
+            builder.addAction(
+                0,
+                if (item.mandatory) "قمت / خلص ✅" else "تم",
+                PendingIntent.getBroadcast(this, (item.id + "done").hashCode(), doneIntent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+            )
+            builder.addAction(
+                0,
+                "تأجيل ${item.snoozeMinutes}د",
+                PendingIntent.getBroadcast(this, (item.id + "snz").hashCode(), snoozeIntent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+            )
+        }
+        nm.notify(item.id.hashCode(), builder.build())
     }
 
     private fun ensureChannels() {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return
         val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
         nm.createNotificationChannel(NotificationChannel(CH_SERVICE, "اتصال Edjo بالخلفية", NotificationManager.IMPORTANCE_LOW))
-        nm.createNotificationChannel(NotificationChannel(CH_REMINDER, "تذكيرات Edjo", NotificationManager.IMPORTANCE_HIGH))
-        nm.createNotificationChannel(NotificationChannel(CH_CALL, "مكالمات Edjo", NotificationManager.IMPORTANCE_HIGH))
+        nm.createNotificationChannel(NotificationChannel(CH_REMINDER, "تذكيرات وأسئلة Edjo التفاعلية", NotificationManager.IMPORTANCE_HIGH))
+        nm.createNotificationChannel(NotificationChannel(CH_CALL, "مكالمات ومنبهات Edjo", NotificationManager.IMPORTANCE_HIGH))
     }
 
     override fun onDestroy() {

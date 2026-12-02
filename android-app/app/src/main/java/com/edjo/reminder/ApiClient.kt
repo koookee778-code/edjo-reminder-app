@@ -12,12 +12,21 @@ import java.io.File
 import java.util.concurrent.TimeUnit
 
 data class PairResult(val ok: Boolean, val deviceToken: String = "", val agentName: String = "Edjo", val error: String = "")
-data class VoiceTurnResult(val ok: Boolean, val transcript: String = "", val replyText: String = "", val audioBytes: ByteArray? = null, val error: String = "")
+data class VoiceTurnResult(
+    val ok: Boolean,
+    val transcript: String = "",
+    val replyText: String = "",
+    val audioBytes: ByteArray? = null,
+    val endCall: Boolean = false,
+    val error: String = ""
+)
+data class GroqVoiceOption(val id: String, val nameAr: String, val gender: String, val sampleText: String)
+data class StatusSnapshot(val activeVoice: String, val events: List<ReminderItem>)
 
 object ApiClient {
     val http: OkHttpClient = OkHttpClient.Builder()
         .connectTimeout(15, TimeUnit.SECONDS)
-        .readTimeout(60, TimeUnit.SECONDS)
+        .readTimeout(45, TimeUnit.SECONDS)
         .writeTimeout(30, TimeUnit.SECONDS)
         .build()
 
@@ -29,7 +38,15 @@ object ApiClient {
 
     private val JSON_MEDIA = "application/json; charset=utf-8".toMediaType()
 
-    /** Decode a unified EDJO1.<base64url> pairing token into (serverUrl, code). */
+    val DEFAULT_VOICES = listOf(
+        GroqVoiceOption("abdullah", "عبدالله (الافتراضي)", "male", "أهلاً يا ميدو، أنا إدجو بصوت عبدالله، جاهز لأي مهمة."),
+        GroqVoiceOption("fahad", "فهد", "male", "حياك الله يا ميدو، أنا معاك الآن لتنفيذ أوامرك."),
+        GroqVoiceOption("sultan", "سلطان", "male", "أبشر يا ميدو، تم ضبط التذكير وكل الأمور تمام."),
+        GroqVoiceOption("lulwa", "لولوة", "female", "أهلاً بك يا ميدو، معك إدجو للمساعدة والتذكير."),
+        GroqVoiceOption("noura", "نورة", "female", "مرحباً يا ميدو، هل تود أن أذكرك بموعدك القادم؟"),
+        GroqVoiceOption("aisha", "عائشة", "female", "أهلاً ميدو، كل المهام والتنبيهات جاهزة الآن.")
+    )
+
     fun decodePairingToken(raw: String): Pair<String, String>? {
         val trimmed = raw.trim()
         if (!trimmed.startsWith("EDJO1.")) return null
@@ -84,7 +101,7 @@ object ApiClient {
         }
     }
 
-    suspend fun syncStatus(serverUrl: String, token: String): List<ReminderItem>? = withContext(Dispatchers.IO) {
+    suspend fun syncStatus(serverUrl: String, token: String): StatusSnapshot? = withContext(Dispatchers.IO) {
         try {
             val req = Request.Builder()
                 .url("${serverUrl.trimEnd('/')}/companion/status")
@@ -94,43 +111,81 @@ object ApiClient {
             http.newCall(req).execute().use { res ->
                 if (!res.isSuccessful) return@withContext null
                 val json = JSONObject(res.body?.string().orEmpty())
-                val arr = json.optJSONArray("events") ?: return@withContext emptyList()
-                (0 until arr.length()).map { i ->
-                    val o = arr.getJSONObject(i)
-                    ReminderItem(
-                        id = o.optString("id"),
-                        kind = o.optString("kind", "reminder"),
-                        title = o.optString("title"),
-                        body = o.optString("body"),
-                        openingLine = o.optString("openingLine"),
-                        snoozeMinutes = o.optInt("snoozeMinutes", 10),
-                        createdAt = o.optString("createdAt"),
-                        status = o.optString("status", "pending")
-                    )
-                }
+                val activeVoice = json.optString("activeVoice", "abdullah")
+                val arr = json.optJSONArray("events")
+                val items = if (arr != null) (0 until arr.length()).map { Prefs.parseItem(arr.getJSONObject(it)) } else emptyList()
+                StatusSnapshot(activeVoice, items)
             }
         } catch (_: Exception) {
             null
         }
     }
 
-    suspend fun ack(serverUrl: String, token: String, eventId: String, action: String, snoozeMinutes: Int? = null): Boolean =
-        withContext(Dispatchers.IO) {
-            try {
-                val payload = JSONObject().put("eventId", eventId).put("action", action)
-                if (snoozeMinutes != null) payload.put("snoozeMinutes", snoozeMinutes)
-                val req = Request.Builder()
-                    .url("${serverUrl.trimEnd('/')}/companion/ack")
-                    .addHeader("Authorization", "Bearer $token")
-                    .post(payload.toString().toRequestBody(JSON_MEDIA))
-                    .build()
-                http.newCall(req).execute().use { it.isSuccessful }
-            } catch (_: Exception) {
-                false
+    suspend fun fetchVoices(serverUrl: String, token: String): Pair<String, List<GroqVoiceOption>> = withContext(Dispatchers.IO) {
+        try {
+            val req = Request.Builder()
+                .url("${serverUrl.trimEnd('/')}/companion/voices")
+                .addHeader("Authorization", "Bearer $token")
+                .get()
+                .build()
+            http.newCall(req).execute().use { res ->
+                if (!res.isSuccessful) return@withContext ("abdullah" to DEFAULT_VOICES)
+                val json = JSONObject(res.body?.string().orEmpty())
+                val active = json.optString("activeVoice", "abdullah")
+                val arr = json.optJSONArray("voices")
+                val list = if (arr != null) {
+                    (0 until arr.length()).map { i ->
+                        val o = arr.getJSONObject(i)
+                        GroqVoiceOption(o.optString("id"), o.optString("nameAr"), o.optString("gender"), o.optString("sampleText"))
+                    }
+                } else DEFAULT_VOICES
+                active to list
             }
+        } catch (_: Exception) {
+            "abdullah" to DEFAULT_VOICES
         }
+    }
 
-    suspend fun synthesizeTts(serverUrl: String, token: String, text: String, voice: String = "male"): ByteArray? =
+    suspend fun setVoice(serverUrl: String, token: String, voiceId: String): Boolean = withContext(Dispatchers.IO) {
+        try {
+            val body = JSONObject().put("voiceId", voiceId).toString()
+            val req = Request.Builder()
+                .url("${serverUrl.trimEnd('/')}/companion/voice-setting")
+                .addHeader("Authorization", "Bearer $token")
+                .post(body.toRequestBody(JSON_MEDIA))
+                .build()
+            http.newCall(req).execute().use { it.isSuccessful }
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    suspend fun ack(
+        serverUrl: String,
+        token: String,
+        eventId: String,
+        action: String,
+        snoozeMinutes: Int? = null,
+        actionId: String? = null,
+        actionLabel: String? = null
+    ): Boolean = withContext(Dispatchers.IO) {
+        try {
+            val payload = JSONObject().put("eventId", eventId).put("action", action)
+            if (snoozeMinutes != null) payload.put("snoozeMinutes", snoozeMinutes)
+            if (!actionId.isNullOrBlank()) payload.put("actionId", actionId)
+            if (!actionLabel.isNullOrBlank()) payload.put("actionLabel", actionLabel)
+            val req = Request.Builder()
+                .url("${serverUrl.trimEnd('/')}/companion/ack")
+                .addHeader("Authorization", "Bearer $token")
+                .post(payload.toString().toRequestBody(JSON_MEDIA))
+                .build()
+            http.newCall(req).execute().use { it.isSuccessful }
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    suspend fun synthesizeTts(serverUrl: String, token: String, text: String, voice: String = "abdullah"): ByteArray? =
         withContext(Dispatchers.IO) {
             try {
                 val payload = JSONObject().put("text", text).put("voice", voice).toString()
@@ -149,7 +204,7 @@ object ApiClient {
             }
         }
 
-    suspend fun sendVoiceFile(serverUrl: String, token: String, audioFile: File, voice: String = "male"): VoiceTurnResult =
+    suspend fun sendVoiceFile(serverUrl: String, token: String, audioFile: File, voice: String = "abdullah"): VoiceTurnResult =
         withContext(Dispatchers.IO) {
             try {
                 val b64 = Base64.encodeToString(audioFile.readBytes(), Base64.NO_WRAP)
@@ -172,6 +227,7 @@ object ApiClient {
                             ok = true,
                             transcript = json.optString("transcript"),
                             replyText = json.optString("replyText"),
+                            endCall = json.optBoolean("endCall", false),
                             audioBytes = if (audioB64.isNotBlank()) Base64.decode(audioB64, Base64.DEFAULT) else null
                         )
                     } else {
@@ -183,7 +239,7 @@ object ApiClient {
             }
         }
 
-    suspend fun sendTextCommand(serverUrl: String, token: String, text: String, voice: String = "male"): VoiceTurnResult =
+    suspend fun sendTextCommand(serverUrl: String, token: String, text: String, voice: String = "abdullah"): VoiceTurnResult =
         withContext(Dispatchers.IO) {
             try {
                 val payload = JSONObject().put("text", text).put("voice", voice).toString()
@@ -201,6 +257,7 @@ object ApiClient {
                             ok = true,
                             transcript = text,
                             replyText = json.optString("replyText"),
+                            endCall = json.optBoolean("endCall", false),
                             audioBytes = if (audioB64.isNotBlank()) Base64.decode(audioB64, Base64.DEFAULT) else null
                         )
                     } else {

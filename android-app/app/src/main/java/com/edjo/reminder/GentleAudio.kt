@@ -19,7 +19,7 @@ object GentleAudio {
     private var ringtone: Ringtone? = null
     private var player: MediaPlayer? = null
 
-    /** Soft two-note Apple-like chime (gentle, non-jarring) via AudioTrack. */
+    /** Soft two-note warm chime (gentle, non-jarring) via AudioTrack. */
     fun playGentleChime() {
         Thread {
             try {

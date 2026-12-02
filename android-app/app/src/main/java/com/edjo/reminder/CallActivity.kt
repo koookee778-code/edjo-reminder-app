@@ -1,7 +1,9 @@
 package com.edjo.reminder
 
 import android.Manifest
+import android.content.Context
 import android.content.pm.PackageManager
+import android.media.AudioManager
 import android.media.MediaRecorder
 import android.os.Build
 import android.os.Bundle
@@ -20,11 +22,9 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.Call
-import androidx.compose.material.icons.rounded.CallEnd
-import androidx.compose.material.icons.rounded.GraphicEq
-import androidx.compose.material.icons.rounded.Mic
-import androidx.compose.material.icons.rounded.Stop
+import androidx.compose.material.icons.automirrored.rounded.VolumeOff
+import androidx.compose.material.icons.automirrored.rounded.VolumeUp
+import androidx.compose.material.icons.rounded.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -65,13 +65,14 @@ class CallActivity : ComponentActivity() {
 
         val eventId = intent.getStringExtra("event_id") ?: ""
         val isIncoming = intent.getBooleanExtra("incoming", false)
-        val reason = intent.getStringExtra("reason") ?: "مكالمة صوتية مباشرة مع Edjo"
+        val isMandatory = intent.getBooleanExtra("mandatory", false)
+        val snoozeMins = intent.getIntExtra("snooze_minutes", 5)
+        val reason = intent.getStringExtra("reason") ?: "مكالمة صوتية مع Edjo"
         val openingLine = intent.getStringExtra("opening_line") ?: "أهلاً يا ميدو، أنا معاك أهو، أؤمرني!"
 
         if (isIncoming) {
             GentleAudio.startRinging(this)
         }
-
         if (ContextCompat.checkSelfPermission(this, Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
             requestMic.launch(Manifest.permission.RECORD_AUDIO)
         }
@@ -85,13 +86,29 @@ class CallActivity : ComponentActivity() {
                 var callSeconds by remember { mutableIntStateOf(0) }
                 var isRecording by remember { mutableStateOf(false) }
                 var isProcessing by remember { mutableStateOf(false) }
+                var speakerOn by remember { mutableStateOf(true) }
+                var micMuted by remember { mutableStateOf(false) }
                 var statusLabel by remember {
                     mutableStateOf(
-                        if (isIncoming) "مكالمة واردة..." else "جاري الاتصال بسيرفر Edjo..."
+                        if (isIncoming) {
+                            if (isMandatory) "منبه إجباري • رنين مستمر" else "مكالمة واردة عبر تذكير Edjo"
+                        } else {
+                            "جاري الاتصال بسيرفر Edjo..."
+                        }
                     )
                 }
                 var lastTranscript by remember { mutableStateOf("") }
-                var lastReply by remember { mutableStateOf(if (!isIncoming) "" else openingLine) }
+                var lastReply by remember { mutableStateOf(if (isIncoming) openingLine else "") }
+
+                fun applySpeaker(on: Boolean) {
+                    val am = getSystemService(Context.AUDIO_SERVICE) as? AudioManager
+                    am?.mode = AudioManager.MODE_IN_COMMUNICATION
+                    am?.isSpeakerphoneOn = on
+                }
+
+                LaunchedEffect(speakerOn) {
+                    applySpeaker(speakerOn)
+                }
 
                 LaunchedEffect(Unit) {
                     if (!isIncoming) {
@@ -105,11 +122,11 @@ class CallActivity : ComponentActivity() {
                             val alive = ApiClient.checkHealth(url)
                             if (alive) {
                                 callPhase = "connected"
-                                statusLabel = "متصل بـ Edjo — اضغط المايك للتحدث"
+                                statusLabel = "متصل بـ Edjo — اضغط للتحدث"
                             } else {
                                 callPhase = "offline"
                                 statusLabel = "السيرفر مغلق أو غير متاح حالياً"
-                                lastReply = "جهاز الكمبيوتر أو سيرفر Edjo مغلق دلوقتي. شغّل Edjo وحاول ترن تاني."
+                                lastReply = "جهاز الكمبيوتر أو سيرفر Edjo مغلق دلوقتي. لو كنت مسجل منبه أوفلاين هيشتغل لوحده في ميعاده."
                                 GentleAudio.playOfflineTone()
                             }
                         }
@@ -131,9 +148,9 @@ class CallActivity : ComponentActivity() {
                         val token = Prefs.deviceToken(this@CallActivity)
                         if (url.isNotBlank() && token.isNotBlank()) {
                             statusLabel = "Edjo بيتكلم..."
-                            val bytes = ApiClient.synthesizeTts(url, token, openingLine, Prefs.voiceGender(this@CallActivity))
+                            val bytes = ApiClient.synthesizeTts(url, token, openingLine, Prefs.activeVoice(this@CallActivity))
                             if (bytes != null) {
-                                GentleAudio.playMp3Bytes(this@CallActivity, bytes, speakerphone = true) {
+                                GentleAudio.playMp3Bytes(this@CallActivity, bytes, speakerphone = speakerOn) {
                                     statusLabel = "اضغط المايك واتكلم..."
                                 }
                             } else {
@@ -146,61 +163,76 @@ class CallActivity : ComponentActivity() {
                 val pulse = rememberInfiniteTransition(label = "orb")
                 val scale by pulse.animateFloat(
                     initialValue = 0.94f,
-                    targetValue = 1.08f,
-                    animationSpec = infiniteRepeatable(tween(1100), RepeatMode.Reverse),
+                    targetValue = 1.09f,
+                    animationSpec = infiniteRepeatable(tween(950), RepeatMode.Reverse),
                     label = "scale"
                 )
 
-                AppleGlassBackdrop(preset) {
+                ProGlassBackdrop(preset) {
                     Column(
                         modifier = Modifier
                             .fillMaxSize()
                             .statusBarsPadding()
                             .navigationBarsPadding()
-                            .padding(24.dp),
+                            .padding(horizontal = 22.dp, vertical = 18.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.SpaceBetween
                     ) {
-                        // Top Caller Header (Truecaller / Apple CallKit Glass Card)
-                        AppleGlassCard(preset = preset, modifier = Modifier.fillMaxWidth()) {
+                        // Top Truecaller Caller ID Card
+                        ProGlassCard(preset = preset, modifier = Modifier.fillMaxWidth()) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween,
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                Surface(
+                                    shape = RoundedCornerShape(50.dp),
+                                    color = (if (isMandatory) Color(0xFFFF3B30) else preset.accent).copy(alpha = 0.22f),
+                                    border = BorderStroke(1.dp, if (isMandatory) Color(0xFFFF3B30) else preset.accent)
+                                ) {
+                                    Text(
+                                        text = if (isMandatory) "منبه ومكالمة إجبارية" else "تذكير Edjo الذكي",
+                                        color = preset.textPrimary,
+                                        fontSize = 11.sp,
+                                        fontWeight = FontWeight.Bold,
+                                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+                                    )
+                                }
+                                Text(
+                                    text = if (callPhase == "connected") String.format("%02d:%02d", callSeconds / 60, callSeconds % 60) else "متصل آمن",
+                                    color = preset.secondaryAccent,
+                                    fontSize = 13.sp,
+                                    fontWeight = FontWeight.Bold
+                                )
+                            }
+                            Spacer(Modifier.height(10.dp))
                             Text(
                                 text = Prefs.agentName(this@CallActivity),
                                 color = preset.textPrimary,
-                                fontSize = 28.sp,
+                                fontSize = 30.sp,
                                 fontWeight = FontWeight.Bold
                             )
-                            Spacer(Modifier.height(4.dp))
+                            Text(text = reason, color = preset.textSecondary, fontSize = 15.sp)
+                            Spacer(Modifier.height(6.dp))
                             Text(
-                                text = reason,
-                                color = preset.textSecondary,
-                                fontSize = 15.sp
-                            )
-                            Spacer(Modifier.height(8.dp))
-                            val timerText = if (callPhase == "connected") {
-                                String.format("%02d:%02d  •  %s", callSeconds / 60, callSeconds % 60, statusLabel)
-                            } else statusLabel
-                            Text(
-                                text = timerText,
-                                color = preset.accent,
+                                text = statusLabel,
+                                color = if (callPhase == "offline") Color(0xFFFF453A) else preset.accent,
                                 fontSize = 13.sp,
                                 fontWeight = FontWeight.Medium
                             )
                         }
 
-                        // Center Pulsing Liquid Glass Orb + Live Dialogue Bubble
-                        Column(
-                            horizontalAlignment = Alignment.CenterHorizontally,
-                            modifier = Modifier.fillMaxWidth()
-                        ) {
+                        // Center Caller Avatar Orb & Live Transcript
+                        Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.fillMaxWidth()) {
                             Box(
                                 contentAlignment = Alignment.Center,
                                 modifier = Modifier
-                                    .size(148.dp)
+                                    .size(144.dp)
                                     .scale(if (isRecording || callPhase == "ringing") scale else 1f)
                                     .background(
                                         Brush.radialGradient(
                                             listOf(
-                                                (if (isRecording) Color(0xFFFF453A) else preset.accent).copy(alpha = 0.45f),
+                                                (if (isRecording) Color(0xFFFF3B30) else if (isMandatory) Color(0xFFFF9500) else preset.accent).copy(alpha = 0.45f),
                                                 Color.Transparent
                                             )
                                         ),
@@ -210,30 +242,26 @@ class CallActivity : ComponentActivity() {
                                 Surface(
                                     shape = CircleShape,
                                     color = preset.cardFill,
-                                    border = BorderStroke(1.5.dp, preset.cardBorder),
+                                    border = BorderStroke(2.dp, preset.accent),
                                     modifier = Modifier.size(96.dp)
                                 ) {
                                     Box(contentAlignment = Alignment.Center) {
                                         Icon(
-                                            imageVector = if (isRecording) Icons.Rounded.GraphicEq else Icons.Rounded.Call,
+                                            imageVector = if (isRecording) Icons.Rounded.GraphicEq else if (isMandatory) Icons.Rounded.Alarm else Icons.Rounded.PhoneInTalk,
                                             contentDescription = null,
-                                            tint = if (isRecording) Color(0xFFFF453A) else preset.textPrimary,
+                                            tint = if (isRecording) Color(0xFFFF3B30) else preset.textPrimary,
                                             modifier = Modifier.size(42.dp)
                                         )
                                     }
                                 }
                             }
 
-                            Spacer(Modifier.height(20.dp))
+                            Spacer(Modifier.height(18.dp))
 
                             if (lastTranscript.isNotBlank() || lastReply.isNotBlank()) {
-                                AppleGlassCard(preset = preset, modifier = Modifier.fillMaxWidth()) {
+                                ProGlassCard(preset = preset, modifier = Modifier.fillMaxWidth()) {
                                     if (lastTranscript.isNotBlank()) {
-                                        Text(
-                                            text = "أنت: $lastTranscript",
-                                            color = preset.textSecondary,
-                                            fontSize = 13.sp
-                                        )
+                                        Text("أنت: $lastTranscript", color = preset.textSecondary, fontSize = 13.sp)
                                         Spacer(Modifier.height(6.dp))
                                     }
                                     if (lastReply.isNotBlank()) {
@@ -248,60 +276,126 @@ class CallActivity : ComponentActivity() {
                             }
                         }
 
-                        // Bottom Apple CallKit Action Controls
+                        // Bottom Truecaller Action Pad
                         if (callPhase == "ringing") {
-                            Row(
-                                modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp),
-                                horizontalArrangement = Arrangement.SpaceEvenly,
-                                verticalAlignment = Alignment.CenterVertically
+                            Column(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalAlignment = Alignment.CenterHorizontally,
+                                verticalArrangement = Arrangement.spacedBy(14.dp)
                             ) {
-                                Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                    FilledIconButton(
-                                        onClick = {
-                                            GentleAudio.stopRinging()
-                                            scope.launch {
-                                                val url = Prefs.serverUrl(this@CallActivity)
-                                                val token = Prefs.deviceToken(this@CallActivity)
-                                                if (eventId.isNotBlank() && url.isNotBlank() && token.isNotBlank()) {
-                                                    ApiClient.ack(url, token, eventId, "declined")
+                                if (isMandatory) {
+                                    Row(
+                                        modifier = Modifier.fillMaxWidth(),
+                                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                                    ) {
+                                        Button(
+                                            onClick = {
+                                                GentleAudio.stopRinging()
+                                                if (eventId.isNotBlank()) {
+                                                    Prefs.removeOfflineAlarm(this@CallActivity, eventId)
+                                                    val url = Prefs.serverUrl(this@CallActivity)
+                                                    val token = Prefs.deviceToken(this@CallActivity)
+                                                    if (url.isNotBlank() && token.isNotBlank()) {
+                                                        scope.launch { ApiClient.ack(url, token, eventId, "dismissed") }
+                                                    }
                                                 }
                                                 finish()
-                                            }
-                                        },
-                                        colors = IconButtonDefaults.filledIconButtonColors(containerColor = Color(0xFFFF3B30)),
-                                        modifier = Modifier.size(72.dp)
-                                    ) {
-                                        Icon(Icons.Rounded.CallEnd, contentDescription = "رفض", tint = Color.White, modifier = Modifier.size(32.dp))
-                                    }
-                                    Spacer(Modifier.height(8.dp))
-                                    Text("رفض", color = preset.textPrimary, fontSize = 14.sp)
-                                }
-
-                                Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                    FilledIconButton(
-                                        onClick = {
-                                            GentleAudio.stopRinging()
-                                            callPhase = "connected"
-                                            scope.launch {
+                                            },
+                                            colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF16A34A)),
+                                            shape = RoundedCornerShape(16.dp),
+                                            modifier = Modifier.weight(1f).height(48.dp)
+                                        ) {
+                                            Text("قمت / خلص ✅", color = Color.White, fontWeight = FontWeight.Bold)
+                                        }
+                                        OutlinedButton(
+                                            onClick = {
+                                                GentleAudio.stopRinging()
+                                                AlarmScheduler.snoozeNow(
+                                                    this@CallActivity,
+                                                    eventId.ifBlank { "snooze_${System.currentTimeMillis()}" },
+                                                    "تذكير مؤجل",
+                                                    reason,
+                                                    snoozeMins,
+                                                    true
+                                                )
                                                 val url = Prefs.serverUrl(this@CallActivity)
                                                 val token = Prefs.deviceToken(this@CallActivity)
                                                 if (eventId.isNotBlank() && url.isNotBlank() && token.isNotBlank()) {
-                                                    ApiClient.ack(url, token, eventId, "answered")
+                                                    scope.launch { ApiClient.ack(url, token, eventId, "snoozed", snoozeMins) }
                                                 }
-                                            }
-                                        },
-                                        colors = IconButtonDefaults.filledIconButtonColors(containerColor = Color(0xFF30D158)),
-                                        modifier = Modifier.size(72.dp)
-                                    ) {
-                                        Icon(Icons.Rounded.Call, contentDescription = "رد", tint = Color.White, modifier = Modifier.size(32.dp))
+                                                finish()
+                                            },
+                                            shape = RoundedCornerShape(16.dp),
+                                            modifier = Modifier.weight(1f).height(48.dp)
+                                        ) {
+                                            Text("تأجيل ${snoozeMins} دقائق", color = preset.textPrimary)
+                                        }
                                     }
-                                    Spacer(Modifier.height(8.dp))
-                                    Text("رد", color = preset.textPrimary, fontSize = 14.sp)
+                                }
+
+                                Row(
+                                    modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp),
+                                    horizontalArrangement = Arrangement.SpaceEvenly,
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                        FilledIconButton(
+                                            onClick = {
+                                                GentleAudio.stopRinging()
+                                                if (isMandatory) {
+                                                    // Mandatory call snoozes 1 minute if declined so it doesn't let you sleep!
+                                                    AlarmScheduler.snoozeNow(
+                                                        this@CallActivity,
+                                                        eventId.ifBlank { "mand_${System.currentTimeMillis()}" },
+                                                        "منبه إجباري",
+                                                        reason,
+                                                        1,
+                                                        true
+                                                    )
+                                                } else if (eventId.isNotBlank()) {
+                                                    val url = Prefs.serverUrl(this@CallActivity)
+                                                    val token = Prefs.deviceToken(this@CallActivity)
+                                                    if (url.isNotBlank() && token.isNotBlank()) {
+                                                        scope.launch { ApiClient.ack(url, token, eventId, "declined") }
+                                                    }
+                                                }
+                                                finish()
+                                            },
+                                            colors = IconButtonDefaults.filledIconButtonColors(containerColor = Color(0xFFFF3B30)),
+                                            modifier = Modifier.size(72.dp)
+                                        ) {
+                                            Icon(Icons.Rounded.CallEnd, null, tint = Color.White, modifier = Modifier.size(32.dp))
+                                        }
+                                        Spacer(Modifier.height(6.dp))
+                                        Text(if (isMandatory) "غفوة 1د" else "رفض", color = preset.textPrimary, fontSize = 14.sp)
+                                    }
+
+                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                        FilledIconButton(
+                                            onClick = {
+                                                GentleAudio.stopRinging()
+                                                callPhase = "connected"
+                                                scope.launch {
+                                                    val url = Prefs.serverUrl(this@CallActivity)
+                                                    val token = Prefs.deviceToken(this@CallActivity)
+                                                    if (eventId.isNotBlank() && url.isNotBlank() && token.isNotBlank()) {
+                                                        ApiClient.ack(url, token, eventId, "answered")
+                                                    }
+                                                }
+                                            },
+                                            colors = IconButtonDefaults.filledIconButtonColors(containerColor = Color(0xFF1ED760)),
+                                            modifier = Modifier.size(72.dp)
+                                        ) {
+                                            Icon(Icons.Rounded.Call, null, tint = Color.White, modifier = Modifier.size(32.dp))
+                                        }
+                                        Spacer(Modifier.height(6.dp))
+                                        Text("رد وتحدث", color = preset.textPrimary, fontSize = 14.sp)
+                                    }
                                 }
                             }
                         } else if (callPhase == "offline" || callPhase == "checking") {
                             Column(
-                                modifier = Modifier.fillMaxWidth().padding(bottom = 20.dp),
+                                modifier = Modifier.fillMaxWidth().padding(bottom = 18.dp),
                                 horizontalAlignment = Alignment.CenterHorizontally
                             ) {
                                 FilledIconButton(
@@ -309,119 +403,164 @@ class CallActivity : ComponentActivity() {
                                     colors = IconButtonDefaults.filledIconButtonColors(containerColor = Color(0xFFFF3B30)),
                                     modifier = Modifier.size(70.dp)
                                 ) {
-                                    Icon(Icons.Rounded.CallEnd, contentDescription = "إغلاق", tint = Color.White, modifier = Modifier.size(30.dp))
+                                    Icon(Icons.Rounded.CallEnd, null, tint = Color.White, modifier = Modifier.size(30.dp))
                                 }
                                 Spacer(Modifier.height(8.dp))
                                 Text(
-                                    if (callPhase == "offline") "مغلق / غير متاح — إغلاق" else "إلغاء",
+                                    if (callPhase == "offline") "السيرفر مغلق / غير متاح — إغلاق" else "إلغاء",
                                     color = preset.textPrimary,
                                     fontSize = 14.sp
                                 )
                             }
                         } else {
-                            Row(
-                                modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp),
-                                horizontalArrangement = Arrangement.SpaceEvenly,
-                                verticalAlignment = Alignment.CenterVertically
-                            ) {
-                                Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                    FilledIconButton(
-                                        enabled = !isProcessing,
-                                        onClick = {
-                                            if (!isRecording) {
-                                                if (ContextCompat.checkSelfPermission(this@CallActivity, Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
-                                                    requestMic.launch(Manifest.permission.RECORD_AUDIO)
-                                                    return@FilledIconButton
-                                                }
-                                                GentleAudio.stopMp3()
-                                                if (startRecording()) {
-                                                    isRecording = true
-                                                    statusLabel = "بيسمعك الآن عبر Groq..."
-                                                }
-                                            } else {
-                                                val f = stopRecording()
-                                                isRecording = false
-                                                if (f != null && f.exists()) {
-                                                    isProcessing = true
-                                                    statusLabel = "جاري الفهم والتنفيذ..."
-                                                    scope.launch {
-                                                        val url = Prefs.serverUrl(this@CallActivity)
-                                                        val token = Prefs.deviceToken(this@CallActivity)
-                                                        if (url.isBlank() || token.isBlank()) {
-                                                            statusLabel = "التطبيق غير مربوط بسيرفر!"
+                            // Truecaller Active Call Controls: Speakerphone + Mic + Mute + End
+                            ProGlassCard(preset = preset, modifier = Modifier.fillMaxWidth()) {
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalArrangement = Arrangement.SpaceEvenly,
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    // Speakerphone Toggle (تكبير الصوت)
+                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                        FilledIconButton(
+                                            onClick = {
+                                                speakerOn = !speakerOn
+                                                applySpeaker(speakerOn)
+                                            },
+                                            colors = IconButtonDefaults.filledIconButtonColors(
+                                                containerColor = if (speakerOn) preset.accent else preset.cardFill
+                                            ),
+                                            modifier = Modifier.size(56.dp)
+                                        ) {
+                                            Icon(
+                                                if (speakerOn) Icons.AutoMirrored.Rounded.VolumeUp else Icons.AutoMirrored.Rounded.VolumeOff,
+                                                null,
+                                                tint = Color.White
+                                            )
+                                        }
+                                        Spacer(Modifier.height(4.dp))
+                                        Text(
+                                            if (speakerOn) "السبيكر يعمل" else "تكبير الصوت",
+                                            color = preset.textSecondary,
+                                            fontSize = 11.sp
+                                        )
+                                    }
+
+                                    // Center Talk Button
+                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                        FilledIconButton(
+                                            enabled = !isProcessing && !micMuted,
+                                            onClick = {
+                                                if (!isRecording) {
+                                                    if (ContextCompat.checkSelfPermission(this@CallActivity, Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+                                                        requestMic.launch(Manifest.permission.RECORD_AUDIO)
+                                                        return@FilledIconButton
+                                                    }
+                                                    GentleAudio.stopMp3()
+                                                    if (startRecording()) {
+                                                        isRecording = true
+                                                        statusLabel = "بيسمعك الآن عبر Groq..."
+                                                    }
+                                                } else {
+                                                    val f = stopRecording()
+                                                    isRecording = false
+                                                    if (f != null && f.exists()) {
+                                                        isProcessing = true
+                                                        statusLabel = "جاري الرد السريع..."
+                                                        scope.launch {
+                                                            val url = Prefs.serverUrl(this@CallActivity)
+                                                            val token = Prefs.deviceToken(this@CallActivity)
+                                                            val res = ApiClient.sendVoiceFile(url, token, f, Prefs.activeVoice(this@CallActivity))
+                                                            f.delete()
                                                             isProcessing = false
-                                                            return@launch
-                                                        }
-                                                        val res = ApiClient.sendVoiceFile(
-                                                            url,
-                                                            token,
-                                                            f,
-                                                            Prefs.voiceGender(this@CallActivity)
-                                                        )
-                                                        f.delete()
-                                                        isProcessing = false
-                                                        if (res.ok) {
-                                                            lastTranscript = res.transcript
-                                                            lastReply = res.replyText
-                                                            statusLabel = "Edjo بيرد عليك..."
-                                                            if (res.audioBytes != null) {
-                                                                GentleAudio.playMp3Bytes(this@CallActivity, res.audioBytes) {
-                                                                    statusLabel = "اضغط المايك واتكلم تاني"
+                                                            if (res.ok) {
+                                                                lastTranscript = res.transcript
+                                                                lastReply = res.replyText
+                                                                statusLabel = if (res.endCall) "جاري إنهاء المكالمة..." else "Edjo بيرد عليك..."
+                                                                if (res.audioBytes != null) {
+                                                                    GentleAudio.playMp3Bytes(this@CallActivity, res.audioBytes, speakerphone = speakerOn) {
+                                                                        if (res.endCall) finish()
+                                                                        else statusLabel = "اضغط المايك واتكلم..."
+                                                                    }
+                                                                } else {
+                                                                    if (res.endCall) finish()
+                                                                    else statusLabel = "اضغط المايك واتكلم..."
                                                                 }
                                                             } else {
-                                                                statusLabel = "اضغط المايك واتكلم تاني"
-                                                            }
-                                                        } else {
-                                                            statusLabel = res.error
-                                                            if (res.error.contains("مغلق")) {
-                                                                callPhase = "offline"
-                                                                GentleAudio.playOfflineTone()
+                                                                statusLabel = res.error
+                                                                if (res.error.contains("مغلق")) {
+                                                                    callPhase = "offline"
+                                                                    GentleAudio.playOfflineTone()
+                                                                }
                                                             }
                                                         }
                                                     }
                                                 }
+                                            },
+                                            colors = IconButtonDefaults.filledIconButtonColors(
+                                                containerColor = if (isRecording) Color(0xFFFF3B30) else preset.secondaryAccent
+                                            ),
+                                            modifier = Modifier.size(74.dp)
+                                        ) {
+                                            if (isProcessing) {
+                                                CircularProgressIndicator(color = Color.White, modifier = Modifier.size(28.dp), strokeWidth = 2.5.dp)
+                                            } else {
+                                                Icon(
+                                                    imageVector = if (isRecording) Icons.Rounded.Stop else Icons.Rounded.Mic,
+                                                    contentDescription = null,
+                                                    tint = Color.White,
+                                                    modifier = Modifier.size(34.dp)
+                                                )
                                             }
-                                        },
-                                        colors = IconButtonDefaults.filledIconButtonColors(
-                                            containerColor = if (isRecording) Color(0xFFFF453A) else preset.accent
-                                        ),
-                                        modifier = Modifier.size(76.dp)
-                                    ) {
-                                        if (isProcessing) {
-                                            CircularProgressIndicator(color = Color.White, modifier = Modifier.size(28.dp), strokeWidth = 2.5.dp)
-                                        } else {
-                                            Icon(
-                                                imageVector = if (isRecording) Icons.Rounded.Stop else Icons.Rounded.Mic,
-                                                contentDescription = null,
-                                                tint = Color.White,
-                                                modifier = Modifier.size(34.dp)
-                                            )
                                         }
+                                        Spacer(Modifier.height(4.dp))
+                                        Text(
+                                            if (isRecording) "إرسال الصوت" else "اضغط وتكلم",
+                                            color = preset.textPrimary,
+                                            fontSize = 12.sp,
+                                            textAlign = TextAlign.Center
+                                        )
                                     }
-                                    Spacer(Modifier.height(8.dp))
-                                    Text(
-                                        text = if (isRecording) "إيقاف وإرسال" else "اضغط للتحدث",
-                                        color = preset.textPrimary,
-                                        fontSize = 13.sp,
-                                        textAlign = TextAlign.Center
-                                    )
-                                }
 
-                                Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                    FilledIconButton(
-                                        onClick = {
-                                            stopRecording()?.delete()
-                                            GentleAudio.stopRinging()
-                                            GentleAudio.stopMp3()
-                                            finish()
-                                        },
-                                        colors = IconButtonDefaults.filledIconButtonColors(containerColor = Color(0xFFFF3B30)),
-                                        modifier = Modifier.size(64.dp)
-                                    ) {
-                                        Icon(Icons.Rounded.CallEnd, contentDescription = "إنهاء", tint = Color.White, modifier = Modifier.size(28.dp))
+                                    // Mute Button
+                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                        FilledIconButton(
+                                            onClick = {
+                                                micMuted = !micMuted
+                                                if (micMuted && isRecording) {
+                                                    stopRecording()?.delete()
+                                                    isRecording = false
+                                                    statusLabel = "المايك مكتوم"
+                                                }
+                                            },
+                                            colors = IconButtonDefaults.filledIconButtonColors(
+                                                containerColor = if (micMuted) Color(0xFFFF9500) else preset.cardFill
+                                            ),
+                                            modifier = Modifier.size(56.dp)
+                                        ) {
+                                            Icon(if (micMuted) Icons.Rounded.MicOff else Icons.Rounded.MicNone, null, tint = Color.White)
+                                        }
+                                        Spacer(Modifier.height(4.dp))
+                                        Text(if (micMuted) "مكتوم" else "كتم", color = preset.textSecondary, fontSize = 11.sp)
                                     }
-                                    Spacer(Modifier.height(8.dp))
-                                    Text("إنهاء", color = preset.textPrimary, fontSize = 13.sp)
+
+                                    // End Call
+                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                        FilledIconButton(
+                                            onClick = {
+                                                stopRecording()?.delete()
+                                                GentleAudio.stopRinging()
+                                                GentleAudio.stopMp3()
+                                                finish()
+                                            },
+                                            colors = IconButtonDefaults.filledIconButtonColors(containerColor = Color(0xFFFF3B30)),
+                                            modifier = Modifier.size(56.dp)
+                                        ) {
+                                            Icon(Icons.Rounded.CallEnd, null, tint = Color.White)
+                                        }
+                                        Spacer(Modifier.height(4.dp))
+                                        Text("إغلاق", color = preset.textSecondary, fontSize = 11.sp)
+                                    }
                                 }
                             }
                         }
