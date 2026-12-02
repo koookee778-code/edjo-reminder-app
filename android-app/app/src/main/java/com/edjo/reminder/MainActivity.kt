@@ -397,8 +397,9 @@ class MainActivity : ComponentActivity() {
                         enabled = !loading,
                         onClick = {
                             val decoded = if (unifiedToken.isNotBlank()) ApiClient.decodePairingToken(unifiedToken) else null
-                            val targetUrl = decoded?.first ?: serverUrl.trim()
-                            val targetCode = decoded?.second ?: code.trim()
+                            val targetUrl = decoded?.serverUrl ?: serverUrl.trim()
+                            val targetLocal = decoded?.localUrl ?: ""
+                            val targetCode = decoded?.code ?: code.trim()
                             if (unifiedToken.isNotBlank() && decoded == null) {
                                 errMsg = "صيغة التوكن غير صحيحة — انسخ التوكن بالكامل من الواتساب"
                                 return@Button
@@ -410,10 +411,16 @@ class MainActivity : ComponentActivity() {
                             loading = true
                             errMsg = ""
                             scope.launch {
-                                val res = ApiClient.pair(targetUrl, targetCode, Build.MODEL ?: "Android")
+                                val res = ApiClient.pair(targetUrl, targetCode, Build.MODEL ?: "Android", targetLocal)
                                 loading = false
                                 if (res.ok) {
-                                    Prefs.savePairing(this@MainActivity, targetUrl, res.deviceToken, res.agentName)
+                                    Prefs.savePairing(
+                                        this@MainActivity,
+                                        targetUrl.ifBlank { res.matchedUrl },
+                                        res.deviceToken,
+                                        res.agentName,
+                                        targetLocal
+                                    )
                                     onPaired()
                                 } else {
                                     errMsg = res.error
@@ -504,7 +511,8 @@ class MainActivity : ComponentActivity() {
                     },
                     onAck = { id, act, actId, actLabel ->
                         scope.launch {
-                            ApiClient.ack(Prefs.serverUrl(this@MainActivity), Prefs.deviceToken(this@MainActivity), id, act, null, actId, actLabel)
+                            val u = ApiClient.activeUrl(this@MainActivity)
+                            if (u.isNotBlank()) ApiClient.ack(u, Prefs.deviceToken(this@MainActivity), id, act, null, actId, actLabel)
                             val updated = Prefs.loadEvents(this@MainActivity).map {
                                 if (it.id == id) it.copy(status = actLabel ?: act) else it
                             }
@@ -731,8 +739,9 @@ class MainActivity : ComponentActivity() {
                     onClick = {
                         busy = true
                         scope.launch {
+                            val u = ApiClient.activeUrl(this@MainActivity)
                             val res = ApiClient.sendTextCommand(
-                                Prefs.serverUrl(this@MainActivity),
+                                u,
                                 Prefs.deviceToken(this@MainActivity),
                                 input,
                                 Prefs.activeVoice(this@MainActivity)
@@ -781,7 +790,7 @@ class MainActivity : ComponentActivity() {
         val scope = rememberCoroutineScope()
 
         LaunchedEffect(Unit) {
-            val url = Prefs.serverUrl(this@MainActivity)
+            val url = ApiClient.activeUrl(this@MainActivity)
             val token = Prefs.deviceToken(this@MainActivity)
             if (url.isNotBlank() && token.isNotBlank()) {
                 val (cur, list) = ApiClient.fetchVoices(url, token)
@@ -816,7 +825,7 @@ class MainActivity : ComponentActivity() {
                                 activeVoice = v.id
                                 Prefs.setActiveVoice(this@MainActivity, v.id)
                                 scope.launch {
-                                    ApiClient.setVoice(Prefs.serverUrl(this@MainActivity), Prefs.deviceToken(this@MainActivity), v.id)
+                                    ApiClient.setVoice(ApiClient.activeUrl(this@MainActivity), Prefs.deviceToken(this@MainActivity), v.id)
                                 }
                             }
                         ) {
@@ -834,7 +843,7 @@ class MainActivity : ComponentActivity() {
                                         testingVoiceId = v.id
                                         scope.launch {
                                             val bytes = ApiClient.synthesizeTts(
-                                                Prefs.serverUrl(this@MainActivity),
+                                                ApiClient.activeUrl(this@MainActivity),
                                                 Prefs.deviceToken(this@MainActivity),
                                                 v.sampleText,
                                                 v.id
@@ -902,7 +911,10 @@ class MainActivity : ComponentActivity() {
                         Text("مراجعة وإدارة جميع أذونات التطبيق", color = preset.textPrimary)
                     }
                     Spacer(Modifier.height(6.dp))
-                    Text("السيرفر: ${Prefs.serverUrl(this@MainActivity)}", color = preset.textSecondary, fontSize = 12.sp)
+                    Text("السيرفر السحابي: ${Prefs.serverUrl(this@MainActivity)}", color = preset.textSecondary, fontSize = 12.sp)
+                    if (Prefs.localUrl(this@MainActivity).isNotBlank()) {
+                        Text("الشبكة المحلية السريعة: ${Prefs.localUrl(this@MainActivity)}", color = preset.textSecondary, fontSize = 11.sp)
+                    }
                     Spacer(Modifier.height(6.dp))
                     TextButton(onClick = onUnpair) {
                         Text("إلغاء الربط وإدخال توكن جديد", color = Color(0xFFFF453A))

@@ -242,11 +242,11 @@ class OverlayReminderService : Service() {
         if (action == "snoozed" && snoozeMins != null) {
             AlarmScheduler.snoozeNow(this, eventId, title, body, snoozeMins, mandatory)
         }
-        val url = Prefs.serverUrl(this)
         val token = Prefs.deviceToken(this)
-        if (url.isNotBlank() && token.isNotBlank() && eventId != "local_test") {
+        if (token.isNotBlank() && eventId != "local_test") {
             CoroutineScope(Dispatchers.IO).launch {
-                ApiClient.ack(url, token, eventId, action, snoozeMins, actionId, actionLabel)
+                val url = ApiClient.activeUrl(this@OverlayReminderService)
+                if (url.isNotBlank()) ApiClient.ack(url, token, eventId, action, snoozeMins, actionId, actionLabel)
             }
         }
         val list = Prefs.loadEvents(this).map {

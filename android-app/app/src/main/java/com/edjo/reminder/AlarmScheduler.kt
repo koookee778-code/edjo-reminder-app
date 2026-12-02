@@ -122,9 +122,9 @@ class ActionReceiver : BroadcastReceiver() {
         }
 
         val pending = goAsync()
-        val url = Prefs.serverUrl(context)
         val token = Prefs.deviceToken(context)
         CoroutineScope(Dispatchers.IO).launch {
+            val url = ApiClient.activeUrl(context)
             if (url.isNotBlank() && token.isNotBlank()) {
                 ApiClient.ack(
                     url,

@@ -37,6 +37,7 @@ object Prefs {
     private fun sp(ctx: Context) = ctx.getSharedPreferences(FILE, Context.MODE_PRIVATE)
 
     fun serverUrl(ctx: Context): String = sp(ctx).getString("server_url", "") ?: ""
+    fun localUrl(ctx: Context): String = sp(ctx).getString("local_url", "") ?: ""
     fun deviceToken(ctx: Context): String = sp(ctx).getString("device_token", "") ?: ""
     fun agentName(ctx: Context): String = sp(ctx).getString("agent_name", "Edjo") ?: "Edjo"
     fun themeId(ctx: Context): String = sp(ctx).getString("theme_id", "midnight") ?: "midnight"
@@ -44,15 +45,24 @@ object Prefs {
     fun gentleToneEnabled(ctx: Context): Boolean = sp(ctx).getBoolean("gentle_tone", true)
     fun activeVoice(ctx: Context): String = sp(ctx).getString("active_voice", "abdullah") ?: "abdullah"
     fun permissionsGatePassed(ctx: Context): Boolean = sp(ctx).getBoolean("perms_gate_passed", false)
+    fun liveCallAutoVad(ctx: Context): Boolean = sp(ctx).getBoolean("live_call_vad", true)
 
-    fun isPaired(ctx: Context): Boolean = serverUrl(ctx).isNotBlank() && deviceToken(ctx).isNotBlank()
+    fun isPaired(ctx: Context): Boolean = (serverUrl(ctx).isNotBlank() || localUrl(ctx).isNotBlank()) && deviceToken(ctx).isNotBlank()
 
-    fun savePairing(ctx: Context, url: String, token: String, agent: String) {
+    fun savePairing(ctx: Context, url: String, token: String, agent: String, local: String = "") {
         sp(ctx).edit()
             .putString("server_url", url.trim().trimEnd('/'))
+            .putString("local_url", local.trim().trimEnd('/'))
             .putString("device_token", token.trim())
             .putString("agent_name", agent.ifBlank { "Edjo" })
             .apply()
+    }
+
+    fun updateUrls(ctx: Context, publicUrl: String?, local: String?) {
+        val e = sp(ctx).edit()
+        if (!publicUrl.isNullOrBlank()) e.putString("server_url", publicUrl.trim().trimEnd('/'))
+        if (!local.isNullOrBlank()) e.putString("local_url", local.trim().trimEnd('/'))
+        e.apply()
     }
 
     fun clearPairing(ctx: Context) {
@@ -64,6 +74,7 @@ object Prefs {
     fun setGentleToneEnabled(ctx: Context, on: Boolean) = sp(ctx).edit().putBoolean("gentle_tone", on).apply()
     fun setActiveVoice(ctx: Context, v: String) = sp(ctx).edit().putString("active_voice", v.ifBlank { "abdullah" }).apply()
     fun setPermissionsGatePassed(ctx: Context, ok: Boolean) = sp(ctx).edit().putBoolean("perms_gate_passed", ok).apply()
+    fun setLiveCallAutoVad(ctx: Context, on: Boolean) = sp(ctx).edit().putBoolean("live_call_vad", on).apply()
 
     fun parseItem(o: JSONObject): ReminderItem {
         val actionsArr = o.optJSONArray("actions")

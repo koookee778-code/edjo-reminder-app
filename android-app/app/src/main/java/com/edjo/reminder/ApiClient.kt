@@ -1,8 +1,10 @@
 package com.edjo.reminder
 
+import android.content.Context
 import android.util.Base64
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import okhttp3.Call
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.Request
@@ -11,30 +13,45 @@ import org.json.JSONObject
 import java.io.File
 import java.util.concurrent.TimeUnit
 
-data class PairResult(val ok: Boolean, val deviceToken: String = "", val agentName: String = "Edjo", val error: String = "")
+data class DecodedPairing(val serverUrl: String, val code: String, val localUrl: String = "")
+data class PairResult(val ok: Boolean, val deviceToken: String = "", val agentName: String = "Edjo", val matchedUrl: String = "", val error: String = "")
 data class VoiceTurnResult(
     val ok: Boolean,
+    val silent: Boolean = false,
     val transcript: String = "",
     val replyText: String = "",
     val audioBytes: ByteArray? = null,
     val endCall: Boolean = false,
+    val pendingTaskId: String = "",
     val error: String = ""
 )
 data class GroqVoiceOption(val id: String, val nameAr: String, val gender: String, val sampleText: String)
-data class StatusSnapshot(val activeVoice: String, val events: List<ReminderItem>)
+data class StatusSnapshot(
+    val activeVoice: String,
+    val events: List<ReminderItem>,
+    val publicUrl: String = "",
+    val localUrl: String = ""
+)
 
 object ApiClient {
+    @Volatile private var activeVoiceCall: Call? = null
+
     val http: OkHttpClient = OkHttpClient.Builder()
-        .connectTimeout(15, TimeUnit.SECONDS)
+        .connectTimeout(12, TimeUnit.SECONDS)
         .readTimeout(45, TimeUnit.SECONDS)
         .writeTimeout(30, TimeUnit.SECONDS)
         .build()
 
     val sseClient: OkHttpClient = OkHttpClient.Builder()
-        .connectTimeout(15, TimeUnit.SECONDS)
+        .connectTimeout(12, TimeUnit.SECONDS)
         .readTimeout(0, TimeUnit.MILLISECONDS)
         .retryOnConnectionFailure(true)
         .build()
+
+    fun cancelActiveVoiceCall() {
+        runCatching { activeVoiceCall?.cancel() }
+        activeVoiceCall = null
+    }
 
     private val JSON_MEDIA = "application/json; charset=utf-8".toMediaType()
 
@@ -47,29 +64,42 @@ object ApiClient {
         GroqVoiceOption("aisha", "عائشة", "female", "أهلاً ميدو، كل المهام والتنبيهات جاهزة الآن.")
     )
 
-    fun decodePairingToken(raw: String): Pair<String, String>? {
+    fun decodePairingToken(raw: String): DecodedPairing? {
         val trimmed = raw.trim()
         if (!trimmed.startsWith("EDJO1.")) return null
         return try {
             val bytes = Base64.decode(trimmed.substring(6), Base64.URL_SAFE or Base64.NO_PADDING or Base64.NO_WRAP)
             val json = JSONObject(String(bytes, Charsets.UTF_8))
             val url = json.optString("u").trim().trimEnd('/')
+            val local = json.optString("l").trim().trimEnd('/')
             val code = json.optString("c").trim()
-            if (url.startsWith("http") && code.isNotBlank()) url to code else null
+            if (url.startsWith("http") && code.isNotBlank()) DecodedPairing(url, code, local) else null
         } catch (_: Exception) {
             null
         }
     }
 
-    suspend fun checkHealth(serverUrl: String): Boolean = withContext(Dispatchers.IO) {
+    suspend fun checkHealth(serverUrl: String, timeoutSec: Long = 4): Boolean = withContext(Dispatchers.IO) {
+        if (serverUrl.isBlank()) return@withContext false
         try {
-            val client = http.newBuilder().connectTimeout(4, TimeUnit.SECONDS).readTimeout(4, TimeUnit.SECONDS).build()
+            val client = http.newBuilder().connectTimeout(timeoutSec, TimeUnit.SECONDS).readTimeout(timeoutSec, TimeUnit.SECONDS).build()
             val req = Request.Builder().url("${serverUrl.trim().trimEnd('/')}/health").get().build()
             client.newCall(req).execute().use { it.isSuccessful }
         } catch (_: Exception) {
             false
         }
     }
+
+    /** Prefers ultra-fast local Wi-Fi URL if reachable (<1.5s), then public Cloudflare URL. */
+    suspend fun resolveBestUrl(ctx: Context): String? {
+        val local = Prefs.localUrl(ctx)
+        val pub = Prefs.serverUrl(ctx)
+        if (local.isNotBlank() && checkHealth(local, 1)) return local
+        if (pub.isNotBlank() && checkHealth(pub, 4)) return pub
+        return null
+    }
+
+    suspend fun activeUrl(ctx: Context): String = resolveBestUrl(ctx) ?: Prefs.serverUrl(ctx).ifBlank { Prefs.localUrl(ctx) }
 
     private fun friendlyNetworkError(e: Exception): String = when (e) {
         is java.net.ConnectException,
@@ -78,27 +108,32 @@ object ApiClient {
         else -> e.message ?: "خطأ في الاتصال بالسيرفر"
     }
 
-    suspend fun pair(serverUrl: String, code: String, deviceName: String): PairResult = withContext(Dispatchers.IO) {
-        try {
-            val cleanUrl = serverUrl.trim().trimEnd('/')
-            val body = JSONObject().put("code", code.trim()).put("deviceName", deviceName).toString()
-            val req = Request.Builder().url("$cleanUrl/companion/pair").post(body.toRequestBody(JSON_MEDIA)).build()
-            http.newCall(req).execute().use { res ->
-                val raw = res.body?.string().orEmpty()
-                val json = runCatching { JSONObject(raw) }.getOrNull()
-                if (res.isSuccessful && json?.optBoolean("ok") == true) {
-                    PairResult(
-                        ok = true,
-                        deviceToken = json.optString("deviceToken"),
-                        agentName = json.optString("agentName", "Edjo")
-                    )
-                } else {
-                    PairResult(ok = false, error = json?.optString("error")?.ifBlank { null } ?: "HTTP ${res.code}")
+    suspend fun pair(serverUrl: String, code: String, deviceName: String, localUrl: String = ""): PairResult = withContext(Dispatchers.IO) {
+        val candidates = listOf(serverUrl, localUrl).map { it.trim().trimEnd('/') }.filter { it.isNotBlank() }.distinct()
+        var lastErr = "السيرفر مغلق أو غير متاح حالياً"
+        for (cleanUrl in candidates) {
+            try {
+                val body = JSONObject().put("code", code.trim()).put("deviceName", deviceName).toString()
+                val req = Request.Builder().url("$cleanUrl/companion/pair").post(body.toRequestBody(JSON_MEDIA)).build()
+                http.newCall(req).execute().use { res ->
+                    val raw = res.body?.string().orEmpty()
+                    val json = runCatching { JSONObject(raw) }.getOrNull()
+                    if (res.isSuccessful && json?.optBoolean("ok") == true) {
+                        return@withContext PairResult(
+                            ok = true,
+                            deviceToken = json.optString("deviceToken"),
+                            agentName = json.optString("agentName", "Edjo"),
+                            matchedUrl = cleanUrl
+                        )
+                    } else {
+                        lastErr = json?.optString("error")?.ifBlank { null } ?: "HTTP ${res.code}"
+                    }
                 }
+            } catch (e: Exception) {
+                lastErr = friendlyNetworkError(e)
             }
-        } catch (e: Exception) {
-            PairResult(ok = false, error = friendlyNetworkError(e))
         }
+        PairResult(ok = false, error = lastErr)
     }
 
     suspend fun syncStatus(serverUrl: String, token: String): StatusSnapshot? = withContext(Dispatchers.IO) {
@@ -112,9 +147,11 @@ object ApiClient {
                 if (!res.isSuccessful) return@withContext null
                 val json = JSONObject(res.body?.string().orEmpty())
                 val activeVoice = json.optString("activeVoice", "abdullah")
+                val pub = json.optString("publicUrl", "")
+                val loc = json.optString("localUrl", "")
                 val arr = json.optJSONArray("events")
                 val items = if (arr != null) (0 until arr.length()).map { Prefs.parseItem(arr.getJSONObject(it)) } else emptyList()
-                StatusSnapshot(activeVoice, items)
+                StatusSnapshot(activeVoice, items, pub, loc)
             }
         } catch (_: Exception) {
             null
@@ -204,40 +241,55 @@ object ApiClient {
             }
         }
 
-    suspend fun sendVoiceFile(serverUrl: String, token: String, audioFile: File, voice: String = "abdullah"): VoiceTurnResult =
-        withContext(Dispatchers.IO) {
-            try {
-                val b64 = Base64.encodeToString(audioFile.readBytes(), Base64.NO_WRAP)
-                val payload = JSONObject()
-                    .put("audioBase64", b64)
-                    .put("mimeType", "audio/mp4")
-                    .put("voice", voice)
-                    .toString()
-                val req = Request.Builder()
-                    .url("${serverUrl.trimEnd('/')}/companion/voice")
-                    .addHeader("Authorization", "Bearer $token")
-                    .post(payload.toRequestBody(JSON_MEDIA))
-                    .build()
-                http.newCall(req).execute().use { res ->
-                    val raw = res.body?.string().orEmpty()
-                    val json = runCatching { JSONObject(raw) }.getOrNull()
-                    if (res.isSuccessful && json?.optBoolean("ok") == true) {
-                        val audioB64 = json.optString("audioBase64")
-                        VoiceTurnResult(
-                            ok = true,
-                            transcript = json.optString("transcript"),
-                            replyText = json.optString("replyText"),
-                            endCall = json.optBoolean("endCall", false),
-                            audioBytes = if (audioB64.isNotBlank()) Base64.decode(audioB64, Base64.DEFAULT) else null
-                        )
-                    } else {
-                        VoiceTurnResult(ok = false, error = json?.optString("error")?.ifBlank { null } ?: "HTTP ${res.code}")
-                    }
+    suspend fun sendVoiceFile(
+        serverUrl: String,
+        token: String,
+        audioFile: File,
+        voice: String = "abdullah",
+        mimeType: String = if (audioFile.name.endsWith(".wav", true)) "audio/wav" else "audio/mp4"
+    ): VoiceTurnResult = withContext(Dispatchers.IO) {
+        try {
+            val b64 = Base64.encodeToString(audioFile.readBytes(), Base64.NO_WRAP)
+            val payload = JSONObject()
+                .put("audioBase64", b64)
+                .put("mimeType", mimeType)
+                .put("voice", voice)
+                .toString()
+            val req = Request.Builder()
+                .url("${serverUrl.trimEnd('/')}/companion/voice")
+                .addHeader("Authorization", "Bearer $token")
+                .post(payload.toRequestBody(JSON_MEDIA))
+                .build()
+            val call = http.newCall(req)
+            activeVoiceCall = call
+            call.execute().use { res ->
+                val raw = res.body?.string().orEmpty()
+                val json = runCatching { JSONObject(raw) }.getOrNull()
+                if (res.isSuccessful && json?.optBoolean("ok") == true) {
+                    val audioB64 = json.optString("audioBase64")
+                    VoiceTurnResult(
+                        ok = true,
+                        silent = json.optBoolean("silent", false),
+                        transcript = json.optString("transcript"),
+                        replyText = json.optString("replyText"),
+                        endCall = json.optBoolean("endCall", false),
+                        pendingTaskId = json.optString("pendingTaskId"),
+                        audioBytes = if (audioB64.isNotBlank()) Base64.decode(audioB64, Base64.DEFAULT) else null
+                    )
+                } else {
+                    VoiceTurnResult(ok = false, error = json?.optString("error")?.ifBlank { null } ?: "HTTP ${res.code}")
                 }
-            } catch (e: Exception) {
+            }
+        } catch (e: Exception) {
+            if (e is java.io.IOException && e.message?.contains("Canceled", true) == true) {
+                VoiceTurnResult(ok = true, silent = true)
+            } else {
                 VoiceTurnResult(ok = false, error = friendlyNetworkError(e))
             }
+        } finally {
+            activeVoiceCall = null
         }
+    }
 
     suspend fun sendTextCommand(serverUrl: String, token: String, text: String, voice: String = "abdullah"): VoiceTurnResult =
         withContext(Dispatchers.IO) {
@@ -248,16 +300,20 @@ object ApiClient {
                     .addHeader("Authorization", "Bearer $token")
                     .post(payload.toRequestBody(JSON_MEDIA))
                     .build()
-                http.newCall(req).execute().use { res ->
+                val call = http.newCall(req)
+                activeVoiceCall = call
+                call.execute().use { res ->
                     val raw = res.body?.string().orEmpty()
                     val json = runCatching { JSONObject(raw) }.getOrNull()
                     if (res.isSuccessful && json?.optBoolean("ok") == true) {
                         val audioB64 = json.optString("audioBase64")
                         VoiceTurnResult(
                             ok = true,
+                            silent = json.optBoolean("silent", false),
                             transcript = text,
                             replyText = json.optString("replyText"),
                             endCall = json.optBoolean("endCall", false),
+                            pendingTaskId = json.optString("pendingTaskId"),
                             audioBytes = if (audioB64.isNotBlank()) Base64.decode(audioB64, Base64.DEFAULT) else null
                         )
                     } else {
@@ -266,6 +322,8 @@ object ApiClient {
                 }
             } catch (e: Exception) {
                 VoiceTurnResult(ok = false, error = friendlyNetworkError(e))
+            } finally {
+                activeVoiceCall = null
             }
         }
 }

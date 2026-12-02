@@ -18,6 +18,8 @@ import kotlin.math.sin
 object GentleAudio {
     private var ringtone: Ringtone? = null
     private var player: MediaPlayer? = null
+    @Volatile var isSpeaking: Boolean = false
+        private set
 
     /** Soft two-note warm chime (gentle, non-jarring) via AudioTrack. */
     fun playGentleChime() {
@@ -88,34 +90,55 @@ object GentleAudio {
     suspend fun playMp3Bytes(ctx: Context, bytes: ByteArray, speakerphone: Boolean = true, onDone: () -> Unit = {}) {
         withContext(Dispatchers.Main) {
             stopMp3()
-            val tmp = File.createTempFile("edjo_tts_", ".mp3", ctx.cacheDir)
+            if (bytes.isEmpty()) {
+                onDone()
+                return@withContext
+            }
+            val isWav = bytes.size >= 12 &&
+                bytes[0] == 'R'.code.toByte() &&
+                bytes[1] == 'I'.code.toByte() &&
+                bytes[2] == 'F'.code.toByte() &&
+                bytes[3] == 'F'.code.toByte()
+            val ext = if (isWav) ".wav" else ".mp3"
+            val tmp = File.createTempFile("edjo_tts_", ext, ctx.cacheDir)
             tmp.writeBytes(bytes)
             val am = ctx.getSystemService(Context.AUDIO_SERVICE) as? AudioManager
+            am?.mode = AudioManager.MODE_IN_COMMUNICATION
             am?.isSpeakerphoneOn = speakerphone
-            player = MediaPlayer().apply {
-                setAudioAttributes(
-                    AudioAttributes.Builder()
-                        .setUsage(AudioAttributes.USAGE_VOICE_COMMUNICATION)
-                        .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
-                        .build()
-                )
-                setDataSource(tmp.absolutePath)
-                setOnCompletionListener {
-                    tmp.delete()
-                    onDone()
+            try {
+                isSpeaking = true
+                player = MediaPlayer().apply {
+                    setAudioAttributes(
+                        AudioAttributes.Builder()
+                            .setUsage(AudioAttributes.USAGE_VOICE_COMMUNICATION)
+                            .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+                            .build()
+                    )
+                    setDataSource(tmp.absolutePath)
+                    setOnCompletionListener {
+                        isSpeaking = false
+                        tmp.delete()
+                        onDone()
+                    }
+                    setOnErrorListener { _, _, _ ->
+                        isSpeaking = false
+                        tmp.delete()
+                        onDone()
+                        true
+                    }
+                    prepare()
+                    start()
                 }
-                setOnErrorListener { _, _, _ ->
-                    tmp.delete()
-                    onDone()
-                    true
-                }
-                prepare()
-                start()
+            } catch (_: Exception) {
+                isSpeaking = false
+                tmp.delete()
+                onDone()
             }
         }
     }
 
     fun stopMp3() {
+        isSpeaking = false
         runCatching {
             player?.stop()
             player?.release()

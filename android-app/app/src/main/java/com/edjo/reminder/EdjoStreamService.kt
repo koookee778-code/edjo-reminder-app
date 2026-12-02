@@ -9,6 +9,7 @@ import android.content.Intent
 import android.os.Build
 import android.os.IBinder
 import android.provider.Settings
+import android.util.Base64
 import androidx.core.app.NotificationCompat
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
@@ -16,6 +17,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.launch
 import okhttp3.Request
@@ -25,11 +27,20 @@ import okhttp3.sse.EventSourceListener
 import okhttp3.sse.EventSources
 import org.json.JSONObject
 
+data class LiveVoiceReply(
+    val taskId: String,
+    val replyText: String,
+    val audioBytes: ByteArray?,
+    val endCall: Boolean = false
+)
+
 object StreamStatus {
     val connected = MutableStateFlow(false)
     val lastSyncMessage = MutableStateFlow("غير متصل")
     val eventsVersion = MutableStateFlow(0)
     val voiceVersion = MutableStateFlow(0)
+    val voiceReplies = MutableSharedFlow<LiveVoiceReply>(extraBufferCapacity = 8)
+    @Volatile var callActive: Boolean = false
 }
 
 class EdjoStreamService : Service() {
@@ -74,7 +85,7 @@ class EdjoStreamService : Service() {
         scope.launch {
             var retryDelayMs = 4000L
             while (running) {
-                val url = Prefs.serverUrl(this@EdjoStreamService)
+                val url = ApiClient.resolveBestUrl(this@EdjoStreamService) ?: Prefs.serverUrl(this@EdjoStreamService)
                 val token = Prefs.deviceToken(this@EdjoStreamService)
                 if (url.isBlank() || token.isBlank()) {
                     StreamStatus.connected.value = false
@@ -85,6 +96,7 @@ class EdjoStreamService : Service() {
 
                 val snap = ApiClient.syncStatus(url, token)
                 if (snap != null) {
+                    Prefs.updateUrls(this@EdjoStreamService, snap.publicUrl, snap.localUrl)
                     Prefs.setActiveVoice(this@EdjoStreamService, snap.activeVoice)
                     Prefs.saveEvents(this@EdjoStreamService, snap.events)
                     StreamStatus.voiceVersion.value++
@@ -152,6 +164,31 @@ class EdjoStreamService : Service() {
             if (v.isNotBlank()) {
                 Prefs.setActiveVoice(this, v)
                 StreamStatus.voiceVersion.value++
+            }
+            return
+        }
+        if (type == "voice_reply") {
+            val replyText = json.optString("replyText")
+            val b64 = json.optString("audioBase64")
+            val bytes = if (b64.isNotBlank()) runCatching { Base64.decode(b64, Base64.DEFAULT) }.getOrNull() else null
+            val ev = LiveVoiceReply(
+                taskId = json.optString("taskId"),
+                replyText = replyText,
+                audioBytes = bytes,
+                endCall = json.optBoolean("endCall", false)
+            )
+            StreamStatus.voiceReplies.tryEmit(ev)
+            if (!StreamStatus.callActive && replyText.isNotBlank()) {
+                val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+                val notif = NotificationCompat.Builder(this, CH_REMINDER)
+                    .setSmallIcon(android.R.drawable.ic_popup_reminder)
+                    .setContentTitle("نتيجة طلبك من Edjo")
+                    .setContentText(replyText)
+                    .setStyle(NotificationCompat.BigTextStyle().bigText(replyText))
+                    .setPriority(NotificationCompat.PRIORITY_HIGH)
+                    .setAutoCancel(true)
+                    .build()
+                nm.notify((System.currentTimeMillis() % 90000).toInt(), notif)
             }
             return
         }
