@@ -121,6 +121,18 @@ class CallActivity : ComponentActivity() {
                 }
                 var lastTranscript by remember { mutableStateOf("") }
                 var lastReply by remember { mutableStateOf(if (isIncoming) openingLine else "") }
+                val deliveredTaskIds = remember { mutableSetOf<String>() }
+
+                fun handleLiveVoiceReply(reply: LiveVoiceReply) {
+                    if (reply.taskId.isNotBlank() && !deliveredTaskIds.add(reply.taskId)) return
+                    if (callPhase == "connected") {
+                        waitingAsyncTask = false
+                        if (!isHearingSpeech && !isProcessing) {
+                            lastReply = reply.replyText
+                            playAudioWithStatus(reply.audioBytes, reply.endCall)
+                        }
+                    }
+                }
 
                 fun applySpeaker(on: Boolean) {
                     val am = getSystemService(Context.AUDIO_SERVICE) as? AudioManager
@@ -191,8 +203,23 @@ class CallActivity : ComponentActivity() {
                         }
                         lastTranscript = res.transcript
                         lastReply = res.replyText
-                        waitingAsyncTask = res.pendingTaskId.isNotBlank()
+                        val pTaskId = res.pendingTaskId
+                        waitingAsyncTask = pTaskId.isNotBlank()
                         playAudioWithStatus(res.audioBytes, res.endCall)
+                        if (pTaskId.isNotBlank()) {
+                            scope.launch {
+                                val startMs = System.currentTimeMillis()
+                                while (isActive && callPhase == "connected" && !deliveredTaskIds.contains(pTaskId) && System.currentTimeMillis() - startMs < 55_000L) {
+                                    delay(950)
+                                    if (deliveredTaskIds.contains(pTaskId)) break
+                                    val polled = ApiClient.pollVoiceTask(url, token, pTaskId)
+                                    if (polled != null) {
+                                        handleLiveVoiceReply(polled)
+                                        break
+                                    }
+                                }
+                            }
+                        }
                     }
                 }
 
@@ -200,16 +227,10 @@ class CallActivity : ComponentActivity() {
                     applySpeaker(speakerOn)
                 }
 
-                // Listen for async task completions ("استنى أدور...") while call stays open
+                // Listen for async task completions ("استنى أدور...") via SSE + deduplicated with HTTP poll
                 LaunchedEffect(Unit) {
                     StreamStatus.voiceReplies.collect { reply ->
-                        if (callPhase == "connected") {
-                            waitingAsyncTask = false
-                            if (!isHearingSpeech && !isProcessing) {
-                                lastReply = reply.replyText
-                                playAudioWithStatus(reply.audioBytes, reply.endCall)
-                            }
-                        }
+                        handleLiveVoiceReply(reply)
                     }
                 }
 

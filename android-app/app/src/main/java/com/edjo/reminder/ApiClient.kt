@@ -222,6 +222,46 @@ object ApiClient {
         }
     }
 
+    suspend fun fetchPendingEvents(serverUrl: String, token: String): List<ReminderItem> = withContext(Dispatchers.IO) {
+        try {
+            val req = Request.Builder()
+                .url("${serverUrl.trimEnd('/')}/companion/pending")
+                .addHeader("Authorization", "Bearer $token")
+                .get()
+                .build()
+            http.newCall(req).execute().use { res ->
+                if (!res.isSuccessful) return@withContext emptyList()
+                val json = JSONObject(res.body?.string().orEmpty())
+                val arr = json.optJSONArray("events") ?: return@withContext emptyList()
+                (0 until arr.length()).map { Prefs.parseItem(arr.getJSONObject(it)) }
+            }
+        } catch (_: Exception) {
+            emptyList()
+        }
+    }
+
+    suspend fun pollVoiceTask(serverUrl: String, token: String, taskId: String): LiveVoiceReply? = withContext(Dispatchers.IO) {
+        try {
+            val req = Request.Builder()
+                .url("${serverUrl.trimEnd('/')}/companion/voice-task/$taskId")
+                .addHeader("Authorization", "Bearer $token")
+                .get()
+                .build()
+            http.newCall(req).execute().use { res ->
+                if (!res.isSuccessful) return@withContext null
+                val json = JSONObject(res.body?.string().orEmpty())
+                if (json.optString("status") != "done") return@withContext null
+                val replyText = json.optString("replyText")
+                val clipId = json.optString("clipId")
+                val endCall = json.optBoolean("endCall", false)
+                val bytes = if (clipId.isNotBlank()) fetchClipBytes(serverUrl, token, clipId) else null
+                LiveVoiceReply(taskId = taskId, replyText = replyText, audioBytes = bytes, endCall = endCall)
+            }
+        } catch (_: Exception) {
+            null
+        }
+    }
+
     suspend fun fetchClipBytes(serverUrl: String, token: String, clipId: String): ByteArray? =
         withContext(Dispatchers.IO) {
             try {

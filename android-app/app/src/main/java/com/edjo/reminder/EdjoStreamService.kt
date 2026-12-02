@@ -116,6 +116,7 @@ class EdjoStreamService : Service() {
                     .addHeader("Authorization", "Bearer $token")
                     .build()
 
+                val handledPendingIds = mutableSetOf<String>()
                 eventSource = EventSources.createFactory(ApiClient.sseClient).newEventSource(
                     req,
                     object : EventSourceListener() {
@@ -126,6 +127,9 @@ class EdjoStreamService : Service() {
                         }
 
                         override fun onEvent(eventSource: EventSource, id: String?, type: String?, data: String) {
+                            val obj = runCatching { JSONObject(data) }.getOrNull()
+                            val evId = obj?.optString("id").orEmpty()
+                            if (evId.isNotBlank()) handledPendingIds.add(evId)
                             handleServerEvent(type ?: "message", data)
                         }
 
@@ -142,7 +146,25 @@ class EdjoStreamService : Service() {
                         }
                     }
                 )
+                // Parallel 4s HTTP pending backup so Cloudflare SSE proxy buffering never delays calls or reminders
+                val poller = scope.launch {
+                    while (!latch.isCompleted && running) {
+                        delay(4000)
+                        val pending = ApiClient.fetchPendingEvents(url, token)
+                        if (pending.isNotEmpty() && !StreamStatus.connected.value) {
+                            StreamStatus.connected.value = true
+                            StreamStatus.lastSyncMessage.value = "متصل بسيرفر Edjo"
+                        }
+                        for (ev in pending.reversed()) {
+                            if (handledPendingIds.add(ev.id)) {
+                                val t = if (ev.kind == "call") "incoming_call" else if (ev.kind == "alarm") "schedule_alarm" else "reminder"
+                                handleServerEvent(t, Prefs.toJson(ev).toString())
+                            }
+                        }
+                    }
+                }
                 latch.await()
+                poller.cancel()
                 delay(retryDelayMs)
                 retryDelayMs = (retryDelayMs * 2).coerceAtMost(20_000L)
             }
