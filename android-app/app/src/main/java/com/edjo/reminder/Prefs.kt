@@ -77,6 +77,11 @@ object Prefs {
     fun paymentSoundEnabled(ctx: Context): Boolean = sp(ctx).getBoolean("payment_sound", true)
     fun setPaymentSoundEnabled(ctx: Context, on: Boolean) = sp(ctx).edit().putBoolean("payment_sound", on).apply()
 
+    /** True after a payment was confirmed without a PIN, until he sets one or says later. */
+    fun pinSuggestionPending(ctx: Context): Boolean = sp(ctx).getBoolean("pin_suggestion_pending", false)
+    fun setPinSuggestionPending(ctx: Context, on: Boolean) =
+        sp(ctx).edit().putBoolean("pin_suggestion_pending", on).apply()
+
     /** Last answer the app recorded, used by tests and by the settings screen. */
     fun lastAck(ctx: Context): String = sp(ctx).getString("last_ack", "").orEmpty()
     fun setLastAck(ctx: Context, value: String) = sp(ctx).edit().putString("last_ack", value).apply()

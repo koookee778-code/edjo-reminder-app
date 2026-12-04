@@ -77,6 +77,9 @@ class MainActivity : ComponentActivity() {
                 val tick by permRefreshTick
                 val allCoreGranted = remember(tick) { hasCorePermissions() }
                 var gatePassed by remember { mutableStateOf(Prefs.permissionsGatePassed(this@MainActivity) && allCoreGranted) }
+                var suggestPin by remember {
+                    mutableStateOf(Prefs.pinSuggestionPending(this@MainActivity) && !Prefs.hasPin(this@MainActivity))
+                }
 
                 ProGlassBackdrop(preset) {
                     if (!gatePassed) {
@@ -111,6 +114,20 @@ class MainActivity : ComponentActivity() {
                             }
                         )
                     } else {
+                        if (suggestPin) {
+                            PinSetupDialog(
+                                onDismiss = {
+                                    suggestPin = false
+                                    Prefs.setPinSuggestionPending(this@MainActivity, false)
+                                },
+                                onSaved = {
+                                    suggestPin = false
+                                    Prefs.setPinSuggestionPending(this@MainActivity, false)
+                                },
+                                title = "تحمي تأكيد الدفع برمز؟",
+                                intro = "أكدت دفع من غير رمز. تحب تضيف رمز PIN (4-8 أرقام) يتطلب منك قبل أي تأكيد دفع؟"
+                            )
+                        }
                         MainDashboard(
                             preset = preset,
                             onThemeChanged = { id ->
@@ -998,46 +1015,73 @@ class MainActivity : ComponentActivity() {
             ) {
                 Text("تجربة إشعار دفع الآن", color = Color.White, fontWeight = FontWeight.Bold)
             }
+            val lastAck = Prefs.lastAck(this@MainActivity)
+            if (lastAck.isNotBlank()) {
+                Spacer(Modifier.height(8.dp))
+                Text(
+                    "آخر تأكيد: " + lastAck.split("|").lastOrNull().orEmpty(),
+                    color = preset.textSecondary,
+                    fontSize = 11.sp
+                )
+            }
         }
 
         if (showDialog) {
-            AlertDialog(
-                onDismissRequest = { showDialog = false },
-                title = { Text(if (hasPin) "تغيير رمز التأكيد" else "تعيين رمز التأكيد") },
-                text = {
-                    Column {
-                        Text("من 4 إلى 8 أرقام. يُطلب منك قبل تأكيد الدفع.", fontSize = 13.sp)
-                        Spacer(Modifier.height(8.dp))
-                        OutlinedTextField(
-                            value = draft,
-                            onValueChange = { v ->
-                                draft = v.filter { it.isDigit() }.take(8)
-                                err = ""
-                            },
-                            label = { Text("الرمز") },
-                            singleLine = true,
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
-                            visualTransformation = PasswordVisualTransformation()
-                        )
-                        if (err.isNotBlank()) {
-                            Spacer(Modifier.height(6.dp))
-                            Text(err, color = Color(0xFFFF453A), fontSize = 12.sp)
-                        }
-                    }
+            PinSetupDialog(
+                onDismiss = { showDialog = false },
+                onSaved = {
+                    hasPin = true
+                    showDialog = false
                 },
-                confirmButton = {
-                    TextButton(onClick = {
-                        if (!PinHash.isValidFormat(draft)) {
-                            err = "الرمز لازم يكون من 4 إلى 8 أرقام"
-                        } else {
-                            Prefs.setPin(this@MainActivity, draft)
-                            hasPin = true
-                            showDialog = false
-                        }
-                    }) { Text("حفظ") }
-                },
-                dismissButton = { TextButton(onClick = { showDialog = false }) { Text("إلغاء") } }
+                title = if (hasPin) "تغيير رمز التأكيد" else "تعيين رمز التأكيد"
             )
         }
+    }
+
+    @Composable
+    private fun PinSetupDialog(
+        onDismiss: () -> Unit,
+        onSaved: () -> Unit,
+        title: String,
+        intro: String = "من 4 إلى 8 أرقام. يُطلب منك قبل تأكيد الدفع."
+    ) {
+        var draft by remember { mutableStateOf("") }
+        var err by remember { mutableStateOf("") }
+        AlertDialog(
+            onDismissRequest = onDismiss,
+            title = { Text(title) },
+            text = {
+                Column {
+                    Text(intro, fontSize = 13.sp)
+                    Spacer(Modifier.height(8.dp))
+                    OutlinedTextField(
+                        value = draft,
+                        onValueChange = { v ->
+                            draft = v.filter { it.isDigit() }.take(8)
+                            err = ""
+                        },
+                        label = { Text("الرمز") },
+                        singleLine = true,
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
+                        visualTransformation = PasswordVisualTransformation()
+                    )
+                    if (err.isNotBlank()) {
+                        Spacer(Modifier.height(6.dp))
+                        Text(err, color = Color(0xFFFF453A), fontSize = 12.sp)
+                    }
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    if (!PinHash.isValidFormat(draft)) {
+                        err = "الرمز لازم يكون من 4 إلى 8 أرقام"
+                    } else {
+                        Prefs.setPin(this@MainActivity, draft)
+                        onSaved()
+                    }
+                }) { Text("حفظ") }
+            },
+            dismissButton = { TextButton(onClick = onDismiss) { Text("لاحقاً") } }
+        )
     }
 }

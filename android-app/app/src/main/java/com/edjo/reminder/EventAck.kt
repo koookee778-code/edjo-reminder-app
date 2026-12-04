@@ -24,6 +24,10 @@ object EventAck {
         val updated = Prefs.loadEvents(ctx).map { if (it.id == eventId) it.copy(status = label) else it }
         Prefs.saveEvents(ctx, updated)
         Prefs.setLastAck(ctx, "$eventId|$action|${actionId.orEmpty()}|$label")
+        if (actionId == "approve" && !Prefs.hasPin(ctx)) {
+            // He confirmed a payment with no PIN: suggest one next time he opens the app.
+            Prefs.setPinSuggestionPending(ctx, true)
+        }
         StreamStatus.eventsVersion.value++
 
         runCatching {
