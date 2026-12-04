@@ -53,6 +53,7 @@ jobs:
 
   device-tests:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     defaults:
       run:
         working-directory: android-app
@@ -90,24 +91,36 @@ jobs:
           target: google_apis
           arch: x86_64
           disable-animations: true
+          emulator-boot-timeout: 600
           emulator-options: -no-window -gpu swiftshader_indirect -no-boot-anim -no-snapshot -camera-back none -camera-front none
           script: |
-            set -o pipefail
+            set -x
             (
-              set -x
+              set -ex
+              WS="$GITHUB_WORKSPACE"
+              APK="$WS/android-app/app/build/outputs/apk/debug/app-debug.apk"
+              echo "PWD=$(pwd) WS=$WS"
+              ls -l "$APK"
               adb wait-for-device
-              adb shell getprop sys.boot_completed
-              adb install -r android-app/app/build/outputs/apk/debug/app-debug.apk
+              adb shell 'while [ "$(getprop sys.boot_completed)" != "1" ]; do sleep 2; done'
+              adb shell getprop ro.build.version.release
+              adb install -r "$APK"
               adb shell pm grant com.edjo.reminder android.permission.POST_NOTIFICATIONS || true
               adb shell am start -n com.edjo.reminder/.MainActivity --ez test_payment true
               sleep 6
               adb shell dumpsys notification --noredact > /tmp/notif-dump.txt || true
+              echo "payment-channel-lines=$(grep -c edjo_payments /tmp/notif-dump.txt || true)"
               adb shell cmd statusbar expand-notifications || true
               sleep 3
               adb exec-out screencap -p > /tmp/payment-shade.png || true
               adb shell cmd statusbar collapse || true
-              cd android-app && gradle connectedDebugAndroidTest --no-daemon
-            ) 2>&1 | tee /tmp/emulator-script.log
+              cd "$WS/android-app"
+              gradle connectedDebugAndroidTest --no-daemon
+              adb logcat -d > /tmp/logcat.txt || true
+            ) > /tmp/emulator-script.log 2>&1
+            RC=$?
+            cat /tmp/emulator-script.log
+            exit $RC
 
       - name: Upload device evidence
         if: always()
@@ -131,7 +144,7 @@ jobs:
           cp /tmp/emulator-script.log ci-evidence/ 2>/dev/null || true
           cp -r android-app/app/build/reports/androidTests ci-evidence/reports 2>/dev/null || true
           cp -r android-app/app/build/outputs/androidTest-results ci-evidence/results 2>/dev/null || true
-          adb logcat -d > ci-evidence/logcat.txt 2>/dev/null || true
+          cp /tmp/logcat.txt ci-evidence/logcat.txt 2>/dev/null || true
           adb shell dumpsys notification --noredact > ci-evidence/notif-dump-late.txt 2>/dev/null || true
           date -u > ci-evidence/ran-at.txt
           echo "run ${GITHUB_RUN_NUMBER}" >> ci-evidence/ran-at.txt
