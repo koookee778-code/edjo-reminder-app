@@ -6,6 +6,7 @@ import android.app.PendingIntent
 import android.app.Service
 import android.content.Context
 import android.content.Intent
+import android.media.RingtoneManager
 import android.os.Build
 import android.os.IBinder
 import android.provider.Settings
@@ -239,7 +240,7 @@ class EdjoStreamService : Service() {
         if (type == "incoming_call" || item.kind == "call") {
             launchIncomingCall(item)
         } else {
-            showInteractiveNotification(item)
+            if (item.kind == "approval") ApprovalNotifier.show(this, item) else showInteractiveNotification(item)
             if (Settings.canDrawOverlays(this)) {
                 startService(
                     Intent(this, OverlayReminderService::class.java).apply {
@@ -294,6 +295,8 @@ class EdjoStreamService : Service() {
             .setContentText(item.body)
             .setStyle(NotificationCompat.BigTextStyle().bigText(item.body))
             .setPriority(NotificationCompat.PRIORITY_HIGH)
+            .setDefaults(NotificationCompat.DEFAULT_ALL)
+            .setSound(RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION))
             .setContentIntent(openPending)
             .setAutoCancel(!item.mandatory)
             .setOngoing(item.mandatory)
@@ -347,11 +350,8 @@ class EdjoStreamService : Service() {
     }
 
     private fun ensureChannels() {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return
-        val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
-        nm.createNotificationChannel(NotificationChannel(CH_SERVICE, "اتصال Edjo بالخلفية", NotificationManager.IMPORTANCE_LOW))
-        nm.createNotificationChannel(NotificationChannel(CH_REMINDER, "تذكيرات وأسئلة Edjo التفاعلية", NotificationManager.IMPORTANCE_HIGH))
-        nm.createNotificationChannel(NotificationChannel(CH_CALL, "مكالمات ومنبهات Edjo", NotificationManager.IMPORTANCE_HIGH))
+        // Channels (with sound, vibration and the payment channel) live in ApprovalNotifier.
+        ApprovalNotifier.ensureChannels(this)
     }
 
     override fun onDestroy() {

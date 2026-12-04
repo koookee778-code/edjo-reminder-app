@@ -114,6 +114,20 @@ class ActionReceiver : BroadcastReceiver() {
         val body = intent.getStringExtra("body") ?: ""
         val mandatory = intent.getBooleanExtra("mandatory", false)
 
+        // Confirming a payment while a PIN is set goes through the PIN screen first.
+        if (actionId == "approve" && Prefs.hasPin(context)) {
+            val gate = Intent(context, PinGateActivity::class.java).apply {
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                putExtra("event_id", eventId)
+                putExtra("action_id", actionId)
+                putExtra("action_label", actionLabel)
+                putExtra("title", title)
+                putExtra("body", body)
+            }
+            runCatching { context.startActivity(gate) }
+            return
+        }
+
         val nm = context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
         nm.cancel(eventId.hashCode())
 

@@ -21,6 +21,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.*
@@ -32,6 +33,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -56,6 +59,11 @@ class MainActivity : ComponentActivity() {
         val deepToken = intent?.data?.getQueryParameter("token").orEmpty()
         val deepUrl = intent?.data?.getQueryParameter("url").orEmpty()
         val deepCode = intent?.data?.getQueryParameter("code").orEmpty()
+
+        // Lets a test or `adb` post a real payment notification without touching the UI.
+        if (intent?.getBooleanExtra("test_payment", false) == true) {
+            ApprovalNotifier.showTest(this)
+        }
 
         if (Prefs.isPaired(this)) {
             startForegroundStream()
@@ -510,14 +518,15 @@ class MainActivity : ComponentActivity() {
                         })
                     },
                     onAck = { id, act, actId, actLabel ->
-                        scope.launch {
-                            val u = ApiClient.activeUrl(this@MainActivity)
-                            if (u.isNotBlank()) ApiClient.ack(u, Prefs.deviceToken(this@MainActivity), id, act, null, actId, actLabel)
-                            val updated = Prefs.loadEvents(this@MainActivity).map {
-                                if (it.id == id) it.copy(status = actLabel ?: act) else it
-                            }
-                            Prefs.saveEvents(this@MainActivity, updated)
-                            StreamStatus.eventsVersion.value++
+                        if (actId == "approve" && Prefs.hasPin(this@MainActivity)) {
+                            // Same PIN gate as the notification action.
+                            startActivity(Intent(this@MainActivity, PinGateActivity::class.java).apply {
+                                putExtra("event_id", id)
+                                putExtra("action_id", actId)
+                                putExtra("action_label", actLabel)
+                            })
+                        } else {
+                            EventAck.send(this@MainActivity, id, act, actId, actLabel, null)
                         }
                     }
                 )
@@ -903,6 +912,8 @@ class MainActivity : ComponentActivity() {
                 }
             }
 
+            item { PaymentSecurityCard(preset) }
+
             item {
                 ProGlassCard(preset = preset) {
                     Text("الصلاحيات والاتصال بالسيرفر", color = preset.textPrimary, fontWeight = FontWeight.Bold)
@@ -922,6 +933,111 @@ class MainActivity : ComponentActivity() {
                 }
             }
             item { Spacer(Modifier.height(14.dp)) }
+        }
+    }
+
+    @Composable
+    private fun PaymentSecurityCard(preset: ProGlassPreset) {
+        var hasPin by remember { mutableStateOf(Prefs.hasPin(this@MainActivity)) }
+        var showDialog by remember { mutableStateOf(false) }
+        var draft by remember { mutableStateOf("") }
+        var err by remember { mutableStateOf("") }
+        var soundOn by remember { mutableStateOf(Prefs.paymentSoundEnabled(this@MainActivity)) }
+
+        ProGlassCard(preset = preset) {
+            Text("تأكيد الدفع والأمان", color = preset.textPrimary, fontWeight = FontWeight.Bold, fontSize = 16.sp)
+            Spacer(Modifier.height(4.dp))
+            Text(
+                "إشعارات الدفع تصلك بأزرار «تأكيد الدفع» و«تأكيد عدم الدفع» مع صوت، بدل الرسائل على واتساب.",
+                color = preset.textSecondary,
+                fontSize = 12.sp
+            )
+            Spacer(Modifier.height(10.dp))
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text(
+                        if (hasPin) "رمز التأكيد (PIN): مفعل" else "رمز التأكيد (PIN): غير مفعل",
+                        color = preset.textPrimary,
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.SemiBold
+                    )
+                    Text(
+                        if (hasPin) "يُطلب قبل تأكيد أي دفع" else "اختياري — يقفل زر تأكيد الدفع",
+                        color = preset.textSecondary,
+                        fontSize = 11.sp
+                    )
+                }
+                TextButton(onClick = { draft = ""; err = ""; showDialog = true }) {
+                    Text(if (hasPin) "تغيير" else "تعيين", color = preset.accent, fontWeight = FontWeight.Bold)
+                }
+                if (hasPin) {
+                    TextButton(onClick = {
+                        Prefs.setPin(this@MainActivity, null)
+                        hasPin = false
+                    }) {
+                        Text("إزالة", color = Color(0xFFFF453A), fontSize = 12.sp)
+                    }
+                }
+            }
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Text("صوت إشعار الدفع", color = preset.textPrimary, modifier = Modifier.weight(1f), fontSize = 14.sp)
+                Switch(
+                    checked = soundOn,
+                    onCheckedChange = {
+                        soundOn = it
+                        Prefs.setPaymentSoundEnabled(this@MainActivity, it)
+                    },
+                    colors = SwitchDefaults.colors(checkedThumbColor = Color.White, checkedTrackColor = preset.accent)
+                )
+            }
+            Spacer(Modifier.height(6.dp))
+            Button(
+                onClick = { ApprovalNotifier.showTest(this@MainActivity) },
+                shape = RoundedCornerShape(12.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text("تجربة إشعار دفع الآن", color = Color.White, fontWeight = FontWeight.Bold)
+            }
+        }
+
+        if (showDialog) {
+            AlertDialog(
+                onDismissRequest = { showDialog = false },
+                title = { Text(if (hasPin) "تغيير رمز التأكيد" else "تعيين رمز التأكيد") },
+                text = {
+                    Column {
+                        Text("من 4 إلى 8 أرقام. يُطلب منك قبل تأكيد الدفع.", fontSize = 13.sp)
+                        Spacer(Modifier.height(8.dp))
+                        OutlinedTextField(
+                            value = draft,
+                            onValueChange = { v ->
+                                draft = v.filter { it.isDigit() }.take(8)
+                                err = ""
+                            },
+                            label = { Text("الرمز") },
+                            singleLine = true,
+                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
+                            visualTransformation = PasswordVisualTransformation()
+                        )
+                        if (err.isNotBlank()) {
+                            Spacer(Modifier.height(6.dp))
+                            Text(err, color = Color(0xFFFF453A), fontSize = 12.sp)
+                        }
+                    }
+                },
+                confirmButton = {
+                    TextButton(onClick = {
+                        if (!PinHash.isValidFormat(draft)) {
+                            err = "الرمز لازم يكون من 4 إلى 8 أرقام"
+                        } else {
+                            Prefs.setPin(this@MainActivity, draft)
+                            hasPin = true
+                            showDialog = false
+                        }
+                    }) { Text("حفظ") }
+                },
+                dismissButton = { TextButton(onClick = { showDialog = false }) { Text("إلغاء") } }
+            )
         }
     }
 }

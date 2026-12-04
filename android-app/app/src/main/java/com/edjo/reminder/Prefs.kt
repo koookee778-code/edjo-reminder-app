@@ -14,6 +14,11 @@ data class ReminderItem(
     val openingLine: String = "",
     val snoozeMinutes: Int = 5,
     val mandatory: Boolean = false,
+    val amount: String = "",
+    val currency: String = "",
+    val merchant: String = "",
+    val reason: String = "",
+    val expiresAtMs: Long = 0L,
     val triggerAtMs: Long = 0L,
     val repeatDaily: Boolean = false,
     val actions: List<ActionChoice> = emptyList(),
@@ -46,6 +51,35 @@ object Prefs {
     fun activeVoice(ctx: Context): String = sp(ctx).getString("active_voice", "abdullah") ?: "abdullah"
     fun permissionsGatePassed(ctx: Context): Boolean = sp(ctx).getBoolean("perms_gate_passed", false)
     fun liveCallAutoVad(ctx: Context): Boolean = sp(ctx).getBoolean("live_call_vad", true)
+
+    // ---- payment approval security ----
+    fun hasPin(ctx: Context): Boolean =
+        sp(ctx).getString("pin_salt", "").orEmpty().isNotBlank() && sp(ctx).getString("pin_hash", "").orEmpty().isNotBlank()
+
+    /** Stores a hashed PIN, or removes it when pin is null/blank. The PIN itself is never saved. */
+    fun setPin(ctx: Context, pin: String?) {
+        val e = sp(ctx).edit()
+        if (pin.isNullOrBlank()) {
+            e.remove("pin_salt").remove("pin_hash")
+        } else {
+            val salt = PinHash.newSalt()
+            e.putString("pin_salt", salt).putString("pin_hash", PinHash.hash(pin, salt))
+        }
+        e.apply()
+    }
+
+    fun verifyPin(ctx: Context, pin: String): Boolean {
+        val salt = sp(ctx).getString("pin_salt", "").orEmpty()
+        val hash = sp(ctx).getString("pin_hash", "").orEmpty()
+        return PinHash.verify(pin, salt, hash)
+    }
+
+    fun paymentSoundEnabled(ctx: Context): Boolean = sp(ctx).getBoolean("payment_sound", true)
+    fun setPaymentSoundEnabled(ctx: Context, on: Boolean) = sp(ctx).edit().putBoolean("payment_sound", on).apply()
+
+    /** Last answer the app recorded, used by tests and by the settings screen. */
+    fun lastAck(ctx: Context): String = sp(ctx).getString("last_ack", "").orEmpty()
+    fun setLastAck(ctx: Context, value: String) = sp(ctx).edit().putString("last_ack", value).apply()
 
     fun isPaired(ctx: Context): Boolean = (serverUrl(ctx).isNotBlank() || localUrl(ctx).isNotBlank()) && deviceToken(ctx).isNotBlank()
 
@@ -92,6 +126,11 @@ object Prefs {
             openingLine = o.optString("openingLine", ""),
             snoozeMinutes = o.optInt("snoozeMinutes", 5),
             mandatory = o.optBoolean("mandatory", false),
+            amount = o.optString("amount", ""),
+            currency = o.optString("currency", ""),
+            merchant = o.optString("merchant", ""),
+            reason = o.optString("reason", ""),
+            expiresAtMs = o.optLong("expiresAtMs", 0L),
             triggerAtMs = o.optLong("triggerAtMs", 0L),
             repeatDaily = o.optBoolean("repeatDaily", false),
             actions = actions,
@@ -108,6 +147,11 @@ object Prefs {
         put("openingLine", it.openingLine)
         put("snoozeMinutes", it.snoozeMinutes)
         put("mandatory", it.mandatory)
+        put("amount", it.amount)
+        put("currency", it.currency)
+        put("merchant", it.merchant)
+        put("reason", it.reason)
+        put("expiresAtMs", it.expiresAtMs)
         put("triggerAtMs", it.triggerAtMs)
         put("repeatDaily", it.repeatDaily)
         put("createdAt", it.createdAt)

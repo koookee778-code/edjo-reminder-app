@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="pin_input" type="id" />
+    <item name="pin_error" type="id" />
+    <item name="pin_confirm" type="id" />
+    <item name="pin_cancel" type="id" />
+</resources>

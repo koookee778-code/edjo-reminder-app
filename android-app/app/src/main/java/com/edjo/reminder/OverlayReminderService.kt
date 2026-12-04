@@ -237,6 +237,19 @@ class OverlayReminderService : Service() {
         body: String,
         mandatory: Boolean
     ) {
+        // Confirming a payment with a PIN set goes through the PIN screen first.
+        if (actionId == "approve" && Prefs.hasPin(this)) {
+            startActivity(Intent(this, PinGateActivity::class.java).apply {
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                putExtra("event_id", eventId)
+                putExtra("action_id", actionId)
+                putExtra("action_label", actionLabel)
+            })
+            removeOverlay()
+            stopSelf()
+            return
+        }
+
         val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
         nm.cancel(eventId.hashCode())
         if (action == "snoozed" && snoozeMins != null) {

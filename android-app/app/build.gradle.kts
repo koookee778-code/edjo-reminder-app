@@ -12,8 +12,11 @@ android {
         applicationId = "com.edjo.reminder"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0.0"
+        // CI publishes tag v1.0.<run_number>; keep the APK's own version in step with the release.
+        val ciRun = (System.getenv("GITHUB_RUN_NUMBER") ?: "").trim().toIntOrNull()
+        versionCode = ciRun ?: 13
+        versionName = if (ciRun != null) "1.0.$ciRun" else "1.0.13"
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
     buildTypes {
@@ -48,4 +51,10 @@ dependencies {
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
     implementation("com.squareup.okhttp3:okhttp-sse:4.12.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
+
+    testImplementation("junit:junit:4.13.2")
+    androidTestImplementation("androidx.test.ext:junit:1.1.5")
+    androidTestImplementation("androidx.test:core:1.5.0")
+    androidTestImplementation("androidx.test:runner:1.5.2")
+    androidTestImplementation("androidx.test.espresso:espresso-core:3.5.1")
 }
