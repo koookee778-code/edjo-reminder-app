@@ -92,17 +92,22 @@ jobs:
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -no-boot-anim -no-snapshot -camera-back none -camera-front none
           script: |
-            set -e
-            adb install -r android-app/app/build/outputs/apk/debug/app-debug.apk
-            adb shell pm grant com.edjo.reminder android.permission.POST_NOTIFICATIONS || true
-            adb shell am start -n com.edjo.reminder/.MainActivity --ez test_payment true
-            sleep 5
-            adb shell dumpsys notification --noredact > /tmp/notif-dump.txt || true
-            adb shell cmd statusbar expand-notifications || true
-            sleep 2
-            adb exec-out screencap -p > /tmp/payment-shade.png || true
-            adb shell cmd statusbar collapse || true
-            cd android-app && gradle connectedDebugAndroidTest --no-daemon
+            set -o pipefail
+            (
+              set -x
+              adb wait-for-device
+              adb shell getprop sys.boot_completed
+              adb install -r android-app/app/build/outputs/apk/debug/app-debug.apk
+              adb shell pm grant com.edjo.reminder android.permission.POST_NOTIFICATIONS || true
+              adb shell am start -n com.edjo.reminder/.MainActivity --ez test_payment true
+              sleep 6
+              adb shell dumpsys notification --noredact > /tmp/notif-dump.txt || true
+              adb shell cmd statusbar expand-notifications || true
+              sleep 3
+              adb exec-out screencap -p > /tmp/payment-shade.png || true
+              adb shell cmd statusbar collapse || true
+              cd android-app && gradle connectedDebugAndroidTest --no-daemon
+            ) 2>&1 | tee /tmp/emulator-script.log
 
       - name: Upload device evidence
         if: always()
@@ -112,3 +117,27 @@ jobs:
           path: |
             /tmp/notif-dump.txt
             /tmp/payment-shade.png
+            /tmp/emulator-script.log
+            android-app/app/build/reports/androidTests/**
+            android-app/app/build/outputs/androidTest-results/**
+
+      - name: Publish evidence to the ci-evidence branch
+        if: always()
+        run: |
+          set -x
+          mkdir -p ci-evidence
+          cp /tmp/notif-dump.txt ci-evidence/ 2>/dev/null || true
+          cp /tmp/payment-shade.png ci-evidence/ 2>/dev/null || true
+          cp /tmp/emulator-script.log ci-evidence/ 2>/dev/null || true
+          cp -r android-app/app/build/reports/androidTests ci-evidence/reports 2>/dev/null || true
+          cp -r android-app/app/build/outputs/androidTest-results ci-evidence/results 2>/dev/null || true
+          adb logcat -d > ci-evidence/logcat.txt 2>/dev/null || true
+          adb shell dumpsys notification --noredact > ci-evidence/notif-dump-late.txt 2>/dev/null || true
+          date -u > ci-evidence/ran-at.txt
+          echo "run ${GITHUB_RUN_NUMBER}" >> ci-evidence/ran-at.txt
+          git config user.name "edjo-ci"
+          git config user.email "ci@edjo.local"
+          git checkout -B ci-evidence
+          git add -f ci-evidence
+          git commit -m "CI evidence from run ${GITHUB_RUN_NUMBER}" || true
+          git push -f origin ci-evidence
