@@ -84,43 +84,62 @@ jobs:
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
 
-      - name: Run on a real Android 14 emulator
-        uses: reactivecircus/android-emulator-runner@v2
-        with:
-          api-level: 34
-          target: google_apis
-          arch: x86_64
-          disable-animations: true
-          emulator-boot-timeout: 600
-          emulator-options: -no-window -gpu swiftshader_indirect -no-boot-anim -no-snapshot -camera-back none -camera-front none
-          script: |
-            set -x
-            (
-              set -ex
-              WS="$GITHUB_WORKSPACE"
-              APK="$WS/android-app/app/build/outputs/apk/debug/app-debug.apk"
-              echo "PWD=$(pwd) WS=$WS"
-              ls -l "$APK"
-              adb wait-for-device
-              adb shell 'while [ "$(getprop sys.boot_completed)" != "1" ]; do sleep 2; done'
-              adb shell getprop ro.build.version.release
-              adb install -r "$APK"
-              adb shell pm grant com.edjo.reminder android.permission.POST_NOTIFICATIONS || true
-              adb shell am start -n com.edjo.reminder/.MainActivity --ez test_payment true
-              sleep 6
-              adb shell dumpsys notification --noredact > /tmp/notif-dump.txt || true
-              echo "payment-channel-lines=$(grep -c edjo_payments /tmp/notif-dump.txt || true)"
-              adb shell cmd statusbar expand-notifications || true
-              sleep 3
-              adb exec-out screencap -p > /tmp/payment-shade.png || true
-              adb shell cmd statusbar collapse || true
-              cd "$WS/android-app"
-              gradle connectedDebugAndroidTest --no-daemon
-              adb logcat -d > /tmp/logcat.txt || true
-            ) > /tmp/emulator-script.log 2>&1
-            RC=$?
-            cat /tmp/emulator-script.log
-            exit $RC
+      - name: Install emulator and the Android 14 system image
+        run: |
+          set -x
+          SDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          SM="$SDK/cmdline-tools/latest/bin/sdkmanager"
+          [ -x "$SM" ] || SM="$(command -v sdkmanager)"
+          yes | "$SM" --licenses > /dev/null 2>&1 || true
+          "$SM" --install "platform-tools" "emulator" "system-images;android-34;google_apis;x86_64" 2>&1 | tail -5
+
+      - name: Boot an Android 14 emulator and run the app on it
+        run: |
+          set -x
+          (
+            set -ex
+            WS="$GITHUB_WORKSPACE"
+            SDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+            AVDM="$SDK/cmdline-tools/latest/bin/avdmanager"
+            [ -x "$AVDM" ] || AVDM="$(command -v avdmanager)"
+            EMU="$SDK/emulator/emulator"
+            [ -x "$EMU" ] || EMU="$(command -v emulator)"
+            echo "PWD=$(pwd) WS=$WS SDK=$SDK"
+            echo no | "$AVDM" create avd -n ci34 -k "system-images;android-34;google_apis;x86_64" -d pixel_5 --force
+            nohup "$EMU" -avd ci34 -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none -accel auto > /tmp/emulator-boot.log 2>&1 &
+            adb start-server
+            timeout 300 adb wait-for-device
+            B=""
+            for i in $(seq 1 120); do
+              B=$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
+              [ "$B" = "1" ] && break
+              sleep 2
+            done
+            echo "boot_completed=$B after $i polls"
+            [ "$B" = "1" ]
+            adb shell getprop ro.build.version.release
+            APK="$WS/android-app/app/build/outputs/apk/debug/app-debug.apk"
+            ls -l "$APK"
+            adb install -r "$APK"
+            adb shell pm grant com.edjo.reminder android.permission.POST_NOTIFICATIONS || true
+            adb shell am start -n com.edjo.reminder/.MainActivity --ez test_payment true
+            sleep 8
+            adb shell dumpsys notification --noredact > /tmp/notif-dump.txt || true
+            echo "payment-lines=$(grep -c edjo_payments /tmp/notif-dump.txt || true)"
+            adb shell cmd statusbar expand-notifications || true
+            sleep 3
+            adb exec-out screencap -p > /tmp/payment-shade.png || true
+            adb shell cmd statusbar collapse || true
+            cd "$WS/android-app"
+            gradle connectedDebugAndroidTest --no-daemon
+            adb logcat -d > /tmp/logcat.txt || true
+            adb shell dumpsys notification --noredact > /tmp/notif-dump-late.txt || true
+          ) > /tmp/emulator-script.log 2>&1
+          RC=$?
+          cat /tmp/emulator-script.log
+          echo "----- emulator boot log -----"
+          tail -60 /tmp/emulator-boot.log || true
+          exit $RC
 
       - name: Upload device evidence
         if: always()
@@ -131,6 +150,7 @@ jobs:
             /tmp/notif-dump.txt
             /tmp/payment-shade.png
             /tmp/emulator-script.log
+            /tmp/emulator-boot.log
             android-app/app/build/reports/androidTests/**
             android-app/app/build/outputs/androidTest-results/**
 
@@ -145,6 +165,7 @@ jobs:
           cp -r android-app/app/build/reports/androidTests ci-evidence/reports 2>/dev/null || true
           cp -r android-app/app/build/outputs/androidTest-results ci-evidence/results 2>/dev/null || true
           cp /tmp/logcat.txt ci-evidence/logcat.txt 2>/dev/null || true
+          cp /tmp/emulator-boot.log ci-evidence/emulator-boot.log 2>/dev/null || true
           adb shell dumpsys notification --noredact > ci-evidence/notif-dump-late.txt 2>/dev/null || true
           date -u > ci-evidence/ran-at.txt
           echo "run ${GITHUB_RUN_NUMBER}" >> ci-evidence/ran-at.txt
