@@ -44,7 +44,18 @@ class ApprovalFlowTest {
         Prefs.setPin(ctx, null)
         Prefs.setPaymentSoundEnabled(ctx, true)
         Prefs.setLastAck(ctx, "")
-        nm.cancelAll()
+        listOf("test_ci_notif", "test_ci_silent", "test_ci_expired").forEach { nm.cancel(it.hashCode()) }
+    }
+
+    /** Notification delivery is asynchronous on a real device, so wait for it. */
+    private fun awaitPosted(id: Int, timeoutMs: Long = 8_000): android.app.Notification? {
+        val end = System.currentTimeMillis() + timeoutMs
+        while (System.currentTimeMillis() < end) {
+            val hit = nm.activeNotifications.firstOrNull { it.id == id }?.notification
+            if (hit != null) return hit
+            Thread.sleep(200)
+        }
+        return null
     }
 
     private fun sample(id: String, expiresInMs: Long = 600_000L) = ReminderItem(
@@ -62,13 +73,12 @@ class ApprovalFlowTest {
     @Test
     fun paymentNotificationHasTwoActionsAndASound() {
         ApprovalNotifier.show(ctx, sample("test_ci_notif"))
-        val posted = nm.activeNotifications.firstOrNull {
-            it.notification.channelId == ApprovalNotifier.CH_PAYMENT
-        }
-        assertNotNull("no notification posted on channel " + ApprovalNotifier.CH_PAYMENT, posted)
-        assertEquals(2, posted!!.notification.actions.size)
-        assertEquals("تأكيد الدفع ✅", posted.notification.actions[0].title.toString())
-        assertEquals("تأكيد عدم الدفع ❌", posted.notification.actions[1].title.toString())
+        val posted = awaitPosted("test_ci_notif".hashCode())
+        assertNotNull("payment notification was not posted", posted)
+        assertEquals(ApprovalNotifier.CH_PAYMENT, posted!!.channelId)
+        assertEquals(2, posted.actions.size)
+        assertEquals("تأكيد الدفع ✅", posted.actions[0].title.toString())
+        assertEquals("تأكيد عدم الدفع ❌", posted.actions[1].title.toString())
 
         val channel = nm.getNotificationChannel(ApprovalNotifier.CH_PAYMENT)
         assertNotNull("payment channel missing", channel)
@@ -81,9 +91,9 @@ class ApprovalFlowTest {
     fun silentSettingUsesTheSilentChannel() {
         Prefs.setPaymentSoundEnabled(ctx, false)
         ApprovalNotifier.show(ctx, sample("test_ci_silent"))
-        val posted = nm.activeNotifications.firstOrNull { it.id == "test_ci_silent".hashCode() }
+        val posted = awaitPosted("test_ci_silent".hashCode())
         assertNotNull("silent notification not posted", posted)
-        assertEquals(ApprovalNotifier.CH_PAYMENT_SILENT, posted!!.notification.channelId)
+        assertEquals(ApprovalNotifier.CH_PAYMENT_SILENT, posted!!.channelId)
         val silent = nm.getNotificationChannel(ApprovalNotifier.CH_PAYMENT_SILENT)
         assertNotNull("silent channel missing", silent)
         assertNull("silent channel must have no sound", silent!!.sound)
@@ -92,9 +102,9 @@ class ApprovalFlowTest {
     @Test
     fun expiredPaymentHasNoButtons() {
         ApprovalNotifier.show(ctx, sample("test_ci_expired", expiresInMs = -60_000L))
-        val posted = nm.activeNotifications.firstOrNull { it.id == "test_ci_expired".hashCode() }
+        val posted = awaitPosted("test_ci_expired".hashCode())
         assertNotNull("expired notification not posted", posted)
-        assertEquals(0, posted!!.notification.actions?.size ?: 0)
+        assertEquals(0, posted!!.actions?.size ?: 0)
     }
 
     @Test
