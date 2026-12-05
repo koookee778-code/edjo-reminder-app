@@ -160,7 +160,6 @@ class OverlayReminderService : Service() {
                 setColor(fillColor)
                 setStroke(dp(1), borderColor)
             }
-            elevation = dp(20).toFloat()
         }
 
         val headerRow = LinearLayout(this).apply {
@@ -302,6 +301,13 @@ class OverlayReminderService : Service() {
         try {
             wm?.addView(card, params)
             Log.i(TAG, "card added to window manager")
+            card.post {
+                Log.i(TAG, "card measured " + card.width + "x" + card.height + " shown=" + card.isShown)
+            }
+            mainHandler.postDelayed({
+                Log.i(TAG, "card after 2s " + card.width + "x" + card.height + " shown=" + card.isShown +
+                    " parent=" + (card.parent != null))
+            }, 2000)
         } catch (t: Throwable) {
             Log.e(TAG, "addView failed: " + t, t)
             Prefs.setOverlayBlockedReason(this, "البطاقة العائمة لم تظهر: " + (t.message ?: "خطأ في العرض"))

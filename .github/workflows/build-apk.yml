@@ -159,7 +159,10 @@ jobs:
             sleep 4
             echo "--- pid/overlay state ---"
             adb shell pidof com.edjo.reminder || true
-            adb shell dumpsys window windows 2>/dev/null | grep -iE "edjo|APPLICATION_OVERLAY" | head -10 || true
+            adb shell dumpsys window windows > /tmp/overlay-window2.txt || true
+            sed -n '/u0 com.edjo.reminder}/,+22p' /tmp/overlay-window2.txt | head -30 || true
+            adb shell dumpsys SurfaceFlinger --list > /tmp/overlay-sf2.txt || true
+            grep -i edjo /tmp/overlay-sf2.txt | head -10 || true
             adb logcat -d -s EdjoOverlay:V AndroidRuntime:E > /tmp/overlay-log.txt || true
             cat /tmp/overlay-log.txt || true
             adb shell run-as com.edjo.reminder cat shared_prefs/edjo_reminder_prefs.xml 2>/dev/null | grep -o 'overlay_blocked[^/]*' || true
@@ -212,6 +215,8 @@ jobs:
             /tmp/overlay-app.png
             /tmp/overlay-window.txt
             /tmp/overlay-sf.txt
+            /tmp/overlay-window2.txt
+            /tmp/overlay-sf2.txt
             /tmp/overlay-pin.png
             /tmp/overlay-after.png
             /tmp/overlay-ui-1.xml
@@ -236,6 +241,8 @@ jobs:
           cp /tmp/overlay-app.png ci-evidence/overlay-app.png 2>/dev/null || true
           cp /tmp/overlay-window.txt ci-evidence/overlay-window.txt 2>/dev/null || true
           cp /tmp/overlay-sf.txt ci-evidence/overlay-sf.txt 2>/dev/null || true
+          cp /tmp/overlay-window2.txt ci-evidence/overlay-window2.txt 2>/dev/null || true
+          cp /tmp/overlay-sf2.txt ci-evidence/overlay-sf2.txt 2>/dev/null || true
           cp /tmp/overlay-pin.png ci-evidence/overlay-pin.png 2>/dev/null || true
           cp /tmp/overlay-after.png ci-evidence/overlay-after.png 2>/dev/null || true
           cp /tmp/overlay-ui-1.xml ci-evidence/overlay-ui-1.xml 2>/dev/null || true
