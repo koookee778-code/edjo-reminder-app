@@ -8,6 +8,7 @@ import android.media.AudioTrack
 import android.media.MediaPlayer
 import android.media.Ringtone
 import android.media.RingtoneManager
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.File
@@ -85,6 +86,13 @@ object GentleAudio {
     fun stopRinging() {
         runCatching { ringtone?.stop() }
         ringtone = null
+    }
+
+    /** Plays the bytes and suspends until the track finishes, so queued replies play back to back. */
+    suspend fun playMp3BytesAwait(ctx: Context, bytes: ByteArray, speakerphone: Boolean = true) {
+        val finished = CompletableDeferred<Unit>()
+        playMp3Bytes(ctx, bytes, speakerphone) { if (!finished.isCompleted) finished.complete(Unit) }
+        finished.await()
     }
 
     suspend fun playMp3Bytes(ctx: Context, bytes: ByteArray, speakerphone: Boolean = true, onDone: () -> Unit = {}) {

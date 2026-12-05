@@ -59,8 +59,8 @@ jobs:
       # A fresh single-use pairing code is served by the agent side at
       # $EDJO_REAL_BASE/ci-code.txt when one has been minted; nothing secret is
       # ever committed here. EDJO_REAL_POLLS=0 skips the real-agent section.
-      EDJO_REAL_BASE: "https://xnstf-64-70-115-226.free.pinggy.net"
-      EDJO_REAL_POLLS: "60"
+      EDJO_REAL_BASE: ""
+      EDJO_REAL_POLLS: "0"
     defaults:
       run:
         working-directory: android-app
@@ -273,6 +273,39 @@ jobs:
             cat /tmp/voice-timings.txt || true
             wc -l /tmp/audio-playback-summary.txt || true
 
+            echo "===== fallback: an agent with no streaming endpoint ====="
+            EDJO_STUB_LOG=/tmp/agent-stub-nostream.log python3 "$WS/.github/scripts/agent_stub.py" 8788 --no-stream > /tmp/agent-stub-nostream-out.log 2>&1 &
+            NOSTREAM_PID=$!
+            sleep 2
+            adb reverse tcp:8788 tcp:8788 || true
+            adb shell am force-stop com.edjo.reminder || true
+            sleep 2
+            adb shell am start -n com.edjo.reminder/.MainActivity --es test_server_url http://127.0.0.1:8788 --es test_token CI_TEST_TOKEN --ez call_now true || true
+            sleep 8
+            adb shell uiautomator dump /sdcard/fb1.xml > /dev/null 2>&1 || true
+            adb pull /sdcard/fb1.xml /tmp/fallback-ui1.xml > /dev/null 2>&1 || true
+            FBSW=$(python3 "$WS/.github/scripts/tap_text.py" /tmp/fallback-ui1.xml "التبديل إلى زر الضغط اليدوي" || true)
+            echo "fallback manual-mode tap: ${FBSW:-none}"
+            if [ -n "$FBSW" ]; then adb shell input tap $FBSW; fi
+            sleep 3
+            adb shell uiautomator dump /sdcard/fb2.xml > /dev/null 2>&1 || true
+            adb pull /sdcard/fb2.xml /tmp/fallback-ui2.xml > /dev/null 2>&1 || true
+            FBMIC=$(python3 "$WS/.github/scripts/tap_text.py" /tmp/fallback-ui2.xml "اضغط وتكلم" above || true)
+            echo "fallback mic tap: ${FBMIC:-none}"
+            if [ -n "$FBMIC" ]; then adb shell input tap $FBMIC; fi
+            sleep 5
+            adb shell uiautomator dump /sdcard/fb3.xml > /dev/null 2>&1 || true
+            adb pull /sdcard/fb3.xml /tmp/fallback-ui3.xml > /dev/null 2>&1 || true
+            FBSEND=$(python3 "$WS/.github/scripts/tap_text.py" /tmp/fallback-ui3.xml "إرسال" above || true)
+            echo "fallback send tap: ${FBSEND:-none}"
+            if [ -n "$FBSEND" ]; then adb shell input tap $FBSEND; fi
+            sleep 14
+            adb exec-out screencap -p > /tmp/call-fallback.png || true
+            adb logcat -d -s EdjoVoice:I > /tmp/voice-timings-fallback.txt 2>/dev/null || true
+            cat /tmp/voice-timings-fallback.txt || true
+            cat /tmp/agent-stub-nostream.log || true
+            kill $NOSTREAM_PID || true
+
             adb logcat -d > /tmp/call-log.txt || true
             echo "--- stub log ---"
             cat /tmp/agent-stub.log || true
@@ -448,6 +481,12 @@ jobs:
             /tmp/reply-audio-received.bin
             /tmp/reply-audio-md5.txt
             /tmp/voice-timings.txt
+            /tmp/voice-timings-fallback.txt
+            /tmp/agent-stub-nostream.log
+            /tmp/call-fallback.png
+            /tmp/fallback-ui1.xml
+            /tmp/fallback-ui2.xml
+            /tmp/fallback-ui3.xml
             /tmp/call-ui0b.xml
             /tmp/call-ui0c.xml
             /tmp/call-ui0d.xml
@@ -500,7 +539,7 @@ jobs:
           cp /tmp/overlay-ui-2.xml ci-evidence/overlay-ui-2.xml 2>/dev/null || true
           cp /tmp/unit-tests.log ci-evidence/unit-tests.log 2>/dev/null || true
           cp /tmp/unit-tests.rc ci-evidence/unit-tests.rc 2>/dev/null || true
-          for f in real-summary.txt real-health.txt real-pair-1.png real-pair-2.png real-call-1.png real-call-2.png real-call-3.png real-voice.json real-status.json real-call-log-tail.txt real-pair-ui.xml real-call-ui.xml real-call-ui2.xml real-call-ui3.xml real-call-ui4.xml call-reply.png call-ui0b.xml call-ui0c.xml call-ui0d.xml audio-playback-1.txt audio-playback-2.txt audio-playback-3.txt audio-playback-summary.txt voice-timings.txt flinger-playback-1.txt app-cache-1.txt app-cache-2.txt reply-audio-received.bin reply-audio-md5.txt; do
+          for f in real-summary.txt real-health.txt real-pair-1.png real-pair-2.png real-call-1.png real-call-2.png real-call-3.png real-voice.json real-status.json real-call-log-tail.txt real-pair-ui.xml real-call-ui.xml real-call-ui2.xml real-call-ui3.xml real-call-ui4.xml call-reply.png call-ui0b.xml call-ui0c.xml call-ui0d.xml audio-playback-1.txt audio-playback-2.txt audio-playback-3.txt audio-playback-summary.txt voice-timings.txt voice-timings-fallback.txt agent-stub-nostream.log call-fallback.png fallback-ui1.xml fallback-ui2.xml fallback-ui3.xml flinger-playback-1.txt app-cache-1.txt app-cache-2.txt reply-audio-received.bin reply-audio-md5.txt; do
             cp "/tmp/$f" "ci-evidence/$f" 2>/dev/null || true
           done
           adb shell dumpsys notification --noredact > ci-evidence/notif-dump-late.txt 2>/dev/null || true

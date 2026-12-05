@@ -25,6 +25,18 @@ data class VoiceTurnResult(
     val pendingTaskId: String = "",
     val error: String = ""
 )
+/** One line of the streaming voice reply, in the order the server flushed it. */
+sealed class VoiceStreamEvent {
+    data class Filler(val audio: ByteArray?, val ms: Long) : VoiceStreamEvent()
+    data class Transcript(val text: String, val ms: Long) : VoiceStreamEvent()
+    data class Sentence(val audio: ByteArray?, val text: String, val ms: Long) : VoiceStreamEvent()
+    data class Done(val replyText: String, val endCall: Boolean, val ms: Long) : VoiceStreamEvent()
+    data class Failure(val message: String, val ms: Long) : VoiceStreamEvent()
+}
+
+/** streamed=false means the agent has no streaming endpoint, so the caller should use the old one. */
+data class VoiceStreamResult(val streamed: Boolean, val ok: Boolean, val error: String = "")
+
 data class GroqVoiceOption(val id: String, val nameAr: String, val gender: String, val sampleText: String)
 data class StatusSnapshot(
     val activeVoice: String,
@@ -296,6 +308,83 @@ object ApiClient {
                 null
             }
         }
+
+    /**
+     * Posts the recorded turn to the streaming endpoint and hands every NDJSON line to [onEvent]
+     * as it arrives, so the call can start speaking before the reply is finished.
+     */
+    suspend fun sendVoiceFileStreaming(
+        serverUrl: String,
+        token: String,
+        audioFile: File,
+        voice: String = "abdullah",
+        mimeType: String = if (audioFile.name.endsWith(".wav", true)) "audio/wav" else "audio/mp4",
+        onEvent: (VoiceStreamEvent) -> Unit
+    ): VoiceStreamResult = withContext(Dispatchers.IO) {
+        var received = false
+        try {
+            val b64 = Base64.encodeToString(audioFile.readBytes(), Base64.NO_WRAP)
+            val payload = JSONObject()
+                .put("audioBase64", b64)
+                .put("mimeType", mimeType)
+                .put("voice", voice)
+                .toString()
+            val req = Request.Builder()
+                .url("${serverUrl.trimEnd('/')}/companion/voice-stream")
+                .addHeader("Authorization", "Bearer $token")
+                .addHeader("Accept", "application/x-ndjson")
+                .post(payload.toRequestBody(JSON_MEDIA))
+                .build()
+            val call = sseClient.newCall(req)
+            activeVoiceCall = call
+            call.execute().use { res ->
+                if (res.code == 404 || res.code == 405 || res.code == 501) {
+                    return@withContext VoiceStreamResult(streamed = false, ok = false)
+                }
+                if (!res.isSuccessful) {
+                    return@withContext VoiceStreamResult(streamed = true, ok = false, error = "HTTP ${res.code}")
+                }
+                val source = res.body?.source()
+                    ?: return@withContext VoiceStreamResult(streamed = true, ok = false, error = "استجابة فارغة من السيرفر")
+                while (true) {
+                    val line = source.readUtf8Line() ?: break
+                    if (line.isBlank()) continue
+                    val json = runCatching { JSONObject(line) }.getOrNull() ?: continue
+                    val ms = json.optLong("ms", 0L)
+                    val audio = decodeStreamAudio(json)
+                    when (json.optString("type")) {
+                        "filler" -> { received = true; onEvent(VoiceStreamEvent.Filler(audio, ms)) }
+                        "transcript" -> { received = true; onEvent(VoiceStreamEvent.Transcript(json.optString("text"), ms)) }
+                        "sentence" -> { received = true; onEvent(VoiceStreamEvent.Sentence(audio, json.optString("text"), ms)) }
+                        "done" -> {
+                            received = true
+                            onEvent(VoiceStreamEvent.Done(json.optString("replyText"), json.optBoolean("endCall", false), ms))
+                        }
+                        "error" -> {
+                            received = true
+                            val msg = json.optString("message").ifBlank { json.optString("error") }.ifBlank { "خطأ من السيرفر" }
+                            onEvent(VoiceStreamEvent.Failure(msg, ms))
+                        }
+                    }
+                }
+                return@withContext VoiceStreamResult(streamed = true, ok = received)
+            }
+        } catch (e: Exception) {
+            if (e is java.io.IOException && e.message?.contains("Canceled", true) == true) {
+                return@withContext VoiceStreamResult(streamed = received, ok = received)
+            }
+            // Nothing arrived: the agent predates streaming, so the caller can use the old endpoint.
+            return@withContext VoiceStreamResult(streamed = received, ok = false, error = friendlyNetworkError(e))
+        } finally {
+            activeVoiceCall = null
+        }
+    }
+
+    private fun decodeStreamAudio(json: JSONObject): ByteArray? {
+        val b64 = json.optString("audioBase64")
+        if (b64.isBlank()) return null
+        return runCatching { Base64.decode(b64, Base64.DEFAULT) }.getOrNull()
+    }
 
     suspend fun sendVoiceFile(
         serverUrl: String,

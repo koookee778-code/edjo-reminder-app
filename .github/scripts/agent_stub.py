@@ -12,11 +12,13 @@ import hashlib
 import io
 import json
 import struct
+import os
 import sys
+import time
 import wave
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-LOG = "/tmp/agent-stub.log"
+LOG = os.environ.get("EDJO_STUB_LOG", "/tmp/agent-stub.log")
 
 
 def log(line: str) -> None:
@@ -43,9 +45,13 @@ def tiny_wav_b64(seconds: float = 15.0) -> str:
 
 
 WAV = tiny_wav_b64()
+FILLER = tiny_wav_b64(0.6)
+CLIP = tiny_wav_b64(2.0)
+NO_STREAM = False
 
 
 class Handler(BaseHTTPRequestHandler):
+    protocol_version = "HTTP/1.1"
     def _send(self, code: int, payload: dict) -> None:
         body = json.dumps(payload).encode()
         self.send_response(code)
@@ -65,11 +71,58 @@ class Handler(BaseHTTPRequestHandler):
         else:
             self._send(404, {"ok": False, "error": "not found"})
 
+    def _stream_reply(self) -> None:
+        """Newline-delimited JSON, flushed line by line, the way the real agent streams."""
+        self.send_response(200)
+        self.send_header("Content-Type", "application/x-ndjson")
+        self.send_header("Transfer-Encoding", "chunked")
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        start = time.monotonic()
+
+        def emit(obj: dict) -> None:
+            obj["ms"] = int((time.monotonic() - start) * 1000)
+            data = (json.dumps(obj, ensure_ascii=False) + "\n").encode()
+            self.wfile.write(b"%x\r\n" % len(data) + data + b"\r\n")
+            self.wfile.flush()
+            log(f"  stream {obj.get('type')} ms={obj['ms']} bytes={len(data)}")
+
+        schedule = [
+            (0.0, {"type": "filler", "audioBase64": FILLER}),
+            (0.2, {"type": "transcript", "text": "(صوت من التطبيق)"}),
+            (0.8, {"type": "sentence", "text": "أهلاً يا ميدو.", "audioBase64": CLIP}),
+            (1.8, {"type": "sentence", "text": "أنا إدجو وجاهز أساعدك.", "audioBase64": CLIP}),
+            (2.6, {"type": "done", "replyText": "أهلاً يا ميدو. أنا إدجو وجاهز أساعدك.", "endCall": False}),
+        ]
+        for at, obj in schedule:
+            wait = at - (time.monotonic() - start)
+            if wait > 0:
+                time.sleep(wait)
+            emit(obj)
+        self.wfile.write(b"0\r\n\r\n")
+        self.wfile.flush()
+
     def do_POST(self) -> None:  # noqa: N802
         length = int(self.headers.get("Content-Length") or 0)
         raw = self.rfile.read(length) if length else b""
         auth = self.headers.get("Authorization", "")
         log(f"POST {self.path} bytes={length} auth={auth[:12]}")
+        if self.path.startswith("/companion/voice-stream"):
+            if NO_STREAM:
+                log("  stream disabled on this stub: answering 404")
+                self._send(404, {"ok": False, "error": "not found"})
+                return
+            if raw:
+                try:
+                    data = json.loads(raw)
+                except json.JSONDecodeError:
+                    data = {}
+                if "audioBase64" in data:
+                    log(f"  stream audio mime={data.get('mimeType')} decoded={len(base64.b64decode(data['audioBase64']))}B")
+                else:
+                    log(f"  stream text={str(data.get('text', ''))[:80]}")
+            self._stream_reply()
+            return
         if self.path.startswith("/companion/voice"):
             try:
                 data = json.loads(raw or b"{}")
@@ -101,7 +154,12 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main() -> int:
-    port = int(sys.argv[1]) if len(sys.argv) > 1 else 8787
+    global NO_STREAM
+    args = [a for a in sys.argv[1:]]
+    if "--no-stream" in args:
+        NO_STREAM = True
+        args.remove("--no-stream")
+    port = int(args[0]) if args else 8787
     open(LOG, "w", encoding="utf-8").close()
     log(f"stub listening on {port}")
     log(f"reply wav bytes={len(base64.b64decode(WAV))} md5={hashlib.md5(base64.b64decode(WAV)).hexdigest()}")

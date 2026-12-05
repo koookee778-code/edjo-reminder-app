@@ -45,10 +45,12 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import android.os.SystemClock
 import java.io.ByteArrayOutputStream
 import java.io.File
 import java.nio.ByteBuffer
@@ -122,6 +124,31 @@ class CallActivity : ComponentActivity() {
                 var lastTranscript by remember { mutableStateOf("") }
                 var lastReply by remember { mutableStateOf(if (isIncoming) openingLine else "") }
                 val deliveredTaskIds = remember { mutableSetOf<String>() }
+                // Reply audio arrives as complete clips, one per sentence. They are queued here so
+                // each one starts the instant the previous finishes, and a filler can jump the queue.
+                val replyQueue = remember { Channel<ByteArray>(Channel.UNLIMITED) }
+                var endAfterReply by remember { mutableStateOf(false) }
+
+                LaunchedEffect(Unit) {
+                    for (clip in replyQueue) {
+                        if (clip.isEmpty()) {
+                            if (endAfterReply) finish()
+                            continue
+                        }
+                        isSpeakingReply = true
+                        isProcessing = false
+                        statusLabel = "إدجو بيرد (تقدر تقاطعه بالكلام)"
+                        runCatching { GentleAudio.playMp3BytesAwait(this@CallActivity, clip, speakerOn) }
+                        isSpeakingReply = false
+                        if (!isProcessing && !waitingAsyncTask) {
+                            statusLabel = if (autoVadMode && !micMuted) "المكالمة لايف — اتكلم عادي..." else "اضغط المايك واتكلم..."
+                        }
+                    }
+                }
+
+                fun clearReplyQueue() {
+                    while (replyQueue.tryReceive().isSuccess) { /* drop what has not played yet */ }
+                }
 
                 fun applySpeaker(on: Boolean) {
                     val am = getSystemService(Context.AUDIO_SERVICE) as? AudioManager
@@ -132,6 +159,7 @@ class CallActivity : ComponentActivity() {
                 fun interruptEdjoNow() {
                     android.util.Log.i("EdjoVoice", "playback-interrupted-by-user")
                     activeTurnEpoch++
+                    clearReplyQueue()
                     GentleAudio.stopMp3()
                     ApiClient.cancelActiveVoiceCall()
                     isSpeakingReply = false
@@ -185,8 +213,88 @@ class CallActivity : ComponentActivity() {
                     scope.launch {
                         val url = ApiClient.activeUrl(this@CallActivity)
                         val token = Prefs.deviceToken(this@CallActivity)
+                        val turnStart = SystemClock.elapsedRealtime()
+                        val stream = ApiClient.sendVoiceFileStreaming(
+                            url, token, file, Prefs.activeVoice(this@CallActivity), mimeType
+                        ) { ev ->
+                            if (myEpoch != activeTurnEpoch) return@sendVoiceFileStreaming
+                            val at = SystemClock.elapsedRealtime() - turnStart
+                            when (ev) {
+                                is VoiceStreamEvent.Filler -> {
+                                    android.util.Log.i("EdjoVoice", "stream-filler serverMs=${ev.ms} appMs=$at")
+                                    ev.audio?.let {
+                                        clearReplyQueue()
+                                        GentleAudio.stopMp3()
+                                        replyQueue.trySend(it)
+                                    }
+                                }
+                                is VoiceStreamEvent.Transcript -> {
+                                    android.util.Log.i("EdjoVoice", "stream-transcript serverMs=${ev.ms} appMs=$at len=${ev.text.length}")
+                                    if (ev.text.isNotBlank()) lastTranscript = ev.text
+                                }
+                                is VoiceStreamEvent.Sentence -> {
+                                    android.util.Log.i("EdjoVoice", "stream-sentence serverMs=${ev.ms} appMs=$at audioBytes=${ev.audio?.size ?: 0}")
+                                    ev.audio?.let { replyQueue.trySend(it) }
+                                }
+                                is VoiceStreamEvent.Done -> {
+                                    android.util.Log.i("EdjoVoice", "stream-done serverMs=${ev.ms} appMs=$at endCall=${ev.endCall}")
+                                    if (ev.replyText.isNotBlank()) lastReply = ev.replyText
+                                    endAfterReply = ev.endCall
+                                    if (ev.endCall) replyQueue.trySend(ByteArray(0))
+                                }
+                                is VoiceStreamEvent.Failure -> {
+                                    android.util.Log.i("EdjoVoice", "stream-error serverMs=${ev.ms} appMs=$at")
+                                    statusLabel = ev.message
+                                }
+                            }
+                        }
+                        if (myEpoch != activeTurnEpoch) {
+                            file.delete()
+                            return@launch
+                        }
+                        if (!stream.streamed) {
+                            android.util.Log.i("EdjoVoice", "stream-unavailable fallback=voice")
+                            val res = ApiClient.sendVoiceFile(url, token, file, Prefs.activeVoice(this@CallActivity), mimeType)
+                            android.util.Log.i("EdjoVoice", "turn-response ok=${res.ok} audioBytes=${res.audioBytes?.size ?: 0}")
+                            file.delete()
+                            isProcessing = false
+                            if (!res.ok) {
+                                statusLabel = res.error
+                                if (res.error.contains("مغلق")) {
+                                    callPhase = "offline"
+                                    GentleAudio.playOfflineTone()
+                                }
+                                return@launch
+                            }
+                            if (res.silent) {
+                                statusLabel = if (autoVadMode && !micMuted) "المكالمة لايف — اتكلم عادي..." else "اضغط المايك واتكلم..."
+                                return@launch
+                            }
+                            lastTranscript = res.transcript
+                            lastReply = res.replyText
+                            res.audioBytes?.let { replyQueue.trySend(it) }
+                            endAfterReply = res.endCall
+                            if (res.endCall) replyQueue.trySend(ByteArray(0))
+                            return@launch
+                        }
+                        file.delete()
+                        isProcessing = false
+                        if (!stream.ok) {
+                            statusLabel = stream.error.ifBlank { "تعذر إكمال الرد" }
+                        }
+                        return@launch
+                    }
+                }
+
+                @Suppress("unused")
+                fun submitAudioFileLegacy(file: File, mimeType: String) {
+                    val myEpoch = ++activeTurnEpoch
+                    isProcessing = true
+                    statusLabel = "إدجو بيسمع..."
+                    scope.launch {
+                        val url = ApiClient.activeUrl(this@CallActivity)
+                        val token = Prefs.deviceToken(this@CallActivity)
                         val res = ApiClient.sendVoiceFile(url, token, file, Prefs.activeVoice(this@CallActivity), mimeType)
-                        android.util.Log.i("EdjoVoice", "turn-response ok=${res.ok} audioBytes=${res.audioBytes?.size ?: 0}")
                         file.delete()
                         if (myEpoch != activeTurnEpoch) {
                             return@launch
