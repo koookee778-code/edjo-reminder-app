@@ -4,4 +4,6 @@
     <item name="pin_error" type="id" />
     <item name="pin_confirm" type="id" />
     <item name="pin_cancel" type="id" />
+    <item name="overlay_pin_input" type="id" />
+    <item name="overlay_pin_error" type="id" />
 </resources>

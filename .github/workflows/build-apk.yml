@@ -145,6 +145,38 @@ jobs:
             sleep 3
             adb exec-out screencap -p > /tmp/payment-shade.png || true
             adb shell cmd statusbar collapse || true
+
+            echo "===== floating approval card over another app ====="
+            adb shell appops set com.edjo.reminder SYSTEM_ALERT_WINDOW allow || true
+            adb shell am start -a android.settings.SETTINGS || true
+            sleep 3
+            adb shell am start -n com.edjo.reminder/.MainActivity --es test_set_pin 4321 || true
+            sleep 2
+            adb shell am start -n com.edjo.reminder/.MainActivity --ez test_overlay true || true
+            sleep 5
+            adb exec-out screencap -p > /tmp/overlay-card.png || true
+            adb shell uiautomator dump /sdcard/ov1.xml > /dev/null 2>&1 || true
+            adb pull /sdcard/ov1.xml /tmp/overlay-ui-1.xml > /dev/null 2>&1 || true
+            grep -o 'text="[^"]*"' /tmp/overlay-ui-1.xml | sort -u | head -40 || true
+            TAP=$(python3 "$WS/.github/scripts/tap_point.py" /tmp/overlay-ui-1.xml "تأكيد الدفع" first || true)
+            echo "approve tap: ${TAP:-none}"
+            if [ -n "$TAP" ]; then adb shell input tap $TAP; fi
+            sleep 3
+            adb exec-out screencap -p > /tmp/overlay-pin.png || true
+            adb shell uiautomator dump /sdcard/ov2.xml > /dev/null 2>&1 || true
+            adb pull /sdcard/ov2.xml /tmp/overlay-ui-2.xml > /dev/null 2>&1 || true
+            grep -o 'text="[^"]*"' /tmp/overlay-ui-2.xml | sort -u | head -40 || true
+            adb shell input text 4321 || true
+            sleep 2
+            CONFIRM=$(python3 "$WS/.github/scripts/tap_point.py" /tmp/overlay-ui-2.xml "تأكيد الدفع" last || true)
+            echo "confirm tap: ${CONFIRM:-none}"
+            if [ -n "$CONFIRM" ]; then adb shell input tap $CONFIRM; fi
+            sleep 3
+            adb exec-out screencap -p > /tmp/overlay-after.png || true
+            echo "--- ack after overlay PIN ---"
+            adb shell run-as com.edjo.reminder cat shared_prefs/edjo_reminder_prefs.xml 2>/dev/null | grep -o 'last_ack[^/]*' || true
+            adb shell run-as com.edjo.reminder cat shared_prefs/edjo_reminder_prefs.xml 2>/dev/null | grep -c approve || true
+
             cd "$WS/android-app"
             gradle connectedDebugAndroidTest --no-daemon
             adb logcat -d > /tmp/logcat.txt || true
@@ -166,6 +198,11 @@ jobs:
             /tmp/payment-shade.png
             /tmp/emulator-script.log
             /tmp/emulator-boot.log
+            /tmp/overlay-card.png
+            /tmp/overlay-pin.png
+            /tmp/overlay-after.png
+            /tmp/overlay-ui-1.xml
+            /tmp/overlay-ui-2.xml
             android-app/app/build/reports/androidTests/**
             android-app/app/build/outputs/androidTest-results/**
 
@@ -181,6 +218,11 @@ jobs:
           cp -r android-app/app/build/outputs/androidTest-results ci-evidence/results 2>/dev/null || true
           cp /tmp/logcat.txt ci-evidence/logcat.txt 2>/dev/null || true
           cp /tmp/emulator-boot.log ci-evidence/emulator-boot.log 2>/dev/null || true
+          cp /tmp/overlay-card.png ci-evidence/overlay-card.png 2>/dev/null || true
+          cp /tmp/overlay-pin.png ci-evidence/overlay-pin.png 2>/dev/null || true
+          cp /tmp/overlay-after.png ci-evidence/overlay-after.png 2>/dev/null || true
+          cp /tmp/overlay-ui-1.xml ci-evidence/overlay-ui-1.xml 2>/dev/null || true
+          cp /tmp/overlay-ui-2.xml ci-evidence/overlay-ui-2.xml 2>/dev/null || true
           adb shell dumpsys notification --noredact > ci-evidence/notif-dump-late.txt 2>/dev/null || true
           date -u > ci-evidence/ran-at.txt
           echo "run ${GITHUB_RUN_NUMBER}" >> ci-evidence/ran-at.txt

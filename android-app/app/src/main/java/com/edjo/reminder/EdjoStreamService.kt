@@ -241,7 +241,20 @@ class EdjoStreamService : Service() {
             launchIncomingCall(item)
         } else {
             if (item.kind == "approval") ApprovalNotifier.show(this, item) else showInteractiveNotification(item)
-            if (Settings.canDrawOverlays(this)) {
+            val isApproval = item.kind == "approval"
+            val canDraw = Settings.canDrawOverlays(this)
+            // Approvals show the floating card only when another app is in front;
+            // in-app he already has the card and the PIN dialog on screen.
+            val showOverlay = canDraw && !(isApproval && AppState.foreground)
+            if (!canDraw) {
+                Prefs.setOverlayBlockedReason(
+                    this,
+                    "البطاقة العائمة لم تظهر: فعّل \"العرض فوق التطبيقات\" لـ Edjo من إعدادات أندرويد."
+                )
+            } else if (showOverlay) {
+                Prefs.setOverlayBlockedReason(this, "")
+            }
+            if (showOverlay) {
                 startService(
                     Intent(this, OverlayReminderService::class.java).apply {
                         putExtra("event_id", item.id)
@@ -250,6 +263,11 @@ class EdjoStreamService : Service() {
                         putExtra("body", item.body)
                         putExtra("snooze_minutes", item.snoozeMinutes)
                         putExtra("mandatory", item.mandatory)
+                        putExtra("amount", item.amount)
+                        putExtra("currency", item.currency)
+                        putExtra("merchant", item.merchant)
+                        putExtra("reason", item.reason)
+                        putExtra("expires_at_ms", item.expiresAtMs)
                         putExtra("actions_json", Prefs.toJson(item).optJSONArray("actions")?.toString() ?: "[]")
                     }
                 )

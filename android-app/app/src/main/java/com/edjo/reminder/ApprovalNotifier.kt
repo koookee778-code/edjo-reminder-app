@@ -147,6 +147,9 @@ object ApprovalNotifier {
         if (item.expiresAtMs > 0) {
             lines.add(if (expired) "انتهت صلاحية الطلب" else "ينتهي في: " + expiryText(item.expiresAtMs))
         }
+        if (!android.provider.Settings.canDrawOverlays(ctx)) {
+            lines.add("تنبيه: البطاقة العائمة غير مفعّلة — فعّل «العرض فوق التطبيقات» لـ Edjo من الإعدادات.")
+        }
         val big = lines.joinToString("\n")
 
         val title = if (expired) "انتهت صلاحية طلب الدفع • Edjo"

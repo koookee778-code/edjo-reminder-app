@@ -84,6 +84,11 @@ object Prefs {
 
     /** Last answer the app recorded, used by tests and by the settings screen. */
     fun lastAck(ctx: Context): String = sp(ctx).getString("last_ack", "").orEmpty()
+
+    fun overlayBlockedReason(ctx: Context): String = sp(ctx).getString("overlay_blocked", "").orEmpty()
+
+    fun setOverlayBlockedReason(ctx: Context, reason: String) =
+        sp(ctx).edit().putString("overlay_blocked", reason).apply()
     fun setLastAck(ctx: Context, value: String) = sp(ctx).edit().putString("last_ack", value).apply()
 
     fun isPaired(ctx: Context): Boolean = (serverUrl(ctx).isNotBlank() || localUrl(ctx).isNotBlank()) && deviceToken(ctx).isNotBlank()

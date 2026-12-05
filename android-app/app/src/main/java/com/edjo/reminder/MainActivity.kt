@@ -51,7 +51,13 @@ class MainActivity : ComponentActivity() {
 
     override fun onResume() {
         super.onResume()
+        AppState.foreground = true
         permRefreshTick.intValue++
+    }
+
+    override fun onPause() {
+        AppState.foreground = false
+        super.onPause()
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -64,6 +70,16 @@ class MainActivity : ComponentActivity() {
         // Lets a test or `adb` post a real payment notification without touching the UI.
         if (intent?.getBooleanExtra("test_payment", false) == true) {
             ApprovalNotifier.showTest(this)
+        }
+
+        // Lets CI (or adb) put the floating approval card on screen without touching the UI.
+        if (intent?.getBooleanExtra("test_overlay", false) == true) {
+            OverlayReminderService.showTestApproval(this)
+        }
+
+        // Lets CI set a PIN before the overlay test so the inline PIN row appears.
+        intent?.getStringExtra("test_set_pin")?.let { pin ->
+            if (pin.isBlank()) Prefs.setPin(this, null) else Prefs.setPin(this, pin)
         }
 
         if (Prefs.isPaired(this)) {
@@ -600,11 +616,24 @@ class MainActivity : ComponentActivity() {
         onTestMandatoryCall: () -> Unit,
         onAck: (String, String, String?, String?) -> Unit
     ) {
+        val overlayOk = Settings.canDrawOverlays(this@MainActivity)
+        val overlayBlocked = Prefs.overlayBlockedReason(this@MainActivity)
         LazyColumn(
             modifier = modifier.fillMaxSize().statusBarsPadding().padding(horizontal = 16.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
             item { Spacer(Modifier.height(6.dp)) }
+            if (!overlayOk || overlayBlocked.isNotBlank()) {
+                item {
+                    OverlayNoticeCard(
+                        preset = preset,
+                        overlayOk = overlayOk,
+                        blockedReason = overlayBlocked,
+                        connected = connected,
+                        onOpenSettings = { openOverlaySettings() }
+                    )
+                }
+            }
             item {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -967,6 +996,44 @@ class MainActivity : ComponentActivity() {
                 }
             }
             item { Spacer(Modifier.height(14.dp)) }
+        }
+    }
+
+    @Composable
+    private fun OverlayNoticeCard(
+        preset: ProGlassPreset,
+        overlayOk: Boolean,
+        blockedReason: String,
+        connected: Boolean,
+        onOpenSettings: () -> Unit
+    ) {
+        ProGlassCard(preset = preset) {
+            Text("البطاقة العائمة لطلبات الدفع", color = preset.textPrimary, fontWeight = FontWeight.Bold, fontSize = 16.sp)
+            Spacer(Modifier.height(6.dp))
+            Text(
+                if (!overlayOk)
+                    "غير مفعّلة: أندرويد لا يسمح لـ Edjo بالظهور فوق التطبيقات الأخرى، فلن تظهر بطاقة تأكيد الدفع فوق الشاشة."
+                else
+                    blockedReason.ifBlank { "البطاقة العائمة لم تظهر في آخر طلب." },
+                color = Color(0xFFFFB020),
+                fontSize = 13.sp
+            )
+            if (!connected) {
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    "كمان خدمة Edjo في الخلفية متوقفة — لن يظهر أي تنبيه حتى ترجع.",
+                    color = Color(0xFFFF6B6B),
+                    fontSize = 12.sp
+                )
+            }
+            Spacer(Modifier.height(10.dp))
+            OutlinedButton(
+                onClick = onOpenSettings,
+                shape = RoundedCornerShape(12.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text("فتح إعدادات «العرض فوق التطبيقات»", color = preset.textPrimary)
+            }
         }
     }
 
