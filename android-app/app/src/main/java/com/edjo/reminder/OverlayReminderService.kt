@@ -14,6 +14,7 @@ import android.os.IBinder
 import android.os.Looper
 import android.provider.Settings
 import android.text.InputType
+import android.util.Log
 import android.util.TypedValue
 import android.view.Gravity
 import android.view.View
@@ -85,6 +86,7 @@ class OverlayReminderService : Service() {
             }
         }
 
+        Log.i(TAG, "onStartCommand event=$eventId kind=$eventKind canDraw=" + Settings.canDrawOverlays(this))
         if (!Settings.canDrawOverlays(this)) {
             Prefs.setOverlayBlockedReason(
                 this,
@@ -297,7 +299,13 @@ class OverlayReminderService : Service() {
         }
 
         overlayView = card
-        runCatching { wm?.addView(card, params) }
+        try {
+            wm?.addView(card, params)
+            Log.i(TAG, "card added to window manager")
+        } catch (t: Throwable) {
+            Log.e(TAG, "addView failed: " + t, t)
+            Prefs.setOverlayBlockedReason(this, "البطاقة العائمة لم تظهر: " + (t.message ?: "خطأ في العرض"))
+        }
 
         scheduleAutoDismiss()
     }
@@ -499,6 +507,8 @@ class OverlayReminderService : Service() {
     }
 
     companion object {
+        private const val TAG = "EdjoOverlay"
+
         /** Used by the in-app "test overlay" button and by CI. */
         fun showTestApproval(ctx: Context) {
             val intent = Intent(ctx, OverlayReminderService::class.java).apply {
