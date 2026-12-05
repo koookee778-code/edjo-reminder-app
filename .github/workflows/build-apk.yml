@@ -47,13 +47,20 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.0.${{ github.run_number }}
-          name: "تذكير Edjo v1.0.${{ github.run_number }}"
+          name: "إدجو v1.0.${{ github.run_number }}"
           files: Edjo-Reminder.apk
           make_latest: true
 
   device-tests:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    env:
+      # Reachable Edjo companion server used for the real-agent call check.
+      # A fresh single-use pairing code is served by the agent side at
+      # $EDJO_REAL_BASE/ci-code.txt when one has been minted; nothing secret is
+      # ever committed here. EDJO_REAL_POLLS=0 skips the real-agent section.
+      EDJO_REAL_BASE: "https://880909ab57724c.app.lhr.life"
+      EDJO_REAL_POLLS: "0"
     defaults:
       run:
         working-directory: android-app
@@ -73,7 +80,14 @@ jobs:
           gradle-version: "8.7"
 
       - name: JVM unit tests (PIN hashing)
-        run: gradle testDebugUnitTest --no-daemon
+        id: unit
+        continue-on-error: true
+        run: |
+          gradle testDebugUnitTest --no-daemon > /tmp/unit-tests.log 2>&1
+          RC=$?
+          echo "unit_rc=$RC" > /tmp/unit-tests.rc
+          tail -80 /tmp/unit-tests.log
+          exit $RC
 
       - name: Enable KVM for the Android emulator
         run: |
@@ -234,6 +248,78 @@ jobs:
             adb pull /sdcard/call2.xml /tmp/call-ui2.xml > /dev/null 2>&1 || true
             kill $STUB_PID || true
 
+            echo "===== in-app call against the real Edjo agent ====="
+            REAL_BASE="${EDJO_REAL_BASE:-}"
+            REAL_CODE=""
+            if [ -n "$REAL_BASE" ] && [ "${EDJO_REAL_POLLS:-0}" -gt 0 ]; then
+              echo "real base: $REAL_BASE"
+              curl -s -m 20 -o /tmp/real-health.txt -w "real_health_http=%{http_code}\n" "$REAL_BASE/health" || true
+              head -c 300 /tmp/real-health.txt || true; echo
+              curl -s -m 20 -o /tmp/real-app.txt -w "real_app_http=%{http_code}\n" "$REAL_BASE/companion/app" || true
+              for i in $(seq 1 "$EDJO_REAL_POLLS"); do
+                for p in ci-code.txt ci-code static/ci-code.txt .well-known/ci-code.txt; do
+                  C=$(curl -s -m 8 "$REAL_BASE/$p" | tr -d '\r\n ' || true)
+                  case "$C" in
+                    EDJO-*) REAL_CODE="$C"; echo "pairing code appeared at $p after $i polls"; break 2 ;;
+                  esac
+                done
+                sleep 5
+              done
+              if [ -z "$REAL_CODE" ]; then
+                echo "no pairing code appeared at the tunnel; real-agent call not attempted"
+                echo "no pairing code appeared at $REAL_BASE" > /tmp/real-summary.txt
+              else
+                adb shell am force-stop com.edjo.reminder || true
+                sleep 2
+                adb shell am start -n com.edjo.reminder/.MainActivity --ez test_unpair true || true
+                sleep 3
+                adb shell am force-stop com.edjo.reminder || true
+                sleep 2
+                adb shell am start -a android.intent.action.VIEW -d "edjo://pair?url=$REAL_BASE&code=$REAL_CODE" || true
+                sleep 8
+                adb exec-out screencap -p > /tmp/real-pair-1.png || true
+                adb shell uiautomator dump /sdcard/rp.xml > /dev/null 2>&1 || true
+                adb pull /sdcard/rp.xml /tmp/real-pair-ui.xml > /dev/null 2>&1 || true
+                PAIRTAP=$(python3 "$WS/.github/scripts/tap_text.py" /tmp/real-pair-ui.xml "ربط وتفعيل الآن" || true)
+                echo "pair button tap: ${PAIRTAP:-none}"
+                if [ -n "$PAIRTAP" ]; then adb shell input tap $PAIRTAP; fi
+                sleep 15
+                adb exec-out screencap -p > /tmp/real-pair-2.png || true
+                adb shell run-as com.edjo.reminder cat shared_prefs/edjo_reminder_prefs.xml > /tmp/real-prefs.xml 2>/dev/null || true
+                TOKEN=$(grep -o 'name="device_token">[^<]*' /tmp/real-prefs.xml | sed 's/.*>//' | head -1)
+                RURL=$(grep -o 'name="server_url">[^<]*' /tmp/real-prefs.xml | sed 's/.*>//' | head -1)
+                {
+                  echo "pair_url=$RURL"
+                  echo "device_token_len=${#TOKEN}"
+                  echo "paired=$([ -n "$TOKEN" ] && echo yes || echo no)"
+                } > /tmp/real-summary.txt
+                cat /tmp/real-summary.txt
+                if [ -n "$TOKEN" ]; then
+                  curl -s -m 30 -H "Authorization: Bearer $TOKEN" -o /tmp/real-status.json -w "real_status_http=%{http_code}\n" "$REAL_BASE/companion/status" || true
+                  jq -r '{status_keys: (keys | join(",")), activeVoice: (.activeVoice // null), eventCount: ((.events // []) | length)}' /tmp/real-status.json 2>/dev/null >> /tmp/real-summary.txt || true
+                  curl -s -m 150 -X POST -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
+                    -d '{"text":"إنت شغال يا إدجو؟ رد عليا في جملة واحدة"}' \
+                    -o /tmp/real-voice.json -w "real_voice_http=%{http_code} time=%{time_total}\n" "$REAL_BASE/companion/voice" || true
+                  jq -r '{ok: (.ok // null), endCall: (.endCall // null), replyLen: ((.replyText // "") | length), transcriptLen: ((.transcript // "") | length), audioB64Len: ((.audioBase64 // "") | length), replyText: ((.replyText // "")[0:300])}' /tmp/real-voice.json 2>/dev/null >> /tmp/real-summary.txt || true
+                  echo "===== the app's own call screen against the real agent ====="
+                  adb shell am force-stop com.edjo.reminder || true
+                  sleep 2
+                  adb shell am start -n com.edjo.reminder/.MainActivity --ez call_now true || true
+                  sleep 35
+                  adb exec-out screencap -p > /tmp/real-call-1.png || true
+                  adb shell uiautomator dump /sdcard/rc.xml > /dev/null 2>&1 || true
+                  adb pull /sdcard/rc.xml /tmp/real-call-ui.xml > /dev/null 2>&1 || true
+                  sleep 30
+                  adb exec-out screencap -p > /tmp/real-call-2.png || true
+                  adb logcat -d > /tmp/real-call-log.txt || true
+                  grep -iE "edjo|companion|okhttp|voice" /tmp/real-call-log.txt | tail -120 > /tmp/real-call-log-tail.txt || true
+                fi
+                cat /tmp/real-summary.txt
+              fi
+            else
+              echo "real-agent call skipped (EDJO_REAL_POLLS=${EDJO_REAL_POLLS:-0})"
+            fi
+
             cd "$WS/android-app"
             gradle connectedDebugAndroidTest --no-daemon
             adb logcat -d > /tmp/logcat.txt || true
@@ -251,6 +337,7 @@ jobs:
         with:
           name: device-evidence
           path: |
+            /tmp/unit-tests.log
             /tmp/notif-dump.txt
             /tmp/payment-shade.png
             /tmp/emulator-script.log
@@ -272,6 +359,17 @@ jobs:
             /tmp/call-ui0.xml
             /tmp/call-ui1.xml
             /tmp/call-ui2.xml
+            /tmp/real-summary.txt
+            /tmp/real-health.txt
+            /tmp/real-pair-1.png
+            /tmp/real-pair-2.png
+            /tmp/real-call-1.png
+            /tmp/real-call-2.png
+            /tmp/real-voice.json
+            /tmp/real-status.json
+            /tmp/real-call-log-tail.txt
+            /tmp/real-pair-ui.xml
+            /tmp/real-call-ui.xml
             /tmp/overlay-pin-typed.png
             /tmp/overlay-sf2.txt
             /tmp/overlay-pin.png
@@ -311,6 +409,11 @@ jobs:
           cp /tmp/overlay-after.png ci-evidence/overlay-after.png 2>/dev/null || true
           cp /tmp/overlay-ui-1.xml ci-evidence/overlay-ui-1.xml 2>/dev/null || true
           cp /tmp/overlay-ui-2.xml ci-evidence/overlay-ui-2.xml 2>/dev/null || true
+          cp /tmp/unit-tests.log ci-evidence/unit-tests.log 2>/dev/null || true
+          cp /tmp/unit-tests.rc ci-evidence/unit-tests.rc 2>/dev/null || true
+          for f in real-summary.txt real-health.txt real-pair-1.png real-pair-2.png real-call-1.png real-call-2.png real-voice.json real-status.json real-call-log-tail.txt real-pair-ui.xml real-call-ui.xml; do
+            cp "/tmp/$f" "ci-evidence/$f" 2>/dev/null || true
+          done
           adb shell dumpsys notification --noredact > ci-evidence/notif-dump-late.txt 2>/dev/null || true
           date -u > ci-evidence/ran-at.txt
           echo "run ${GITHUB_RUN_NUMBER}" >> ci-evidence/ran-at.txt
@@ -320,3 +423,14 @@ jobs:
           git add -f ci-evidence
           git commit -m "CI evidence from run ${GITHUB_RUN_NUMBER}" || true
           git push -f origin ci-evidence
+
+      - name: Unit test gate
+        if: always()
+        run: |
+          RC=$(sed -n 's/^unit_rc=//p' /tmp/unit-tests.rc 2>/dev/null || echo "")
+          echo "unit_rc=${RC:-unknown}"
+          if [ "${RC:-1}" != "0" ]; then
+            echo "::error::JVM unit tests failed - see ci-evidence/unit-tests.log"
+            tail -40 /tmp/unit-tests.log || true
+            exit 1
+          fi
