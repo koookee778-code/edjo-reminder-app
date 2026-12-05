@@ -51,7 +51,7 @@ class OverlayReminderService : Service() {
 
     private var eventId = "local_test"
     private var eventKind = "reminder"
-    private var eventTitle = "تذكير من Edjo"
+    private var eventTitle = "تذكير من إدجو"
     private var eventBody = ""
     private var eventSnooze = 5
     private var eventMandatory = false
@@ -66,7 +66,7 @@ class OverlayReminderService : Service() {
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         eventId = intent?.getStringExtra("event_id") ?: "local_test"
         eventKind = intent?.getStringExtra("kind") ?: "reminder"
-        eventTitle = intent?.getStringExtra("title") ?: "تذكير من Edjo"
+        eventTitle = intent?.getStringExtra("title") ?: "تذكير من إدجو"
         eventBody = intent?.getStringExtra("body") ?: ""
         eventSnooze = intent?.getIntExtra("snooze_minutes", 5) ?: 5
         eventMandatory = intent?.getBooleanExtra("mandatory", false) ?: false
@@ -90,7 +90,7 @@ class OverlayReminderService : Service() {
         if (!Settings.canDrawOverlays(this)) {
             Prefs.setOverlayBlockedReason(
                 this,
-                "البطاقة العائمة لم تظهر: فعّل \"العرض فوق التطبيقات\" لـ Edjo من إعدادات أندرويد."
+                "البطاقة العائمة لم تظهر: فعّل \"العرض فوق التطبيقات\" لـ إدجو من إعدادات أندرويد."
             )
             stopSelf()
             return START_NOT_STICKY
@@ -115,13 +115,13 @@ class OverlayReminderService : Service() {
     private fun isExpired(): Boolean = expiresAtMs > 0 && expiresAtMs <= System.currentTimeMillis()
 
     private fun kindLabel(kind: String): Pair<String, Int> = when (kind) {
-        "approval" -> "💳 طلب دفع • Edjo" to Color.parseColor("#16A34A")
-        "medicine" -> "💊 تذكير الدواء • Edjo" to Color.parseColor("#1ED760")
-        "meeting" -> "📅 موعد قادم • Edjo" to Color.parseColor("#0087FF")
-        "monitor" -> "📡 متابعة مباشرة • Edjo" to Color.parseColor("#38BDF8")
-        "ask" -> "💬 سؤال تفاعلي من Edjo" to Color.parseColor("#F59E0B")
-        "urgent", "alarm" -> "🔔 تنبيه هام • Edjo" to Color.parseColor("#FF3B30")
-        else -> "✨ تذكير Edjo" to Color.parseColor("#0087FF")
+        "approval" -> "💳 طلب دفع • إدجو" to Color.parseColor("#16A34A")
+        "medicine" -> "💊 تذكير الدواء • إدجو" to Color.parseColor("#1ED760")
+        "meeting" -> "📅 موعد قادم • إدجو" to Color.parseColor("#0087FF")
+        "monitor" -> "📡 متابعة مباشرة • إدجو" to Color.parseColor("#38BDF8")
+        "ask" -> "💬 سؤال تفاعلي من إدجو" to Color.parseColor("#F59E0B")
+        "urgent", "alarm" -> "🔔 تنبيه هام • إدجو" to Color.parseColor("#FF3B30")
+        else -> "✨ تذكير إدجو" to Color.parseColor("#0087FF")
     }
 
     private fun moneyLine(): String {
@@ -520,7 +520,7 @@ class OverlayReminderService : Service() {
             val intent = Intent(ctx, OverlayReminderService::class.java).apply {
                 putExtra("event_id", "test_overlay")
                 putExtra("kind", "approval")
-                putExtra("title", "تأكيد دفع • Edjo")
+                putExtra("title", "تأكيد دفع • إدجو")
                 putExtra("body", "طلب تجريبي للنافذة العائمة")
                 putExtra("amount", "150.00")
                 putExtra("currency", "EGP")

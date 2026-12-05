@@ -44,7 +44,7 @@ object Prefs {
     fun serverUrl(ctx: Context): String = sp(ctx).getString("server_url", "") ?: ""
     fun localUrl(ctx: Context): String = sp(ctx).getString("local_url", "") ?: ""
     fun deviceToken(ctx: Context): String = sp(ctx).getString("device_token", "") ?: ""
-    fun agentName(ctx: Context): String = sp(ctx).getString("agent_name", "Edjo") ?: "Edjo"
+    fun agentName(ctx: Context): String = sp(ctx).getString("agent_name", "إدجو") ?: "إدجو"
     fun themeId(ctx: Context): String = sp(ctx).getString("theme_id", "midnight") ?: "midnight"
     fun overlayAlpha(ctx: Context): Float = sp(ctx).getFloat("overlay_alpha", 0.90f)
     fun gentleToneEnabled(ctx: Context): Boolean = sp(ctx).getBoolean("gentle_tone", true)
@@ -98,7 +98,7 @@ object Prefs {
             .putString("server_url", url.trim().trimEnd('/'))
             .putString("local_url", local.trim().trimEnd('/'))
             .putString("device_token", token.trim())
-            .putString("agent_name", agent.ifBlank { "Edjo" })
+            .putString("agent_name", agent.ifBlank { "إدجو" })
             .apply()
     }
 
@@ -131,7 +131,7 @@ object Prefs {
         return ReminderItem(
             id = o.optString("id"),
             kind = o.optString("kind", "reminder"),
-            title = o.optString("title", "تذكير Edjo"),
+            title = o.optString("title", "تذكير إدجو"),
             body = o.optString("body", ""),
             openingLine = o.optString("openingLine", ""),
             snoozeMinutes = o.optInt("snoozeMinutes", 5),

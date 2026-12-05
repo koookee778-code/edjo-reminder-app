@@ -68,7 +68,7 @@ class EdjoStreamService : Service() {
         )
         val notif = NotificationCompat.Builder(this, CH_SERVICE)
             .setSmallIcon(android.R.drawable.ic_lock_idle_alarm)
-            .setContentTitle("تذكير Edjo نشط")
+            .setContentTitle("تذكير إدجو نشط")
             .setContentText("متصل لاستقبال التنبيهات والمكالمات والمنبهات")
             .setContentIntent(openIntent)
             .setOngoing(true)
@@ -124,7 +124,7 @@ class EdjoStreamService : Service() {
                         override fun onOpen(eventSource: EventSource, response: Response) {
                             retryDelayMs = 4000L
                             StreamStatus.connected.value = true
-                            StreamStatus.lastSyncMessage.value = "متصل لحظياً بسيرفر Edjo"
+                            StreamStatus.lastSyncMessage.value = "متصل لحظياً بسيرفر إدجو"
                         }
 
                         override fun onEvent(eventSource: EventSource, id: String?, type: String?, data: String) {
@@ -154,7 +154,7 @@ class EdjoStreamService : Service() {
                         val pending = ApiClient.fetchPendingEvents(url, token)
                         if (pending.isNotEmpty() && !StreamStatus.connected.value) {
                             StreamStatus.connected.value = true
-                            StreamStatus.lastSyncMessage.value = "متصل بسيرفر Edjo"
+                            StreamStatus.lastSyncMessage.value = "متصل بسيرفر إدجو"
                         }
                         for (ev in pending.reversed()) {
                             if (handledPendingIds.add(ev.id)) {
@@ -214,7 +214,7 @@ class EdjoStreamService : Service() {
                 val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
                 val notif = NotificationCompat.Builder(this, CH_REMINDER)
                     .setSmallIcon(android.R.drawable.ic_popup_reminder)
-                    .setContentTitle("نتيجة طلبك من Edjo")
+                    .setContentTitle("نتيجة طلبك من إدجو")
                     .setContentText(replyText)
                     .setStyle(NotificationCompat.BigTextStyle().bigText(replyText))
                     .setPriority(NotificationCompat.PRIORITY_HIGH)
@@ -249,7 +249,7 @@ class EdjoStreamService : Service() {
             if (!canDraw) {
                 Prefs.setOverlayBlockedReason(
                     this,
-                    "البطاقة العائمة لم تظهر: فعّل \"العرض فوق التطبيقات\" لـ Edjo من إعدادات أندرويد."
+                    "البطاقة العائمة لم تظهر: فعّل \"العرض فوق التطبيقات\" لـ إدجو من إعدادات أندرويد."
                 )
             } else if (showOverlay) {
                 Prefs.setOverlayBlockedReason(this, "")
@@ -282,7 +282,7 @@ class EdjoStreamService : Service() {
             putExtra("incoming", true)
             putExtra("mandatory", item.mandatory)
             putExtra("snooze_minutes", item.snoozeMinutes)
-            putExtra("reason", item.body.ifBlank { "مكالمة واردة من Edjo" })
+            putExtra("reason", item.body.ifBlank { "مكالمة واردة من إدجو" })
             putExtra("opening_line", item.openingLine.ifBlank { "أهلاً يا ميدو، بفكرك بـ ${item.body}" })
         }
         val fullPending = PendingIntent.getActivity(
@@ -291,7 +291,7 @@ class EdjoStreamService : Service() {
         val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
         val notif = NotificationCompat.Builder(this, CH_CALL)
             .setSmallIcon(android.R.drawable.sym_call_incoming)
-            .setContentTitle(if (item.mandatory) "منبه إجباري من Edjo" else "مكالمة واردة من Edjo")
+            .setContentTitle(if (item.mandatory) "منبه إجباري من إدجو" else "مكالمة واردة من إدجو")
             .setContentText(item.body.ifBlank { "مكالمة صوتية" })
             .setPriority(NotificationCompat.PRIORITY_MAX)
             .setCategory(NotificationCompat.CATEGORY_CALL)

@@ -14,7 +14,7 @@ import java.io.File
 import java.util.concurrent.TimeUnit
 
 data class DecodedPairing(val serverUrl: String, val code: String, val localUrl: String = "")
-data class PairResult(val ok: Boolean, val deviceToken: String = "", val agentName: String = "Edjo", val matchedUrl: String = "", val error: String = "")
+data class PairResult(val ok: Boolean, val deviceToken: String = "", val agentName: String = "إدجو", val matchedUrl: String = "", val error: String = "")
 data class VoiceTurnResult(
     val ok: Boolean,
     val silent: Boolean = false,
@@ -104,7 +104,7 @@ object ApiClient {
     private fun friendlyNetworkError(e: Exception): String = when (e) {
         is java.net.ConnectException,
         is java.net.UnknownHostException,
-        is java.net.SocketTimeoutException -> "السيرفر مغلق أو غير متاح حالياً — تأكد من تشغيل Edjo على جهازك"
+        is java.net.SocketTimeoutException -> "السيرفر مغلق أو غير متاح حالياً — تأكد من تشغيل إدجو على جهازك"
         else -> e.message ?: "خطأ في الاتصال بالسيرفر"
     }
 
@@ -122,7 +122,7 @@ object ApiClient {
                         return@withContext PairResult(
                             ok = true,
                             deviceToken = json.optString("deviceToken"),
-                            agentName = json.optString("agentName", "Edjo"),
+                            agentName = json.optString("agentName", "إدجو"),
                             matchedUrl = cleanUrl
                         )
                     } else {

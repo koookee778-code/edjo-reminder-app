@@ -69,7 +69,7 @@ object AlarmScheduler {
 class AlarmReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         val id = intent.getStringExtra("alarm_id") ?: "alarm_${System.currentTimeMillis()}"
-        val title = intent.getStringExtra("title") ?: "تذكير Edjo"
+        val title = intent.getStringExtra("title") ?: "تذكير إدجو"
         val body = intent.getStringExtra("body") ?: "حان الموعد المحدد الآن"
         val mandatory = intent.getBooleanExtra("mandatory", true)
         val repeatDaily = intent.getBooleanExtra("repeat_daily", false)
@@ -110,7 +110,7 @@ class ActionReceiver : BroadcastReceiver() {
         val actionId = intent.getStringExtra("action_id") ?: ""
         val actionLabel = intent.getStringExtra("action_label") ?: ""
         val snoozeMins = intent.getIntExtra("snooze_minutes", 5)
-        val title = intent.getStringExtra("title") ?: "تذكير Edjo"
+        val title = intent.getStringExtra("title") ?: "تذكير إدجو"
         val body = intent.getStringExtra("body") ?: ""
         val mandatory = intent.getBooleanExtra("mandatory", false)
 

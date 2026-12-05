@@ -33,16 +33,16 @@ object ApprovalNotifier {
             .build()
 
         nm.createNotificationChannel(
-            NotificationChannel(EdjoStreamService.CH_SERVICE, "اتصال Edjo بالخلفية", NotificationManager.IMPORTANCE_LOW)
+            NotificationChannel(EdjoStreamService.CH_SERVICE, "اتصال إدجو بالخلفية", NotificationManager.IMPORTANCE_LOW)
         )
         nm.createNotificationChannel(
-            NotificationChannel(CH_REMINDER, "تذكيرات وأسئلة Edjo التفاعلية", NotificationManager.IMPORTANCE_HIGH).apply {
+            NotificationChannel(CH_REMINDER, "تذكيرات وأسئلة إدجو التفاعلية", NotificationManager.IMPORTANCE_HIGH).apply {
                 setSound(soundUri, attrs)
                 enableVibration(true)
             }
         )
         nm.createNotificationChannel(
-            NotificationChannel(CH_PAYMENT, "تأكيد الدفعات من Edjo", NotificationManager.IMPORTANCE_HIGH).apply {
+            NotificationChannel(CH_PAYMENT, "تأكيد الدفعات من إدجو", NotificationManager.IMPORTANCE_HIGH).apply {
                 description = "طلبات تأكيد الدفع من إدجو — صوت وأزرار تأكيد أو رفض"
                 setSound(soundUri, attrs)
                 enableVibration(true)
@@ -61,7 +61,7 @@ object ApprovalNotifier {
             }
         )
         nm.createNotificationChannel(
-            NotificationChannel(CH_CALL, "مكالمات ومنبهات Edjo", NotificationManager.IMPORTANCE_HIGH).apply {
+            NotificationChannel(CH_CALL, "مكالمات ومنبهات إدجو", NotificationManager.IMPORTANCE_HIGH).apply {
                 setSound(soundUri, attrs)
                 enableVibration(true)
             }
@@ -148,12 +148,12 @@ object ApprovalNotifier {
             lines.add(if (expired) "انتهت صلاحية الطلب" else "ينتهي في: " + expiryText(item.expiresAtMs))
         }
         if (!android.provider.Settings.canDrawOverlays(ctx)) {
-            lines.add("تنبيه: البطاقة العائمة غير مفعّلة — فعّل «العرض فوق التطبيقات» لـ Edjo من الإعدادات.")
+            lines.add("تنبيه: البطاقة العائمة غير مفعّلة — فعّل «العرض فوق التطبيقات» لـ إدجو من الإعدادات.")
         }
         val big = lines.joinToString("\n")
 
-        val title = if (expired) "انتهت صلاحية طلب الدفع • Edjo"
-        else item.title.ifBlank { "تأكيد دفع • Edjo" }
+        val title = if (expired) "انتهت صلاحية طلب الدفع • إدجو"
+        else item.title.ifBlank { "تأكيد دفع • إدجو" }
 
         val channel = if (Prefs.paymentSoundEnabled(ctx)) CH_PAYMENT else CH_PAYMENT_SILENT
         val builder = NotificationCompat.Builder(ctx, channel)
@@ -189,7 +189,7 @@ object ApprovalNotifier {
         val item = ReminderItem(
             id = "test_payment_" + (System.currentTimeMillis() / 1000),
             kind = "approval",
-            title = "تأكيد دفع • Edjo",
+            title = "تأكيد دفع • إدجو",
             body = "طلب تجريبي من إعدادات التطبيق — جرّب الصوت والأزرار ورمز التأكيد.",
             amount = "150.00",
             currency = "EGP",

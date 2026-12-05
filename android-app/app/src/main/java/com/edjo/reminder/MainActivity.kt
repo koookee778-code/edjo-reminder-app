@@ -247,7 +247,7 @@ class MainActivity : ComponentActivity() {
                 Text("إعداد الصلاحيات المطلوبة", color = preset.textPrimary, fontSize = 28.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(4.dp))
                 Text(
-                    "عشان تطبيق تذكير Edjo يشتغل بكفاءة زي Truecaller (مستطيل عائم + مكالمات + منبه الفجر بدون نت)، لازم توافق على الصلاحيات التالية:",
+                    "عشان تطبيق تذكير إدجو يشتغل بكفاءة زي Truecaller (مستطيل عائم + مكالمات + منبه الفجر بدون نت)، لازم توافق على الصلاحيات التالية:",
                     color = preset.textSecondary,
                     fontSize = 13.sp
                 )
@@ -395,7 +395,7 @@ class MainActivity : ComponentActivity() {
         ) {
             item {
                 Spacer(Modifier.height(14.dp))
-                Text("تذكير Edjo", color = preset.textPrimary, fontSize = 32.sp, fontWeight = FontWeight.Bold)
+                Text("تذكير إدجو", color = preset.textPrimary, fontSize = 32.sp, fontWeight = FontWeight.Bold)
                 Text("نسخة احترافية • تنبيهات تروكولر العائمة • مكالمات صوتية عبر Groq", color = preset.textSecondary, fontSize = 13.sp)
             }
 
@@ -538,14 +538,14 @@ class MainActivity : ComponentActivity() {
                     onCallEdjo = {
                         startActivity(Intent(this@MainActivity, CallActivity::class.java).apply {
                             putExtra("incoming", false)
-                            putExtra("reason", "مكالمة صوتية مباشرة مع Edjo")
+                            putExtra("reason", "مكالمة صوتية مباشرة مع إدجو")
                         })
                     },
                     onTestOverlay = {
                         startService(Intent(this@MainActivity, OverlayReminderService::class.java).apply {
                             putExtra("event_id", "local_test")
                             putExtra("kind", "ask")
-                            putExtra("title", "سؤال تفاعلي من Edjo")
+                            putExtra("title", "سؤال تفاعلي من إدجو")
                             putExtra("body", "بحثت عن المطاعم القريبة — تحب أعمل بحث أعمق على خرائط جوجل؟")
                             putExtra("actions_json", """[{"id":"yes","label":"نعم، بحث أعمق"},{"id":"no","label":"لا"}]""")
                         })
@@ -649,7 +649,7 @@ class MainActivity : ComponentActivity() {
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Column {
-                        Text("تذكير Edjo", color = preset.textPrimary, fontSize = 26.sp, fontWeight = FontWeight.Bold)
+                        Text("تذكير إدجو", color = preset.textPrimary, fontSize = 26.sp, fontWeight = FontWeight.Bold)
                         Text(statusMsg, color = preset.textSecondary, fontSize = 12.sp)
                     }
                     Surface(
@@ -684,7 +684,7 @@ class MainActivity : ComponentActivity() {
                     ) {
                         Icon(Icons.Rounded.Call, null, tint = Color.White)
                         Spacer(Modifier.width(8.dp))
-                        Text("اتصل بـ Edjo الآن", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 15.sp)
+                        Text("اتصل بـ إدجو الآن", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 15.sp)
                     }
                     Spacer(Modifier.height(10.dp))
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -803,7 +803,7 @@ class MainActivity : ComponentActivity() {
         val scope = rememberCoroutineScope()
 
         Column(modifier = modifier.fillMaxSize().statusBarsPadding().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            Text("أمر مباشر لـ Edjo", color = preset.textPrimary, fontSize = 24.sp, fontWeight = FontWeight.Bold)
+            Text("أمر مباشر لـ إدجو", color = preset.textPrimary, fontSize = 24.sp, fontWeight = FontWeight.Bold)
             ProGlassCard(preset = preset) {
                 Text("نفذ مهام، جدولة، أو تغيير الصوت مباشرة بدون واتساب", color = preset.textSecondary, fontSize = 13.sp)
                 Spacer(Modifier.height(10.dp))
@@ -845,7 +845,7 @@ class MainActivity : ComponentActivity() {
             }
             if (reply.isNotBlank()) {
                 ProGlassCard(preset = preset) {
-                    Text("رد Edjo:", color = preset.accent, fontWeight = FontWeight.Bold)
+                    Text("رد إدجو:", color = preset.accent, fontWeight = FontWeight.Bold)
                     Spacer(Modifier.height(4.dp))
                     Text(reply, color = preset.textPrimary, fontSize = 14.sp)
                 }
@@ -1020,7 +1020,7 @@ class MainActivity : ComponentActivity() {
             Spacer(Modifier.height(6.dp))
             Text(
                 if (!overlayOk)
-                    "غير مفعّلة: أندرويد لا يسمح لـ Edjo بالظهور فوق التطبيقات الأخرى، فلن تظهر بطاقة تأكيد الدفع فوق الشاشة."
+                    "غير مفعّلة: أندرويد لا يسمح لـ إدجو بالظهور فوق التطبيقات الأخرى، فلن تظهر بطاقة تأكيد الدفع فوق الشاشة."
                 else
                     blockedReason.ifBlank { "البطاقة العائمة لم تظهر في آخر طلب." },
                 color = Color(0xFFFFB020),
@@ -1029,7 +1029,7 @@ class MainActivity : ComponentActivity() {
             if (!connected) {
                 Spacer(Modifier.height(4.dp))
                 Text(
-                    "كمان خدمة Edjo في الخلفية متوقفة — لن يظهر أي تنبيه حتى ترجع.",
+                    "كمان خدمة إدجو في الخلفية متوقفة — لن يظهر أي تنبيه حتى ترجع.",
                     color = Color(0xFFFF6B6B),
                     fontSize = 12.sp
                 )

@@ -84,7 +84,7 @@ class CallActivity : ComponentActivity() {
         val isIncoming = intent.getBooleanExtra("incoming", false)
         val isMandatory = intent.getBooleanExtra("mandatory", false)
         val snoozeMins = intent.getIntExtra("snooze_minutes", 5)
-        val reason = intent.getStringExtra("reason") ?: "مكالمة صوتية حية مع Edjo"
+        val reason = intent.getStringExtra("reason") ?: "مكالمة صوتية حية مع إدجو"
         val openingLine = intent.getStringExtra("opening_line") ?: "أهلاً يا ميدو، أنا سامعك الآن!"
 
         if (isIncoming) {
@@ -113,9 +113,9 @@ class CallActivity : ComponentActivity() {
                 var statusLabel by remember {
                     mutableStateOf(
                         if (isIncoming) {
-                            if (isMandatory) "منبه إجباري • رنين مستمر" else "مكالمة واردة عبر تذكير Edjo"
+                            if (isMandatory) "منبه إجباري • رنين مستمر" else "مكالمة واردة عبر تذكير إدجو"
                         } else {
-                            "جاري الاتصال المباشر بـ Edjo..."
+                            "جاري الاتصال المباشر بـ إدجو..."
                         }
                     )
                 }
@@ -141,7 +141,7 @@ class CallActivity : ComponentActivity() {
                 fun playAudioWithStatus(bytes: ByteArray?, endAfter: Boolean) {
                     if (bytes != null && bytes.isNotEmpty()) {
                         isSpeakingReply = true
-                        statusLabel = if (endAfter) "مع السلامة..." else "Edjo بيرد (تقدر تقاطعه بالكلام)"
+                        statusLabel = if (endAfter) "مع السلامة..." else "إدجو بيرد (تقدر تقاطعه بالكلام)"
                         scope.launch {
                             GentleAudio.playMp3Bytes(this@CallActivity, bytes, speakerphone = speakerOn) {
                                 isSpeakingReply = false
@@ -245,7 +245,7 @@ class CallActivity : ComponentActivity() {
                             lastReply = if (token.isBlank()) {
                                 "الرجاء لصق توكن الربط من الواتساب أولاً."
                             } else {
-                                "جهاز الكمبيوتر أو سيرفر Edjo مغلق دلوقتي. المنبهات المحفوظة أوفلاين هتشتغل في ميعادها."
+                                "جهاز الكمبيوتر أو سيرفر إدجو مغلق دلوقتي. المنبهات المحفوظة أوفلاين هتشتغل في ميعادها."
                             }
                             GentleAudio.playOfflineTone()
                         } else {
@@ -271,7 +271,7 @@ class CallActivity : ComponentActivity() {
                         val url = ApiClient.activeUrl(this@CallActivity)
                         val token = Prefs.deviceToken(this@CallActivity)
                         if (url.isNotBlank() && token.isNotBlank()) {
-                            statusLabel = "Edjo بيتكلم..."
+                            statusLabel = "إدجو بيتكلم..."
                             val bytes = ApiClient.synthesizeTts(url, token, openingLine, Prefs.activeVoice(this@CallActivity))
                             playAudioWithStatus(bytes, false)
                         }
@@ -473,7 +473,7 @@ class CallActivity : ComponentActivity() {
                                     border = BorderStroke(1.dp, if (isMandatory) Color(0xFFFF3B30) else preset.accent)
                                 ) {
                                     Text(
-                                        text = if (isMandatory) "منبه ومكالمة إجبارية" else if (autoVadMode && callPhase == "connected") "مكالمة لايف حقيقية ●" else "تذكير Edjo الذكي",
+                                        text = if (isMandatory) "منبه ومكالمة إجبارية" else if (autoVadMode && callPhase == "connected") "مكالمة لايف حقيقية ●" else "تذكير إدجو الذكي",
                                         color = preset.textPrimary,
                                         fontSize = 11.sp,
                                         fontWeight = FontWeight.Bold,
@@ -579,7 +579,7 @@ class CallActivity : ComponentActivity() {
                                     }
                                     if (lastReply.isNotBlank()) {
                                         Text(
-                                            text = "Edjo: $lastReply",
+                                            text = "إدجو: $lastReply",
                                             color = preset.textPrimary,
                                             fontSize = 15.sp,
                                             fontWeight = FontWeight.Medium
