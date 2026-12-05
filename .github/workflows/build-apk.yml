@@ -100,13 +100,28 @@ jobs:
             set -ex
             WS="$GITHUB_WORKSPACE"
             SDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
-            AVDM="$SDK/cmdline-tools/latest/bin/avdmanager"
-            [ -x "$AVDM" ] || AVDM="$(command -v avdmanager)"
-            EMU="$SDK/emulator/emulator"
-            [ -x "$EMU" ] || EMU="$(command -v emulator)"
-            echo "PWD=$(pwd) WS=$WS SDK=$SDK"
-            echo no | "$AVDM" create avd -n ci34 -k "system-images;android-34;google_apis;x86_64" -d pixel_5 --force
-            nohup "$EMU" -avd ci34 -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none -accel auto > /tmp/emulator-boot.log 2>&1 &
+            export ANDROID_SDK_ROOT="$SDK"
+            export ANDROID_HOME="$SDK"
+            export PATH="$SDK/platform-tools:$SDK/emulator:$SDK/cmdline-tools/latest/bin:$PATH"
+            export ANDROID_AVD_HOME="$HOME/.android/avd"
+            mkdir -p "$ANDROID_AVD_HOME"
+            echo "PWD=$(pwd) WS=$WS SDK=$SDK AVD_HOME=$ANDROID_AVD_HOME"
+            which adb || true
+            which emulator || true
+            which avdmanager || true
+            adb version || true
+            echo no | avdmanager create avd -n ci34 -k "system-images;android-34;google_apis;x86_64" -d pixel_5 --force || true
+            echo "--- avd dir ---"
+            ls -la "$ANDROID_AVD_HOME" || true
+            echo "--- list-avds ---"
+            emulator -list-avds || true
+            if [ ! -f "$ANDROID_AVD_HOME/ci34.ini" ]; then
+              echo "AVD not created where expected; retrying with an explicit path"
+              echo no | avdmanager create avd -n ci34 -k "system-images;android-34;google_apis;x86_64" -d pixel_5 -p "$ANDROID_AVD_HOME/ci34.avd" --force || true
+              ls -la "$ANDROID_AVD_HOME" || true
+            fi
+            nohup emulator -avd ci34 -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none -accel auto > /tmp/emulator-boot.log 2>&1 &
+            sleep 5
             adb start-server
             timeout 300 adb wait-for-device
             B=""
@@ -138,7 +153,7 @@ jobs:
           RC=$?
           cat /tmp/emulator-script.log
           echo "----- emulator boot log -----"
-          tail -60 /tmp/emulator-boot.log || true
+          tail -80 /tmp/emulator-boot.log || true
           exit $RC
 
       - name: Upload device evidence
