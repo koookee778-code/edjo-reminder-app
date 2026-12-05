@@ -59,8 +59,8 @@ jobs:
       # A fresh single-use pairing code is served by the agent side at
       # $EDJO_REAL_BASE/ci-code.txt when one has been minted; nothing secret is
       # ever committed here. EDJO_REAL_POLLS=0 skips the real-agent section.
-      EDJO_REAL_BASE: "https://880909ab57724c.app.lhr.life"
-      EDJO_REAL_POLLS: "0"
+      EDJO_REAL_BASE: "https://jojqm-44-248-42-152.free.pinggy.net"
+      EDJO_REAL_POLLS: "60"
     defaults:
       run:
         working-directory: android-app
@@ -225,6 +225,28 @@ jobs:
             adb exec-out screencap -p > /tmp/call-connected.png || true
             adb shell uiautomator dump /sdcard/call0.xml > /dev/null 2>&1 || true
             adb pull /sdcard/call0.xml /tmp/call-ui0.xml > /dev/null 2>&1 || true
+
+            echo "--- manual press-to-talk turn against the stub ---"
+            SWITCH=$(python3 "$WS/.github/scripts/tap_text.py" /tmp/call-ui0.xml "التبديل إلى زر الضغط اليدوي" || true)
+            echo "manual-mode tap: ${SWITCH:-none}"
+            if [ -n "$SWITCH" ]; then adb shell input tap $SWITCH; fi
+            sleep 3
+            adb shell uiautomator dump /sdcard/call0b.xml > /dev/null 2>&1 || true
+            adb pull /sdcard/call0b.xml /tmp/call-ui0b.xml > /dev/null 2>&1 || true
+            MIC=$(python3 "$WS/.github/scripts/tap_text.py" /tmp/call-ui0b.xml "اضغط وتكلم" above || true)
+            echo "mic tap: ${MIC:-none}"
+            if [ -n "$MIC" ]; then adb shell input tap $MIC; fi
+            sleep 5
+            adb shell uiautomator dump /sdcard/call0c.xml > /dev/null 2>&1 || true
+            adb pull /sdcard/call0c.xml /tmp/call-ui0c.xml > /dev/null 2>&1 || true
+            SEND=$(python3 "$WS/.github/scripts/tap_text.py" /tmp/call-ui0c.xml "إرسال" above || true)
+            echo "send tap: ${SEND:-none}"
+            if [ -n "$SEND" ]; then adb shell input tap $SEND; fi
+            sleep 12
+            adb exec-out screencap -p > /tmp/call-reply.png || true
+            adb shell uiautomator dump /sdcard/call0d.xml > /dev/null 2>&1 || true
+            adb pull /sdcard/call0d.xml /tmp/call-ui0d.xml > /dev/null 2>&1 || true
+
             adb logcat -d > /tmp/call-log.txt || true
             echo "--- stub log ---"
             cat /tmp/agent-stub.log || true
@@ -241,8 +263,8 @@ jobs:
             echo "===== call with no pairing at all ====="
             adb shell am force-stop com.edjo.reminder || true
             sleep 2
-            adb shell am start -n com.edjo.reminder/.MainActivity --es test_server_url "" --es test_token "" --ez call_now true || true
-            sleep 10
+            adb shell am start -n com.edjo.reminder/.MainActivity --ez test_unpair true --ez call_now true || true
+            sleep 6
             adb exec-out screencap -p > /tmp/call-unpaired.png || true
             adb shell uiautomator dump /sdcard/call2.xml > /dev/null 2>&1 || true
             adb pull /sdcard/call2.xml /tmp/call-ui2.xml > /dev/null 2>&1 || true
@@ -309,8 +331,28 @@ jobs:
                   adb exec-out screencap -p > /tmp/real-call-1.png || true
                   adb shell uiautomator dump /sdcard/rc.xml > /dev/null 2>&1 || true
                   adb pull /sdcard/rc.xml /tmp/real-call-ui.xml > /dev/null 2>&1 || true
-                  sleep 30
+                  echo "--- manual press-to-talk turn against the real agent ---"
+                  RSWITCH=$(python3 "$WS/.github/scripts/tap_text.py" /tmp/real-call-ui.xml "التبديل إلى زر الضغط اليدوي" || true)
+                  echo "real manual-mode tap: ${RSWITCH:-none}"
+                  if [ -n "$RSWITCH" ]; then adb shell input tap $RSWITCH; fi
+                  sleep 3
+                  adb shell uiautomator dump /sdcard/rc2.xml > /dev/null 2>&1 || true
+                  adb pull /sdcard/rc2.xml /tmp/real-call-ui2.xml > /dev/null 2>&1 || true
+                  RMIC=$(python3 "$WS/.github/scripts/tap_text.py" /tmp/real-call-ui2.xml "اضغط وتكلم" above || true)
+                  echo "real mic tap: ${RMIC:-none}"
+                  if [ -n "$RMIC" ]; then adb shell input tap $RMIC; fi
+                  sleep 5
+                  adb shell uiautomator dump /sdcard/rc3.xml > /dev/null 2>&1 || true
+                  adb pull /sdcard/rc3.xml /tmp/real-call-ui3.xml > /dev/null 2>&1 || true
+                  RSEND=$(python3 "$WS/.github/scripts/tap_text.py" /tmp/real-call-ui3.xml "إرسال" above || true)
+                  echo "real send tap: ${RSEND:-none}"
+                  if [ -n "$RSEND" ]; then adb shell input tap $RSEND; fi
+                  sleep 45
                   adb exec-out screencap -p > /tmp/real-call-2.png || true
+                  adb shell uiautomator dump /sdcard/rc4.xml > /dev/null 2>&1 || true
+                  adb pull /sdcard/rc4.xml /tmp/real-call-ui4.xml > /dev/null 2>&1 || true
+                  sleep 20
+                  adb exec-out screencap -p > /tmp/real-call-3.png || true
                   adb logcat -d > /tmp/real-call-log.txt || true
                   grep -iE "edjo|companion|okhttp|voice" /tmp/real-call-log.txt | tail -120 > /tmp/real-call-log-tail.txt || true
                 fi
@@ -365,6 +407,14 @@ jobs:
             /tmp/real-pair-2.png
             /tmp/real-call-1.png
             /tmp/real-call-2.png
+            /tmp/real-call-3.png
+            /tmp/call-reply.png
+            /tmp/call-ui0b.xml
+            /tmp/call-ui0c.xml
+            /tmp/call-ui0d.xml
+            /tmp/real-call-ui2.xml
+            /tmp/real-call-ui3.xml
+            /tmp/real-call-ui4.xml
             /tmp/real-voice.json
             /tmp/real-status.json
             /tmp/real-call-log-tail.txt
@@ -411,7 +461,7 @@ jobs:
           cp /tmp/overlay-ui-2.xml ci-evidence/overlay-ui-2.xml 2>/dev/null || true
           cp /tmp/unit-tests.log ci-evidence/unit-tests.log 2>/dev/null || true
           cp /tmp/unit-tests.rc ci-evidence/unit-tests.rc 2>/dev/null || true
-          for f in real-summary.txt real-health.txt real-pair-1.png real-pair-2.png real-call-1.png real-call-2.png real-voice.json real-status.json real-call-log-tail.txt real-pair-ui.xml real-call-ui.xml; do
+          for f in real-summary.txt real-health.txt real-pair-1.png real-pair-2.png real-call-1.png real-call-2.png real-call-3.png real-voice.json real-status.json real-call-log-tail.txt real-pair-ui.xml real-call-ui.xml real-call-ui2.xml real-call-ui3.xml real-call-ui4.xml call-reply.png call-ui0b.xml call-ui0c.xml call-ui0d.xml; do
             cp "/tmp/$f" "ci-evidence/$f" 2>/dev/null || true
           done
           adb shell dumpsys notification --noredact > ci-evidence/notif-dump-late.txt 2>/dev/null || true
