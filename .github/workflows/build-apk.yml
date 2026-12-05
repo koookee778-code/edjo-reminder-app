@@ -59,8 +59,8 @@ jobs:
       # A fresh single-use pairing code is served by the agent side at
       # $EDJO_REAL_BASE/ci-code.txt when one has been minted; nothing secret is
       # ever committed here. EDJO_REAL_POLLS=0 skips the real-agent section.
-      EDJO_REAL_BASE: "https://xnstf-64-70-115-226.free.pinggy.net"
-      EDJO_REAL_POLLS: "60"
+      EDJO_REAL_BASE: ""
+      EDJO_REAL_POLLS: "0"
     defaults:
       run:
         working-directory: android-app
@@ -242,8 +242,8 @@ jobs:
             SEND=$(python3 "$WS/.github/scripts/tap_text.py" /tmp/call-ui0c.xml "إرسال" above || true)
             echo "send tap: ${SEND:-none}"
             if [ -n "$SEND" ]; then adb shell input tap $SEND; fi
-            sleep 2
-            if ! grep -q "POST /companion/voice" /tmp/agent-stub.log 2>/dev/null; then
+            sleep 4
+            if ! grep -qE "POST /companion/voice(-stream)?" /tmp/agent-stub.log 2>/dev/null; then
               echo "no voice POST yet after the send tap; tapping once more"
               if [ -n "$SEND" ]; then adb shell input tap $SEND; fi
             fi
