@@ -152,6 +152,9 @@ jobs:
             sleep 2
             adb shell am start -n com.edjo.reminder/.MainActivity --es test_set_pin 4321 --ez test_overlay true || true
             sleep 4
+            adb exec-out screencap -p > /tmp/overlay-app.png || true
+            adb shell dumpsys window windows > /tmp/overlay-window.txt || true
+            adb shell dumpsys SurfaceFlinger --list > /tmp/overlay-sf.txt || true
             adb shell am start -a android.settings.SETTINGS || true
             sleep 4
             echo "--- pid/overlay state ---"
@@ -206,6 +209,9 @@ jobs:
             /tmp/emulator-boot.log
             /tmp/overlay-card.png
             /tmp/overlay-log.txt
+            /tmp/overlay-app.png
+            /tmp/overlay-window.txt
+            /tmp/overlay-sf.txt
             /tmp/overlay-pin.png
             /tmp/overlay-after.png
             /tmp/overlay-ui-1.xml
@@ -227,6 +233,9 @@ jobs:
           cp /tmp/emulator-boot.log ci-evidence/emulator-boot.log 2>/dev/null || true
           cp /tmp/overlay-card.png ci-evidence/overlay-card.png 2>/dev/null || true
           cp /tmp/overlay-log.txt ci-evidence/overlay-log.txt 2>/dev/null || true
+          cp /tmp/overlay-app.png ci-evidence/overlay-app.png 2>/dev/null || true
+          cp /tmp/overlay-window.txt ci-evidence/overlay-window.txt 2>/dev/null || true
+          cp /tmp/overlay-sf.txt ci-evidence/overlay-sf.txt 2>/dev/null || true
           cp /tmp/overlay-pin.png ci-evidence/overlay-pin.png 2>/dev/null || true
           cp /tmp/overlay-after.png ci-evidence/overlay-after.png 2>/dev/null || true
           cp /tmp/overlay-ui-1.xml ci-evidence/overlay-ui-1.xml 2>/dev/null || true
