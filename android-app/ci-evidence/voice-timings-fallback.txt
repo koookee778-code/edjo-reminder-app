@@ -1,0 +1,17 @@
+--------- beginning of main
+12-05 14:07:29.322  5082  5082 I EdjoVoice: turn-submit mime=audio/mp4 bytes=75424
+12-05 14:07:30.649  5082  5117 I EdjoVoice: stream-filler serverMs=0 appMs=947
+12-05 14:07:30.765  5082  5117 I EdjoVoice: stream-transcript serverMs=200 appMs=1063 len=16
+12-05 14:07:30.883  5082  5082 I EdjoVoice: playback-start bytes=19244
+12-05 14:07:31.451  5082  5117 I EdjoVoice: stream-sentence serverMs=800 appMs=1748 audioBytes=64044
+12-05 14:07:31.696  5082  5082 I EdjoVoice: playback-done
+12-05 14:07:31.897  5082  5082 I EdjoVoice: playback-start bytes=64044
+12-05 14:07:32.494  5082  5117 I EdjoVoice: stream-sentence serverMs=1800 appMs=2791 audioBytes=64044
+12-05 14:07:33.243  5082  5117 I EdjoVoice: stream-done serverMs=2600 appMs=3541 endCall=false
+12-05 14:07:34.168  5082  5082 I EdjoVoice: playback-done
+12-05 14:07:34.369  5082  5082 I EdjoVoice: playback-start bytes=64044
+12-05 14:07:36.656  5082  5082 I EdjoVoice: playback-done
+12-05 14:08:23.778  6599  6599 I EdjoVoice: turn-submit mime=audio/mp4 bytes=67744
+12-05 14:08:24.259  6599  6599 I EdjoVoice: stream-unavailable fallback=voice
+12-05 14:08:25.020  6599  6599 I EdjoVoice: turn-response ok=true audioBytes=480044
+12-05 14:08:25.231  6599  6599 I EdjoVoice: playback-start bytes=480044

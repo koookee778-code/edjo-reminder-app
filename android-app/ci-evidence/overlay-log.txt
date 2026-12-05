@@ -1,0 +1,5 @@
+--------- beginning of main
+12-05 14:06:26.651  3451  3451 I EdjoOverlay: onStartCommand event=test_overlay kind=approval canDraw=true
+12-05 14:06:27.454  3451  3451 I EdjoOverlay: card added to window manager
+12-05 14:06:28.366  3451  3451 I EdjoOverlay: card measured 1014x614 shown=true
+12-05 14:06:29.455  3451  3451 I EdjoOverlay: card after 2s 1014x614 shown=true parent=true

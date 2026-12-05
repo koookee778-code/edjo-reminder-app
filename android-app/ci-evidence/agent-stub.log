@@ -1,0 +1,98 @@
+stub listening on 8787
+reply wav bytes=480044 md5=6536b7876ed406782b536d91cfe6e872
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+POST /companion/voice-stream bytes=101530 auth=Bearer CI_TE
+  stream audio mime=audio/mp4 decoded=75424B
+http: "POST /companion/voice-stream HTTP/1.1" 200 -
+  stream filler ms=0 bytes=25707
+  stream transcript ms=200 bytes=74
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+  stream sentence ms=800 bytes=85480
+  stream sentence ms=1800 bytes=85496
+  stream done ms=2600 bytes=130
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -

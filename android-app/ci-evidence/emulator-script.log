@@ -1,0 +1,676 @@
++ set -ex
++ WS=/home/runner/work/edjo-reminder-app/edjo-reminder-app
++ SDK=/usr/local/lib/android/sdk
++ export ANDROID_SDK_ROOT=/usr/local/lib/android/sdk
++ ANDROID_SDK_ROOT=/usr/local/lib/android/sdk
++ export ANDROID_HOME=/usr/local/lib/android/sdk
++ ANDROID_HOME=/usr/local/lib/android/sdk
++ export PATH=/usr/local/lib/android/sdk/platform-tools:/usr/local/lib/android/sdk/emulator:/usr/local/lib/android/sdk/cmdline-tools/latest/bin:/home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.7/bin:/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
++ PATH=/usr/local/lib/android/sdk/platform-tools:/usr/local/lib/android/sdk/emulator:/usr/local/lib/android/sdk/cmdline-tools/latest/bin:/home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.7/bin:/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
++ export ANDROID_AVD_HOME=/home/runner/.android/avd
++ ANDROID_AVD_HOME=/home/runner/.android/avd
++ mkdir -p /home/runner/.android/avd
+++ pwd
++ echo 'PWD=/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app WS=/home/runner/work/edjo-reminder-app/edjo-reminder-app SDK=/usr/local/lib/android/sdk AVD_HOME=/home/runner/.android/avd'
+PWD=/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app WS=/home/runner/work/edjo-reminder-app/edjo-reminder-app SDK=/usr/local/lib/android/sdk AVD_HOME=/home/runner/.android/avd
++ which adb
+/usr/local/lib/android/sdk/platform-tools/adb
++ which emulator
+/usr/local/lib/android/sdk/emulator/emulator
++ which avdmanager
+/usr/local/lib/android/sdk/cmdline-tools/latest/bin/avdmanager
++ adb version
+Android Debug Bridge version 1.0.41
+Version 37.0.3-16887417
+Installed as /usr/local/lib/android/sdk/platform-tools/adb
+Running on Linux 7.0.0-1018-aws (x86_64)
++ echo no
++ avdmanager create avd -n ci34 -k 'system-images;android-34;google_apis;x86_64' -d pixel_5 --force
+Loading local repository...                                                     [=========                              ] 25% Loading local repository...       Auto-selecting single ABI x86_64
++ echo '--- avd dir ---'
+--- avd dir ---
++ ls -la /home/runner/.android/avd
+total 16
+drwxr-xr-x 3 runner runner 4096 Dec  5 14:05 .
+drwxr-xr-x 3 runner runner 4096 Dec  5 14:05 ..
+drwxr-xr-x 2 runner runner 4096 Dec  5 14:05 ci34.avd
+-rw-r--r-- 1 runner runner   81 Dec  5 14:05 ci34.ini
++ echo '--- list-avds ---'
+--- list-avds ---
++ emulator -list-avds
+ci34
++ '[' '!' -f /home/runner/.android/avd/ci34.ini ']'
++ sleep 5
++ nohup emulator -avd ci34 -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none -accel auto
++ adb start-server
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
++ timeout 300 adb wait-for-device
++ B=
+++ seq 1 120
++ for i in $(seq 1 120)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ B=
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 1 120)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ B=
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 1 120)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ B=
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 1 120)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ B=
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 1 120)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ B=
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 1 120)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ B=
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 1 120)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ B=
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 1 120)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ B=
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 1 120)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ B=
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 1 120)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ B=
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 1 120)
+++ tr -d '\r'
+++ adb shell getprop sys.boot_completed
++ B=1
++ '[' 1 = 1 ']'
++ break
++ echo 'boot_completed=1 after 11 polls'
+boot_completed=1 after 11 polls
++ '[' 1 = 1 ']'
++ adb shell getprop ro.build.version.release
+14
++ APK=/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/apk/debug/app-debug.apk
++ ls -l /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/apk/debug/app-debug.apk
+-rw-r--r-- 1 runner runner 15687392 Dec  5 14:04 /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/apk/debug/app-debug.apk
++ adb install -r /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/apk/debug/app-debug.apk
+Performing Streamed Install
+Success
++ adb shell pm grant com.edjo.reminder android.permission.POST_NOTIFICATIONS
++ adb shell am start -n com.edjo.reminder/.MainActivity --ez test_payment true
+Starting: Intent { cmp=com.edjo.reminder/.MainActivity (has extras) }
++ sleep 8
++ adb shell dumpsys notification --noredact
+++ grep -c edjo_payments /tmp/notif-dump.txt
++ echo payment-lines=4
+payment-lines=4
++ adb shell cmd statusbar expand-notifications
++ sleep 3
++ adb exec-out screencap -p
++ adb shell cmd statusbar collapse
++ echo '===== floating approval card over another app ====='
+===== floating approval card over another app =====
++ adb shell appops set com.edjo.reminder SYSTEM_ALERT_WINDOW allow
++ adb shell am force-stop com.edjo.reminder
++ sleep 2
++ adb shell am start -n com.edjo.reminder/.MainActivity --es test_set_pin 4321 --ez test_overlay true
+Starting: Intent { cmp=com.edjo.reminder/.MainActivity (has extras) }
++ sleep 4
++ adb exec-out screencap -p
++ adb shell dumpsys window windows
++ adb shell dumpsys SurfaceFlinger --list
++ adb shell input keyevent KEYCODE_HOME
++ sleep 4
++ echo '--- pid/overlay state ---'
+--- pid/overlay state ---
++ adb shell pidof com.edjo.reminder
+3451
++ adb shell dumpsys window windows
++ sed -n '/u0 com.edjo.reminder}/,+22p' /tmp/overlay-window2.txt
++ head -30
+  Window #7 Window{4b32e6e u0 com.edjo.reminder}:
+    mDisplayId=0 rootTaskId=1 mSession=Session{f5490b8 3451:u0a10192} mClient=android.os.BinderProxy@81fa70
+    mOwnerUid=10192 showForAllUsers=false package=com.edjo.reminder appop=SYSTEM_ALERT_WINDOW
+    mAttrs={(0,110)(1014xwrap) gr=TOP CENTER sim={adjust=pan} ty=APPLICATION_OVERLAY fmt=TRANSLUCENT
+      fl=NOT_FOCUSABLE LAYOUT_IN_SCREEN HARDWARE_ACCELERATED
+      pfl=USE_BLAST
+      bhv=DEFAULT
+      fitTypes=NAVIGATION_BARS CAPTION_BAR}
+    Requested w=1014 h=614 mLayoutSeq=168
+    mBaseLayer=111000 mSubLayer=0    mToken=WindowToken{445f1e9 type=2038 android.os.BinderProxy@81fa70}
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 310mcc260mnc [en_US] ldltr sw393dp w393dp h777dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2340) mAppBounds=Rect(0, 136 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2340) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.144 fontWeightAdjustment=0}
+    mLastReportedConfiguration={1.0 310mcc260mnc [en_US] ldltr sw393dp w393dp h777dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2340) mAppBounds=Rect(0, 136 - 1080, 2274) mMaxBounds=Rect(0, 0 - 1080, 2340) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.144 fontWeightAdjustment=0}
+    mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+    Frames: parent=[0,0][1080,2274] display=[0,136][1080,2274] frame=[33,136][1047,750] last=[33,136][1047,750] insetsChanged=false
+     surface=[0,0][0,0]
+    WindowStateAnimator{362cc7e }:
+      mSurface=Surface(name=)/@0x2d3a5df
+      Surface: shown=true layer=0 alpha=1.0 rect=(0.0,0.0)  transform=(1.0, 0.0, 0.0, 1.0)
+      mDrawState=HAS_DRAWN       mLastHidden=false
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][0,0]
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null    isOnScreen=true
++ adb shell dumpsys SurfaceFlinger --list
++ grep -i edjo /tmp/overlay-sf2.txt
++ head -10
+e6ac0be ActivityRecordInputSink com.edjo.reminder/.MainActivity#163
+ActivityRecord{b22251f u0 com.edjo.reminder/.MainActivity#159
+ed709f9 com.edjo.reminder/com.edjo.reminder.MainActivity#166
+4b32e6e com.edjo.reminder#173
++ adb logcat -d -s EdjoOverlay:V AndroidRuntime:E
++ cat /tmp/overlay-log.txt
+--------- beginning of main
+12-05 14:06:26.651  3451  3451 I EdjoOverlay: onStartCommand event=test_overlay kind=approval canDraw=true
+12-05 14:06:27.454  3451  3451 I EdjoOverlay: card added to window manager
+12-05 14:06:28.366  3451  3451 I EdjoOverlay: card measured 1014x614 shown=true
+12-05 14:06:29.455  3451  3451 I EdjoOverlay: card after 2s 1014x614 shown=true parent=true
++ adb shell run-as com.edjo.reminder cat shared_prefs/edjo_reminder_prefs.xml
++ grep -o 'overlay_blocked[^/]*'
+overlay_blocked"><
++ adb exec-out screencap -p
++ adb shell uiautomator dump /sdcard/ov1.xml
++ adb pull /sdcard/ov1.xml /tmp/overlay-ui-1.xml
++ adb shell dumpsys window windows
+++ python3 /home/runner/work/edjo-reminder-app/edjo-reminder-app/.github/scripts/overlay_tap.py /tmp/overlay-w1.txt approve
++ TAP='773 660'
++ echo 'approve tap: 773 660'
+approve tap: 773 660
++ '[' -n '773 660' ']'
++ adb shell input tap 773 660
++ sleep 3
++ adb exec-out screencap -p
++ adb shell input text 4321
++ sleep 2
++ adb exec-out screencap -p
++ adb shell dumpsys window windows
+++ python3 /home/runner/work/edjo-reminder-app/edjo-reminder-app/.github/scripts/overlay_tap.py /tmp/overlay-w2.txt confirm
++ CONFIRM='773 1066'
++ echo 'confirm tap: 773 1066'
+confirm tap: 773 1066
++ '[' -n '773 1066' ']'
++ adb shell input tap 773 1066
++ sleep 3
++ adb exec-out screencap -p
++ adb shell uiautomator dump /sdcard/ov2.xml
++ adb pull /sdcard/ov2.xml /tmp/overlay-ui-2.xml
++ echo '--- ack after overlay PIN ---'
+--- ack after overlay PIN ---
++ adb shell run-as com.edjo.reminder cat shared_prefs/edjo_reminder_prefs.xml
++ cat /tmp/overlay-prefs.xml
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="pin_hash">c425cd363c6f386d92f47f18ff48266d3d250014e292c40fc9b920f9ec216810</string>
+    <string name="events_json">[{&quot;id&quot;:&quot;test_payment_1796479569&quot;,&quot;kind&quot;:&quot;approval&quot;,&quot;title&quot;:&quot;تأكيد دفع • إدجو&quot;,&quot;body&quot;:&quot;طلب تجريبي من إعدادات التطبيق — جرّب الصوت والأزرار ورمز التأكيد.&quot;,&quot;openingLine&quot;:&quot;&quot;,&quot;snoozeMinutes&quot;:5,&quot;mandatory&quot;:false,&quot;amount&quot;:&quot;150.00&quot;,&quot;currency&quot;:&quot;EGP&quot;,&quot;merchant&quot;:&quot;متجر تجريبي (اختبار)&quot;,&quot;reason&quot;:&quot;تجربة إشعار الدفع من داخل التطبيق&quot;,&quot;expiresAtMs&quot;:1796480169541,&quot;triggerAtMs&quot;:0,&quot;repeatDaily&quot;:false,&quot;createdAt&quot;:&quot;&quot;,&quot;status&quot;:&quot;pending&quot;,&quot;actions&quot;:[{&quot;id&quot;:&quot;approve&quot;,&quot;label&quot;:&quot;تأكيد الدفع&quot;},{&quot;id&quot;:&quot;decline&quot;,&quot;label&quot;:&quot;تأكيد عدم الدفع&quot;}]}]</string>
+    <string name="overlay_blocked"></string>
+    <string name="pin_salt">1dde2931e2f710c9dc863c7a3fc012f6</string>
+    <string name="last_ack">test_overlay|action|approve|تأكيد الدفع</string>
+</map>
++ echo '===== in-app call against a stub agent ====='
+===== in-app call against a stub agent =====
++ STUB_PID=3784
++ sleep 2
++ python3 /home/runner/work/edjo-reminder-app/edjo-reminder-app/.github/scripts/agent_stub.py 8787
++ adb reverse tcp:8787 tcp:8787
+8787
++ adb shell pm grant com.edjo.reminder android.permission.RECORD_AUDIO
++ adb shell am force-stop com.edjo.reminder
++ sleep 2
++ adb shell am start -n com.edjo.reminder/.MainActivity --es test_server_url http://127.0.0.1:8787 --es test_token CI_TEST_TOKEN --ez call_now true
+Starting: Intent { cmp=com.edjo.reminder/.MainActivity (has extras) }
++ sleep 10
++ adb exec-out screencap -p
++ adb shell uiautomator dump /sdcard/call0.xml
++ adb pull /sdcard/call0.xml /tmp/call-ui0.xml
++ echo '--- manual press-to-talk turn against the stub ---'
+--- manual press-to-talk turn against the stub ---
+++ python3 /home/runner/work/edjo-reminder-app/edjo-reminder-app/.github/scripts/tap_text.py /tmp/call-ui0.xml 'التبديل إلى زر الضغط اليدوي'
++ SWITCH='540 2114'
++ echo 'manual-mode tap: 540 2114'
+manual-mode tap: 540 2114
++ '[' -n '540 2114' ']'
++ adb shell input tap 540 2114
++ sleep 3
++ adb shell uiautomator dump /sdcard/call0b.xml
++ adb pull /sdcard/call0b.xml /tmp/call-ui0b.xml
+++ python3 /home/runner/work/edjo-reminder-app/edjo-reminder-app/.github/scripts/tap_text.py /tmp/call-ui0b.xml 'اضغط وتكلم' above
++ MIC='638 1860'
++ echo 'mic tap: 638 1860'
+mic tap: 638 1860
++ '[' -n '638 1860' ']'
++ adb shell input tap 638 1860
++ sleep 5
++ adb shell uiautomator dump /sdcard/call0c.xml
++ adb pull /sdcard/call0c.xml /tmp/call-ui0c.xml
+++ python3 /home/runner/work/edjo-reminder-app/edjo-reminder-app/.github/scripts/tap_text.py /tmp/call-ui0c.xml إرسال above
++ SEND='639 1860'
++ echo 'send tap: 639 1860'
+send tap: 639 1860
++ '[' -n '639 1860' ']'
++ adb shell input tap 639 1860
++ sleep 4
++ grep -qE 'POST /companion/voice(-stream)?' /tmp/agent-stub.log
++ sleep 3
++ echo '--- playback evidence while the reply audio is playing ---'
+--- playback evidence while the reply audio is playing ---
++ adb shell dumpsys audio
++ adb shell dumpsys media.audio_flinger
++ adb shell run-as com.edjo.reminder ls -la cache
+++ tr -d '\r'
+++ adb shell run-as com.edjo.reminder ls cache
+++ head -1
+++ grep -o 'edjo_tts_[^ ]*'
++ REPLY_FILE=
++ echo 'reply cache file: none'
+reply cache file: none
++ '[' -n '' ']'
++ adb exec-out screencap -p
++ adb shell uiautomator dump /sdcard/call0d.xml
++ adb pull /sdcard/call0d.xml /tmp/call-ui0d.xml
++ sleep 2
++ adb shell dumpsys audio
++ sleep 14
++ adb shell dumpsys audio
++ adb shell run-as com.edjo.reminder ls -la cache
++ grep -nE 'com.edjo.reminder|USAGE_VOICE_COMMUNICATION|AudioPlaybackConfiguration|player piid' /tmp/audio-playback-1.txt /tmp/audio-playback-2.txt /tmp/audio-playback-3.txt
++ adb logcat -d -s EdjoVoice:I
++ cat /tmp/voice-timings.txt
+--------- beginning of main
+12-05 14:07:29.322  5082  5082 I EdjoVoice: turn-submit mime=audio/mp4 bytes=75424
+12-05 14:07:30.649  5082  5117 I EdjoVoice: stream-filler serverMs=0 appMs=947
+12-05 14:07:30.765  5082  5117 I EdjoVoice: stream-transcript serverMs=200 appMs=1063 len=16
+12-05 14:07:30.883  5082  5082 I EdjoVoice: playback-start bytes=19244
+12-05 14:07:31.451  5082  5117 I EdjoVoice: stream-sentence serverMs=800 appMs=1748 audioBytes=64044
+12-05 14:07:31.696  5082  5082 I EdjoVoice: playback-done
+12-05 14:07:31.897  5082  5082 I EdjoVoice: playback-start bytes=64044
+12-05 14:07:32.494  5082  5117 I EdjoVoice: stream-sentence serverMs=1800 appMs=2791 audioBytes=64044
+12-05 14:07:33.243  5082  5117 I EdjoVoice: stream-done serverMs=2600 appMs=3541 endCall=false
+12-05 14:07:34.168  5082  5082 I EdjoVoice: playback-done
+12-05 14:07:34.369  5082  5082 I EdjoVoice: playback-start bytes=64044
+12-05 14:07:36.656  5082  5082 I EdjoVoice: playback-done
++ wc -l /tmp/audio-playback-summary.txt
+207 /tmp/audio-playback-summary.txt
++ echo '===== fallback: an agent with no streaming endpoint ====='
+===== fallback: an agent with no streaming endpoint =====
++ NOSTREAM_PID=3881
++ sleep 2
++ EDJO_STUB_LOG=/tmp/agent-stub-nostream.log
++ python3 /home/runner/work/edjo-reminder-app/edjo-reminder-app/.github/scripts/agent_stub.py 8788 --no-stream
++ adb reverse tcp:8788 tcp:8788
+8788
++ adb shell am force-stop com.edjo.reminder
++ sleep 2
++ adb shell am start -n com.edjo.reminder/.MainActivity --es test_server_url http://127.0.0.1:8788 --es test_token CI_TEST_TOKEN --ez call_now true
+Starting: Intent { cmp=com.edjo.reminder/.MainActivity (has extras) }
++ sleep 8
++ adb shell uiautomator dump /sdcard/fb1.xml
++ adb pull /sdcard/fb1.xml /tmp/fallback-ui1.xml
+++ python3 /home/runner/work/edjo-reminder-app/edjo-reminder-app/.github/scripts/tap_text.py /tmp/fallback-ui1.xml 'التبديل إلى زر الضغط اليدوي'
+++ true
++ FBSW=
++ echo 'fallback manual-mode tap: none'
+fallback manual-mode tap: none
++ '[' -n '' ']'
++ sleep 3
++ adb shell uiautomator dump /sdcard/fb2.xml
++ adb pull /sdcard/fb2.xml /tmp/fallback-ui2.xml
+++ python3 /home/runner/work/edjo-reminder-app/edjo-reminder-app/.github/scripts/tap_text.py /tmp/fallback-ui2.xml 'اضغط وتكلم' above
++ FBMIC='638 1860'
++ echo 'fallback mic tap: 638 1860'
+fallback mic tap: 638 1860
++ '[' -n '638 1860' ']'
++ adb shell input tap 638 1860
++ sleep 5
++ adb shell uiautomator dump /sdcard/fb3.xml
++ adb pull /sdcard/fb3.xml /tmp/fallback-ui3.xml
+++ python3 /home/runner/work/edjo-reminder-app/edjo-reminder-app/.github/scripts/tap_text.py /tmp/fallback-ui3.xml إرسال above
++ FBSEND='639 1860'
++ echo 'fallback send tap: 639 1860'
+fallback send tap: 639 1860
++ '[' -n '639 1860' ']'
++ adb shell input tap 639 1860
++ sleep 14
++ adb exec-out screencap -p
++ adb logcat -d -s EdjoVoice:I
++ cat /tmp/voice-timings-fallback.txt
+--------- beginning of main
+12-05 14:07:29.322  5082  5082 I EdjoVoice: turn-submit mime=audio/mp4 bytes=75424
+12-05 14:07:30.649  5082  5117 I EdjoVoice: stream-filler serverMs=0 appMs=947
+12-05 14:07:30.765  5082  5117 I EdjoVoice: stream-transcript serverMs=200 appMs=1063 len=16
+12-05 14:07:30.883  5082  5082 I EdjoVoice: playback-start bytes=19244
+12-05 14:07:31.451  5082  5117 I EdjoVoice: stream-sentence serverMs=800 appMs=1748 audioBytes=64044
+12-05 14:07:31.696  5082  5082 I EdjoVoice: playback-done
+12-05 14:07:31.897  5082  5082 I EdjoVoice: playback-start bytes=64044
+12-05 14:07:32.494  5082  5117 I EdjoVoice: stream-sentence serverMs=1800 appMs=2791 audioBytes=64044
+12-05 14:07:33.243  5082  5117 I EdjoVoice: stream-done serverMs=2600 appMs=3541 endCall=false
+12-05 14:07:34.168  5082  5082 I EdjoVoice: playback-done
+12-05 14:07:34.369  5082  5082 I EdjoVoice: playback-start bytes=64044
+12-05 14:07:36.656  5082  5082 I EdjoVoice: playback-done
+12-05 14:08:23.778  6599  6599 I EdjoVoice: turn-submit mime=audio/mp4 bytes=67744
+12-05 14:08:24.259  6599  6599 I EdjoVoice: stream-unavailable fallback=voice
+12-05 14:08:25.020  6599  6599 I EdjoVoice: turn-response ok=true audioBytes=480044
+12-05 14:08:25.231  6599  6599 I EdjoVoice: playback-start bytes=480044
++ cat /tmp/agent-stub-nostream.log
+stub listening on 8788
+reply wav bytes=480044 md5=6536b7876ed406782b536d91cfe6e872
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+POST /companion/voice-stream bytes=91133 auth=Bearer CI_TE
+  stream disabled on this stub: answering 404
+http: "POST /companion/voice-stream HTTP/1.1" 404 -
+POST /companion/voice bytes=91133 auth=Bearer CI_TE
+  audio mime=audio/mp4 decoded=67744B
+http: "POST /companion/voice HTTP/1.1" 200 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
++ kill 3881
++ adb logcat -d
++ echo '--- stub log ---'
+--- stub log ---
++ cat /tmp/agent-stub.log
+stub listening on 8787
+reply wav bytes=480044 md5=6536b7876ed406782b536d91cfe6e872
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+POST /companion/voice-stream bytes=101530 auth=Bearer CI_TE
+  stream audio mime=audio/mp4 decoded=75424B
+http: "POST /companion/voice-stream HTTP/1.1" 200 -
+  stream filler ms=0 bytes=25707
+  stream transcript ms=200 bytes=74
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+  stream sentence ms=800 bytes=85480
+  stream sentence ms=1800 bytes=85496
+  stream done ms=2600 bytes=130
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
++ echo '===== call with the agent unreachable ====='
+===== call with the agent unreachable =====
++ adb shell am force-stop com.edjo.reminder
++ sleep 2
++ adb shell am start -n com.edjo.reminder/.MainActivity --es test_server_url http://127.0.0.1:9 --es test_token CI_TEST_TOKEN --ez call_now true
+Starting: Intent { cmp=com.edjo.reminder/.MainActivity (has extras) }
++ sleep 10
++ adb exec-out screencap -p
++ adb shell uiautomator dump /sdcard/call1.xml
++ adb pull /sdcard/call1.xml /tmp/call-ui1.xml
++ echo '===== call with no pairing at all ====='
+===== call with no pairing at all =====
++ adb shell am force-stop com.edjo.reminder
++ sleep 2
++ adb shell am start -n com.edjo.reminder/.MainActivity --ez test_unpair true --ez call_now true
+Starting: Intent { cmp=com.edjo.reminder/.MainActivity (has extras) }
++ sleep 6
++ adb exec-out screencap -p
++ adb shell uiautomator dump /sdcard/call2.xml
++ adb pull /sdcard/call2.xml /tmp/call-ui2.xml
++ kill 3784
++ echo '===== in-app call against the real Edjo agent ====='
+===== in-app call against the real Edjo agent =====
++ REAL_BASE=
++ REAL_CODE=
++ '[' -n '' ']'
++ echo 'real-agent call skipped (EDJO_REAL_POLLS=0)'
+real-agent call skipped (EDJO_REAL_POLLS=0)
++ cd /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app
++ gradle connectedDebugAndroidTest --no-daemon
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:compileDebugKotlin UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:generateDebugAndroidTestResValues
+> Task :app:checkDebugAndroidTestAarMetadata
+> Task :app:mapDebugAndroidTestSourceSetPaths
+> Task :app:generateDebugAndroidTestResources
+> Task :app:mergeDebugAndroidTestResources
+> Task :app:processDebugAndroidTestManifest
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:javaPreCompileDebugAndroidTest
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:dexBuilderDebug UP-TO-DATE
+> Task :app:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:mergeDebugJavaResource UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeDebugStartupProfile UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :app:mergeProjectDexDebug UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :app:processDebugAndroidTestResources
+> Task :app:mergeDebugNativeLibs NO-SOURCE
+> Task :app:stripDebugDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :app:packageDebug UP-TO-DATE
+> Task :app:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:mergeDebugAndroidTestShaders
+> Task :app:compileDebugAndroidTestShaders NO-SOURCE
+> Task :app:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :app:mergeDebugAndroidTestAssets
+> Task :app:compressDebugAndroidTestAssets
+> Task :app:desugarDebugAndroidTestFileDependencies
+> Task :app:mergeDebugAndroidTestJniLibFolders
+> Task :app:checkDebugAndroidTestDuplicateClasses
+> Task :app:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:mergeLibDexDebugAndroidTest
+> Task :app:validateSigningDebugAndroidTest
+> Task :app:writeDebugAndroidTestSigningConfigVersions
+> Task :app:mergeExtDexDebugAndroidTest
+> Task :app:compileDebugAndroidTestKotlin
+> Task :app:compileDebugAndroidTestJavaWithJavac NO-SOURCE
+> Task :app:dexBuilderDebugAndroidTest
+> Task :app:mergeDebugAndroidTestGlobalSynthetics
+> Task :app:processDebugAndroidTestJavaRes
+> Task :app:mergeProjectDexDebugAndroidTest
+> Task :app:mergeDebugAndroidTestJavaResource
+> Task :app:packageDebugAndroidTest
+> Task :app:createDebugAndroidTestApkListingFileRedirect
+[EmulatorConsole]: Failed to start Emulator console for 5554
+
+> Task :app:connectedDebugAndroidTest
+Starting 5 tests on emulator-5554 - 14
+
+Finished 5 tests on emulator-5554 - 14
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796479750151.json
+
+BUILD SUCCESSFUL in 33s
+62 actionable tasks: 27 executed, 35 up-to-date
++ adb logcat -d
++ adb shell dumpsys notification --noredact

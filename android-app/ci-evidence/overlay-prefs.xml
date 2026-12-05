@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="pin_hash">c425cd363c6f386d92f47f18ff48266d3d250014e292c40fc9b920f9ec216810</string>
+    <string name="events_json">[{&quot;id&quot;:&quot;test_payment_1796479569&quot;,&quot;kind&quot;:&quot;approval&quot;,&quot;title&quot;:&quot;تأكيد دفع • إدجو&quot;,&quot;body&quot;:&quot;طلب تجريبي من إعدادات التطبيق — جرّب الصوت والأزرار ورمز التأكيد.&quot;,&quot;openingLine&quot;:&quot;&quot;,&quot;snoozeMinutes&quot;:5,&quot;mandatory&quot;:false,&quot;amount&quot;:&quot;150.00&quot;,&quot;currency&quot;:&quot;EGP&quot;,&quot;merchant&quot;:&quot;متجر تجريبي (اختبار)&quot;,&quot;reason&quot;:&quot;تجربة إشعار الدفع من داخل التطبيق&quot;,&quot;expiresAtMs&quot;:1796480169541,&quot;triggerAtMs&quot;:0,&quot;repeatDaily&quot;:false,&quot;createdAt&quot;:&quot;&quot;,&quot;status&quot;:&quot;pending&quot;,&quot;actions&quot;:[{&quot;id&quot;:&quot;approve&quot;,&quot;label&quot;:&quot;تأكيد الدفع&quot;},{&quot;id&quot;:&quot;decline&quot;,&quot;label&quot;:&quot;تأكيد عدم الدفع&quot;}]}]</string>
+    <string name="overlay_blocked"></string>
+    <string name="pin_salt">1dde2931e2f710c9dc863c7a3fc012f6</string>
+    <string name="last_ack">test_overlay|action|approve|تأكيد الدفع</string>
+</map>

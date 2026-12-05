@@ -1,0 +1,72 @@
+stub listening on 8788
+reply wav bytes=480044 md5=6536b7876ed406782b536d91cfe6e872
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+POST /companion/voice-stream bytes=91133 auth=Bearer CI_TE
+  stream disabled on this stub: answering 404
+http: "POST /companion/voice-stream HTTP/1.1" 404 -
+POST /companion/voice bytes=91133 auth=Bearer CI_TE
+  audio mime=audio/mp4 decoded=67744B
+http: "POST /companion/voice HTTP/1.1" 200 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
+GET /health
+http: "GET /health HTTP/1.1" 200 -
+GET /companion/status
+http: "GET /companion/status HTTP/1.1" 200 -
+GET /companion/events
+http: "GET /companion/events HTTP/1.1" 404 -
