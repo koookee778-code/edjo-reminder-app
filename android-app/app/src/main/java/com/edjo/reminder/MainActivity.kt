@@ -78,6 +78,22 @@ class MainActivity : ComponentActivity() {
         if (intent.getBooleanExtra("test_overlay", false)) {
             OverlayReminderService.showTestApproval(this)
         }
+        // Lets CI point the app at a test agent and open the call screen.
+        if (intent.hasExtra("test_server_url") || intent.hasExtra("test_token")) {
+            Prefs.savePairing(
+                this,
+                intent.getStringExtra("test_server_url").orEmpty(),
+                intent.getStringExtra("test_token").orEmpty(),
+                "إدجو",
+                ""
+            )
+        }
+        if (intent.getBooleanExtra("call_now", false)) {
+            startActivity(Intent(this, CallActivity::class.java).apply {
+                putExtra("incoming", false)
+                putExtra("reason", "مكالمة تجريبية من CI")
+            })
+        }
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {

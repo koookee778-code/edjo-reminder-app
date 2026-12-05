@@ -198,6 +198,42 @@ jobs:
             adb shell run-as com.edjo.reminder cat shared_prefs/edjo_reminder_prefs.xml > /tmp/overlay-prefs.xml 2>/dev/null || true
             cat /tmp/overlay-prefs.xml || true
 
+            echo "===== in-app call against a stub agent ====="
+            python3 "$WS/.github/scripts/agent_stub.py" 8787 > /tmp/agent-stub-out.log 2>&1 &
+            STUB_PID=$!
+            sleep 2
+            adb reverse tcp:8787 tcp:8787 || true
+            adb shell pm grant com.edjo.reminder android.permission.RECORD_AUDIO || true
+            adb shell am force-stop com.edjo.reminder || true
+            sleep 2
+            adb shell am start -n com.edjo.reminder/.MainActivity --es test_server_url http://127.0.0.1:8787 --es test_token CI_TEST_TOKEN --ez call_now true || true
+            sleep 10
+            adb exec-out screencap -p > /tmp/call-connected.png || true
+            adb shell uiautomator dump /sdcard/call0.xml > /dev/null 2>&1 || true
+            adb pull /sdcard/call0.xml /tmp/call-ui0.xml > /dev/null 2>&1 || true
+            adb logcat -d > /tmp/call-log.txt || true
+            echo "--- stub log ---"
+            cat /tmp/agent-stub.log || true
+
+            echo "===== call with the agent unreachable ====="
+            adb shell am force-stop com.edjo.reminder || true
+            sleep 2
+            adb shell am start -n com.edjo.reminder/.MainActivity --es test_server_url http://127.0.0.1:9 --es test_token CI_TEST_TOKEN --ez call_now true || true
+            sleep 10
+            adb exec-out screencap -p > /tmp/call-offline.png || true
+            adb shell uiautomator dump /sdcard/call1.xml > /dev/null 2>&1 || true
+            adb pull /sdcard/call1.xml /tmp/call-ui1.xml > /dev/null 2>&1 || true
+
+            echo "===== call with no pairing at all ====="
+            adb shell am force-stop com.edjo.reminder || true
+            sleep 2
+            adb shell am start -n com.edjo.reminder/.MainActivity --es test_server_url "" --es test_token "" --ez call_now true || true
+            sleep 10
+            adb exec-out screencap -p > /tmp/call-unpaired.png || true
+            adb shell uiautomator dump /sdcard/call2.xml > /dev/null 2>&1 || true
+            adb pull /sdcard/call2.xml /tmp/call-ui2.xml > /dev/null 2>&1 || true
+            kill $STUB_PID || true
+
             cd "$WS/android-app"
             gradle connectedDebugAndroidTest --no-daemon
             adb logcat -d > /tmp/logcat.txt || true
@@ -228,6 +264,14 @@ jobs:
             /tmp/overlay-w1.txt
             /tmp/overlay-w2.txt
             /tmp/overlay-prefs.xml
+            /tmp/call-connected.png
+            /tmp/call-offline.png
+            /tmp/call-unpaired.png
+            /tmp/call-log.txt
+            /tmp/agent-stub.log
+            /tmp/call-ui0.xml
+            /tmp/call-ui1.xml
+            /tmp/call-ui2.xml
             /tmp/overlay-pin-typed.png
             /tmp/overlay-sf2.txt
             /tmp/overlay-pin.png
@@ -258,6 +302,9 @@ jobs:
           cp /tmp/overlay-w1.txt ci-evidence/overlay-w1.txt 2>/dev/null || true
           cp /tmp/overlay-w2.txt ci-evidence/overlay-w2.txt 2>/dev/null || true
           cp /tmp/overlay-prefs.xml ci-evidence/overlay-prefs.xml 2>/dev/null || true
+          for f in call-connected.png call-offline.png call-unpaired.png call-log.txt agent-stub.log call-ui0.xml call-ui1.xml call-ui2.xml; do
+            cp "/tmp/$f" "ci-evidence/$f" 2>/dev/null || true
+          done
           cp /tmp/overlay-pin-typed.png ci-evidence/overlay-pin-typed.png 2>/dev/null || true
           cp /tmp/overlay-sf2.txt ci-evidence/overlay-sf2.txt 2>/dev/null || true
           cp /tmp/overlay-pin.png ci-evidence/overlay-pin.png 2>/dev/null || true
