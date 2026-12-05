@@ -91,7 +91,14 @@ jobs:
           SM="$SDK/cmdline-tools/latest/bin/sdkmanager"
           [ -x "$SM" ] || SM="$(command -v sdkmanager)"
           yes | "$SM" --licenses > /dev/null 2>&1 || true
-          "$SM" --install "platform-tools" "emulator" "system-images;android-34;google_apis;x86_64" 2>&1 | tail -5
+          for attempt in 1 2 3; do
+            echo "sdkmanager attempt $attempt"
+            if "$SM" --install "platform-tools" "emulator" "system-images;android-34;google_apis;x86_64" 2>&1 | tail -5; then
+              break
+            fi
+            sleep 15
+          done
+          echo "sdk install finished"
 
       - name: Boot an Android 14 emulator and run the app on it
         run: |
