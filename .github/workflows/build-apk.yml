@@ -157,7 +157,7 @@ jobs:
             echo "--- pid/overlay state ---"
             adb shell pidof com.edjo.reminder || true
             adb shell dumpsys window windows 2>/dev/null | grep -iE "edjo|APPLICATION_OVERLAY" | head -10 || true
-            adb logcat -d -s EdjoOverlay:V AndroidRuntime:E > /tmp/overlay-log.txt 2>/dev/null || true
+            adb logcat -d -s EdjoOverlay:V AndroidRuntime:E > /tmp/overlay-log.txt || true
             cat /tmp/overlay-log.txt || true
             adb shell run-as com.edjo.reminder cat shared_prefs/edjo_reminder_prefs.xml 2>/dev/null | grep -o 'overlay_blocked[^/]*' || true
             adb exec-out screencap -p > /tmp/overlay-card.png || true
