@@ -176,22 +176,24 @@ jobs:
             adb exec-out screencap -p > /tmp/overlay-card.png || true
             adb shell uiautomator dump /sdcard/ov1.xml > /dev/null 2>&1 || true
             adb pull /sdcard/ov1.xml /tmp/overlay-ui-1.xml > /dev/null 2>&1 || true
-            grep -o 'text="[^"]*"' /tmp/overlay-ui-1.xml | sort -u | head -40 || true
-            TAP=$(python3 "$WS/.github/scripts/tap_point.py" /tmp/overlay-ui-1.xml "تأكيد الدفع" first || true)
+            adb shell dumpsys window windows > /tmp/overlay-w1.txt || true
+            TAP=$(python3 "$WS/.github/scripts/overlay_tap.py" /tmp/overlay-w1.txt approve || true)
             echo "approve tap: ${TAP:-none}"
             if [ -n "$TAP" ]; then adb shell input tap $TAP; fi
             sleep 3
             adb exec-out screencap -p > /tmp/overlay-pin.png || true
-            adb shell uiautomator dump /sdcard/ov2.xml > /dev/null 2>&1 || true
-            adb pull /sdcard/ov2.xml /tmp/overlay-ui-2.xml > /dev/null 2>&1 || true
-            grep -o 'text="[^"]*"' /tmp/overlay-ui-2.xml | sort -u | head -40 || true
             adb shell input text 4321 || true
             sleep 2
-            CONFIRM=$(python3 "$WS/.github/scripts/tap_point.py" /tmp/overlay-ui-2.xml "تأكيد الدفع" last || true)
+            adb exec-out screencap -p > /tmp/overlay-pin-typed.png || true
+            adb shell dumpsys window windows > /tmp/overlay-w2.txt || true
+            CONFIRM=$(python3 "$WS/.github/scripts/overlay_tap.py" /tmp/overlay-w2.txt confirm || true)
             echo "confirm tap: ${CONFIRM:-none}"
             if [ -n "$CONFIRM" ]; then adb shell input tap $CONFIRM; fi
             sleep 3
             adb exec-out screencap -p > /tmp/overlay-after.png || true
+            adb shell uiautomator dump /sdcard/ov2.xml > /dev/null 2>&1 || true
+            adb pull /sdcard/ov2.xml /tmp/overlay-ui-2.xml > /dev/null 2>&1 || true
+
             echo "--- ack after overlay PIN ---"
             adb shell run-as com.edjo.reminder cat shared_prefs/edjo_reminder_prefs.xml 2>/dev/null | grep -o 'last_ack[^/]*' || true
             adb shell run-as com.edjo.reminder cat shared_prefs/edjo_reminder_prefs.xml 2>/dev/null | grep -c approve || true
@@ -223,6 +225,9 @@ jobs:
             /tmp/overlay-window.txt
             /tmp/overlay-sf.txt
             /tmp/overlay-window2.txt
+            /tmp/overlay-w1.txt
+            /tmp/overlay-w2.txt
+            /tmp/overlay-pin-typed.png
             /tmp/overlay-sf2.txt
             /tmp/overlay-pin.png
             /tmp/overlay-after.png
@@ -249,6 +254,9 @@ jobs:
           cp /tmp/overlay-window.txt ci-evidence/overlay-window.txt 2>/dev/null || true
           cp /tmp/overlay-sf.txt ci-evidence/overlay-sf.txt 2>/dev/null || true
           cp /tmp/overlay-window2.txt ci-evidence/overlay-window2.txt 2>/dev/null || true
+          cp /tmp/overlay-w1.txt ci-evidence/overlay-w1.txt 2>/dev/null || true
+          cp /tmp/overlay-w2.txt ci-evidence/overlay-w2.txt 2>/dev/null || true
+          cp /tmp/overlay-pin-typed.png ci-evidence/overlay-pin-typed.png 2>/dev/null || true
           cp /tmp/overlay-sf2.txt ci-evidence/overlay-sf2.txt 2>/dev/null || true
           cp /tmp/overlay-pin.png ci-evidence/overlay-pin.png 2>/dev/null || true
           cp /tmp/overlay-after.png ci-evidence/overlay-after.png 2>/dev/null || true
