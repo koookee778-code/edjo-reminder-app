@@ -195,8 +195,8 @@ jobs:
             adb pull /sdcard/ov2.xml /tmp/overlay-ui-2.xml > /dev/null 2>&1 || true
 
             echo "--- ack after overlay PIN ---"
-            adb shell run-as com.edjo.reminder cat shared_prefs/edjo_reminder_prefs.xml 2>/dev/null | grep -o 'last_ack[^/]*' || true
-            adb shell run-as com.edjo.reminder cat shared_prefs/edjo_reminder_prefs.xml 2>/dev/null | grep -c approve || true
+            adb shell run-as com.edjo.reminder cat shared_prefs/edjo_reminder_prefs.xml > /tmp/overlay-prefs.xml 2>/dev/null || true
+            cat /tmp/overlay-prefs.xml || true
 
             cd "$WS/android-app"
             gradle connectedDebugAndroidTest --no-daemon
@@ -227,6 +227,7 @@ jobs:
             /tmp/overlay-window2.txt
             /tmp/overlay-w1.txt
             /tmp/overlay-w2.txt
+            /tmp/overlay-prefs.xml
             /tmp/overlay-pin-typed.png
             /tmp/overlay-sf2.txt
             /tmp/overlay-pin.png
@@ -256,6 +257,7 @@ jobs:
           cp /tmp/overlay-window2.txt ci-evidence/overlay-window2.txt 2>/dev/null || true
           cp /tmp/overlay-w1.txt ci-evidence/overlay-w1.txt 2>/dev/null || true
           cp /tmp/overlay-w2.txt ci-evidence/overlay-w2.txt 2>/dev/null || true
+          cp /tmp/overlay-prefs.xml ci-evidence/overlay-prefs.xml 2>/dev/null || true
           cp /tmp/overlay-pin-typed.png ci-evidence/overlay-pin-typed.png 2>/dev/null || true
           cp /tmp/overlay-sf2.txt ci-evidence/overlay-sf2.txt 2>/dev/null || true
           cp /tmp/overlay-pin.png ci-evidence/overlay-pin.png 2>/dev/null || true
