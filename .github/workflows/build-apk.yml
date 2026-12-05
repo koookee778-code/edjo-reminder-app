@@ -155,7 +155,7 @@ jobs:
             adb exec-out screencap -p > /tmp/overlay-app.png || true
             adb shell dumpsys window windows > /tmp/overlay-window.txt || true
             adb shell dumpsys SurfaceFlinger --list > /tmp/overlay-sf.txt || true
-            adb shell am start -a android.settings.SETTINGS || true
+            adb shell input keyevent KEYCODE_HOME || true
             sleep 4
             echo "--- pid/overlay state ---"
             adb shell pidof com.edjo.reminder || true
