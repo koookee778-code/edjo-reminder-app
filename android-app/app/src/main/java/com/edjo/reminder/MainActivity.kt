@@ -60,6 +60,26 @@ class MainActivity : ComponentActivity() {
         super.onPause()
     }
 
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        handleTestIntents(intent)
+    }
+
+    /** Test hooks driven by adb/CI: they work whether the app was cold or already open. */
+    private fun handleTestIntents(intent: Intent?) {
+        if (intent == null) return
+        if (intent.getBooleanExtra("test_payment", false)) {
+            ApprovalNotifier.showTest(this)
+        }
+        intent.getStringExtra("test_set_pin")?.let { pin ->
+            if (pin.isBlank()) Prefs.setPin(this, null) else Prefs.setPin(this, pin)
+        }
+        if (intent.getBooleanExtra("test_overlay", false)) {
+            OverlayReminderService.showTestApproval(this)
+        }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
@@ -67,20 +87,8 @@ class MainActivity : ComponentActivity() {
         val deepUrl = intent?.data?.getQueryParameter("url").orEmpty()
         val deepCode = intent?.data?.getQueryParameter("code").orEmpty()
 
-        // Lets a test or `adb` post a real payment notification without touching the UI.
-        if (intent?.getBooleanExtra("test_payment", false) == true) {
-            ApprovalNotifier.showTest(this)
-        }
-
-        // Lets CI (or adb) put the floating approval card on screen without touching the UI.
-        if (intent?.getBooleanExtra("test_overlay", false) == true) {
-            OverlayReminderService.showTestApproval(this)
-        }
-
-        // Lets CI set a PIN before the overlay test so the inline PIN row appears.
-        intent?.getStringExtra("test_set_pin")?.let { pin ->
-            if (pin.isBlank()) Prefs.setPin(this, null) else Prefs.setPin(this, pin)
-        }
+        // Lets a test or `adb` post a real payment notification or the floating card without touching the UI.
+        handleTestIntents(intent)
 
         if (Prefs.isPaired(this)) {
             startForegroundStream()

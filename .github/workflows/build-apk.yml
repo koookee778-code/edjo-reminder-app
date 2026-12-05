@@ -148,12 +148,12 @@ jobs:
 
             echo "===== floating approval card over another app ====="
             adb shell appops set com.edjo.reminder SYSTEM_ALERT_WINDOW allow || true
-            adb shell am start -a android.settings.SETTINGS || true
-            sleep 3
-            adb shell am start -n com.edjo.reminder/.MainActivity --es test_set_pin 4321 || true
+            adb shell am force-stop com.edjo.reminder || true
             sleep 2
-            adb shell am start -n com.edjo.reminder/.MainActivity --ez test_overlay true || true
-            sleep 5
+            adb shell am start -n com.edjo.reminder/.MainActivity --es test_set_pin 4321 --ez test_overlay true || true
+            sleep 4
+            adb shell am start -a android.settings.SETTINGS || true
+            sleep 4
             adb exec-out screencap -p > /tmp/overlay-card.png || true
             adb shell uiautomator dump /sdcard/ov1.xml > /dev/null 2>&1 || true
             adb pull /sdcard/ov1.xml /tmp/overlay-ui-1.xml > /dev/null 2>&1 || true
