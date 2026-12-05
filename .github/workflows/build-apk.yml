@@ -291,10 +291,13 @@ jobs:
                 echo "no pairing code appeared at the tunnel; real-agent call not attempted"
                 echo "no pairing code appeared at $REAL_BASE" > /tmp/real-summary.txt
               else
+                adb shell pm grant com.edjo.reminder android.permission.POST_NOTIFICATIONS || true
+                adb shell pm grant com.edjo.reminder android.permission.RECORD_AUDIO || true
+                adb shell appops set com.edjo.reminder SYSTEM_ALERT_WINDOW allow || true
                 adb shell am force-stop com.edjo.reminder || true
                 sleep 2
-                adb shell am start -n com.edjo.reminder/.MainActivity --ez test_unpair true || true
-                sleep 3
+                adb shell am start -n com.edjo.reminder/.MainActivity --ez test_unpair true --ez test_gate_passed true || true
+                sleep 4
                 adb shell am force-stop com.edjo.reminder || true
                 sleep 2
                 adb shell am start -a android.intent.action.VIEW -d "edjo://pair?url=$REAL_BASE&code=$REAL_CODE" || true

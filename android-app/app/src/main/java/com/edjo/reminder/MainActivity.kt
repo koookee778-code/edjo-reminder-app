@@ -81,6 +81,9 @@ class MainActivity : ComponentActivity() {
         if (intent.getBooleanExtra("test_unpair", false)) {
             Prefs.clearPairing(this)
         }
+        if (intent.getBooleanExtra("test_gate_passed", false)) {
+            Prefs.setPermissionsGatePassed(this, true)
+        }
         // Lets CI point the app at a test agent and open the call screen.
         if (intent.hasExtra("test_server_url") || intent.hasExtra("test_token")) {
             Prefs.savePairing(

@@ -67,10 +67,14 @@ def main() -> int:
                 continue
             if best is None or b[3] > best[3]:
                 best = b
-        if best is None:
-            return 1
-        x, y = center(best)
-        print(f"{x} {y}")
+        if best is not None:
+            x, y = center(best)
+            print(f"{x} {y}")
+            return 0
+        # Compose icon buttons are often not exposed as clickable nodes in the
+        # accessibility tree, so fall back to the button that sits just above
+        # the label: 68dp button plus its 4dp gap, on a 440dpi screen.
+        print(f"{cx} {max(target[1] - 105, 0)}")
         return 0
 
     x, y = center(labels[0])
