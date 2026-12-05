@@ -41,39 +41,32 @@ def main() -> int:
     except Exception:
         return 1
 
-    labels = []
-    clickables = []
+    exact = []
+    partial = []
     for node in root.iter("node"):
         b = box(node.get("bounds", ""))
         if not b:
             continue
-        label = (node.get("text") or "") + " " + (node.get("content-desc") or "")
-        if needle in label:
-            labels.append(b)
-        if node.get("clickable") == "true":
-            clickables.append(b)
+        text = node.get("text") or ""
+        desc = node.get("content-desc") or ""
+        if needle in (text, desc):
+            exact.append(b)
+        elif needle in text or needle in desc:
+            partial.append(b)
 
+    # An exact label wins: "إرسال" also matches inside the status line
+    # "بيسجلك الآن — اضغط تاني للإرسال", and that is not the button.
+    labels = exact or partial
     if not labels:
         return 1
 
     if mode == "above":
+        # The icon button sits directly above its label: 68dp tall plus a 4dp gap
+        # on a 440dpi screen. Compose does not expose those buttons as clickable
+        # nodes, and any clickable container that does match is far too large to
+        # aim at, so the label geometry is the reliable pointer.
         target = labels[0]
         cx = (target[0] + target[2]) // 2
-        best = None
-        for b in clickables:
-            if b[3] > target[1]:
-                continue
-            if not (b[0] <= cx <= b[2]):
-                continue
-            if best is None or b[3] > best[3]:
-                best = b
-        if best is not None:
-            x, y = center(best)
-            print(f"{x} {y}")
-            return 0
-        # Compose icon buttons are often not exposed as clickable nodes in the
-        # accessibility tree, so fall back to the button that sits just above
-        # the label: 68dp button plus its 4dp gap, on a 440dpi screen.
         print(f"{cx} {max(target[1] - 105, 0)}")
         return 0
 

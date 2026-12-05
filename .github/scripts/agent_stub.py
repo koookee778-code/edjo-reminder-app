@@ -8,6 +8,7 @@ app has something to play. It is NOT the real agent.
 Usage: agent_stub.py [port]
 """
 import base64
+import hashlib
 import io
 import json
 import struct
@@ -23,13 +24,20 @@ def log(line: str) -> None:
         fh.write(line + "\n")
 
 
-def tiny_wav_b64() -> str:
+def tiny_wav_b64(seconds: float = 15.0) -> str:
+    """A tone long enough that CI can catch the app playing it.
+
+    The app writes the received bytes to its cache dir and plays them with
+    MediaPlayer, deleting the file when playback ends, so the reply has to last
+    long enough for a dumpsys and a copy of the file to happen mid-playback.
+    """
     buf = io.BytesIO()
     with wave.open(buf, "wb") as w:
         w.setnchannels(1)
         w.setsampwidth(2)
         w.setframerate(16000)
-        frames = b"".join(struct.pack("<h", int(2000 * ((i // 40) % 2 * 2 - 1))) for i in range(8000))
+        total = int(16000 * seconds)
+        frames = b"".join(struct.pack("<h", int(2000 * ((i // 40) % 2 * 2 - 1))) for i in range(total))
         w.writeframes(frames)
     return base64.b64encode(buf.getvalue()).decode()
 
@@ -96,6 +104,7 @@ def main() -> int:
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8787
     open(LOG, "w", encoding="utf-8").close()
     log(f"stub listening on {port}")
+    log(f"reply wav bytes={len(base64.b64decode(WAV))} md5={hashlib.md5(base64.b64decode(WAV)).hexdigest()}")
     ThreadingHTTPServer(("0.0.0.0", port), Handler).serve_forever()
     return 0
 
