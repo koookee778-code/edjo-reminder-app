@@ -59,8 +59,8 @@ jobs:
       # A fresh single-use pairing code is served by the agent side at
       # $EDJO_REAL_BASE/ci-code.txt when one has been minted; nothing secret is
       # ever committed here. EDJO_REAL_POLLS=0 skips the real-agent section.
-      EDJO_REAL_BASE: ""
-      EDJO_REAL_POLLS: "0"
+      EDJO_REAL_BASE: "https://xnstf-64-70-115-226.free.pinggy.net"
+      EDJO_REAL_POLLS: "60"
     defaults:
       run:
         working-directory: android-app
@@ -269,6 +269,8 @@ jobs:
             adb shell dumpsys audio > /tmp/audio-playback-3.txt || true
             adb shell run-as com.edjo.reminder ls -la cache > /tmp/app-cache-2.txt 2>/dev/null || true
             grep -nE "com.edjo.reminder|USAGE_VOICE_COMMUNICATION|AudioPlaybackConfiguration|player piid" /tmp/audio-playback-1.txt /tmp/audio-playback-2.txt /tmp/audio-playback-3.txt > /tmp/audio-playback-summary.txt 2>/dev/null || true
+            adb logcat -d -s EdjoVoice:I > /tmp/voice-timings.txt 2>/dev/null || true
+            cat /tmp/voice-timings.txt || true
             wc -l /tmp/audio-playback-summary.txt || true
 
             adb logcat -d > /tmp/call-log.txt || true
@@ -445,6 +447,7 @@ jobs:
             /tmp/app-cache-2.txt
             /tmp/reply-audio-received.bin
             /tmp/reply-audio-md5.txt
+            /tmp/voice-timings.txt
             /tmp/call-ui0b.xml
             /tmp/call-ui0c.xml
             /tmp/call-ui0d.xml
@@ -497,7 +500,7 @@ jobs:
           cp /tmp/overlay-ui-2.xml ci-evidence/overlay-ui-2.xml 2>/dev/null || true
           cp /tmp/unit-tests.log ci-evidence/unit-tests.log 2>/dev/null || true
           cp /tmp/unit-tests.rc ci-evidence/unit-tests.rc 2>/dev/null || true
-          for f in real-summary.txt real-health.txt real-pair-1.png real-pair-2.png real-call-1.png real-call-2.png real-call-3.png real-voice.json real-status.json real-call-log-tail.txt real-pair-ui.xml real-call-ui.xml real-call-ui2.xml real-call-ui3.xml real-call-ui4.xml call-reply.png call-ui0b.xml call-ui0c.xml call-ui0d.xml audio-playback-1.txt audio-playback-2.txt audio-playback-3.txt audio-playback-summary.txt flinger-playback-1.txt app-cache-1.txt app-cache-2.txt reply-audio-received.bin reply-audio-md5.txt; do
+          for f in real-summary.txt real-health.txt real-pair-1.png real-pair-2.png real-call-1.png real-call-2.png real-call-3.png real-voice.json real-status.json real-call-log-tail.txt real-pair-ui.xml real-call-ui.xml real-call-ui2.xml real-call-ui3.xml real-call-ui4.xml call-reply.png call-ui0b.xml call-ui0c.xml call-ui0d.xml audio-playback-1.txt audio-playback-2.txt audio-playback-3.txt audio-playback-summary.txt voice-timings.txt flinger-playback-1.txt app-cache-1.txt app-cache-2.txt reply-audio-received.bin reply-audio-md5.txt; do
             cp "/tmp/$f" "ci-evidence/$f" 2>/dev/null || true
           done
           adb shell dumpsys notification --noredact > ci-evidence/notif-dump-late.txt 2>/dev/null || true

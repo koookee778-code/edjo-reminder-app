@@ -130,6 +130,7 @@ class CallActivity : ComponentActivity() {
                 }
 
                 fun interruptEdjoNow() {
+                    android.util.Log.i("EdjoVoice", "playback-interrupted-by-user")
                     activeTurnEpoch++
                     GentleAudio.stopMp3()
                     ApiClient.cancelActiveVoiceCall()
@@ -177,11 +178,15 @@ class CallActivity : ComponentActivity() {
                 fun submitAudioFile(file: File, mimeType: String) {
                     val myEpoch = ++activeTurnEpoch
                     isProcessing = true
-                    statusLabel = "جاري الفهم والرد الفوري..."
+                    // The moment he stops talking the screen must say Edjo is listening,
+                    // never sit silent while the turn uploads and the reply is generated.
+                    statusLabel = "إدجو بيسمع..."
+                    android.util.Log.i("EdjoVoice", "turn-submit mime=$mimeType bytes=${file.length()}")
                     scope.launch {
                         val url = ApiClient.activeUrl(this@CallActivity)
                         val token = Prefs.deviceToken(this@CallActivity)
                         val res = ApiClient.sendVoiceFile(url, token, file, Prefs.activeVoice(this@CallActivity), mimeType)
+                        android.util.Log.i("EdjoVoice", "turn-response ok=${res.ok} audioBytes=${res.audioBytes?.size ?: 0}")
                         file.delete()
                         if (myEpoch != activeTurnEpoch) {
                             return@launch

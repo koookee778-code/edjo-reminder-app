@@ -116,6 +116,7 @@ object GentleAudio {
                     )
                     setDataSource(tmp.absolutePath)
                     setOnCompletionListener {
+                        android.util.Log.i("EdjoVoice", "playback-done")
                         isSpeaking = false
                         tmp.delete()
                         onDone()
@@ -128,6 +129,7 @@ object GentleAudio {
                     }
                     prepare()
                     start()
+                    android.util.Log.i("EdjoVoice", "playback-start bytes=${bytes.size}")
                 }
             } catch (_: Exception) {
                 isSpeaking = false
