@@ -40,9 +40,10 @@ def main() -> int:
         return 1
 
     x = left + int(width * 0.73)
-    # The pill row is the last row of the card: its centre sits just above the
-    # card's bottom padding, so a small fraction of the height from the bottom.
-    y = bottom - int(height * 0.065)
+    # The pill row is always the card's last row: its centre sits a fixed
+    # distance above the window's bottom edge (card padding + half a pill),
+    # measured at ~90px on a 440dpi 1080x2340 screen.
+    y = bottom - 90
     print(f"{x} {y}")
     return 0
 
