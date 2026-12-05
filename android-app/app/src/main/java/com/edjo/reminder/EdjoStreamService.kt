@@ -68,7 +68,7 @@ class EdjoStreamService : Service() {
         )
         val notif = NotificationCompat.Builder(this, CH_SERVICE)
             .setSmallIcon(android.R.drawable.ic_lock_idle_alarm)
-            .setContentTitle("تذكير إدجو نشط")
+            .setContentTitle("إدجو نشط")
             .setContentText("متصل لاستقبال التنبيهات والمكالمات والمنبهات")
             .setContentIntent(openIntent)
             .setOngoing(true)

@@ -269,7 +269,7 @@ class MainActivity : ComponentActivity() {
                 Text("إعداد الصلاحيات المطلوبة", color = preset.textPrimary, fontSize = 28.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(4.dp))
                 Text(
-                    "عشان تطبيق تذكير إدجو يشتغل بكفاءة زي Truecaller (مستطيل عائم + مكالمات + منبه الفجر بدون نت)، لازم توافق على الصلاحيات التالية:",
+                    "عشان تطبيق إدجو يشتغل بكفاءة زي Truecaller (مستطيل عائم + مكالمات + منبه الفجر بدون نت)، لازم توافق على الصلاحيات التالية:",
                     color = preset.textSecondary,
                     fontSize = 13.sp
                 )
@@ -417,7 +417,7 @@ class MainActivity : ComponentActivity() {
         ) {
             item {
                 Spacer(Modifier.height(14.dp))
-                Text("تذكير إدجو", color = preset.textPrimary, fontSize = 32.sp, fontWeight = FontWeight.Bold)
+                Text("إدجو", color = preset.textPrimary, fontSize = 32.sp, fontWeight = FontWeight.Bold)
                 Text("نسخة احترافية • تنبيهات تروكولر العائمة • مكالمات صوتية عبر Groq", color = preset.textSecondary, fontSize = 13.sp)
             }
 
@@ -671,7 +671,7 @@ class MainActivity : ComponentActivity() {
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Column {
-                        Text("تذكير إدجو", color = preset.textPrimary, fontSize = 26.sp, fontWeight = FontWeight.Bold)
+                        Text("إدجو", color = preset.textPrimary, fontSize = 26.sp, fontWeight = FontWeight.Bold)
                         Text(statusMsg, color = preset.textSecondary, fontSize = 12.sp)
                     }
                     Surface(

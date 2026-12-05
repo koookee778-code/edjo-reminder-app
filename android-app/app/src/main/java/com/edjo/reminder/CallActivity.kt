@@ -113,7 +113,7 @@ class CallActivity : ComponentActivity() {
                 var statusLabel by remember {
                     mutableStateOf(
                         if (isIncoming) {
-                            if (isMandatory) "منبه إجباري • رنين مستمر" else "مكالمة واردة عبر تذكير إدجو"
+                            if (isMandatory) "منبه إجباري • رنين مستمر" else "مكالمة واردة عبر إدجو"
                         } else {
                             "جاري الاتصال المباشر بـ إدجو..."
                         }
@@ -473,7 +473,7 @@ class CallActivity : ComponentActivity() {
                                     border = BorderStroke(1.dp, if (isMandatory) Color(0xFFFF3B30) else preset.accent)
                                 ) {
                                     Text(
-                                        text = if (isMandatory) "منبه ومكالمة إجبارية" else if (autoVadMode && callPhase == "connected") "مكالمة لايف حقيقية ●" else "تذكير إدجو الذكي",
+                                        text = if (isMandatory) "منبه ومكالمة إجبارية" else if (autoVadMode && callPhase == "connected") "مكالمة لايف حقيقية ●" else "إدجو",
                                         color = preset.textPrimary,
                                         fontSize = 11.sp,
                                         fontWeight = FontWeight.Bold,

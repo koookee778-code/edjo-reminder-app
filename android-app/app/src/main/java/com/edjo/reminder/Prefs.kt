@@ -131,7 +131,7 @@ object Prefs {
         return ReminderItem(
             id = o.optString("id"),
             kind = o.optString("kind", "reminder"),
-            title = o.optString("title", "تذكير إدجو"),
+            title = o.optString("title", "إدجو"),
             body = o.optString("body", ""),
             openingLine = o.optString("openingLine", ""),
             snoozeMinutes = o.optInt("snoozeMinutes", 5),
