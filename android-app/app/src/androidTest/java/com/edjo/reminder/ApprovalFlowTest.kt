@@ -94,7 +94,7 @@ class ApprovalFlowTest {
         ApprovalNotifier.show(ctx, sample("test_ci_expired", expiresInMs = -60_000L))
         val posted = nm.activeNotifications.firstOrNull { it.id == "test_ci_expired".hashCode() }
         assertNotNull("expired notification not posted", posted)
-        assertEquals(0, posted!!.notification.actions.size)
+        assertEquals(0, posted!!.notification.actions?.size ?: 0)
     }
 
     @Test
