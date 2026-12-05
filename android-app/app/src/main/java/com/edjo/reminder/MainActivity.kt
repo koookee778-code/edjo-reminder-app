@@ -84,6 +84,24 @@ class MainActivity : ComponentActivity() {
         if (intent.getBooleanExtra("test_gate_passed", false)) {
             Prefs.setPermissionsGatePassed(this, true)
         }
+        // CI pairing hook: the same ApiClient.pair() the pairing screen calls, without the UI.
+        val hookUrl = intent.getStringExtra("test_pair_url").orEmpty()
+        val hookCode = intent.getStringExtra("test_pair_code").orEmpty()
+        if (hookUrl.isNotBlank() && hookCode.isNotBlank()) {
+            Thread {
+                val res = kotlinx.coroutines.runBlocking {
+                    ApiClient.pair(hookUrl, hookCode, android.os.Build.MODEL ?: "Android")
+                }
+                android.util.Log.i(
+                    "EdjoVoice",
+                    "test-pair ok=${res.ok} tokenLen=${res.deviceToken.length} err=${res.error}"
+                )
+                if (res.ok) {
+                    Prefs.savePairing(this, hookUrl, res.deviceToken, res.agentName, "")
+                    startForegroundStream()
+                }
+            }.start()
+        }
         // Lets CI point the app at a test agent and open the call screen.
         if (intent.hasExtra("test_server_url") || intent.hasExtra("test_token")) {
             Prefs.savePairing(
