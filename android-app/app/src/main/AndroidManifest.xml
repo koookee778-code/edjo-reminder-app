@@ -50,6 +50,19 @@
             android:theme="@style/Theme.EdjoReminder" />
 
         <activity
+            android:name=".ProviderKeyActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:theme="@style/Theme.EdjoReminder">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="edjo" android:host="provider" />
+            </intent-filter>
+        </activity>
+
+        <activity
             android:name=".PinGateActivity"
             android:exported="false"
             android:excludeFromRecents="true"

@@ -151,6 +151,26 @@ class ApprovalRobolectricTest {
     }
 
     @Test
+    fun theProviderLinkOpensAKeyScreenAndRefusesWhenNotPaired() {
+        val intent = Intent(Intent.ACTION_VIEW, android.net.Uri.parse("edjo://provider?id=groq&name=Groq&event=evt_prov_1"))
+        val activity = Robolectric.buildActivity(ProviderKeyActivity::class.java, intent).setup().get()
+        val input = activity.findViewById<EditText>(R.id.provider_key_input)
+        assertNotNull("the provider key screen did not open from the link", input)
+
+        input.setText("sk-test-123")
+        activity.findViewById<Button>(R.id.provider_save).performClick()
+        org.robolectric.shadows.ShadowLooper.idleMainLooper()
+        Thread.sleep(300)
+        org.robolectric.shadows.ShadowLooper.idleMainLooper()
+
+        // Not paired in this test: it must say so, and the key must not be kept anywhere on the phone.
+        val status = activity.findViewById<TextView>(R.id.provider_status).text.toString()
+        assertTrue("no honest message shown: " + status, status.contains("مش مربوط"))
+        assertEquals("", Prefs.lastNote(ctx, "evt_prov_1"))
+        assertTrue("the key leaked into the ack record", !Prefs.lastAck(ctx).contains("sk-test"))
+    }
+
+    @Test
     fun silentSettingSwitchesToTheSilentChannel() {
         Prefs.setPaymentSoundEnabled(ctx, false)
         ApprovalNotifier.show(ctx, sample("test_robo_silent"))
