@@ -3,12 +3,16 @@ package com.edjo.reminder
 import android.app.NotificationManager
 import android.content.Context
 import android.content.Intent
+import android.os.Bundle
+import androidx.core.app.RemoteInput
 import android.widget.Button
 import android.widget.EditText
+import android.widget.TextView
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
@@ -34,6 +38,8 @@ class ApprovalRobolectricTest {
         Prefs.setPaymentSoundEnabled(ctx, true)
         Prefs.setPinSuggestionPending(ctx, false)
         Prefs.setLastAck(ctx, "")
+        // Robolectric has no sensor; production asks the phone, tests say what it should be.
+        Biometrics.overrideForTests = false
     }
 
     private fun sample(id: String) = ReminderItem(
@@ -56,14 +62,92 @@ class ApprovalRobolectricTest {
             it.channelId == ApprovalNotifier.CH_PAYMENT
         }
         assertNotNull("no notification posted on the payment channel", posted)
-        assertEquals(2, posted!!.actions.size)
+        assertEquals("two choices plus the direction box", 3, posted!!.actions.size)
         assertEquals("تأكيد الدفع ✅", posted.actions[0].title.toString())
+        assertEquals("تأكيد عدم الدفع ❌", posted.actions[1].title.toString())
 
         val channel = nm.getNotificationChannel(ApprovalNotifier.CH_PAYMENT)
         assertNotNull("payment channel missing", channel)
         assertEquals(NotificationManager.IMPORTANCE_HIGH, channel!!.importance)
         assertNotNull("payment channel has no sound", channel.sound)
         assertTrue("payment channel does not vibrate", channel.shouldVibrate())
+    }
+
+    @Test
+    fun theDirectionBoxIsOnTheNotificationAndAnswersWithoutOpeningTheApp() {
+        ApprovalNotifier.show(ctx, sample("test_robo_note"))
+        val nm = ctx.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+        val posted = shadowOf(nm).allNotifications.first { it.channelId == ApprovalNotifier.CH_PAYMENT }
+        val reply = posted.actions.last()
+        assertTrue("last action is not the direction box: " + reply.title, reply.title.toString().contains("توجيه"))
+        val inputs = reply.remoteInputs
+        assertNotNull("the direction action carries no text input", inputs)
+        assertEquals(ApprovalNotifier.REPLY_KEY, inputs!!.first().resultKey)
+    }
+
+    @Test
+    fun aTypedDirectionIsRecordedAsANoteAgainstTheEvent() {
+        val remote = RemoteInput.Builder(ApprovalNotifier.REPLY_KEY).setLabel("اكتب").build()
+        val intent = Intent(ctx, ActionReceiver::class.java).apply {
+            action = "com.edjo.reminder.TEST_NOTE"
+            putExtra("event_id", "test_robo_note_ack")
+            putExtra("action_type", "note")
+        }
+        val results = Bundle().apply { putCharSequence(ApprovalNotifier.REPLY_KEY, "خليها بكرة الصبح") }
+        RemoteInput.addResultsToIntent(arrayOf(remote), intent, results)
+
+        ActionReceiver().onReceive(ctx, intent)
+
+        val ack = Prefs.lastAck(ctx)
+        assertTrue("note was not acknowledged: " + ack, ack.contains("note"))
+        assertEquals("خليها بكرة الصبح", Prefs.lastNote(ctx, "test_robo_note_ack"))
+    }
+
+    @Test
+    fun theChoicesTheEventCarriesAreTheOnesShown() {
+        val item = sample("test_robo_choices").copy(
+            actions = listOf(
+                ActionChoice("approve", "ادفع"),
+                ActionChoice("decline", "متدفعش"),
+                ActionChoice("later", "بعدين")
+            )
+        )
+        ApprovalNotifier.show(ctx, item)
+        val nm = ctx.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+        val posted = shadowOf(nm).allNotifications.first { it.channelId == ApprovalNotifier.CH_PAYMENT }
+        assertEquals("ادفع", posted.actions[0].title.toString())
+        assertEquals("متدفعش", posted.actions[1].title.toString())
+    }
+
+    @Test
+    fun withoutAFingerprintOrAPinTheTypedCodeScreenIsTheGate() {
+        // Robolectric has no enrolled fingerprint, which is the same situation as a phone
+        // without one: the app must fall back to the typed code, never to "just approve".
+        Prefs.setPin(ctx, "4321")
+        val intent = Intent(ctx, PinGateActivity::class.java).apply {
+            putExtra("event_id", "test_robo_fallback")
+            putExtra("action_id", "approve")
+        }
+        val activity = Robolectric.buildActivity(PinGateActivity::class.java, intent).setup().get()
+        assertNotNull("the typed code screen did not appear", activity.findViewById<EditText>(R.id.pin_input))
+        assertTrue("gate closed itself without an answer", !activity.isFinishing)
+    }
+
+    @Test
+    fun whenThePhoneHasAFingerprintTheGateAsksForItFirst() {
+        Biometrics.overrideForTests = true
+        Prefs.setPin(ctx, "4321")
+        val intent = Intent(ctx, PinGateActivity::class.java).apply {
+            putExtra("event_id", "test_robo_bio")
+            putExtra("action_id", "approve")
+            putExtra("amount_text", "150.00 EGP")
+        }
+        val activity = Robolectric.buildActivity(PinGateActivity::class.java, intent).setup().get()
+        assertNotNull("fingerprint screen missing", activity.findViewById<TextView>(R.id.pin_bio_status))
+        assertNotNull("no way back to the typed code", activity.findViewById<Button>(R.id.pin_use_code))
+        assertNull("the typed code screen must not be shown first", activity.findViewById<EditText>(R.id.pin_input))
+        assertTrue("the gate approved without any check", Prefs.lastAck(ctx).isEmpty())
+        assertTrue("gate closed itself without an answer", !activity.isFinishing)
     }
 
     @Test

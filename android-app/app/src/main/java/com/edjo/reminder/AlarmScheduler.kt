@@ -4,6 +4,7 @@ import android.app.AlarmManager
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.content.BroadcastReceiver
+import androidx.core.app.RemoteInput
 import android.content.Context
 import android.content.Intent
 import android.os.Build
@@ -114,8 +115,21 @@ class ActionReceiver : BroadcastReceiver() {
         val body = intent.getStringExtra("body") ?: ""
         val mandatory = intent.getBooleanExtra("mandatory", false)
 
-        // Confirming a payment while a PIN is set goes through the PIN screen first.
-        if (actionId == "approve" && Prefs.hasPin(context)) {
+        // Free-text direction typed into the notification: send it, then show it on the card.
+        if (actionType == "note") {
+            val text = RemoteInput.getResultsFromIntent(intent)
+                ?.getCharSequence(ApprovalNotifier.REPLY_KEY)?.toString()?.trim().orEmpty()
+            if (text.isNotBlank()) {
+                EventAck.send(context, eventId, "note", note = text)
+                Prefs.loadEvents(context).firstOrNull { it.id == eventId }?.let { item ->
+                    runCatching { ApprovalNotifier.show(context, item, text) }
+                }
+            }
+            return
+        }
+
+        // Confirming a payment goes through the fingerprint / PIN screen first when either is set up.
+        if (actionId == "approve" && (Prefs.hasPin(context) || Biometrics.available(context))) {
             val gate = Intent(context, PinGateActivity::class.java).apply {
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
                 putExtra("event_id", eventId)

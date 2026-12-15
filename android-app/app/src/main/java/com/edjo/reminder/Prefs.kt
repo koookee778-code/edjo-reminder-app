@@ -91,6 +91,13 @@ object Prefs {
         sp(ctx).edit().putString("overlay_blocked", reason).apply()
     fun setLastAck(ctx: Context, value: String) = sp(ctx).edit().putString("last_ack", value).apply()
 
+    /** Last free-text direction he typed into a notification, kept so the card and the list can show it. */
+    fun setLastNote(ctx: Context, eventId: String, note: String) =
+        sp(ctx).edit().putString("last_note_" + eventId, note).apply()
+
+    fun lastNote(ctx: Context, eventId: String): String =
+        sp(ctx).getString("last_note_" + eventId, "").orEmpty()
+
     fun isPaired(ctx: Context): Boolean = (serverUrl(ctx).isNotBlank() || localUrl(ctx).isNotBlank()) && deviceToken(ctx).isNotBlank()
 
     fun savePairing(ctx: Context, url: String, token: String, agent: String, local: String = "") {

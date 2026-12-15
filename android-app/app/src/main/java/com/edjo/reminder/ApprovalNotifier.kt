@@ -9,19 +9,25 @@ import android.media.AudioAttributes
 import android.media.RingtoneManager
 import android.os.Build
 import androidx.core.app.NotificationCompat
+import androidx.core.app.RemoteInput
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
 /**
- * Payment / approval notifications: sound, two actions (confirm, decline),
- * optional PIN gate before the confirm is sent.
+ * Payment / approval notifications: sound, the choices Edjo sent (confirm, decline, or
+ * whatever the event carries), a free-text direction box, and the PIN / fingerprint gate
+ * before a confirmation is sent. Every action answers from the notification itself —
+ * the app never has to be open.
  */
 object ApprovalNotifier {
     const val CH_PAYMENT = "edjo_payments"
     const val CH_PAYMENT_SILENT = "edjo_payments_silent"
     const val CH_REMINDER = "edjo_reminders"
     const val CH_CALL = "edjo_calls"
+
+    /** Key the inline reply box writes into; the receiver reads it back with RemoteInput. */
+    const val REPLY_KEY = "edjo_note_text"
 
     fun ensureChannels(ctx: Context) {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return
@@ -43,7 +49,7 @@ object ApprovalNotifier {
         )
         nm.createNotificationChannel(
             NotificationChannel(CH_PAYMENT, "تأكيد الدفعات من إدجو", NotificationManager.IMPORTANCE_HIGH).apply {
-                description = "طلبات تأكيد الدفع من إدجو — صوت وأزرار تأكيد أو رفض"
+                description = "طلبات تأكيد الدفع من إدجو — صوت وأزرار تأكيد أو رفض وخانة توجيهات"
                 setSound(soundUri, attrs)
                 enableVibration(true)
                 vibrationPattern = longArrayOf(0, 250, 150, 250)
@@ -85,54 +91,69 @@ object ApprovalNotifier {
         )
     }
 
-    private fun approvePending(ctx: Context, item: ReminderItem): PendingIntent {
-        return if (Prefs.hasPin(ctx)) {
+    /** The choices this event carries, or the payment pair when it carries none. */
+    fun choicesFor(item: ReminderItem): List<ActionChoice> =
+        if (item.actions.isNotEmpty()) item.actions
+        else listOf(
+            ActionChoice("approve", "تأكيد الدفع ✅"),
+            ActionChoice("decline", "تأكيد عدم الدفع ❌")
+        )
+
+    /**
+     * Confirming goes through the fingerprint / PIN gate when one is set up;
+     * anything else answers straight from the notification.
+     */
+    private fun pendingFor(ctx: Context, item: ReminderItem, choice: ActionChoice): PendingIntent {
+        val needsGate = choice.id == "approve" && (Prefs.hasPin(ctx) || Biometrics.available(ctx))
+        return if (needsGate) {
             val i = Intent(ctx, PinGateActivity::class.java).apply {
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
                 putExtra("event_id", item.id)
-                putExtra("action_id", "approve")
-                putExtra("action_label", "تأكيد الدفع")
+                putExtra("action_id", choice.id)
+                putExtra("action_label", choice.label)
                 putExtra("title", item.title)
                 putExtra("body", item.body)
                 putExtra("amount_text", amountLine(item))
                 putExtra("merchant", item.merchant)
             }
             PendingIntent.getActivity(
-                ctx, (item.id + "pin").hashCode(), i,
+                ctx, (item.id + choice.id + "gate").hashCode(), i,
                 PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
             )
         } else {
             val i = Intent(ctx, ActionReceiver::class.java).apply {
                 putExtra("event_id", item.id)
                 putExtra("action_type", "action")
-                putExtra("action_id", "approve")
-                putExtra("action_label", "تأكيد الدفع")
+                putExtra("action_id", choice.id)
+                putExtra("action_label", choice.label)
                 putExtra("title", item.title)
                 putExtra("body", item.body)
             }
             PendingIntent.getBroadcast(
-                ctx, (item.id + "appr").hashCode(), i,
+                ctx, (item.id + choice.id).hashCode(), i,
                 PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
             )
         }
     }
 
-    private fun declinePending(ctx: Context, item: ReminderItem): PendingIntent {
+    /**
+     * The free-text direction box. Android hands the typed text back to the receiver
+     * through a mutable PendingIntent, so this one must stay FLAG_MUTABLE.
+     */
+    private fun replyPending(ctx: Context, item: ReminderItem): PendingIntent {
         val i = Intent(ctx, ActionReceiver::class.java).apply {
             putExtra("event_id", item.id)
-            putExtra("action_type", "action")
-            putExtra("action_id", "decline")
-            putExtra("action_label", "تأكيد عدم الدفع")
+            putExtra("action_type", "note")
             putExtra("title", item.title)
             putExtra("body", item.body)
         }
         return PendingIntent.getBroadcast(
-            ctx, (item.id + "decl").hashCode(), i,
-            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+            ctx, (item.id + "note").hashCode(), i,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_MUTABLE
         )
     }
 
-    fun show(ctx: Context, item: ReminderItem) {
+    fun show(ctx: Context, item: ReminderItem, sentNote: String? = null) {
         ensureChannels(ctx)
         val nm = ctx.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
         val now = System.currentTimeMillis()
@@ -150,6 +171,7 @@ object ApprovalNotifier {
         if (!android.provider.Settings.canDrawOverlays(ctx)) {
             lines.add("تنبيه: البطاقة العائمة غير مفعّلة — فعّل «العرض فوق التطبيقات» لـ إدجو من الإعدادات.")
         }
+        if (!sentNote.isNullOrBlank()) lines.add("توجيهك: " + sentNote + " ✓")
         val big = lines.joinToString("\n")
 
         val title = if (expired) "انتهت صلاحية طلب الدفع • إدجو"
@@ -178,8 +200,18 @@ object ApprovalNotifier {
             builder.setTimeoutAfter(item.expiresAtMs - now)
         }
         if (!expired) {
-            builder.addAction(0, "تأكيد الدفع ✅", approvePending(ctx, item))
-            builder.addAction(0, "تأكيد عدم الدفع ❌", declinePending(ctx, item))
+            // Two choices, then the direction box — all three answer without opening the app.
+            choicesFor(item).take(2).forEach { choice ->
+                builder.addAction(0, choice.label, pendingFor(ctx, item, choice))
+            }
+            val remoteInput = RemoteInput.Builder(REPLY_KEY)
+                .setLabel("اكتب توجيهاتك لإدجو…")
+                .build()
+            val reply = NotificationCompat.Action.Builder(0, "توجيه ✍️", replyPending(ctx, item))
+                .addRemoteInput(remoteInput)
+                .setAllowGeneratedReplies(true)
+                .build()
+            builder.addAction(reply)
         }
         nm.notify(item.id.hashCode(), builder.build())
     }
@@ -190,7 +222,7 @@ object ApprovalNotifier {
             id = "test_payment_" + (System.currentTimeMillis() / 1000),
             kind = "approval",
             title = "تأكيد دفع • إدجو",
-            body = "طلب تجريبي من إعدادات التطبيق — جرّب الصوت والأزرار ورمز التأكيد.",
+            body = "طلب تجريبي من إعدادات التطبيق — جرّب الصوت والأزرار وخانة التوجيهات ورمز التأكيد.",
             amount = "150.00",
             currency = "EGP",
             merchant = "متجر تجريبي (اختبار)",

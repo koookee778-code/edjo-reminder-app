@@ -216,13 +216,15 @@ object ApiClient {
         action: String,
         snoozeMinutes: Int? = null,
         actionId: String? = null,
-        actionLabel: String? = null
+        actionLabel: String? = null,
+        note: String? = null
     ): Boolean = withContext(Dispatchers.IO) {
         try {
             val payload = JSONObject().put("eventId", eventId).put("action", action)
             if (snoozeMinutes != null) payload.put("snoozeMinutes", snoozeMinutes)
             if (!actionId.isNullOrBlank()) payload.put("actionId", actionId)
             if (!actionLabel.isNullOrBlank()) payload.put("actionLabel", actionLabel)
+            if (!note.isNullOrBlank()) payload.put("note", note)
             val req = Request.Builder()
                 .url("${serverUrl.trimEnd('/')}/companion/ack")
                 .addHeader("Authorization", "Bearer $token")

@@ -17,13 +17,15 @@ object EventAck {
         action: String,
         actionId: String? = null,
         actionLabel: String? = null,
-        snoozeMinutes: Int? = null
+        snoozeMinutes: Int? = null,
+        note: String? = null
     ) {
         if (eventId.isBlank()) return
         val label = actionLabel ?: actionId ?: action
         val updated = Prefs.loadEvents(ctx).map { if (it.id == eventId) it.copy(status = label) else it }
         Prefs.saveEvents(ctx, updated)
         Prefs.setLastAck(ctx, "$eventId|$action|${actionId.orEmpty()}|$label")
+        if (!note.isNullOrBlank()) Prefs.setLastNote(ctx, eventId, note)
         if (actionId == "approve" && !Prefs.hasPin(ctx)) {
             // He confirmed a payment with no PIN: suggest one next time he opens the app.
             Prefs.setPinSuggestionPending(ctx, true)
@@ -39,7 +41,7 @@ object EventAck {
         if (token.isBlank() || eventId == "local_test" || eventId.startsWith("test_")) return
         CoroutineScope(Dispatchers.IO).launch {
             val url = ApiClient.activeUrl(ctx)
-            if (url.isNotBlank()) ApiClient.ack(url, token, eventId, action, snoozeMinutes, actionId, actionLabel)
+            if (url.isNotBlank()) ApiClient.ack(url, token, eventId, action, snoozeMinutes, actionId, actionLabel, note)
         }
     }
 }
