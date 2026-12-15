@@ -171,6 +171,15 @@ class ApprovalRobolectricTest {
     }
 
     @Test
+    fun aDownloadWithNoUsableLinkIsRefusedInsteadOfQueued() {
+        val dm = ctx.getSystemService(Context.DOWNLOAD_SERVICE) as android.app.DownloadManager
+        val before = shadowOf(dm).requestCount
+        val id = FileDownloader.start(ctx, ReminderItem(id = "test_dl_2", kind = "download", title = "x", body = "", url = "not-a-link"))
+        assertEquals("nothing should be queued for a bad link", 0L, id)
+        assertEquals(before, shadowOf(dm).requestCount)
+    }
+
+    @Test
     fun silentSettingSwitchesToTheSilentChannel() {
         Prefs.setPaymentSoundEnabled(ctx, false)
         ApprovalNotifier.show(ctx, sample("test_robo_silent"))

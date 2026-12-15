@@ -22,6 +22,9 @@ data class ReminderItem(
     val triggerAtMs: Long = 0L,
     val repeatDaily: Boolean = false,
     val actions: List<ActionChoice> = emptyList(),
+    /** For a download request: where the file lives and what to call it. */
+    val url: String = "",
+    val fileName: String = "",
     val createdAt: String = "",
     val status: String = "pending"
 )
@@ -151,6 +154,8 @@ object Prefs {
             triggerAtMs = o.optLong("triggerAtMs", 0L),
             repeatDaily = o.optBoolean("repeatDaily", false),
             actions = actions,
+            url = o.optString("url", ""),
+            fileName = o.optString("fileName", ""),
             createdAt = o.optString("createdAt", ""),
             status = o.optString("status", "pending")
         )

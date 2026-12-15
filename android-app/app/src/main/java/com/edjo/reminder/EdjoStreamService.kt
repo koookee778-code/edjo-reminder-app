@@ -158,7 +158,12 @@ class EdjoStreamService : Service() {
                         }
                         for (ev in pending.reversed()) {
                             if (handledPendingIds.add(ev.id)) {
-                                val t = if (ev.kind == "call") "incoming_call" else if (ev.kind == "alarm") "schedule_alarm" else "reminder"
+                                val t = when (ev.kind) {
+                                    "call" -> "incoming_call"
+                                    "alarm" -> "schedule_alarm"
+                                    "download" -> "download"
+                                    else -> "reminder"
+                                }
                                 handleServerEvent(t, Prefs.toJson(ev).toString())
                             }
                         }
@@ -235,6 +240,17 @@ class EdjoStreamService : Service() {
                 OfflineAlarmItem(item.id, item.title, item.body, item.triggerAtMs, item.repeatDaily, item.mandatory, item.snoozeMinutes)
             )
             if (type == "schedule_alarm") return
+        }
+
+        if (type == "download" || item.kind == "download") {
+            val id = FileDownloader.start(this, item)
+            if (id != 0L) {
+                Prefs.setLastAck(this, item.id + "|download|" + id + "|بدأ التنزيل")
+                StreamStatus.eventsVersion.value++
+            } else {
+                Prefs.setLastAck(this, item.id + "|download_failed|رابط غير صالح")
+            }
+            return
         }
 
         if (type == "incoming_call" || item.kind == "call") {
