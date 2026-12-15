@@ -1,0 +1,123 @@
+package com.edjo.reminder
+
+import android.content.Context
+import android.content.Intent
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.net.Uri
+import android.view.View
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.Robolectric
+import org.robolectric.Shadows.shadowOf
+import org.robolectric.annotation.Config
+import org.robolectric.annotation.GraphicsMode
+import java.io.File
+import java.io.FileOutputStream
+
+/**
+ * Draws the real screens from the app's own code into PNG files on the JVM, using the
+ * Android graphics stack (Robolectric native graphics) — no emulator, no mockup.
+ * What it draws is exactly the view tree the app builds.
+ */
+@RunWith(AndroidJUnit4::class)
+@Config(sdk = [33], qualifiers = "w411dp-h891dp-xxhdpi")
+@GraphicsMode(GraphicsMode.Mode.NATIVE)
+class RenderScreensTest {
+    private lateinit var ctx: Context
+
+    @Before
+    fun setUp() {
+        ctx = ApplicationProvider.getApplicationContext()
+        Prefs.setPin(ctx, null)
+        Biometrics.overrideForTests = null
+    }
+
+    private fun shoot(view: View, name: String) {
+        val w = 1080
+        val h = 2200
+        view.measure(
+            View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY),
+            View.MeasureSpec.makeMeasureSpec(h, View.MeasureSpec.EXACTLY)
+        )
+        view.layout(0, 0, w, h)
+        val bmp = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
+        val canvas = Canvas(bmp)
+        view.draw(canvas)
+        val dir = File("build/screenshots").apply { mkdirs() }
+        FileOutputStream(File(dir, "$name.png")).use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
+        println("wrote " + File(dir, "$name.png").absolutePath)
+    }
+
+    @Test
+    fun renderTypedCodeGate() {
+        Prefs.setPin(ctx, "4321")
+        Biometrics.overrideForTests = false
+        val intent = Intent(ctx, PinGateActivity::class.java).apply {
+            putExtra("event_id", "render_pin")
+            putExtra("action_id", "approve")
+            putExtra("action_label", "تأكيد الدفع")
+            putExtra("amount_text", "150.00 EGP")
+            putExtra("merchant", "متجر تجريبي")
+        }
+        val activity = Robolectric.buildActivity(PinGateActivity::class.java, intent).setup().get()
+        shadowOf(activity.mainLooper).idle()
+        shoot(activity.window.decorView, "1-pin-gate")
+    }
+
+    @Test
+    fun renderFingerprintGate() {
+        Prefs.setPin(ctx, "4321")
+        Biometrics.overrideForTests = true
+        val intent = Intent(ctx, PinGateActivity::class.java).apply {
+            putExtra("event_id", "render_bio")
+            putExtra("action_id", "approve")
+            putExtra("action_label", "تأكيد الدفع")
+            putExtra("amount_text", "150.00 EGP")
+            putExtra("merchant", "متجر تجريبي")
+        }
+        val activity = Robolectric.buildActivity(PinGateActivity::class.java, intent).setup().get()
+        shadowOf(activity.mainLooper).idle()
+        shoot(activity.window.decorView, "2-fingerprint-gate")
+    }
+
+    @Test
+    fun renderThePaymentNotificationBody() {
+        val item = ReminderItem(
+            id = "render_notif_1",
+            kind = "approval",
+            title = "تأكيد دفع • إدجو",
+            body = "طلب دفع من إدجو",
+            amount = "150.00",
+            currency = "EGP",
+            merchant = "متجر تجريبي",
+            reason = "اشتراك شهري",
+            expiresAtMs = System.currentTimeMillis() + 600_000L
+        )
+        ApprovalNotifier.show(ctx, item)
+        val nm = ctx.getSystemService(Context.NOTIFICATION_SERVICE) as android.app.NotificationManager
+        val posted = shadowOf(nm).allNotifications.first { it.channelId == ApprovalNotifier.CH_PAYMENT }
+        val remote = posted.contentView ?: posted.bigContentView
+        if (remote == null) {
+            println("notification contentView is not built under Robolectric - the notification chrome needs a device")
+            return
+        }
+        val parent = android.widget.FrameLayout(ctx)
+        val view = remote.apply(ctx, parent) ?: run {
+            println("notification contentView did not inflate under Robolectric")
+            return
+        }
+        shoot(view, "4-notification-body")
+    }
+
+    @Test
+    fun renderProviderKeyScreen() {
+        val intent = Intent(Intent.ACTION_VIEW, Uri.parse("edjo://provider?id=groq&name=Groq&event=evt_prov_1"))
+        val activity = Robolectric.buildActivity(ProviderKeyActivity::class.java, intent).setup().get()
+        shadowOf(activity.mainLooper).idle()
+        shoot(activity.window.decorView, "3-provider-key")
+    }
+}
