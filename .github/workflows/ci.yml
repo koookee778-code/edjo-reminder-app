@@ -127,9 +127,8 @@ jobs:
           disable-animations: true
           emulator-options: -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none
           script: |
-            cd android-app
             set +e
-            gradle connectedDebugAndroidTest --no-daemon --stacktrace > /tmp/androidTest.log 2>&1
+            gradle -p android-app connectedDebugAndroidTest --no-daemon --stacktrace > /tmp/androidTest.log 2>&1
             RC=$?
             echo "gradle rc=$RC"
             tail -120 /tmp/androidTest.log
@@ -218,9 +217,7 @@ jobs:
           script: |
             set -x
             mkdir -p shots
-            cd android-app
-            gradle assembleDebug --no-daemon
-            cd ..
+            gradle -p android-app assembleDebug --no-daemon
             APK=android-app/app/build/outputs/apk/debug/app-debug.apk
             adb install -r "$APK"
             adb shell pm grant com.edjo.reminder android.permission.POST_NOTIFICATIONS || true
