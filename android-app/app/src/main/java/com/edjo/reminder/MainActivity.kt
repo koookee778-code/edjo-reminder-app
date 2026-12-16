@@ -1350,23 +1350,30 @@ class MainActivity : ComponentActivity() {
         val lastReply = messages.lastOrNull()?.takeIf { it.role == "edjo" }?.text.orEmpty()
         val mood = when {
             busy -> EdjoMood.THINK
-            draft.isNotBlank() -> EdjoMood.WAVE
+            draft.isNotBlank() -> EdjoMood.HELLO
             lastReply.isNotBlank() -> moodFromReply(lastReply)
             else -> EdjoMood.IDLE
         }
         val moodLine = when (mood) {
             EdjoMood.THINK -> "إدجو بيفكر…"
-            EdjoMood.WAVE -> "إدجو بيسمعك…"
+            EdjoMood.HELLO -> "إدجو بيسمعك…"
+            EdjoMood.LISTEN -> "إدجو بيسمعك…"
+            EdjoMood.TALK -> "إدجو بيتكلم…"
             EdjoMood.HAPPY -> "إدجو مبسوط"
+            EdjoMood.LOVE -> "إدجو بيحبك"
             EdjoMood.SAD -> "إدجو متأثر"
             EdjoMood.ANGRY -> "إدجو مش مبسوط"
-            EdjoMood.LOVE -> "إدجو بيحبك"
+            EdjoMood.SUCCESS -> "تم بنجاح"
+            EdjoMood.FAIL -> "حصلت مشكلة"
+            EdjoMood.LOADING -> "بيحمّل…"
+            EdjoMood.BROWSING -> "بيدوّر…"
+            EdjoMood.READING -> "بيقرا ملف…"
             EdjoMood.IDLE -> "إدجو معاك"
         }
 
         Column(modifier.fillMaxSize().padding(horizontal = 14.dp)) {
             Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-                EdjoRobot(mood = mood, modifier = Modifier.size(52.dp))
+                EdjoRobot(mood = mood, modifier = Modifier.size(84.dp))
                 Spacer(Modifier.width(10.dp))
                 Column(Modifier.weight(1f)) {
                     Text(

@@ -28,20 +28,22 @@ class RobotFramesTest {
     @Test
     fun drawTheRobotStateSheet() {
         val cell = 320
-        val frames: List<Pair<String, (androidx.compose.ui.graphics.drawscope.DrawScope) -> Unit>> = listOf(
-            "idle" to { d -> d.drawEdjoRobotFrame(EdjoMood.IDLE, 1f, 1f, 0f, 0f) },
-            "breath" to { d -> d.drawEdjoRobotFrame(EdjoMood.IDLE, 1.018f, 1f, 1.6f, 0f) },
-            "blink half" to { d -> d.drawEdjoRobotFrame(EdjoMood.IDLE, 1f, 0.45f, 0f, 0f) },
-            "blink shut" to { d -> d.drawEdjoRobotFrame(EdjoMood.IDLE, 1f, 0.06f, 0f, 0f) },
-            "wave" to { d -> d.drawEdjoRobotFrame(EdjoMood.WAVE, 1f, 1f, 0f, -38f) },
-            "think" to { d -> d.drawEdjoRobotFrame(EdjoMood.THINK, 1f, 1f, 0f, 0f) },
-            "happy" to { d -> d.drawEdjoRobotFrame(EdjoMood.HAPPY, 1f, 1f, 0f, 0f) },
-            "angry" to { d -> d.drawEdjoRobotFrame(EdjoMood.ANGRY, 1f, 1f, 0f, 0f) },
-            "sad" to { d -> d.drawEdjoRobotFrame(EdjoMood.SAD, 1f, 1f, 0f, 0f) },
-            "love" to { d -> d.drawEdjoRobotFrame(EdjoMood.LOVE, 1f, 1f, 0f, 0f) }
+        val moods = listOf(
+            EdjoMood.IDLE, EdjoMood.HELLO, EdjoMood.LISTEN, EdjoMood.THINK, EdjoMood.TALK,
+            EdjoMood.HAPPY, EdjoMood.LOVE, EdjoMood.ANGRY, EdjoMood.SAD,
+            EdjoMood.SUCCESS, EdjoMood.FAIL, EdjoMood.LOADING, EdjoMood.BROWSING, EdjoMood.READING
         )
-        val cols = 5
-        val rows = 2
+        val frames = ArrayList<Pair<String, (androidx.compose.ui.graphics.drawscope.DrawScope) -> Unit>>()
+        moods.forEach { m ->
+            val pose = poseFor(m)
+            frames.add(m.name to { d: androidx.compose.ui.graphics.drawscope.DrawScope -> d.drawEdjoRobotFrame(pose, 40f) })
+        }
+        val half = poseFor(EdjoMood.IDLE).copy(eyeOpen = 0.45f)
+        val shut = poseFor(EdjoMood.IDLE).copy(eyeOpen = 0.05f)
+        frames.add("blink half" to { d: androidx.compose.ui.graphics.drawscope.DrawScope -> d.drawEdjoRobotFrame(half) })
+        frames.add("blink shut" to { d: androidx.compose.ui.graphics.drawscope.DrawScope -> d.drawEdjoRobotFrame(shut) })
+        val cols = 4
+        val rows = (frames.size + cols - 1) / cols
         val bmp = Bitmap.createBitmap(cell * cols, cell * rows, Bitmap.Config.ARGB_8888)
         val androidCanvas = android.graphics.Canvas(bmp)
         androidCanvas.drawColor(android.graphics.Color.parseColor("#0B1220"))

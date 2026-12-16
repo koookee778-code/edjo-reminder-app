@@ -667,12 +667,12 @@ class CallActivity : ComponentActivity() {
                                             EdjoRobot(
                                                 mood = when {
                                                     isProcessing -> EdjoMood.THINK
-                                                    isSpeakingReply -> EdjoMood.HAPPY
-                                                    isHearingSpeech -> EdjoMood.IDLE
-                                                    callPhase == "ringing" -> EdjoMood.WAVE
+                                                    isSpeakingReply -> EdjoMood.TALK
+                                                    isHearingSpeech -> EdjoMood.LISTEN
+                                                    callPhase == "ringing" -> EdjoMood.HELLO
                                                     else -> EdjoMood.IDLE
                                                 },
-                                                modifier = Modifier.size(120.dp)
+                                                modifier = Modifier.size(150.dp)
                                             )
                                         }
                                     }
