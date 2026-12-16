@@ -158,6 +158,45 @@ class RenderScreensTest {
     }
 
     @Test
+    fun renderTheDownloadsTab() {
+        val app = ApplicationProvider.getApplicationContext<android.app.Application>()
+        shadowOf(app).grantPermissions(
+            android.Manifest.permission.POST_NOTIFICATIONS,
+            android.Manifest.permission.RECORD_AUDIO
+        )
+        org.robolectric.shadows.ShadowSettings.setCanDrawOverlays(true)
+        Prefs.setPermissionsGatePassed(ctx, true)
+        Prefs.savePairing(ctx, "http://127.0.0.1:9", "test-token", "إدجو")
+        DownloadStore.save(
+            ctx,
+            listOf(
+                DownloadRecord(
+                    id = "dm_1", url = "https://example.com/lecture.mp4", fileName = "محاضرة الفيزياء.mp4",
+                    status = "running", bytes = 42_000_000, totalBytes = 120_000_000, attempts = 1,
+                    deviceLabel = "model=SM-A125F"
+                ),
+                DownloadRecord(
+                    id = "dm_2", url = "https://example.com/app.apk", fileName = "تطبيق الملاحظات.apk",
+                    status = "done", bytes = 18_400_000, totalBytes = 18_400_000,
+                    localPath = "file:///storage/emulated/0/Download/app.apk"
+                ),
+                DownloadRecord(
+                    id = "dm_3", url = "https://broken.example/mix.mp3", fileName = "أغنية.mp3",
+                    status = "failed", attempts = 3, lastError = "فشل من المصدر (404)"
+                ),
+                DownloadRecord(
+                    id = "dm_4", url = "https://example.com/notes.pdf", fileName = "ملاحظات.pdf",
+                    status = "on_computer", target = DownloadTarget.COMPUTER
+                )
+            )
+        )
+        val intent = Intent(ctx, MainActivity::class.java).putExtra("tab", "downloads")
+        val activity = Robolectric.buildActivity(MainActivity::class.java, intent).setup().get()
+        shadowOf(activity.mainLooper).idle()
+        shoot(activity.window.decorView, "8-downloads-tab")
+    }
+
+    @Test
     fun renderProviderKeyScreen() {
         val intent = Intent(Intent.ACTION_VIEW, Uri.parse("edjo://provider?id=groq&name=Groq&event=evt_prov_1"))
         val activity = Robolectric.buildActivity(ProviderKeyActivity::class.java, intent).setup().get()

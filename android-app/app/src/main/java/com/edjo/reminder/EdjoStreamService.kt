@@ -243,6 +243,21 @@ class EdjoStreamService : Service() {
         }
 
         if (type == "download" || item.kind == "download") {
+            val toComputer = item.target.equals("computer", true)
+            DownloadStore.upsert(
+                this,
+                DownloadRecord(
+                    id = item.id,
+                    url = item.url,
+                    fileName = item.fileName.ifBlank { item.title },
+                    target = if (toComputer) DownloadTarget.COMPUTER else DownloadTarget.PHONE,
+                    status = if (toComputer) "on_computer" else "queued",
+                    startedAtMs = System.currentTimeMillis(),
+                    deviceLabel = DeviceInfo.summary()
+                )
+            )
+            StreamStatus.eventsVersion.value++
+            if (toComputer) return
             val id = FileDownloader.start(this, item)
             if (id != 0L) {
                 Prefs.setLastAck(this, item.id + "|download|" + id + "|بدأ التنزيل")

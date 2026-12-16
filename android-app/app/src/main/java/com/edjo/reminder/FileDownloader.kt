@@ -16,6 +16,19 @@ object FileDownloader {
     var lastError: String = ""
         private set
 
+    /** Starts a record from the store (used for retries and alternative sources). */
+    fun startRecord(ctx: Context, record: DownloadRecord): Long {
+        val item = ReminderItem(
+            id = record.id, kind = "download", title = record.fileName,
+            body = "", url = record.url, fileName = record.fileName
+        )
+        val dmId = start(ctx, item)
+        if (dmId != 0L) {
+            DownloadStore.upsert(ctx, record.copy(id = "dm_" + dmId, status = "running", startedAtMs = System.currentTimeMillis()))
+        }
+        return dmId
+    }
+
     /** Queues the download and returns its id, or 0 when the request makes no sense. */
     fun start(ctx: Context, item: ReminderItem): Long {
         val url = item.url.trim()

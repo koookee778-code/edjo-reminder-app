@@ -542,7 +542,13 @@ class MainActivity : ComponentActivity() {
     ) {
         // A link or a notification can open the chat directly: edjo://app?tab=chat
         var tab by remember {
-            mutableIntStateOf(if (intent?.getStringExtra("tab") == "chat") 3 else 0)
+            mutableIntStateOf(
+                when (intent?.getStringExtra("tab")) {
+                    "chat" -> 3
+                    "downloads" -> 4
+                    else -> 0
+                }
+            )
         }
         val connected by StreamStatus.connected.collectAsState()
         val statusMsg by StreamStatus.lastSyncMessage.collectAsState()
@@ -571,6 +577,7 @@ class MainActivity : ComponentActivity() {
                             BottomTabItem(preset, "الأوامر", Icons.Rounded.Mic, tab == 1) { tab = 1 }
                             BottomTabItem(preset, "الأصوات", Icons.Rounded.Tune, tab == 2) { tab = 2 }
                             BottomTabItem(preset, "الدردشة", Icons.Rounded.Chat, tab == 3) { tab = 3 }
+                            BottomTabItem(preset, "تحميلات", Icons.Rounded.Download, tab == 4) { tab = 4 }
                         }
                     }
                 }
@@ -624,6 +631,7 @@ class MainActivity : ComponentActivity() {
                 1 -> QuickCommandTab(preset = preset, modifier = Modifier.padding(inner))
 
                 3 -> ChatTab(preset = preset, modifier = Modifier.padding(inner))
+                4 -> DownloadsTab(preset = preset, modifier = Modifier.padding(inner))
                 2 -> VoicesAndThemesTab(
                     preset = preset,
                     modifier = Modifier.padding(inner),
@@ -654,15 +662,17 @@ class MainActivity : ComponentActivity() {
                 modifier = Modifier.padding(horizontal = 10.dp, vertical = 9.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                Icon(icon, null, tint = fg, modifier = Modifier.size(18.dp))
-                Spacer(Modifier.width(5.dp))
-                Text(
-                    label,
-                    color = fg,
-                    fontSize = 11.sp,
-                    maxLines = 1,
-                    fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium
-                )
+                Icon(icon, null, tint = fg, modifier = Modifier.size(if (selected) 18.dp else 20.dp))
+                if (selected) {
+                    Spacer(Modifier.width(6.dp))
+                    Text(
+                        label,
+                        color = fg,
+                        fontSize = 11.sp,
+                        maxLines = 1,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
             }
         }
     }
@@ -1320,6 +1330,107 @@ class MainActivity : ComponentActivity() {
                         }
                     }
                 }
+            }
+        }
+    }
+
+    @Composable
+    private fun DownloadsTab(preset: ProGlassPreset, modifier: Modifier) {
+        val ctx = this@MainActivity
+        var records by remember { mutableStateOf(DownloadStore.all(ctx)) }
+        var tick by remember { mutableIntStateOf(0) }
+
+        LaunchedEffect(tick) {
+            repeat(20) {
+                records = DownloadStore.all(ctx)
+                kotlinx.coroutines.delay(1500)
+            }
+        }
+
+        Column(modifier.fillMaxSize().padding(horizontal = 14.dp)) {
+            Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    "التحميلات",
+                    color = preset.textPrimary,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 18.sp,
+                    modifier = Modifier.weight(1f)
+                )
+                TextButton(onClick = { tick++ }) {
+                    Text("تحديث", color = preset.accent, fontSize = 12.sp)
+                }
+            }
+            if (records.isEmpty()) {
+                Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
+                    Text(
+                        "مفيش تحميلات لسه. قول لإدجو «نزّل لي …» وهتلاقي كل حاجة هنا بحالتها.",
+                        color = preset.textSecondary,
+                        fontSize = 13.sp,
+                        textAlign = TextAlign.Center
+                    )
+                }
+            } else {
+                LazyColumn(Modifier.weight(1f).fillMaxWidth()) {
+                    items(records) { r -> DownloadRow(preset, r) }
+                }
+            }
+        }
+    }
+
+    @Composable
+    private fun DownloadRow(preset: ProGlassPreset, r: DownloadRecord) {
+        val statusText = when (r.status) {
+            "done" -> "خلص ✓"
+            "running" -> "جاري"
+            "failed" -> "فشل"
+            "on_computer" -> "بيتنزّل على الكمبيوتر"
+            "queued" -> "في الانتظار"
+            else -> r.status
+        }
+        val statusColor = when (r.status) {
+            "done" -> Color(0xFF3DDC84)
+            "failed" -> Color(0xFFFF6B6B)
+            "on_computer" -> Color(0xFFFFB020)
+            else -> preset.accent
+        }
+        ProGlassCard(preset = preset, modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text(r.fileName.ifBlank { r.url }, color = preset.textPrimary, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+                    Text(
+                        statusText + " · " + (if (r.target == DownloadTarget.COMPUTER) "على الكمبيوتر" else "على التليفون"),
+                        color = statusColor,
+                        fontSize = 11.sp
+                    )
+                }
+                if (r.status == "done") {
+                    TextButton(onClick = { DownloadReceiver.openFile(this@MainActivity, r) }) {
+                        Text("افتح", color = preset.accent, fontSize = 12.sp)
+                    }
+                }
+            }
+            if (r.totalBytes > 0 && r.status != "done") {
+                Spacer(Modifier.height(6.dp))
+                LinearProgressIndicator(
+                    progress = { r.progress / 100f },
+                    modifier = Modifier.fillMaxWidth(),
+                    color = preset.accent
+                )
+                Text(
+                    StorageAdvisor.humanSize(r.bytes) + " من " + StorageAdvisor.humanSize(r.totalBytes) + " · " + r.progress + "%",
+                    color = preset.textSecondary,
+                    fontSize = 10.sp
+                )
+            }
+            if (r.status == "on_computer") {
+                Text(
+                    "التنزيل ده بينفّذه إدجو على الكمبيوتر، مش التطبيق — التطبيق بيعرض حالته بس.",
+                    color = preset.textSecondary,
+                    fontSize = 10.sp
+                )
+            }
+            if (r.lastError.isNotBlank()) {
+                Text("آخر خطأ: " + r.lastError + " · محاولات " + r.attempts, color = Color(0xFFFFB020), fontSize = 10.sp)
             }
         }
     }

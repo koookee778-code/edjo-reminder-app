@@ -25,6 +25,8 @@ data class ReminderItem(
     /** For a download request: where the file lives and what to call it. */
     val url: String = "",
     val fileName: String = "",
+    /** For downloads: "phone" (default) or "computer". */
+    val target: String = "phone",
     val createdAt: String = "",
     val status: String = "pending"
 )
@@ -168,6 +170,7 @@ object Prefs {
             actions = actions,
             url = o.optString("url", ""),
             fileName = o.optString("fileName", ""),
+            target = o.optString("target", "phone"),
             createdAt = o.optString("createdAt", ""),
             status = o.optString("status", "pending")
         )
