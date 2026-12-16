@@ -11,4 +11,12 @@ package com.edjo.reminder
 object EdjoLook {
     /** The 3D head. Off by default; the 2D robot is the character users see. */
     const val USE_3D_HEAD = false
+
+    /**
+     * The packed Lottie face (agent-face, MIT). Off since Dec 16: Mido looked at it and said the
+     * eyes read as big circles, not EMO's eyes. The drawn screen in [EdjoFaceScreen] is what the
+     * app shows now, because its eye geometry is the measured one and every state comes from
+     * [EdjoFaceSpec]. The pack and its 94 states stay in assets/face, unused, behind this flag.
+     */
+    const val USE_LOTTIE_PACK = false
 }

@@ -5,12 +5,17 @@ import androidx.compose.ui.graphics.Color
 /**
  * The face, in one place.
  *
- * Mido's direction: the face should read like EMO's — a dark screen, two big eyes that carry the
- * whole expression, no small decoration, and lots of short animation. The numbers below come
- * from the face spec document (canvas 1000x1000, eyes 32% x 38% with a 12% gap centred at 44%
- * height, mouth hidden by default at 22% x 8% on 72% height, transitions 180-320 ms on
- * cubic-bezier(0.22, 0.61, 0.36, 1), blink 120-160 ms every 3-7 s, saccades +/-6% / +/-4% every
- * 1.2-3.5 s, breathing 100% -> 102.5% every 2.4 s).
+ * Mido's direction (Dec 16, second pass): the eyes must be EMO's shape exactly, not circles and
+ * not big. The eye numbers below are measured from LivingAI's own EMO renders, not estimated:
+ * a front-facing render (living.ai/wp-content/uploads/2020/12/Details03.jpg, the neutral face)
+ * gives eyes of 16x16 px in a 63 px screen, a 7 px gap and a corner radius of 4.3 px, and the
+ * same proportions hold on the 6x upscale (97x97 eyes, 39 px gap, 28-30 px corner). So: square
+ * eyes, side 0.25 of the screen, gap 0.44 of an eye, corners 0.30 of an eye, centred at 49% of
+ * the screen height. The eye colour is the cyan the renders show, RGB 32/250/253.
+ *
+ * Motion keeps the earlier spec (transitions 180-320 ms on cubic-bezier(0.22, 0.61, 0.36, 1),
+ * blink 120-160 ms every 3-7 s, saccades +/-6% / +/-4% every 1.2-3.5 s, breathing 100% -> 102.5%
+ * every 2.4 s).
  *
  * The robot itself (head, ears, body) does not change here; this is the face only.
  */
@@ -26,6 +31,8 @@ data class EdjoFaceSpec(
     val eyeHeight: Float,
     val eyeGap: Float,
     val eyeCentreY: Float,
+    /** the corner radius, as a fraction of the eye's width: 0.5 is a capsule, 0.3 is EMO's squircle */
+    val eyeCorner: Float,
     val eyeOutline: Float,
     val eyeGlow: Float,
     val shine: Float,
@@ -50,15 +57,16 @@ data class EdjoFaceSpec(
     companion object {
         /** The face Edjo draws everywhere. Change it here and every screen follows. */
         val Emo = EdjoFaceSpec(
-            screen = Color(0xFF0B0B14),
+            screen = Color(0xFF050506),
             vignette = Color(0xFF000000),
             glow = Color(0xFF7C4DFF),
-            eyeTop = Color(0xFFFFFFFF),
-            eyeBottom = Color(0xFFC9B8FF),
-            eyeWidth = 0.32f,
-            eyeHeight = 0.38f,
-            eyeGap = 0.12f,
-            eyeCentreY = 0.44f,
+            eyeTop = Color(0xFFE8FFFF),
+            eyeBottom = Color(0xFF20FAFD),
+            eyeWidth = 0.25f,
+            eyeHeight = 0.25f,
+            eyeGap = 0.11f,
+            eyeCentreY = 0.49f,
+            eyeCorner = 0.30f,
             eyeOutline = 0.02f,
             eyeGlow = 0.06f,
             shine = 0.04f,

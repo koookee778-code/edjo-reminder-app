@@ -39,6 +39,23 @@ data class ProGlassPreset(
 )
 
 val PRO_GLASS_PRESETS = listOf(
+    // Mido, Dec 16: the app is black, not blue. The neon is a touch (an edge, a dot, a
+    // progress line), never a background. This is the default.
+    ProGlassPreset(
+        id = "black",
+        labelAr = "أسود نيون",
+        bgTop = Color(0xFF000000),
+        bgBottom = Color(0xFF07070A),
+        orbA = Color(0x0A20FAFD),
+        orbB = Color(0x00000000),
+        cardFill = Color(0xFF0E0E12),
+        cardBorder = Color(0xFF23232B),
+        accent = Color(0xFF20FAFD),
+        secondaryAccent = Color(0xFF7C4DFF),
+        textPrimary = Color(0xFFF4F6F8),
+        textSecondary = Color(0xFF9A9AA6),
+        isDark = true
+    ),
     ProGlassPreset(
         id = "midnight",
         labelAr = "أزرق تروكولر الليلي",

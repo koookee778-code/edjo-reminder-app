@@ -566,7 +566,7 @@ class MainActivity : ComponentActivity() {
                 ) {
                     Surface(
                         shape = RoundedCornerShape(28.dp),
-                        color = if (preset.isDark) Color(0xE6101E38) else Color(0xF5FFFFFF),
+                        color = if (preset.isDark) Color(0xF00B0B0E) else Color(0xF5FFFFFF),
                         border = BorderStroke(1.dp, preset.cardBorder),
                         shadowElevation = 10.dp
                     ) {
@@ -653,10 +653,11 @@ class MainActivity : ComponentActivity() {
         selected: Boolean,
         onClick: () -> Unit
     ) {
-        val fg = if (selected) Color.White else preset.textSecondary
+        // the neon is the mark, not the surface: a tinted pill with a cyan icon and label
+        val fg = if (selected) preset.accent else preset.textSecondary
         Surface(
             shape = RoundedCornerShape(20.dp),
-            color = if (selected) preset.accent else Color.Transparent,
+            color = if (selected) preset.accent.copy(alpha = 0.12f) else Color.Transparent,
             modifier = Modifier.clickable(onClick = onClick)
         ) {
             Row(
@@ -1444,6 +1445,18 @@ class MainActivity : ComponentActivity() {
         var draft by remember { mutableStateOf("") }
         var busy by remember { mutableStateOf(false) }
         var note by remember { mutableStateOf("") }
+        // the turn clock the face reads: when the message left, when the answer landed, and a
+        // ticker so the "done" moment can end on its own without anything else changing
+        var sentAt by remember { mutableStateOf(0L) }
+        var repliedAt by remember { mutableStateOf(0L) }
+        var replyChars by remember { mutableStateOf(0) }
+        var nowMs by remember { mutableStateOf(System.currentTimeMillis()) }
+        LaunchedEffect(Unit) {
+            while (true) {
+                nowMs = System.currentTimeMillis()
+                kotlinx.coroutines.delay(250)
+            }
+        }
 
         suspend fun refresh() {
             val r = ChatStore.sync(ctx)
@@ -1481,8 +1494,17 @@ class MainActivity : ComponentActivity() {
                 licenceCtx.assets.open("face/NOTICE.txt").bufferedReader().use { it.readText() }
             }.getOrDefault("agent-face — MIT License — https://github.com/oyekamal/agent-face")
         }
+        val phase = EdjoFaceFlow.phaseAt(
+            now = nowMs,
+            sentAt = sentAt,
+            repliedAt = repliedAt,
+            speakMs = EdjoFaceFlow.speakMs(replyChars),
+            audioPlaying = false
+        )
         val mood = when {
-            busy -> EdjoMood.thinking
+            phase == EdjoFaceFlow.Phase.THINKING || busy -> EdjoMood.thinking
+            phase == EdjoFaceFlow.Phase.SPEAKING -> EdjoMood.speaking
+            phase == EdjoFaceFlow.Phase.DONE -> EdjoMood.done
             draft.isNotBlank() -> EdjoMood.greeting
             lastReply.isNotBlank() -> moodFromReply(lastReply)
             // nothing to say, so the face shows the phone itself instead of an error message
@@ -1654,14 +1676,24 @@ class MainActivity : ComponentActivity() {
                         draft = ""
                         scope.launch {
                             busy = true
+                            sentAt = System.currentTimeMillis()
+                            repliedAt = 0L
                             val r = ChatStore.send(ctx, t)
                             messages = ChatStore.cached(ctx)
                             if (!r.ok && r.message.isNotBlank()) note = r.message
+                            val answer = ChatStore.cached(ctx).lastOrNull { it.role == "edjo" }
+                            replyChars = answer?.text?.length ?: 0
+                            repliedAt = System.currentTimeMillis()
                             busy = false
                         }
                     },
-                    shape = RoundedCornerShape(12.dp)
-                ) { Text("ابعت", color = Color.White, fontWeight = FontWeight.Bold) }
+                    shape = RoundedCornerShape(12.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = Color(0xFF101014),
+                        contentColor = preset.accent
+                    ),
+                    border = BorderStroke(1.dp, preset.accent.copy(alpha = 0.5f))
+                ) { Text("ابعت", fontWeight = FontWeight.Bold) }
             }
         }
     }
@@ -1680,7 +1712,7 @@ class MainActivity : ComponentActivity() {
                 Box(
                     Modifier
                         .background(
-                            if (mine) preset.accent.copy(alpha = 0.22f) else Color(0xFF16233B),
+                            if (mine) preset.accent.copy(alpha = 0.16f) else Color(0xFF14141A),
                             RoundedCornerShape(14.dp)
                         )
                         .padding(horizontal = 12.dp, vertical = 8.dp)

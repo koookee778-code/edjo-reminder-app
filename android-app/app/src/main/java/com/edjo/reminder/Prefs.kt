@@ -50,7 +50,7 @@ object Prefs {
     fun localUrl(ctx: Context): String = sp(ctx).getString("local_url", "") ?: ""
     fun deviceToken(ctx: Context): String = sp(ctx).getString("device_token", "") ?: ""
     fun agentName(ctx: Context): String = sp(ctx).getString("agent_name", "إدجو") ?: "إدجو"
-    fun themeId(ctx: Context): String = sp(ctx).getString("theme_id", "midnight") ?: "midnight"
+    fun themeId(ctx: Context): String = sp(ctx).getString("theme_id", "black") ?: "black"
     fun overlayAlpha(ctx: Context): Float = sp(ctx).getFloat("overlay_alpha", 0.90f)
     fun gentleToneEnabled(ctx: Context): Boolean = sp(ctx).getBoolean("gentle_tone", true)
     fun activeVoice(ctx: Context): String = sp(ctx).getString("active_voice", "abdullah") ?: "abdullah"

@@ -515,7 +515,9 @@ private fun DrawScope.drawEye(
         when (style) {
             EyeStyle.CAPSULE -> {
                 // capsule, corners 50% unless the state squares them off
-                val radius = w / 2f * (1f - 0.7f * pose.eyeSquare)
+                // EMO's eye is a squircle: corners at 0.30 of the width. A state that asks to
+                // square the eye up (angry, upset) pushes the corners toward a capsule instead.
+                val radius = w * (face.eyeCorner + (0.5f - face.eyeCorner) * pose.eyeSquare.coerceIn(0f, 1f))
                 // soft border, then the eye, then a soft glow around it
                 drawRoundRect(color = face.eyeTop.copy(alpha = 0.25f), topLeft = Offset(left - w * face.eyeOutline, top - w * face.eyeOutline),
                     size = Size(w + w * face.eyeOutline * 2f, h + w * face.eyeOutline * 2f),

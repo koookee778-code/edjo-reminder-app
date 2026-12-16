@@ -60,11 +60,14 @@ fun EdjoCharacter(
                 }
             }
         }
-    } else {
+    } else if (EdjoLook.USE_LOTTIE_PACK) {
         // the packed face: one Lottie state at a time, inside the dark screen
         EdjoFace(
             state = EdjoFacePack.packStateFor(mood),
             modifier = modifier
         )
+    } else {
+        // the drawn face: EMO's measured eye shape, and every state comes from one spec
+        EdjoFaceScreen(mood = mood, modifier = modifier)
     }
 }

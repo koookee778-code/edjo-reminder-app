@@ -133,4 +133,4 @@ private fun CardFace(card: EdjoScreenContent.Card) {
 
 /** how round the screen's corners are, as a fraction of its side */
 private const val SCREEN_CORNER = 0.22f
-private val BEZEL = Color(0xFF1C1C28)
+private val BEZEL = Color(0xFF17171C)
