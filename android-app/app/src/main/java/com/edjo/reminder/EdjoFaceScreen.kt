@@ -91,7 +91,8 @@ fun EdjoFaceScreen(
                 h = inner,
                 r = radius - bezel,
                 drawScreen = false,
-                level = level
+                level = level,
+                mouthAllowed = EdjoLook.SHOW_MOUTH && mood in EdjoLook.MOUTH_STATES
             )
         }
         // the content layer: fades and grows in over 220 ms, and the eyes stay faded behind it

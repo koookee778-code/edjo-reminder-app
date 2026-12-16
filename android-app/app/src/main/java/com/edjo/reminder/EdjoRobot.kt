@@ -405,7 +405,8 @@ internal fun DrawScope.drawFace(
     h: Float = FACE_H,
     r: Float = FACE_R,
     drawScreen: Boolean = true,
-    level: Float = 0f
+    level: Float = 0f,
+    mouthAllowed: Boolean = false
 ) {
     val side = w                                    // the face canvas is square, as in the spec
     val top = y + (h - side) / 2f
@@ -465,8 +466,8 @@ internal fun DrawScope.drawFace(
     drawEye(pose, face, rcx, cy, eyeW, eyeH, shrink = 1f, spinnerDeg, mirror = -1f,
         closed = pose.eyes == EyeStyle.WINK)
 
-    // the mouth: off by default (Mido's rule), and only the states that ask for one draw it
-    if (!EdjoLook.SHOW_MOUTH) return
+    // the mouth: only the few states Mido allows, and only if the state itself asks for one
+    if (!EdjoLook.SHOW_MOUTH || !mouthAllowed) return
     if (pose.mouthLine > 0.02f && pose.mouthOpen <= 0.02f) {
         // a line, or a curve when the state is sad: still the same colours as the eyes
         val halfW = side * 0.11f

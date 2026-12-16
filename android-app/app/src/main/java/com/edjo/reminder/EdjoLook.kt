@@ -13,17 +13,21 @@ object EdjoLook {
     const val USE_3D_HEAD = false
 
     /**
-     * The packed Lottie face (agent-face, MIT). Off since Dec 16: Mido looked at it and said the
-     * eyes read as big circles, not EMO's eyes. The drawn screen in [EdjoFaceScreen] is what the
-     * app shows now, because its eye geometry is the measured one and every state comes from
-     * [EdjoFaceSpec]. The pack and its 94 states stay in assets/face, unused, behind this flag.
+     * The packed Lottie face (agent-face, MIT): 94 states, the animations Mido asked for.
+     *
+     * On since the eye paths inside the pack were rewritten from circles to EMO's squircle: every
+     * eye path in all 94 files now has its corners at 0.30 of the eye's side (the ratio measured
+     * off LivingAI's own render), so the pack keeps its animation and shows EMO's shape.
+     * The drawn screen in [EdjoFaceScreen] stays as the fallback and as the source of the numbers.
      */
-    const val USE_LOTTIE_PACK = false
+    const val USE_LOTTIE_PACK = true
 
     /**
-     * The mouth. Mido's rule from the start: no mouth at all. It is drawn only when this is
-     * true, so one line turns it back on if he wants a speaking mouth after all. Off = the eyes
-     * carry everything, which is how EMO reads.
+     * The mouth. Mido's rule: no mouth at all, except in the rare states listed here. Empty the
+     * set and the face is eyes only, which is how EMO reads.
      */
-    const val SHOW_MOUTH = false
+    const val SHOW_MOUTH = true
+
+    /** The only states allowed a mouth: long talking, and the two loudest feelings. */
+    val MOUTH_STATES: Set<EdjoMood> = setOf(EdjoMood.speaking, EdjoMood.love, EdjoMood.excited)
 }
