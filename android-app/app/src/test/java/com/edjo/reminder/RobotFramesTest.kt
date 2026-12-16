@@ -27,11 +27,13 @@ import java.io.FileOutputStream
 class RobotFramesTest {
     @Test
     fun drawTheRobotStateSheet() {
-        val cell = 320
+        val cell = 420
+        // the states the face spec puts first, plus Edjo's own payment moment
         val moods = listOf(
-            EdjoMood.IDLE, EdjoMood.HELLO, EdjoMood.LISTEN, EdjoMood.THINK, EdjoMood.TALK,
-            EdjoMood.HAPPY, EdjoMood.LOVE, EdjoMood.ANGRY, EdjoMood.SAD,
-            EdjoMood.SUCCESS, EdjoMood.FAIL, EdjoMood.LOADING, EdjoMood.BROWSING, EdjoMood.READING
+            EdjoMood.IDLE, EdjoMood.LISTEN, EdjoMood.THINK, EdjoMood.TALK,
+            EdjoMood.SUCCESS, EdjoMood.FAIL, EdjoMood.SLEEP, EdjoMood.CHARGING,
+            EdjoMood.OFFLINE, EdjoMood.HELLO, EdjoMood.HAPPY, EdjoMood.SAD,
+            EdjoMood.ANGRY, EdjoMood.LOVE, EdjoMood.WINK, EdjoMood.PAYMENT
         )
         val frames = ArrayList<Pair<String, (androidx.compose.ui.graphics.drawscope.DrawScope) -> Unit>>()
         moods.forEach { m ->

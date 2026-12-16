@@ -1,23 +1,19 @@
 package com.edjo.reminder
 
 import android.provider.Settings
-import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.runtime.getValue
-import androidx.compose.animation.core.CubicBezierEasing
-import androidx.compose.animation.core.RepeatMode
-import androidx.compose.animation.core.animateFloat
-import androidx.compose.animation.core.infiniteRepeatable
-import androidx.compose.animation.core.keyframes
-import androidx.compose.animation.core.rememberInfiniteTransition
-import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
@@ -26,179 +22,269 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.drawscope.translate
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalContext
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.exp
+import kotlin.math.sin
+import kotlin.random.Random
 
-/** Everything Edjo can be doing. Each one is a pose built from the same drawing. */
+/** Everything Edjo can be doing. The first six are the everyday states; the rest are moments. */
 enum class EdjoMood {
-    IDLE, HELLO, LISTEN, THINK, TALK, HAPPY, LOVE, ANGRY, SAD,
-    SUCCESS, FAIL, LOADING, BROWSING, READING
+    // layer 1: most of the time
+    IDLE, LISTEN, THINK, TALK, SUCCESS, FAIL,
+    // layer 2: the device
+    SLEEP, WAKE, CHARGING, LOW_BATTERY, OFFLINE, FIRST_RUN,
+    // layer 3: a person did something
+    HELLO, HAPPY, SAD, ANGRY, LOVE, EXCITED, WINK, PAT,
+    // layer 4: character
+    BORED, YAWN, EAT, DANCE, SING, LASER, COVER_EYES,
+    // Edjo's own moments
+    PAYMENT, REMINDER, CALL, LOADING, BROWSING, READING
 }
 
-/** Eye shape on its own, so eyes can change without touching anything else. */
-enum class EyeStyle { OPEN, ARC, HEART, STAR, SPINNER, SQUINT, CLOSED }
-
-/** A small sign drawn on the visor itself, not beside the robot. */
-enum class FaceIndicator { NONE, HOURGLASS, FILE, BROWSE, CHECK, CROSS, WAIT }
+/** How the eyes are drawn. The eyes are the face, so every state is one of these plus a pose. */
+enum class EyeStyle { CAPSULE, ARC, LINE, HEART, DOT, WINK, LASER }
 
 /**
- * One frame of the rig. Every part has its own value so parts move independently:
- * head tilt, eye shape/opening/look, brows, mouth opening and curve, arms, legs,
- * antenna glow and the face indicator.
+ * One frame of the rig. Every part has its own value so parts move independently. The face
+ * values are all fractions of the face canvas, so a wider or narrower screen keeps the same
+ * proportions.
  */
 data class RobotPose(
-    val eyes: EyeStyle = EyeStyle.OPEN,
+    val eyes: EyeStyle = EyeStyle.CAPSULE,
     val eyeOpen: Float = 1f,
+    val eyeStretch: Float = 1f,
+    val eyeTilt: Float = 0f,
+    val eyeSquare: Float = 0f,
+    val eyeAsym: Float = 0f,
+    val eyeFade: Float = 0f,
     val lookX: Float = 0f,
     val lookY: Float = 0f,
-    val brow: Float = 0f,
     val mouthOpen: Float = 0f,
-    val smile: Float = 1f,
+    val smile: Float = 0f,
+    val glow: Float = 0f,
+    val screenDim: Float = 0f,
     val headTilt: Float = 0f,
     val armL: Float = 0f,
     val armR: Float = 0f,
     val legPhase: Float = 0f,
     val antennaGlow: Float = 0f,
-    val indicator: FaceIndicator = FaceIndicator.NONE,
-    val bodyBob: Float = 0f
+    val bodyBob: Float = 0f,
+    val breath: Float = 1f,
+    val flash: Float = 0f
 )
 
+/**
+ * The pose each state asks for. Shapes and small offsets come from the state table in the face
+ * spec; the motion on top of them (blink, saccade, breathing) lives in [EdjoRobot].
+ */
 fun poseFor(mood: EdjoMood): RobotPose = when (mood) {
     EdjoMood.IDLE -> RobotPose()
-    EdjoMood.HELLO -> RobotPose(eyes = EyeStyle.ARC, smile = 1f, armL = -38f, antennaGlow = 0.6f)
-    EdjoMood.LISTEN -> RobotPose(eyeOpen = 1f, lookX = 0.5f, mouthOpen = 0f, smile = 0.5f, indicator = FaceIndicator.WAIT)
-    EdjoMood.THINK -> RobotPose(eyes = EyeStyle.SQUINT, lookY = -0.6f, smile = 0.2f, indicator = FaceIndicator.HOURGLASS)
-    EdjoMood.TALK -> RobotPose(mouthOpen = 0.7f, smile = 0.8f)
-    EdjoMood.HAPPY -> RobotPose(eyes = EyeStyle.ARC, smile = 1.1f, antennaGlow = 0.8f)
-    EdjoMood.LOVE -> RobotPose(eyes = EyeStyle.HEART, smile = 1.2f, antennaGlow = 0.9f)
-    EdjoMood.ANGRY -> RobotPose(brow = 1f, smile = -0.9f, mouthOpen = 0.15f)
-    EdjoMood.SAD -> RobotPose(eyeOpen = 0.65f, lookY = 0.5f, smile = -0.7f, headTilt = 3f)
-    EdjoMood.SUCCESS -> RobotPose(eyes = EyeStyle.STAR, smile = 1.1f, indicator = FaceIndicator.CHECK, antennaGlow = 1f)
-    EdjoMood.FAIL -> RobotPose(eyes = EyeStyle.SQUINT, smile = -0.8f, indicator = FaceIndicator.CROSS)
-    EdjoMood.LOADING -> RobotPose(eyes = EyeStyle.SPINNER, smile = 0.3f, indicator = FaceIndicator.HOURGLASS)
-    EdjoMood.BROWSING -> RobotPose(lookX = -0.7f, smile = 0.4f, indicator = FaceIndicator.BROWSE)
-    EdjoMood.READING -> RobotPose(eyeOpen = 0.75f, lookY = 0.4f, smile = 0.5f, indicator = FaceIndicator.FILE)
+    EdjoMood.LISTEN -> RobotPose(eyeStretch = 1.06f, lookX = 0.03f, lookY = -0.02f, glow = 0.5f)
+    EdjoMood.THINK -> RobotPose(eyeStretch = 0.88f, eyeSquare = 0.2f, lookY = -0.03f, glow = 0.2f)
+    EdjoMood.TALK -> RobotPose(mouthOpen = 0.5f)
+    EdjoMood.SUCCESS -> RobotPose(eyes = EyeStyle.ARC, mouthOpen = 0.35f, glow = 0.6f, flash = 0.15f)
+    EdjoMood.FAIL -> RobotPose(eyeAsym = 0.45f, eyeTilt = -7f, eyeSquare = 0.3f)
+    EdjoMood.SLEEP -> RobotPose(eyes = EyeStyle.LINE, screenDim = 0.2f)
+    EdjoMood.WAKE -> RobotPose(eyeStretch = 1.08f, flash = 0.5f)
+    EdjoMood.CHARGING -> RobotPose(lookY = 0.04f, glow = 0.7f)
+    EdjoMood.LOW_BATTERY -> RobotPose(eyeStretch = 0.8f, eyeFade = 0.5f, lookY = 0.03f)
+    EdjoMood.OFFLINE -> RobotPose(eyes = EyeStyle.DOT)
+    EdjoMood.FIRST_RUN -> RobotPose(eyeStretch = 1.05f, glow = 0.5f)
+    EdjoMood.HELLO -> RobotPose(eyeStretch = 1.1f, mouthOpen = 0.25f, glow = 0.6f, armL = -38f)
+    EdjoMood.HAPPY -> RobotPose(eyes = EyeStyle.ARC, glow = 0.5f, antennaGlow = 0.8f)
+    EdjoMood.SAD -> RobotPose(eyeTilt = 9f, eyeStretch = 0.94f, headTilt = 3f)
+    EdjoMood.ANGRY -> RobotPose(eyeStretch = 0.75f, eyeSquare = 0.5f, eyeTilt = -9f)
+    EdjoMood.LOVE -> RobotPose(eyes = EyeStyle.HEART, glow = 0.8f, antennaGlow = 0.9f)
+    EdjoMood.EXCITED -> RobotPose(eyes = EyeStyle.ARC, eyeStretch = 1.15f, glow = 0.7f, antennaGlow = 1f)
+    EdjoMood.WINK -> RobotPose(eyes = EyeStyle.WINK, glow = 0.4f)
+    EdjoMood.PAT -> RobotPose(eyes = EyeStyle.ARC, glow = 0.5f)
+    EdjoMood.BORED -> RobotPose(eyeOpen = 0.45f, lookY = 0.02f)
+    EdjoMood.YAWN -> RobotPose(eyes = EyeStyle.LINE, mouthOpen = 0.9f)
+    EdjoMood.EAT -> RobotPose(mouthOpen = 0.4f)
+    EdjoMood.DANCE -> RobotPose(eyes = EyeStyle.ARC, armL = -30f, armR = 30f, antennaGlow = 1f)
+    EdjoMood.SING -> RobotPose(eyes = EyeStyle.ARC, mouthOpen = 0.6f, glow = 0.5f)
+    EdjoMood.LASER -> RobotPose(eyes = EyeStyle.LASER, glow = 0.9f)
+    EdjoMood.COVER_EYES -> RobotPose(eyes = EyeStyle.LINE, eyeOpen = 0.15f)
+    EdjoMood.PAYMENT -> RobotPose(eyeStretch = 0.92f, eyeSquare = 0.2f, lookY = 0.03f, glow = 0.6f)
+    EdjoMood.REMINDER -> RobotPose(eyeStretch = 1.04f, glow = 0.5f, antennaGlow = 0.6f)
+    EdjoMood.CALL -> RobotPose(glow = 0.4f)
+    EdjoMood.LOADING -> RobotPose(eyes = EyeStyle.DOT, glow = 0.3f)
+    EdjoMood.BROWSING -> RobotPose(lookX = -0.05f, lookY = -0.02f)
+    EdjoMood.READING -> RobotPose(eyeOpen = 0.85f, lookY = 0.03f)
 }
 
 /**
- * Edjo's robot, drawn from the mascot poster's own measurements on a 900x900 grid.
- * Every part is drawn separately so the rig can move each one on its own. Motion stops
- * when the phone asks for reduced motion.
+ * Edjo's robot, drawn from the mascot poster's own measurements on a 900x900 grid. The body is
+ * unchanged; the face comes entirely from [EdjoFaceSpec] and is animated with the short, frequent
+ * motion the face spec asks for: blinking, saccades, breathing, and the state's own tells.
+ * Motion stops when the phone asks for reduced motion.
  */
 @Composable
-fun EdjoRobot(mood: EdjoMood, modifier: Modifier = Modifier) {
+fun EdjoRobot(mood: EdjoMood, modifier: Modifier = Modifier, face: EdjoFaceSpec = EdjoFace.current) {
     val ctx = LocalContext.current
     val reduceMotion = remember {
         runCatching {
             Settings.Global.getFloat(ctx.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f
         }.getOrDefault(false)
     }
-    val base = poseFor(mood)
+    var pose by remember { mutableStateOf(poseFor(mood)) }
 
-    var pose = base
-    if (!reduceMotion) {
-        val t = rememberInfiniteTransition(label = "edjo")
-        val breath = t.animateFloat(
-            0.985f, 1.015f,
-            infiniteRepeatable(tween(3200, easing = CubicBezierEasing(0.37f, 0f, 0.63f, 1f)), RepeatMode.Reverse),
-            label = "breath"
-        ).value
-        val headTilt = t.animateFloat(
-            base.headTilt - 1.4f, base.headTilt + 1.4f,
-            infiniteRepeatable(tween(3400, easing = CubicBezierEasing(0.45f, 0f, 0.55f, 1f)), RepeatMode.Reverse),
-            label = "tilt"
-        ).value
-        val blink = t.animateFloat(
-            1f, 1f,
-            infiniteRepeatable(
-                keyframes {
-                    durationMillis = 5600
-                    1f at 0
-                    1f at 4700
-                    0.05f at 4860 using CubicBezierEasing(0.4f, 0f, 0.2f, 1f)
-                    1f at 5060 using CubicBezierEasing(0.4f, 0f, 0.2f, 1f)
-                },
-                RepeatMode.Restart
-            ),
-            label = "blink"
-        ).value
-        // eyes drift while listening, so he looks like he is following you
-        val look = if (mood == EdjoMood.LISTEN || mood == EdjoMood.BROWSING) {
-            t.animateFloat(-0.6f, 0.6f, infiniteRepeatable(tween(2400, easing = CubicBezierEasing(0.4f, 0f, 0.6f, 1f)), RepeatMode.Reverse), label = "look").value
-        } else base.lookX
-        // mouth flaps while he talks
-        val mouth = if (mood == EdjoMood.TALK) {
-            t.animateFloat(
-                0.15f, 0.95f,
-                infiniteRepeatable(tween(180, easing = CubicBezierEasing(0.35f, 0f, 0.65f, 1f)), RepeatMode.Reverse),
-                label = "mouth"
-            ).value
-        } else base.mouthOpen
-        val arm = if (mood == EdjoMood.HELLO) {
-            t.animateFloat(-40f, -12f, infiniteRepeatable(tween(700, easing = CubicBezierEasing(0.45f, 0f, 0.55f, 1f)), RepeatMode.Reverse), label = "wave").value
-        } else base.armL
-        val spinner = t.animateFloat(0f, 360f, infiniteRepeatable(tween(1400, easing = androidx.compose.animation.core.LinearEasing), RepeatMode.Restart), label = "spin").value
-        val glow = t.animateFloat(0.35f, 1f, infiniteRepeatable(tween(900, easing = CubicBezierEasing(0.4f, 0f, 0.6f, 1f)), RepeatMode.Reverse), label = "glow").value
-
-        pose = base.copy(
-            eyeOpen = base.eyeOpen * blink,
-            lookX = look,
-            mouthOpen = mouth,
-            headTilt = headTilt,
-            armL = arm,
-            bodyBob = (breath - 1f) * 6f,
-            antennaGlow = if (base.antennaGlow > 0f) glow else 0f,
-            indicator = if (mood == EdjoMood.LOADING) FaceIndicator.HOURGLASS else base.indicator
-        )
-        if (mood == EdjoMood.LOADING) {
-            pose = pose.copy(lookX = 0f, lookY = 0f, eyeOpen = 1f)
-            drawSpinnerAngle = spinner
-        } else {
-            drawSpinnerAngle = 0f
-        }
+    if (reduceMotion) {
+        LaunchedEffect(mood) { pose = poseFor(mood) }
     } else {
-        drawSpinnerAngle = 0f
-    }
+        LaunchedEffect(mood, face) {
+            val target = poseFor(mood)
+            var cur = pose
+            var last = withFrameNanos { it }
+            val started = last
+            val settle = face.settleMs / 1000f / 3f
 
-    // A little depth, not a 3D model: the whole figure leans a hair on two axes, which
-    // reads as 3D on a normal phone and costs one layer.
-    val leanX by animateFloatAsState(
-        targetValue = if (reduceMotion) 0f else pose.headTilt * 0.6f,
-        animationSpec = tween(900, easing = CubicBezierEasing(0.4f, 0f, 0.6f, 1f)),
-        label = "leanX"
-    )
-    val leanY by animateFloatAsState(
-        targetValue = if (reduceMotion) 0f else pose.lookX * 4f,
-        animationSpec = tween(900, easing = CubicBezierEasing(0.4f, 0f, 0.6f, 1f)),
-        label = "leanY"
-    )
+            fun gap(range: IntRange): Long = range.first.toLong() + Random.nextLong((range.last - range.first + 1).toLong())
+            fun ms(v: Long) = v * 1_000_000L
+
+            var nextBlink = last + ms(gap(face.blinkGapMs))
+            var blinkStart = -1L
+            var blinkClose = 0L
+            var blinkOpen = 0L
+            var queuedBlink = false
+            var nextSaccade = last + ms(gap(face.saccadeEveryMs))
+            var sacStart = last
+            var sacDur = 0L
+            var sacFromX = cur.lookX
+            var sacFromY = cur.lookY
+            var sacToX = 0f
+            var sacToY = 0f
+            var nextMouth = last
+            var mouthLevel = 0.5f
+
+            while (true) {
+                withFrameNanos { now ->
+                    val dt = ((now - last) / 1_000_000_000f).coerceIn(0f, 0.1f)
+                    last = now
+                    // every field eases toward the state's pose: no jump cuts, no linear moves
+                    val k = 1f - exp(-dt / settle)
+                    cur = cur.easeTo(target, k)
+
+                    val t = (now - started) / 1_000_000_000f
+                    val breath = 1f + face.breathGain * 0.5f *
+                        (1f - cos(2f * PI.toFloat() * t / (face.breathMs / 1000f)))
+
+                    // blink: close 120-160 ms, open 90 ms, every 3-7 s, sometimes twice
+                    if (blinkStart < 0 && now >= nextBlink) {
+                        blinkStart = now
+                        blinkClose = ms(gap(face.blinkCloseMs))
+                        blinkOpen = ms(face.blinkOpenMs.toLong())
+                    }
+                    var open = 1f
+                    if (blinkStart >= 0) {
+                        val e = now - blinkStart
+                        open = when {
+                            e < blinkClose -> 1f - 0.95f * (e.toFloat() / blinkClose)
+                            e < blinkClose + blinkOpen -> 0.05f + 0.95f * ((e - blinkClose).toFloat() / blinkOpen)
+                            else -> {
+                                blinkStart = -1
+                                nextBlink = now + if (queuedBlink) {
+                                    queuedBlink = false; ms(120)
+                                } else {
+                                    if (Random.nextFloat() < face.doubleBlinkChance) queuedBlink = true
+                                    ms(gap(face.blinkGapMs))
+                                }
+                                1f
+                            }
+                        }
+                    }
+
+                    // saccades: a small look every 1.2-3.5 s, moved over 180-260 ms
+                    if (now >= nextSaccade) {
+                        sacFromX = cur.lookX; sacFromY = cur.lookY
+                        sacToX = if (Random.nextFloat() < 0.35f) 0f else (Random.nextFloat() * 2f - 1f) * face.saccadeX
+                        sacToY = if (Random.nextFloat() < 0.5f) 0f else (Random.nextFloat() * 2f - 1f) * face.saccadeY
+                        sacStart = now
+                        sacDur = ms(gap(face.saccadeMoveMs))
+                        nextSaccade = now + ms(gap(face.saccadeEveryMs))
+                    }
+                    val sp = if (sacDur <= 0L) 1f else ((now - sacStart).toFloat() / sacDur).coerceIn(0f, 1f)
+                    val eased = sp * sp * (3f - 2f * sp)
+                    val lookX = if (sacDur <= 0L) cur.lookX else sacFromX + (sacToX - sacFromX) * eased
+                    val lookY = if (sacDur <= 0L) cur.lookY else sacFromY + (sacToY - sacFromY) * eased
+
+                    // talking: the mouth opens on 90-140 ms beats
+                    if (target.mouthOpen > 0f && now >= nextMouth) {
+                        mouthLevel = 0.35f + Random.nextFloat() * 0.65f
+                        nextMouth = now + ms(90L + Random.nextLong(51))
+                    }
+
+                    pose = cur.copy(
+                        eyeOpen = cur.eyeOpen * open,
+                        lookX = lookX,
+                        lookY = lookY,
+                        mouthOpen = if (target.mouthOpen > 0f) cur.mouthOpen * (0.6f + 0.8f * mouthLevel) else cur.mouthOpen,
+                        breath = breath
+                    )
+                }
+            }
+        }
+    }
 
     Canvas(
         modifier = modifier.graphicsLayer {
             cameraDistance = 16f * density
-            rotationX = leanX
-            rotationY = leanY
+            rotationX = pose.headTilt * 0.6f
+            rotationY = pose.lookX * 40f
         }
     ) {
         val s = size.width / 900f
         scale(s, s, pivot = Offset.Zero) {
-            drawEdjoRobotFrame(pose, drawSpinnerAngle)
+            scale(pose.breath, pose.breath, pivot = Offset(450f, 838f)) {
+                drawEdjoRobotFrame(pose, face = face)
+            }
         }
     }
 }
 
-/** set only while the loading spinner is on screen */
-private var drawSpinnerAngle: Float = 0f
-
-/** The face's horizontal centre, derived so a narrower or wider screen still lines up. */
-internal fun EdjoFaceSpec.faceMidX(): Float = (eyeLeftX + eyeRightX) / 2f
+/** Eases every continuous field toward another pose. Shapes switch, values glide. */
+private fun RobotPose.easeTo(target: RobotPose, k: Float): RobotPose {
+    fun f(a: Float, b: Float) = a + (b - a) * k
+    return RobotPose(
+        eyes = target.eyes,
+        eyeOpen = f(eyeOpen, target.eyeOpen),
+        eyeStretch = f(eyeStretch, target.eyeStretch),
+        eyeTilt = f(eyeTilt, target.eyeTilt),
+        eyeSquare = f(eyeSquare, target.eyeSquare),
+        eyeAsym = f(eyeAsym, target.eyeAsym),
+        eyeFade = f(eyeFade, target.eyeFade),
+        lookX = f(lookX, target.lookX),
+        lookY = f(lookY, target.lookY),
+        mouthOpen = f(mouthOpen, target.mouthOpen),
+        smile = f(smile, target.smile),
+        glow = f(glow, target.glow),
+        screenDim = f(screenDim, target.screenDim),
+        headTilt = f(headTilt, target.headTilt),
+        armL = f(armL, target.armL),
+        armR = f(armR, target.armR),
+        legPhase = f(legPhase, target.legPhase),
+        antennaGlow = f(antennaGlow, target.antennaGlow),
+        bodyBob = f(bodyBob, target.bodyBob),
+        breath = breath,
+        flash = f(flash, target.flash)
+    )
+}
 
 private val Ink = Color(0xFF0B0B14)
 private val White = Color(0xFFF2F4FF)
-private val Visor = Color(0xFF0F0F1E)
 private val Violet = Color(0xFF6D4BFF)
 private val Cyan = Color(0xFF22D3EE)
 private val Gold = Color(0xFFF0C86E)
 private const val OUTLINE = 14f
+// the face screen on the 900x900 grid, and the square canvas the face spec is measured on
+private const val FACE_X = 300f
+private const val FACE_Y = 250f
+private const val FACE_W = 300f
+private const val FACE_H = 250f
+private const val FACE_R = 70f
 
 internal fun DrawScope.drawEdjoRobotFrame(
     pose: RobotPose,
@@ -238,156 +324,160 @@ internal fun DrawScope.drawEdjoRobotFrame(
         // head
         rotate(pose.headTilt, pivot = Offset(450f, 360f)) {
             rounded(235f, 181f, 429f, 358f, 100f, White)
-            // soft key light on the shell, so the white face does not look flat
+            drawCircle(color = Color(0x0CFFFFFF), radius = 150f, center = Offset(330f, 250f))
+            drawFace(pose, face, spinnerDeg)
+        }
+    }
+}
+
+/**
+ * The face: a dark screen with a vignette, two big eyes and (only when a state asks for it) a
+ * small mouth. Nothing else is drawn on the screen.
+ */
+private fun DrawScope.drawFace(pose: RobotPose, face: EdjoFaceSpec, spinnerDeg: Float) {
+    val x = FACE_X
+    val y = FACE_Y
+    val w = FACE_W
+    val h = FACE_H
+    val r = FACE_R
+    val side = w                                    // the face canvas is square, as in the spec
+    val top = y + (h - side) / 2f
+    val cx = x + w / 2f
+
+    // the screen itself
+    drawRoundRect(color = Ink, topLeft = Offset(x - OUTLINE / 2f, y - OUTLINE / 2f),
+        size = Size(w + OUTLINE, h + OUTLINE), cornerRadius = CornerRadius(r + OUTLINE / 2f))
+    drawRoundRect(
+        brush = Brush.radialGradient(
+            colors = listOf(face.screen, face.screen, face.vignette),
+            center = Offset(cx, top + side / 2f),
+            radius = side * 0.78f
+        ),
+        topLeft = Offset(x, y), size = Size(w, h), cornerRadius = CornerRadius(r)
+    )
+    if (pose.screenDim > 0f) {
+        drawRoundRect(color = Color.Black.copy(alpha = 0.2f * pose.screenDim), topLeft = Offset(x, y),
+            size = Size(w, h), cornerRadius = CornerRadius(r))
+    }
+    if (pose.flash > 0f) {
+        drawRoundRect(color = Color.White.copy(alpha = 0.5f * pose.flash), topLeft = Offset(x, y),
+            size = Size(w, h), cornerRadius = CornerRadius(r))
+    }
+
+    val eyeW = face.eyeWidth * side
+    val eyeH = face.eyeHeight * side * pose.eyeStretch
+    val gap = face.eyeGap * side
+    val eyeCy = top + face.eyeCentreY * side
+    val dx = pose.lookX * side
+    val dy = pose.lookY * side
+    val lcx = cx - gap / 2f - eyeW / 2f + dx
+    val rcx = cx + gap / 2f + eyeW / 2f + dx
+    val cy = eyeCy + dy
+
+    // a soft violet glow behind the eyes, only while a state asks for it
+    if (pose.glow > 0f) {
+        listOf(lcx, rcx).forEach { ecx ->
             drawCircle(
-                color = Color(0x0CFFFFFF),
-                radius = 150f,
-                center = Offset(330f, 250f)
+                brush = Brush.radialGradient(
+                    colors = listOf(face.glow.copy(alpha = 0.35f * pose.glow), face.glow.copy(alpha = 0f)),
+                    center = Offset(ecx, cy), radius = eyeW * 1.15f
+                ),
+                radius = eyeW * 1.15f, center = Offset(ecx, cy)
             )
-            rounded(face.screenX, face.screenY, face.screenW, face.screenH, face.screenCorner, face.screen)
-
-            drawEyes(pose, spinnerDeg, face)
-            drawBrows(pose, face)
-            drawMouth(pose, face)
-            drawIndicator(pose, face)
         }
     }
-}
 
-private fun DrawScope.drawEyes(pose: RobotPose, spinnerDeg: Float, face: EdjoFaceSpec) {
-    val dx = pose.lookX * face.eyeLookShift
-    val dy = pose.lookY * face.eyeLookShift
-    val lx = face.eyeLeftX + dx
-    val rx = face.eyeRightX + dx
-    val cy = face.eyeY + dy
-    val halfW = face.eyeW / 2f
-    when (pose.eyes) {
-        EyeStyle.OPEN, EyeStyle.CLOSED -> {
-            val h = face.eyeH * pose.eyeOpen.coerceIn(0.05f, 1f)
-            listOf(lx, rx).forEach { cx ->
-                drawRoundRect(
-                    color = face.highlight,
-                    topLeft = Offset(cx - halfW, cy - h / 2f),
-                    size = Size(face.eyeW, h),
-                    cornerRadius = CornerRadius(halfW, halfW)
-                )
-            }
-        }
-        EyeStyle.SQUINT -> {
-            listOf(lx, rx).forEach { cx ->
-                drawRoundRect(
-                    color = face.highlight,
-                    topLeft = Offset(cx - halfW, cy - face.squintH / 2f),
-                    size = Size(face.eyeW, face.squintH),
-                    cornerRadius = CornerRadius(face.squintH / 2f, face.squintH / 2f)
-                )
-            }
-        }
-        EyeStyle.ARC -> {
-            listOf(lx - halfW, rx - halfW).forEach { x ->
-                val p = Path().apply {
-                    moveTo(x, cy + face.arcLift)
-                    quadraticBezierTo(x + halfW, cy - face.arcDip, x + face.eyeW, cy + face.arcLift)
-                }
-                drawPath(p, face.highlight, style = Stroke(width = face.arcStroke, cap = StrokeCap.Round))
-            }
-        }
-        EyeStyle.HEART -> {
-            listOf(lx, rx).forEach { cx -> heart(cx, cy, face.heartScale, face.warn) }
-        }
-        EyeStyle.STAR -> {
-            listOf(lx, rx).forEach { cx -> star(cx, cy, face.starRadius, face.accent) }
-        }
-        EyeStyle.SPINNER -> {
-            listOf(lx, rx).forEach { cx ->
-                drawCircle(face.highlight, radius = face.spinnerRadius, center = Offset(cx, cy), style = Stroke(width = face.spinnerStroke))
-                drawArc(
-                    color = face.accent,
-                    startAngle = spinnerDeg,
-                    sweepAngle = 110f,
-                    useCenter = false,
-                    topLeft = Offset(cx - face.spinnerRadius, cy - face.spinnerRadius),
-                    size = Size(face.spinnerRadius * 2f, face.spinnerRadius * 2f),
-                    style = Stroke(width = face.spinnerStroke, cap = StrokeCap.Round)
-                )
-            }
-        }
-    }
-}
+    drawEye(pose, face, lcx, cy, eyeW, eyeH, shrink = 1f - pose.eyeAsym, spinnerDeg, mirror = 1f)
+    drawEye(pose, face, rcx, cy, eyeW, eyeH, shrink = 1f, spinnerDeg, mirror = -1f,
+        closed = pose.eyes == EyeStyle.WINK)
 
-private fun DrawScope.drawBrows(pose: RobotPose, face: EdjoFaceSpec) {
-    if (pose.brow <= 0f) return
-    val lift = face.browLift * pose.brow
-    listOf(face.browLeftX to 1f, face.browRightX to -1f).forEach { (x, dir) ->
-        val p = Path().apply {
-            moveTo(x, face.browY + lift * 0.3f)
-            lineTo(x + face.browLength, face.browY - lift * dir * 0.3f)
-        }
-        drawPath(p, face.highlight.copy(alpha = 0.9f), style = Stroke(width = face.browStroke, cap = StrokeCap.Round))
-    }
-}
-
-private fun DrawScope.drawMouth(pose: RobotPose, face: EdjoFaceSpec) {
-    if (pose.mouthOpen > 0.08f) {
-        // open mouth: a rounded shape whose height follows the voice
-        val h = face.mouthOpenBase + face.mouthOpenGain * pose.mouthOpen
-        val w = face.mouthOpenWidth
+    // the mouth: an exception, only the states that ask for it get one
+    if (pose.mouthOpen > 0.02f) {
+        val mw = side * (0.14f + 0.08f * pose.mouthOpen.coerceIn(0f, 1f))
+        val mh = side * (0.02f + 0.06f * pose.mouthOpen.coerceIn(0f, 1f))
+        val mcy = top + face.mouthCentreY * side
         drawRoundRect(
-            color = face.highlight,
-            topLeft = Offset(face.faceMidX() - w / 2f, face.mouthOpenTop),
-            size = Size(w, h),
-            cornerRadius = CornerRadius(w / 2f, h / 2f)
+            color = face.eyeBottom.copy(alpha = face.mouthAlpha),
+            topLeft = Offset(cx - mw / 2f, mcy - mh / 2f),
+            size = Size(mw, mh),
+            cornerRadius = CornerRadius(mw / 2f, mh / 2f)
         )
-        return
     }
-    val curve = face.mouthCurve * pose.smile
-    val p = Path().apply {
-        moveTo(face.faceMidX() - face.mouthHalfWidth, face.mouthY)
-        quadraticBezierTo(face.faceMidX(), face.mouthY + curve, face.faceMidX() + face.mouthHalfWidth, face.mouthY)
-    }
-    drawPath(p, face.highlight, style = Stroke(width = face.mouthStroke, cap = StrokeCap.Round))
 }
 
-private fun DrawScope.drawIndicator(pose: RobotPose, face: EdjoFaceSpec) {
-    when (pose.indicator) {
-        FaceIndicator.NONE -> Unit
-        FaceIndicator.HOURGLASS -> {
-            // hourglass sitting on the visor, top right
-            val cx = 450f
-            val cy = 288f
-            val p = Path().apply {
-                moveTo(cx - 17f, cy - 20f); lineTo(cx + 17f, cy - 20f)
-                lineTo(cx - 17f, cy + 20f); lineTo(cx + 17f, cy + 20f); close()
+private fun DrawScope.drawEye(
+    pose: RobotPose,
+    face: EdjoFaceSpec,
+    cx: Float,
+    cy: Float,
+    eyeW: Float,
+    eyeH: Float,
+    shrink: Float,
+    spinnerDeg: Float,
+    mirror: Float,
+    closed: Boolean = false
+) {
+    val w = eyeW * shrink.coerceIn(0.35f, 1f)
+    val h = eyeH * pose.eyeOpen.coerceIn(0.05f, 1f)
+    val top = cy - h / 2f
+    val left = cx - w / 2f
+    val fade = 1f - 0.55f * pose.eyeFade
+    val brush = Brush.verticalGradient(
+        colors = listOf(face.eyeTop.copy(alpha = fade), face.eyeBottom.copy(alpha = fade)),
+        startY = top, endY = top + h
+    )
+    val style = if (closed) EyeStyle.LINE else pose.eyes
+    // the tilt mirrors per eye, so a sad or annoyed face stays symmetrical
+    rotate(pose.eyeTilt * mirror, pivot = Offset(cx, cy)) {
+        when (style) {
+            EyeStyle.CAPSULE -> {
+                // capsule, corners 50% unless the state squares them off
+                val radius = w / 2f * (1f - 0.7f * pose.eyeSquare)
+                // soft border, then the eye, then a soft glow around it
+                drawRoundRect(color = face.eyeTop.copy(alpha = 0.25f), topLeft = Offset(left - w * face.eyeOutline, top - w * face.eyeOutline),
+                    size = Size(w + w * face.eyeOutline * 2f, h + w * face.eyeOutline * 2f),
+                    cornerRadius = CornerRadius(radius + w * face.eyeOutline))
+                drawRoundRect(brush = brush, topLeft = Offset(left, top), size = Size(w, h),
+                    cornerRadius = CornerRadius(radius))
+                if (pose.glow > 0.45f) {
+                    drawRoundRect(color = Color.White.copy(alpha = 0.5f * face.shine / 0.04f * 0.5f),
+                        topLeft = Offset(left + w * 0.18f, top + h * 0.14f),
+                        size = Size(w * face.shine * 2f, h * 0.22f),
+                        cornerRadius = CornerRadius(w * face.shine, w * face.shine))
+                }
             }
-            drawPath(p, face.accent)
-        }
-        FaceIndicator.FILE -> {
-            val x = 424f; val y = 262f
-            drawRoundRect(color = face.highlight, topLeft = Offset(x, y), size = Size(52f, 60f), cornerRadius = CornerRadius(9f, 9f))
-            drawRoundRect(color = face.screen, topLeft = Offset(x + 9f, y + 13f), size = Size(34f, 5f), cornerRadius = CornerRadius(2.5f, 2.5f))
-            drawRoundRect(color = face.screen, topLeft = Offset(x + 9f, y + 26f), size = Size(34f, 5f), cornerRadius = CornerRadius(2.5f, 2.5f))
-            drawRoundRect(color = face.screen, topLeft = Offset(x + 9f, y + 39f), size = Size(22f, 5f), cornerRadius = CornerRadius(2.5f, 2.5f))
-        }
-        FaceIndicator.BROWSE -> {
-            val cx = 450f; val cy = 286f
-            drawCircle(face.highlight, radius = 24f, center = Offset(cx, cy), style = Stroke(width = 7f))
-            drawLine(face.highlight, Offset(cx - 24f, cy), Offset(cx + 24f, cy), strokeWidth = 6f)
-            drawOval(face.highlight, topLeft = Offset(cx - 11f, cy - 24f), size = Size(22f, 48f), style = Stroke(width = 6f))
-        }
-        FaceIndicator.CHECK -> {
-            val p = Path().apply {
-                moveTo(424f, 292f); lineTo(444f, 312f); lineTo(478f, 268f)
+            EyeStyle.ARC -> {
+                val p = Path().apply {
+                    moveTo(left, top + h * 0.75f)
+                    quadraticBezierTo(cx, top - h * 0.12f, left + w, top + h * 0.75f)
+                }
+                drawPath(p, brush, style = Stroke(width = w * 0.22f, cap = StrokeCap.Round))
             }
-            drawPath(p, face.success, style = Stroke(width = 14f, cap = StrokeCap.Round))
-        }
-        FaceIndicator.CROSS -> {
-            drawLine(face.warn, Offset(430f, 272f), Offset(472f, 308f), strokeWidth = 14f, cap = StrokeCap.Round)
-            drawLine(face.warn, Offset(472f, 272f), Offset(430f, 308f), strokeWidth = 14f, cap = StrokeCap.Round)
-        }
-        FaceIndicator.WAIT -> {
-            // three small dots, the "I'm listening" tell
-            listOf(424f, 450f, 476f).forEachIndexed { i, x ->
-                drawCircle(face.highlight.copy(alpha = 0.55f + 0.15f * i), radius = 7f, center = Offset(x, 288f))
+            EyeStyle.LINE -> {
+                // a closed eye is a calm downward arc, ends lower than the middle
+                val p = Path().apply {
+                    moveTo(left, cy + h * 0.12f)
+                    quadraticBezierTo(cx, cy - h * 0.34f, left + w, cy + h * 0.12f)
+                }
+                drawPath(p, face.eyeTop.copy(alpha = fade), style = Stroke(width = w * 0.20f, cap = StrokeCap.Round))
+            }
+            EyeStyle.HEART -> heart(cx, cy, w / 88f * 0.9f, face.eyeBottom.copy(alpha = fade))
+            EyeStyle.DOT -> {
+                val r = w * 0.26f
+                val offset = (spinnerDeg / 360f - 0.5f) * w * 0.3f
+                drawCircle(brush = brush, radius = r, center = Offset(cx + offset, cy))
+            }
+            EyeStyle.WINK -> {
+                drawRoundRect(brush = brush, topLeft = Offset(left, top), size = Size(w, h),
+                    cornerRadius = CornerRadius(w / 2f))
+            }
+            EyeStyle.LASER -> {
+                val p = Path().apply {
+                    moveTo(left - w * 0.2f, cy)
+                    lineTo(left + w * 1.2f, cy)
+                }
+                drawPath(p, face.glow.copy(alpha = 0.5f), style = Stroke(width = w * 0.5f, cap = StrokeCap.Round))
+                drawPath(p, Color.White, style = Stroke(width = w * 0.18f, cap = StrokeCap.Round))
             }
         }
     }
@@ -425,23 +515,10 @@ private fun DrawScope.heart(cx: Float, cy: Float, scale: Float, color: Color) {
     drawPath(p, color)
 }
 
-private fun DrawScope.star(cx: Float, cy: Float, r: Float, color: Color) {
-    val p = Path()
-    for (i in 0 until 10) {
-        val angle = Math.toRadians((i * 36 - 90).toDouble())
-        val radius = if (i % 2 == 0) r else r * 0.45f
-        val x = cx + (radius * Math.cos(angle)).toFloat()
-        val y = cy + (radius * Math.sin(angle)).toFloat()
-        if (i == 0) p.moveTo(x, y) else p.lineTo(x, y)
-    }
-    p.close()
-    drawPath(p, color)
-}
-
 /**
- * Reads the tone of Edjo's own reply so the face matches what he just said, instead of a
- * random timer. The word lists stay short and obvious on purpose: when nothing matches the
- * face stays calm rather than guessing a mood.
+ * Reads the tone of Edjo's own reply so the face matches what he just said, instead of a random
+ * timer. The word lists stay short and obvious on purpose: when nothing matches the face stays
+ * calm rather than guessing a mood.
  */
 fun moodFromReply(text: String): EdjoMood {
     if (text.isBlank()) return EdjoMood.IDLE
