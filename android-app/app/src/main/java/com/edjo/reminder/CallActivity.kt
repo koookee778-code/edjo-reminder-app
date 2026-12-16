@@ -15,10 +15,14 @@ import android.view.WindowManager
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
@@ -470,6 +474,10 @@ class CallActivity : ComponentActivity() {
                                         byteFrame[i * 2 + 1] = ((s shr 8) and 0xFF).toByte()
                                     }
                                     val rms = sqrt(sumSq / read)
+                                    // the eyes follow the user's own voice too, from the real signal
+                                    if (!GentleAudio.isSpeaking) {
+                                        EdjoAudioLevel.set(((rms - 400.0) / 2600.0).toFloat())
+                                    }
 
                                     val edjoBusy = GentleAudio.isSpeaking || isProcessing
                                     if (!speakingStarted) {
@@ -560,13 +568,36 @@ class CallActivity : ComponentActivity() {
                     }
                 }
 
-                val pulse = rememberInfiniteTransition(label = "orb")
-                val scale by pulse.animateFloat(
-                    initialValue = 0.94f,
-                    targetValue = 1.11f,
-                    animationSpec = infiniteRepeatable(tween(750), RepeatMode.Reverse),
-                    label = "scale"
+                // the character's own loudness, straight from the audio session
+                val level by EdjoAudioLevel.level.collectAsState()
+                // the answer types itself out while its voice is playing, so the words and the
+                // sound land together instead of the whole sentence appearing at once
+                var typed by remember { mutableStateOf("") }
+                LaunchedEffect(lastReply, isSpeakingReply) {
+                    if (lastReply.isBlank()) { typed = ""; return@LaunchedEffect }
+                    if (!isSpeakingReply) { typed = lastReply; return@LaunchedEffect }
+                    typed = ""
+                    for (i in 1..lastReply.length) {
+                        typed = lastReply.substring(0, i)
+                        kotlinx.coroutines.delay(28)
+                    }
+                }
+                // the face breathes with the call instead of a fixed loop: a spring per state,
+                // and the voice itself pushes the size a little further on every loud frame
+                val phaseScale by animateFloatAsState(
+                    targetValue = when {
+                        isHearingSpeech -> 1.04f
+                        isSpeakingReply -> 1.02f
+                        callPhase == "ringing" -> 1.05f
+                        else -> 1f
+                    },
+                    animationSpec = spring(
+                        dampingRatio = Spring.DampingRatioMediumBouncy,
+                        stiffness = Spring.StiffnessMediumLow
+                    ),
+                    label = "faceScale"
                 )
+                val scale = phaseScale + 0.03f * level
 
                 ProGlassBackdrop(preset) {
                     Column(
@@ -614,12 +645,18 @@ class CallActivity : ComponentActivity() {
                             )
                             Text(text = reason, color = preset.textSecondary, fontSize = 15.sp)
                             Spacer(Modifier.height(6.dp))
-                            Text(
-                                text = statusLabel,
-                                color = if (callPhase == "offline") Color(0xFFFF453A) else if (isHearingSpeech) Color(0xFF1ED760) else preset.accent,
-                                fontSize = 13.sp,
-                                fontWeight = FontWeight.SemiBold
-                            )
+                            Crossfade(
+                                targetState = statusLabel,
+                                animationSpec = tween(240),
+                                label = "status"
+                            ) { line ->
+                                Text(
+                                    text = line,
+                                    color = if (callPhase == "offline") Color(0xFFFF453A) else if (isHearingSpeech) Color(0xFF1ED760) else preset.accent,
+                                    fontSize = 13.sp,
+                                    fontWeight = FontWeight.SemiBold
+                                )
+                            }
                         }
 
                         // Edjo's face: the whole character is the screen now, and tapping it
@@ -651,7 +688,8 @@ class CallActivity : ComponentActivity() {
                                             callPhase == "ringing" -> EdjoMood.greeting
                                             else -> EdjoMood.idle
                                         },
-                                        modifier = Modifier.fillMaxSize()
+                                        modifier = Modifier.fillMaxSize(),
+                                        level = level
                                     )
                                 }
                             }
@@ -675,7 +713,8 @@ class CallActivity : ComponentActivity() {
                                     }
                                     if (lastReply.isNotBlank()) {
                                         Text(
-                                            text = "إدجو: $lastReply",
+                                            text = "إدجو: " + typed.ifBlank { if (isSpeakingReply) "" else lastReply } +
+                                                if (isSpeakingReply && typed.length < lastReply.length) "▍" else "",
                                             color = preset.textPrimary,
                                             fontSize = 15.sp,
                                             fontWeight = FontWeight.Medium

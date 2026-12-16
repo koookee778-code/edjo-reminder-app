@@ -160,6 +160,22 @@ class RenderScreensTest {
     }
 
     @Test
+    fun renderTheSettingsTab() {
+        val app = ApplicationProvider.getApplicationContext<android.app.Application>()
+        shadowOf(app).grantPermissions(
+            android.Manifest.permission.POST_NOTIFICATIONS,
+            android.Manifest.permission.RECORD_AUDIO
+        )
+        org.robolectric.shadows.ShadowSettings.setCanDrawOverlays(true)
+        Prefs.setPermissionsGatePassed(ctx, true)
+        Prefs.savePairing(ctx, "http://127.0.0.1:9", "test-token", "إدجو")
+        val intent = Intent(ctx, MainActivity::class.java).putExtra("tab", "settings")
+        val activity = Robolectric.buildActivity(MainActivity::class.java, intent).setup().get()
+        shadowOf(activity.mainLooper).idle()
+        shoot(activity.window.decorView, "9-settings-tab")
+    }
+
+    @Test
     fun renderTheCallScreenWithEdjosFace() {
         Prefs.savePairing(ctx, "http://127.0.0.1:9", "test-token", "إدجو")
         val intent = Intent(ctx, CallActivity::class.java).apply {

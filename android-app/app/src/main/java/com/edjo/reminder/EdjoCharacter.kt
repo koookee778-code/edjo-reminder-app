@@ -21,7 +21,8 @@ import androidx.compose.ui.viewinterop.AndroidView
 @Composable
 fun EdjoCharacter(
     mood: EdjoMood,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    level: Float = 0f
 ) {
     var glFailed by remember { mutableStateOf(false) }
     var view by remember { mutableStateOf<EdjoHeadView?>(null) }
@@ -68,6 +69,6 @@ fun EdjoCharacter(
         )
     } else {
         // the drawn face: EMO's measured eye shape, and every state comes from one spec
-        EdjoFaceScreen(mood = mood, modifier = modifier)
+        EdjoFaceScreen(mood = mood, modifier = modifier, level = level)
     }
 }

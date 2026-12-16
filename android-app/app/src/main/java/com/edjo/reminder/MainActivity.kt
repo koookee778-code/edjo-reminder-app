@@ -13,6 +13,12 @@ import android.provider.Settings
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -547,6 +553,7 @@ class MainActivity : ComponentActivity() {
                 when (intent?.getStringExtra("tab")) {
                     "chat" -> 3
                     "downloads" -> 4
+                    "settings" -> 2
                     else -> 0
                 }
             )
@@ -1555,9 +1562,14 @@ class MainActivity : ComponentActivity() {
                     scope.launch { busy = true; refresh(); busy = false }
                 }) { Text(if (busy) "بيزامن…" else "تحديث", color = preset.accent, fontSize = 12.sp) }
             }
-            // one quiet line while Edjo is working on something: never blocks the conversation
+            // one quiet line while Edjo is working on something: never blocks the conversation,
+            // and it slides in and out instead of popping
             val line = taskLine
-            if (line != null) {
+            AnimatedVisibility(
+                visible = line != null,
+                enter = fadeIn(tween(200)) + slideInVertically(tween(240)) { -it / 2 },
+                exit = fadeOut(tween(160)) + slideOutVertically(tween(200)) { -it / 2 }
+            ) {
                 Row(
                     Modifier.fillMaxWidth()
                         .padding(vertical = 4.dp)
@@ -1567,7 +1579,7 @@ class MainActivity : ComponentActivity() {
                 ) {
                     Box(Modifier.size(8.dp).background(preset.accent, CircleShape))
                     Spacer(Modifier.width(8.dp))
-                    Text("بشتغل على: $line", color = preset.textPrimary, fontSize = 11.sp, modifier = Modifier.weight(1f))
+                    Text("بشتغل على: ${line.orEmpty()}", color = preset.textPrimary, fontSize = 11.sp, modifier = Modifier.weight(1f))
                     TextButton(onClick = { showTasks = true }) {
                         Text("تفاصيل", color = preset.accent, fontSize = 11.sp)
                     }

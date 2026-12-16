@@ -56,7 +56,8 @@ fun EdjoFaceScreen(
     mood: EdjoMood,
     modifier: Modifier = Modifier,
     face: EdjoFaceSpec = EdjoFace.current,
-    content: EdjoScreenContent? = null
+    content: EdjoScreenContent? = null,
+    level: Float = 0f
 ) {
     val pose = rememberFacePose(mood, face)
     Box(modifier, contentAlignment = Alignment.Center) {
@@ -89,7 +90,8 @@ fun EdjoFaceScreen(
                 w = inner,
                 h = inner,
                 r = radius - bezel,
-                drawScreen = false
+                drawScreen = false,
+                level = level
             )
         }
         // the content layer: fades and grows in over 220 ms, and the eyes stay faded behind it

@@ -125,11 +125,13 @@ object GentleAudio {
                     setDataSource(tmp.absolutePath)
                     setOnCompletionListener {
                         android.util.Log.i("EdjoVoice", "playback-done")
+                        EdjoAudioLevel.stopFollowing()
                         isSpeaking = false
                         tmp.delete()
                         onDone()
                     }
                     setOnErrorListener { _, _, _ ->
+                        EdjoAudioLevel.stopFollowing()
                         isSpeaking = false
                         tmp.delete()
                         onDone()
@@ -138,6 +140,8 @@ object GentleAudio {
                     prepare()
                     start()
                     android.util.Log.i("EdjoVoice", "playback-start bytes=${bytes.size}")
+                    // the eyes follow this clip's own loudness, frame by frame
+                    EdjoAudioLevel.follow(this)
                 }
             } catch (_: Exception) {
                 isSpeaking = false
@@ -149,6 +153,7 @@ object GentleAudio {
 
     fun stopMp3() {
         isSpeaking = false
+        EdjoAudioLevel.stopFollowing()
         runCatching {
             player?.stop()
             player?.release()

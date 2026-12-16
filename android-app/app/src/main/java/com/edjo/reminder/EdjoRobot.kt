@@ -404,7 +404,8 @@ internal fun DrawScope.drawFace(
     w: Float = FACE_W,
     h: Float = FACE_H,
     r: Float = FACE_R,
-    drawScreen: Boolean = true
+    drawScreen: Boolean = true,
+    level: Float = 0f
 ) {
     val side = w                                    // the face canvas is square, as in the spec
     val top = y + (h - side) / 2f
@@ -432,8 +433,11 @@ internal fun DrawScope.drawFace(
             size = Size(w, h), cornerRadius = CornerRadius(r))
     }
 
-    val eyeW = face.eyeWidth * side
-    val eyeH = face.eyeHeight * side * pose.eyeStretch
+    // the voice: while Edjo talks (or hears the user) the eyes swell with the loudness the
+    // audio session reports, frame by frame. No level, no swell — nothing moves on a timer.
+    val voice = level.coerceIn(0f, 1f)
+    val eyeW = face.eyeWidth * side * (1f + 0.10f * voice)
+    val eyeH = face.eyeHeight * side * pose.eyeStretch * (1f + 0.22f * voice)
     val gap = face.eyeGap * side
     val eyeCy = top + face.eyeCentreY * side
     val dx = pose.lookX * side
@@ -443,12 +447,13 @@ internal fun DrawScope.drawFace(
     val rcx = cx + gap / 2f + eyeW / 2f + dx - split
     val cy = eyeCy + dy
 
-    // a soft violet glow behind the eyes, only while a state asks for it
-    if (pose.glow > 0f) {
+    // a soft glow behind the eyes, only while a state asks for it or while there is a voice
+    if (pose.glow > 0f || voice > 0.04f) {
+        val glowAmount = maxOf(pose.glow, voice)
         listOf(lcx, rcx).forEach { ecx ->
             drawCircle(
                 brush = Brush.radialGradient(
-                    colors = listOf(face.glow.copy(alpha = 0.35f * pose.glow), face.glow.copy(alpha = 0f)),
+                    colors = listOf(face.glow.copy(alpha = 0.55f * glowAmount), face.glow.copy(alpha = 0f)),
                     center = Offset(ecx, cy), radius = eyeW * 1.15f
                 ),
                 radius = eyeW * 1.15f, center = Offset(ecx, cy)
