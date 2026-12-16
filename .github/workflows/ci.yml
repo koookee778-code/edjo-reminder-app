@@ -72,10 +72,11 @@ jobs:
           } > ci-out/unit-summary.txt || true
           git config user.name edjo-ci
           git config user.email ci@edjo.local
-          git checkout -B ci-evidence
+          git fetch origin ci-evidence || true
+          git checkout -B ci-evidence origin/ci-evidence 2>/dev/null || git checkout -B ci-evidence
           git add -f ci-out
           git commit -m "unit evidence from run ${GITHUB_RUN_NUMBER}" || true
-          git push -f origin ci-evidence || true
+          git push origin ci-evidence || true
 
       - name: Fail if the unit tests reported a failure
         if: always()
@@ -164,10 +165,11 @@ jobs:
           head -c 4000 ci-out/summary.txt || true
           git config user.name edjo-ci
           git config user.email ci@edjo.local
-          git checkout -B ci-evidence
+          git fetch origin ci-evidence || true
+          git checkout -B ci-evidence origin/ci-evidence 2>/dev/null || git checkout -B ci-evidence
           git add -f ci-out
           git commit -m "instrumented evidence from run ${GITHUB_RUN_NUMBER}" || true
-          git push -f origin ci-evidence || true
+          git push origin ci-evidence || true
 
       - name: Fail if any instrumented test failed
         if: always()
@@ -250,6 +252,20 @@ jobs:
             sleep 3
             adb exec-out screencap -p > shots/06-shade.png || true
             ls -l shots
+
+      - name: Publish the frames to the ci-evidence branch
+        if: always()
+        run: |
+          mkdir -p ci-out/shots
+          cp shots/*.png ci-out/shots/ 2>/dev/null || true
+          cp shots/notifications.txt ci-out/ 2>/dev/null || true
+          git config user.name edjo-ci
+          git config user.email ci@edjo.local
+          git fetch origin ci-evidence || true
+          git checkout -B ci-evidence origin/ci-evidence 2>/dev/null || git checkout -B ci-evidence
+          git add -f ci-out
+          git commit -m "screenshots from run ${GITHUB_RUN_NUMBER}" || true
+          git push origin ci-evidence || true
 
       - name: Upload the screenshots
         if: always()
