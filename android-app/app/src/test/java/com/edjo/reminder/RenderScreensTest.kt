@@ -138,6 +138,20 @@ class RenderScreensTest {
     }
 
     @Test
+    fun renderTheCallScreenWithEdjosFace() {
+        Prefs.savePairing(ctx, "http://127.0.0.1:9", "test-token", "إدجو")
+        val intent = Intent(ctx, CallActivity::class.java).apply {
+            putExtra("event_id", "render_call")
+            putExtra("incoming", true)
+            putExtra("reason", "فكرني بالدوا الساعة ٩")
+            putExtra("opening_line", "أهلاً يا ميدو")
+        }
+        val activity = Robolectric.buildActivity(CallActivity::class.java, intent).setup().get()
+        shadowOf(activity.mainLooper).idle()
+        shoot(activity.window.decorView, "6-call-face")
+    }
+
+    @Test
     fun renderProviderKeyScreen() {
         val intent = Intent(Intent.ACTION_VIEW, Uri.parse("edjo://provider?id=groq&name=Groq&event=evt_prov_1"))
         val activity = Robolectric.buildActivity(ProviderKeyActivity::class.java, intent).setup().get()
