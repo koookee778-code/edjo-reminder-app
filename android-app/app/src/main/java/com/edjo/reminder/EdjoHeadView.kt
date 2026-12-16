@@ -13,8 +13,8 @@ import javax.microedition.khronos.opengles.GL10
 /**
  * Edjo's head as a real 3D model, drawn with plain OpenGL ES 2.0 — no engine, no native
  * libraries, so the APK stays small and a 1 GB phone can still run it. The head is built from
- * primitives (a rounded box for the shell, a box for the visor, spheres for the eyes, a
- * capsule for the mouth, cylinders for the ears and the antenna) and each part has its own
+ * primitives (rounded boxes for the shell, the visor and the ears, flattened spheres for the
+ * eyes, a chain of small spheres for the smile, a cylinder and a sphere for the antenna) and each part has its own
  * transform, so the same rig values that drive the 2D robot drive this one too.
  *
  * If the phone cannot create a GL context, the caller keeps the 2D robot: this view never
@@ -54,6 +54,8 @@ class EdjoHeadView(context: Context) : GLSurfaceView(context) {
 
         private lateinit var box: Mesh
         private lateinit var shell: Mesh
+        private lateinit var visor: Mesh
+        private lateinit var ear: Mesh
         private lateinit var sphere: Mesh
         private lateinit var cylinder: Mesh
 
@@ -62,6 +64,7 @@ class EdjoHeadView(context: Context) : GLSurfaceView(context) {
         private val model = FloatArray(16)
         private val mvp = FloatArray(16)
         private val tmp = FloatArray(16)
+        private val MOUTH_SPHERES = 29
 
         override fun onSurfaceCreated(gl: GL10?, config: EGLConfig?) {
             program = buildProgram(VERTEX_SHADER, FRAGMENT_SHADER)
@@ -78,7 +81,9 @@ class EdjoHeadView(context: Context) : GLSurfaceView(context) {
             uGlow = GLES20.glGetUniformLocation(program, "uGlow")
 
             box = Mesh.box(1f, 1f, 1f)
-            shell = Mesh.roundedBox(1.175f, 1.0f, 0.575f, 0.43f, 7)
+            shell = Mesh.roundedBox(1.1825f, 0.99f, 0.64f, 0.62f, 7)
+            visor = Mesh.roundedBox(0.8573f, 0.6307f, 0.40f, 0.3744f, 7)
+            ear = Mesh.roundedBox(0.1145f, 0.2613f, 0.09f, 0.088f, 7)
             sphere = Mesh.sphere(1f, 20, 14)
             cylinder = Mesh.cylinder(1f, 1f, 18)
 
@@ -105,43 +110,62 @@ class EdjoHeadView(context: Context) : GLSurfaceView(context) {
             Matrix.rotateM(model, 0, p.headTilt * 1.6f, 0f, 1f, 0f)
             Matrix.rotateM(model, 0, p.lookY * -4f, 1f, 0f, 0f)
 
-            // Numbers below are the poster's own proportions: the poster head is 429 px wide,
-            // so 1 poster pixel = 2.35 / 429 world units, and the poster head centre is (0,0).
+            // Numbers are the poster's own proportions, measured off the artwork (see
+            // edjo-head-model.json): the poster head is 430 x 360 px, so 1 poster px = 0.0055
+            // world units, and the poster head centre is (0,0). Parts that sit close to the
+            // camera are magnified by the projection, so the visor and the eyes carry the
+            // perspective-corrected numbers: they then project to their poster pixel size.
 
-            // shell: rounded box, corner radius from the poster's 100 px corner
+            // shell: 430 x 360 px, corners rounded 131 px (0.62 here: a rounded box cannot
+            // carry a bigger radius than its smallest half extent)
             drawPart(shell, identity(), WHITE, glow = 0f)
 
-            // visor: 300 x 250 poster px, sitting just proud of the shell
-            push(scale(0.825f, 0.6875f, 0.15f), translateY(-0.08f) then translateZ(0.45f)) {
-                drawPart(box, it, VISOR, glow = 0f)
+            // visor: 348 x 256 px, corners rounded 76 px, front face at z = 0.75
+            push(identity(), translateZ(0.35f)) {
+                drawPart(visor, it, VISOR, glow = 0f)
             }
 
-            // eyes: poster radius 44 px -> 0.24 world, centres 81.5 px off centre -> +-0.446
+            // eyes: 89 px across, flat discs sitting on the visor's face
             val eyeSquash = 0.14f + 0.86f * p.eyeOpen.coerceIn(0f, 1f)
-            listOf(-0.446f, 0.446f).forEach { x ->
-                push(scale(0.24f, 0.24f * eyeSquash, 0.14f), translateX(x) then translateZ(0.58f)) {
+            listOf(-0.3997f, 0.3997f).forEach { x ->
+                push(
+                    scale(0.2182f, 0.2182f * eyeSquash, 0.035f),
+                    translateX(x) then translateY(-0.0074f) then translateZ(0.78f)
+                ) {
                     drawPart(sphere, it, WHITE, glow = 0f)
                 }
             }
 
-            // mouth: a thin bar that opens when he talks (poster arc is 148 px wide)
-            val mouthH = 0.045f + 0.28f * p.mouthOpen
-            push(scale(0.405f, mouthH, 0.10f), translateY(-0.64f) then translateZ(0.58f)) {
-                drawPart(sphere, it, WHITE, glow = 0f)
+            // mouth: the poster's smile is an arc 18.7 px thick spanning 119 degrees. Drawn as a
+            // chain of small spheres so it stays smooth without needing a torus primitive.
+            val mouthRy = 0.0458f + 0.06f * p.mouthOpen
+            var mi = 0
+            while (mi < MOUTH_SPHERES) {
+                val a = Math.toRadians(-59.5 + 119.0 * mi / (MOUTH_SPHERES - 1))
+                val mx = (0.3783 * Math.sin(a)).toFloat()
+                val my = (-0.2586 - 0.3783 * Math.cos(a)).toFloat()
+                push(
+                    scale(0.0458f, mouthRy, 0.0115f),
+                    translateX(mx) then translateY(my) then translateZ(0.78f)
+                ) {
+                    drawPart(sphere, it, WHITE, glow = 0f)
+                }
+                mi++
             }
 
-            // ears: poster 37 x 94 px, 52 px proud of the head, axis along X
-            listOf(-1.364f, 1.364f).forEach { x ->
-                push(scale(0.10f, 0.26f, 0.10f), translateX(x) then rotateZ(90f)) {
-                    drawPart(cylinder, it, VIOLET, glow = 0f)
+            // ears: 38 x 95 px pads. The poster shows them 14 px clear of the head (a shadow),
+            // which in 3D reads as a floating part, so they run into the shell instead.
+            listOf(-1.277f, 1.277f).forEach { x ->
+                push(identity(), translateX(x) then translateY(-0.025f)) {
+                    drawPart(ear, it, VIOLET, glow = 0f)
                 }
             }
 
-            // antenna: poster stem 33 px wide, 31 px tall, ball radius 35 px
-            push(scale(0.09f, 0.17f, 0.09f), translateY(1.155f)) {
+            // antenna: 34 px stem, 71 px ball
+            push(scale(0.0935f, 0.283f, 0.0935f), translateY(1.1015f)) {
                 drawPart(cylinder, it, VIOLET, glow = 0f)
             }
-            push(scale(0.193f, 0.193f, 0.193f), translateY(1.414f)) {
+            push(scale(0.1955f, 0.1955f, 0.1955f), translateY(1.416f)) {
                 drawPart(sphere, it, GOLD, glow = 0.25f + 0.75f * p.antennaGlow)
             }
         }
