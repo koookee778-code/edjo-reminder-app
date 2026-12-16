@@ -44,6 +44,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 class MainActivity : ComponentActivity() {
     private var permRefreshTick = mutableIntStateOf(0)
@@ -1039,6 +1040,7 @@ class MainActivity : ComponentActivity() {
 
             item { PaymentSecurityCard(preset) }
             item { AlarmSoundCard(preset) }
+            item { StorageCard(preset) }
 
             item {
                 ProGlassCard(preset = preset) {
@@ -1250,6 +1252,75 @@ class MainActivity : ComponentActivity() {
                     TextButton(onClick = { AlarmSounds.stopPreview(); showPicker = false }) { Text("تم") }
                 }
             )
+        }
+    }
+
+    @Composable
+    private fun StorageCard(preset: ProGlassPreset) {
+        val ctx = this@MainActivity
+        var report by remember { mutableStateOf<StorageReport?>(null) }
+        var open by remember { mutableStateOf(false) }
+        LaunchedEffect(Unit) { report = withContext(kotlinx.coroutines.Dispatchers.IO) { StorageAdvisor.report(ctx) } }
+        ProGlassCard(preset = preset) {
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text("مساحة التليفون", color = preset.textPrimary, fontWeight = FontWeight.Bold, fontSize = 16.sp)
+                    val r0 = report
+                    Text(
+                        if (r0 == null) "بيقرا المساحة…"
+                        else "فاضي ${StorageAdvisor.humanSize(r0.freeBytes)} من ${StorageAdvisor.humanSize(r0.totalBytes)}",
+                        color = preset.textSecondary,
+                        fontSize = 12.sp
+                    )
+                }
+                TextButton(onClick = { open = !open }) {
+                    Text(if (open) "إخفاء" else "شوف التفاصيل", color = preset.accent, fontSize = 12.sp)
+                }
+            }
+            val r = report
+            if (open && r != null) {
+                Spacer(Modifier.height(8.dp))
+                Text(r.note, color = preset.textSecondary, fontSize = 11.sp)
+                if (!r.usageAccess) {
+                    Spacer(Modifier.height(6.dp))
+                    Button(
+                        onClick = { StorageAdvisor.openUsageAccessSettings(ctx) },
+                        shape = RoundedCornerShape(12.dp)
+                    ) { Text("افتح إذن الوصول للاستخدام", color = Color.White, fontSize = 12.sp) }
+                }
+                if (r.bigApps.isNotEmpty()) {
+                    Spacer(Modifier.height(10.dp))
+                    Text("أكبر التطبيقات", color = preset.textPrimary, fontWeight = FontWeight.SemiBold, fontSize = 13.sp)
+                    r.bigApps.forEach { app ->
+                        Row(Modifier.fillMaxWidth().padding(vertical = 3.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Text(app.label, color = preset.textPrimary, fontSize = 12.sp, modifier = Modifier.weight(1f))
+                            Text(StorageAdvisor.humanSize(app.sizeBytes), color = preset.textSecondary, fontSize = 11.sp)
+                            TextButton(onClick = { StorageAdvisor.openAppSettings(ctx, app.packageName) }) {
+                                Text("افتح", color = preset.accent, fontSize = 11.sp)
+                            }
+                        }
+                    }
+                }
+                if (r.unusedApps.isNotEmpty()) {
+                    Spacer(Modifier.height(10.dp))
+                    Text("مش مستخدمة من فترة", color = preset.textPrimary, fontWeight = FontWeight.SemiBold, fontSize = 13.sp)
+                    r.unusedApps.forEach { app ->
+                        Row(Modifier.fillMaxWidth().padding(vertical = 3.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Column(Modifier.weight(1f)) {
+                                Text(app.label, color = preset.textPrimary, fontSize = 12.sp)
+                                Text(
+                                    if (app.lastUsedDays < 0) "مفتوحش من زمان" else "آخر استخدام من ${app.lastUsedDays} يوم",
+                                    color = preset.textSecondary,
+                                    fontSize = 10.sp
+                                )
+                            }
+                            TextButton(onClick = { StorageAdvisor.openAppSettings(ctx, app.packageName) }) {
+                                Text("افتح", color = preset.accent, fontSize = 11.sp)
+                            }
+                        }
+                    }
+                }
+            }
         }
     }
 
