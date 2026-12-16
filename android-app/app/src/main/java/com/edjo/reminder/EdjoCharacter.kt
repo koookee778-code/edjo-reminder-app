@@ -11,20 +11,20 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.viewinterop.AndroidView
 
 /**
- * Edjo's character on screen: the real 3D head when the phone gives us a GL context, and the
- * 2D vector robot otherwise. The choice is made at runtime, so a phone without working GL
- * never shows an empty box.
+ * Edjo's character on screen. The drawn 2D vector robot is the character users see; the 3D head
+ * is kept in the code behind [EdjoLook.USE_3D_HEAD] and is off, so nothing here can show it
+ * unless that constant is changed on purpose. There is no parameter to switch it on from a call
+ * site and no automatic fallback towards it.
  */
 @Composable
 fun EdjoCharacter(
     mood: EdjoMood,
-    modifier: Modifier = Modifier,
-    use3d: Boolean = true
+    modifier: Modifier = Modifier
 ) {
     var glFailed by remember { mutableStateOf(false) }
     var view by remember { mutableStateOf<EdjoHeadView?>(null) }
 
-    if (use3d && !glFailed) {
+    if (EdjoLook.USE_3D_HEAD && !glFailed) {
         AndroidView(
             modifier = modifier,
             factory = { ctx ->
