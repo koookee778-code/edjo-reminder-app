@@ -273,4 +273,20 @@ class RenderScreensTest {
         shadowOf(activity.mainLooper).idle()
         shoot(activity.window.decorView, "3-provider-key")
     }
+
+    @Test
+    fun renderTheHomeTab() {
+        val app = ApplicationProvider.getApplicationContext<android.app.Application>()
+        shadowOf(app).grantPermissions(
+            android.Manifest.permission.POST_NOTIFICATIONS,
+            android.Manifest.permission.RECORD_AUDIO
+        )
+        org.robolectric.shadows.ShadowSettings.setCanDrawOverlays(true)
+        Prefs.setPermissionsGatePassed(ctx, true)
+        Prefs.savePairing(ctx, "http://127.0.0.1:9", "test-token", "إدجو")
+        val activity = Robolectric.buildActivity(MainActivity::class.java, Intent(ctx, MainActivity::class.java))
+            .setup().get()
+        shadowOf(activity.mainLooper).idle()
+        shoot(activity.window.decorView, "11-home-tab")
+    }
 }

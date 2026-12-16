@@ -179,7 +179,10 @@ object ApprovalNotifier {
 
         val channel = if (Prefs.paymentSoundEnabled(ctx)) CH_PAYMENT else CH_PAYMENT_SILENT
         val builder = NotificationCompat.Builder(ctx, channel)
-            .setSmallIcon(R.drawable.ic_payment)
+            .setSmallIcon(R.drawable.ic_stat_edjo)
+            .setColor(0xFF20FAFD.toInt())
+            .setColorized(false)
+            .setLargeIcon(android.graphics.BitmapFactory.decodeResource(ctx.resources, R.drawable.edjo_face))
             .setContentTitle(title)
             .setContentText(if (amount.isNotBlank()) amount + (if (item.merchant.isNotBlank()) " — " + item.merchant else "") else big)
             .setStyle(NotificationCompat.BigTextStyle().bigText(big.ifBlank { item.body }))

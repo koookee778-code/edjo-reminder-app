@@ -573,26 +573,12 @@ class MainActivity : ComponentActivity() {
         Scaffold(
             containerColor = Color.Transparent,
             bottomBar = {
-                Box(
-                    modifier = Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 16.dp, vertical = 10.dp)
-                ) {
-                    Surface(
-                        shape = RoundedCornerShape(28.dp),
-                        color = if (preset.isDark) Color(0xF00B0B0E) else Color(0xF5FFFFFF),
-                        border = BorderStroke(1.dp, preset.cardBorder),
-                        shadowElevation = 10.dp
-                    ) {
-                        Row(
-                            modifier = Modifier.fillMaxWidth().padding(vertical = 8.dp, horizontal = 8.dp),
-                            horizontalArrangement = Arrangement.SpaceEvenly
-                        ) {
-                            BottomTabItem(preset, "الرئيسية", Icons.Rounded.NotificationsActive, tab == 0) { tab = 0 }
-                            BottomTabItem(preset, "الأوامر", Icons.Rounded.Mic, tab == 1) { tab = 1 }
-                            BottomTabItem(preset, "الأصوات", Icons.Rounded.Tune, tab == 2) { tab = 2 }
-                            BottomTabItem(preset, "الدردشة", Icons.Rounded.Chat, tab == 3) { tab = 3 }
-                            BottomTabItem(preset, "تحميلات", Icons.Rounded.Download, tab == 4) { tab = 4 }
-                        }
-                    }
+                EdjoBottomBar(modifier = Modifier.navigationBarsPadding()) {
+                    BottomTabItem(preset, "الرئيسية", Icons.Rounded.NotificationsActive, tab == 0) { tab = 0 }
+                    BottomTabItem(preset, "الأوامر", Icons.Rounded.Mic, tab == 1) { tab = 1 }
+                    BottomTabItem(preset, "الأصوات", Icons.Rounded.Tune, tab == 2) { tab = 2 }
+                    BottomTabItem(preset, "الدردشة", Icons.Rounded.Chat, tab == 3) { tab = 3 }
+                    BottomTabItem(preset, "تحميلات", Icons.Rounded.Download, tab == 4) { tab = 4 }
                 }
             }
         ) { inner ->
@@ -665,30 +651,8 @@ class MainActivity : ComponentActivity() {
         selected: Boolean,
         onClick: () -> Unit
     ) {
-        // the neon is the mark, not the surface: a tinted pill with a cyan icon and label
-        val fg = if (selected) preset.accent else preset.textSecondary
-        Surface(
-            shape = RoundedCornerShape(20.dp),
-            color = if (selected) preset.accent.copy(alpha = 0.12f) else Color.Transparent,
-            modifier = Modifier.clickable(onClick = onClick)
-        ) {
-            Row(
-                modifier = Modifier.padding(horizontal = 10.dp, vertical = 9.dp),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Icon(icon, null, tint = fg, modifier = Modifier.size(if (selected) 18.dp else 20.dp))
-                if (selected) {
-                    Spacer(Modifier.width(6.dp))
-                    Text(
-                        label,
-                        color = fg,
-                        fontSize = 11.sp,
-                        maxLines = 1,
-                        fontWeight = FontWeight.Bold
-                    )
-                }
-            }
-        }
+        // the neon is the mark, not the surface: one cyan icon, one tinted pill
+        EdjoTabItem(label = label, icon = icon, selected = selected, onClick = onClick)
     }
 
     @Composable
@@ -722,27 +686,16 @@ class MainActivity : ComponentActivity() {
                 }
             }
             item {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Column {
-                        Text("إدجو", color = preset.textPrimary, fontSize = 26.sp, fontWeight = FontWeight.Bold)
-                        Text(statusMsg, color = preset.textSecondary, fontSize = 12.sp)
+                EdjoHeader(
+                    title = "إدجو",
+                    subtitle = "مساعدك الشخصي على طول اليوم",
+                    trailing = {
+                        EdjoStatusPill(
+                            text = if (connected) "متصل" else "غير متصل",
+                            tone = if (connected) Edjo.Tone.Live else Edjo.Tone.Warn
+                        )
                     }
-                    Surface(
-                        shape = CircleShape,
-                        color = (if (connected) Color(0xFF1ED760) else Color(0xFFFF9500)).copy(alpha = 0.22f),
-                        border = BorderStroke(1.dp, if (connected) Color(0xFF1ED760) else Color(0xFFFF9500))
-                    ) {
-                        Row(modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-                            Box(Modifier.size(8.dp).background(if (connected) Color(0xFF1ED760) else Color(0xFFFF9500), CircleShape))
-                            Spacer(Modifier.width(6.dp))
-                            Text(if (connected) "متصل" else "غير متصل", color = preset.textPrimary, fontSize = 12.sp, fontWeight = FontWeight.Bold)
-                        }
-                    }
-                }
+                )
             }
 
             item {
@@ -755,51 +708,31 @@ class MainActivity : ComponentActivity() {
                         fontSize = 13.sp
                     )
                     Spacer(Modifier.height(12.dp))
-                    Button(
-                        onClick = onCallEdjo,
-                        shape = RoundedCornerShape(16.dp),
-                        colors = ButtonDefaults.buttonColors(containerColor = preset.secondaryAccent),
-                        modifier = Modifier.fillMaxWidth().height(50.dp)
-                    ) {
-                        Icon(Icons.Rounded.Call, null, tint = Color.White)
-                        Spacer(Modifier.width(8.dp))
-                        Text("اتصل بـ إدجو الآن", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 15.sp)
-                    }
+                    EdjoPrimaryButton(
+                        text = "اتصل بـ إدجو الآن",
+                        icon = Icons.Rounded.Call,
+                        modifier = Modifier.fillMaxWidth(),
+                        onClick = onCallEdjo
+                    )
                     Spacer(Modifier.height(10.dp))
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        OutlinedButton(
-                            onClick = onTestOverlay,
-                            shape = RoundedCornerShape(14.dp),
-                            border = BorderStroke(1.dp, preset.cardBorder),
-                            modifier = Modifier.weight(1f)
-                        ) {
-                            Text("معاينة عائم تفاعلي", color = preset.textPrimary, fontSize = 12.sp)
-                        }
-                        OutlinedButton(
-                            onClick = onTestMandatoryCall,
-                            shape = RoundedCornerShape(14.dp),
-                            border = BorderStroke(1.dp, preset.cardBorder),
-                            modifier = Modifier.weight(1f)
-                        ) {
-                            Text("معاينة منبه إجباري", color = preset.textPrimary, fontSize = 12.sp)
-                        }
+                        EdjoGhostButton(
+                            text = "معاينة عائم تفاعلي",
+                            modifier = Modifier.weight(1f),
+                            onClick = onTestOverlay
+                        )
+                        EdjoGhostButton(
+                            text = "معاينة منبه إجباري",
+                            modifier = Modifier.weight(1f),
+                            onClick = onTestMandatoryCall
+                        )
                     }
                     Spacer(Modifier.height(8.dp))
-                    Button(
-                        onClick = { ApprovalNotifier.showTest(this@MainActivity) },
-                        shape = RoundedCornerShape(14.dp),
-                        colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF16A34A)),
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Icon(
-                            painter = painterResource(R.drawable.ic_payment),
-                            contentDescription = null,
-                            tint = Color.White,
-                            modifier = Modifier.size(18.dp)
-                        )
-                        Spacer(Modifier.width(8.dp))
-                        Text("تجربة إشعار دفع", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp)
-                    }
+                    EdjoGhostButton(
+                        text = "تجربة إشعار دفع",
+                        modifier = Modifier.fillMaxWidth(),
+                        onClick = { ApprovalNotifier.showTest(this@MainActivity) }
+                    )
                 }
             }
 
@@ -807,7 +740,7 @@ class MainActivity : ComponentActivity() {
                 val offlineAlarms = Prefs.loadOfflineAlarms(this@MainActivity)
                 if (offlineAlarms.isNotEmpty()) {
                     ProGlassCard(preset = preset) {
-                        Text("منبهات أوفلاين نشطة (${offlineAlarms.size})", color = preset.secondaryAccent, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                        Text("منبهات أوفلاين نشطة (${offlineAlarms.size})", color = Edjo.Color.accent, fontWeight = FontWeight.Bold, fontSize = 14.sp)
                         Spacer(Modifier.height(4.dp))
                         offlineAlarms.take(3).forEach { a ->
                             Text("⏰ ${a.title} — ${a.body}", color = preset.textPrimary, fontSize = 12.sp)
@@ -882,7 +815,7 @@ class MainActivity : ComponentActivity() {
         val scope = rememberCoroutineScope()
 
         Column(modifier = modifier.fillMaxSize().statusBarsPadding().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            Text("أمر مباشر لـ إدجو", color = preset.textPrimary, fontSize = 24.sp, fontWeight = FontWeight.Bold)
+            EdjoHeader(title = "أمر مباشر لـ إدجو", subtitle = "نفّذ مهمة أو غيّر الصوت من غير واتساب")
             ProGlassCard(preset = preset) {
                 Text("نفذ مهام، جدولة، أو تغيير الصوت مباشرة بدون واتساب", color = preset.textSecondary, fontSize = 13.sp)
                 Spacer(Modifier.height(10.dp))
@@ -914,12 +847,17 @@ class MainActivity : ComponentActivity() {
                             }
                         }
                     },
-                    colors = ButtonDefaults.buttonColors(containerColor = preset.accent),
-                    shape = RoundedCornerShape(14.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = Edjo.Color.accentSoft,
+                        contentColor = Edjo.Color.accent,
+                        disabledContainerColor = Edjo.Color.surfaceAlt,
+                        disabledContentColor = Edjo.Color.faint
+                    ),
+                    shape = RoundedCornerShape(Edjo.Radius.chip),
                     modifier = Modifier.fillMaxWidth().height(48.dp)
                 ) {
-                    if (busy) CircularProgressIndicator(color = Color.White, modifier = Modifier.size(20.dp))
-                    else Text("إرسال وتنفيذ", color = Color.White, fontWeight = FontWeight.Bold)
+                    if (busy) CircularProgressIndicator(color = Edjo.Color.accent, modifier = Modifier.size(20.dp))
+                    else Text("إرسال وتنفيذ", color = Edjo.Color.accent, fontWeight = FontWeight.Bold)
                 }
             }
             if (reply.isNotBlank()) {
@@ -973,7 +911,7 @@ class MainActivity : ComponentActivity() {
         ) {
             item {
                 Spacer(Modifier.height(6.dp))
-                Text("الأصوات العربية والمظهر", color = preset.textPrimary, fontSize = 24.sp, fontWeight = FontWeight.Bold)
+                EdjoHeader(title = "الأصوات والمظهر", subtitle = "الصوت من المزوّد اللي اخترته، والمظهر لكل الشاشات")
             }
 
             item {
@@ -1391,17 +1329,16 @@ class MainActivity : ComponentActivity() {
         }
 
         Column(modifier.fillMaxSize().padding(horizontal = 14.dp)) {
-            Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-                Text(
-                    "التحميلات",
-                    color = preset.textPrimary,
-                    fontWeight = FontWeight.Bold,
-                    fontSize = 18.sp,
-                    modifier = Modifier.weight(1f)
+            Box(Modifier.padding(vertical = 6.dp)) {
+                EdjoHeader(
+                    title = "التحميلات",
+                    subtitle = "كل ملف طلبته من إدجو وحالته",
+                    trailing = {
+                        TextButton(onClick = { tick++ }) {
+                            Text("تحديث", color = Edjo.Color.accent, fontSize = Edjo.Type.caption)
+                        }
+                    }
                 )
-                TextButton(onClick = { tick++ }) {
-                    Text("تحديث", color = preset.accent, fontSize = 12.sp)
-                }
             }
             if (records.isEmpty()) {
                 Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {

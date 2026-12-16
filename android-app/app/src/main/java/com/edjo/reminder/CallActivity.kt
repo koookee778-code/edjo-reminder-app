@@ -639,8 +639,8 @@ class CallActivity : ComponentActivity() {
                             ) {
                                 Surface(
                                     shape = RoundedCornerShape(50.dp),
-                                    color = (if (isMandatory) Color(0xFFFF3B30) else preset.accent).copy(alpha = 0.22f),
-                                    border = BorderStroke(1.dp, if (isMandatory) Color(0xFFFF3B30) else preset.accent)
+                                    color = (if (isMandatory) Edjo.Color.danger else preset.accent).copy(alpha = 0.22f),
+                                    border = BorderStroke(1.dp, if (isMandatory) Edjo.Color.danger else preset.accent)
                                 ) {
                                     Text(
                                         text = if (isMandatory) "منبه ومكالمة إجبارية" else if (autoVadMode && callPhase == "connected") "مكالمة لايف حقيقية ●" else "إدجو",
@@ -652,7 +652,7 @@ class CallActivity : ComponentActivity() {
                                 }
                                 Text(
                                     text = if (callPhase == "connected") String.format("%02d:%02d", callSeconds / 60, callSeconds % 60) else "متصل آمن",
-                                    color = preset.secondaryAccent,
+                                    color = Edjo.Color.accent,
                                     fontSize = 13.sp,
                                     fontWeight = FontWeight.Bold
                                 )
@@ -673,7 +673,7 @@ class CallActivity : ComponentActivity() {
                             ) { line ->
                                 Text(
                                     text = line,
-                                    color = if (callPhase == "offline") Color(0xFFFF453A) else if (isHearingSpeech) Color(0xFF1ED760) else preset.accent,
+                                    color = if (callPhase == "offline") Edjo.Color.danger else if (isHearingSpeech) Edjo.Color.ok else preset.accent,
                                     fontSize = 13.sp,
                                     fontWeight = FontWeight.SemiBold
                                 )
@@ -720,7 +720,7 @@ class CallActivity : ComponentActivity() {
                                 AssistChip(
                                     onClick = { interruptEdjoNow() },
                                     label = { Text("اقطع الرد وتكلم فوراً", color = Color.White, fontSize = 12.sp) },
-                                    leadingIcon = { Icon(Icons.Rounded.PanTool, null, tint = Color(0xFFFF9500), modifier = Modifier.size(16.dp)) }
+                                    leadingIcon = { Icon(Icons.Rounded.PanTool, null, tint = Edjo.Color.warn, modifier = Modifier.size(16.dp)) }
                                 )
                             }
 
@@ -772,7 +772,7 @@ class CallActivity : ComponentActivity() {
                                                 }
                                                 finish()
                                             },
-                                            colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF16A34A)),
+                                            colors = ButtonDefaults.buttonColors(containerColor = Edjo.Color.ok),
                                             shape = RoundedCornerShape(16.dp),
                                             modifier = Modifier.weight(1f).height(48.dp)
                                         ) {
@@ -835,7 +835,7 @@ class CallActivity : ComponentActivity() {
                                                 }
                                                 finish()
                                             },
-                                            colors = IconButtonDefaults.filledIconButtonColors(containerColor = Color(0xFFFF3B30)),
+                                            colors = IconButtonDefaults.filledIconButtonColors(containerColor = Edjo.Color.danger),
                                             modifier = Modifier.size(72.dp)
                                         ) {
                                             Icon(Icons.Rounded.CallEnd, null, tint = Color.White, modifier = Modifier.size(32.dp))
@@ -857,7 +857,7 @@ class CallActivity : ComponentActivity() {
                                                     }
                                                 }
                                             },
-                                            colors = IconButtonDefaults.filledIconButtonColors(containerColor = Color(0xFF1ED760)),
+                                            colors = IconButtonDefaults.filledIconButtonColors(containerColor = Edjo.Color.ok),
                                             modifier = Modifier.size(72.dp)
                                         ) {
                                             Icon(Icons.Rounded.Call, null, tint = Color.White, modifier = Modifier.size(32.dp))
@@ -874,7 +874,7 @@ class CallActivity : ComponentActivity() {
                             ) {
                                 FilledIconButton(
                                     onClick = { finish() },
-                                    colors = IconButtonDefaults.filledIconButtonColors(containerColor = Color(0xFFFF3B30)),
+                                    colors = IconButtonDefaults.filledIconButtonColors(containerColor = Edjo.Color.danger),
                                     modifier = Modifier.size(70.dp)
                                 ) {
                                     Icon(Icons.Rounded.CallEnd, null, tint = Color.White, modifier = Modifier.size(30.dp))
@@ -930,7 +930,7 @@ class CallActivity : ComponentActivity() {
                                                     }
                                                 },
                                                 colors = IconButtonDefaults.filledIconButtonColors(
-                                                    containerColor = if (isSpeakingReply) Color(0xFFFF9500) else Color(0xFF1ED760)
+                                                    containerColor = if (isSpeakingReply) Edjo.Color.warn else Edjo.Color.ok
                                                 ),
                                                 modifier = Modifier.size(68.dp)
                                             ) {
@@ -969,7 +969,7 @@ class CallActivity : ComponentActivity() {
                                                     }
                                                 },
                                                 colors = IconButtonDefaults.filledIconButtonColors(
-                                                    containerColor = if (manualRec) Color(0xFFFF3B30) else preset.secondaryAccent
+                                                    containerColor = if (manualRec) Edjo.Color.danger else Edjo.Color.accent
                                                 ),
                                                 modifier = Modifier.size(68.dp)
                                             ) {
@@ -1002,7 +1002,7 @@ class CallActivity : ComponentActivity() {
                                                 }
                                             },
                                             colors = IconButtonDefaults.filledIconButtonColors(
-                                                containerColor = if (micMuted) Color(0xFFFF9500) else preset.cardFill
+                                                containerColor = if (micMuted) Edjo.Color.warn else preset.cardFill
                                             ),
                                             modifier = Modifier.size(54.dp)
                                         ) {
@@ -1024,7 +1024,7 @@ class CallActivity : ComponentActivity() {
                                                 GentleAudio.stopMp3()
                                                 finish()
                                             },
-                                            colors = IconButtonDefaults.filledIconButtonColors(containerColor = Color(0xFFFF3B30)),
+                                            colors = IconButtonDefaults.filledIconButtonColors(containerColor = Edjo.Color.danger),
                                             modifier = Modifier.size(54.dp)
                                         ) {
                                             Icon(Icons.Rounded.CallEnd, null, tint = Color.White)

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- the design system's ground and its one accent, for anything that needs a platform colour -->
+    <color name="edjo_bg">#FF000000</color>
+    <color name="edjo_surface">#FF101014</color>
+    <color name="edjo_line">#FF23232B</color>
+    <color name="edjo_accent">#FF20FAFD</color>
+    <color name="edjo_text">#FFF4F6F8</color>
+    <color name="edjo_dim">#FF9A9AA6</color>
+    <color name="ic_launcher_background">#FF000000</color>
+</resources>

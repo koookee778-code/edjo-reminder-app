@@ -67,7 +67,10 @@ class EdjoStreamService : Service() {
             this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE
         )
         val notif = NotificationCompat.Builder(this, CH_SERVICE)
-            .setSmallIcon(android.R.drawable.ic_lock_idle_alarm)
+            .setSmallIcon(R.drawable.ic_stat_edjo)
+            .setColor(0xFF20FAFD.toInt())
+            .setColorized(false)
+            .setLargeIcon(android.graphics.BitmapFactory.decodeResource(resources, R.drawable.edjo_face))
             .setContentTitle("إدجو نشط")
             .setContentText("متصل لاستقبال التنبيهات والمكالمات والمنبهات")
             .setContentIntent(openIntent)
@@ -218,7 +221,10 @@ class EdjoStreamService : Service() {
             if (!StreamStatus.callActive && replyText.isNotBlank()) {
                 val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
                 val notif = NotificationCompat.Builder(this, CH_REMINDER)
-                    .setSmallIcon(android.R.drawable.ic_popup_reminder)
+                    .setSmallIcon(R.drawable.ic_stat_edjo)
+            .setColor(0xFF20FAFD.toInt())
+            .setColorized(false)
+            .setLargeIcon(android.graphics.BitmapFactory.decodeResource(resources, R.drawable.edjo_face))
                     .setContentTitle("نتيجة طلبك من إدجو")
                     .setContentText(replyText)
                     .setStyle(NotificationCompat.BigTextStyle().bigText(replyText))
@@ -321,7 +327,10 @@ class EdjoStreamService : Service() {
         )
         val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
         val notif = NotificationCompat.Builder(this, CH_CALL)
-            .setSmallIcon(android.R.drawable.sym_call_incoming)
+            .setSmallIcon(R.drawable.ic_stat_edjo)
+            .setColor(0xFF20FAFD.toInt())
+            .setColorized(false)
+            .setLargeIcon(android.graphics.BitmapFactory.decodeResource(resources, R.drawable.edjo_face))
             .setContentTitle(if (item.mandatory) "منبه إجباري من إدجو" else "مكالمة واردة من إدجو")
             .setContentText(item.body.ifBlank { "مكالمة صوتية" })
             .setPriority(NotificationCompat.PRIORITY_MAX)
@@ -339,7 +348,10 @@ class EdjoStreamService : Service() {
             this, item.id.hashCode(), Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE
         )
         val builder = NotificationCompat.Builder(this, CH_REMINDER)
-            .setSmallIcon(android.R.drawable.ic_popup_reminder)
+            .setSmallIcon(R.drawable.ic_stat_edjo)
+            .setColor(0xFF20FAFD.toInt())
+            .setColorized(false)
+            .setLargeIcon(android.graphics.BitmapFactory.decodeResource(resources, R.drawable.edjo_face))
             .setContentTitle(item.title)
             .setContentText(item.body)
             .setStyle(NotificationCompat.BigTextStyle().bigText(item.body))

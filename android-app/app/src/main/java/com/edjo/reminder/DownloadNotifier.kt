@@ -49,7 +49,10 @@ object DownloadNotifier {
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
         val builder = NotificationCompat.Builder(ctx, CH_DOWNLOADS)
-            .setSmallIcon(android.R.drawable.stat_sys_download)
+            .setSmallIcon(R.drawable.ic_stat_edjo)
+            .setColor(0xFF20FAFD.toInt())
+            .setColorized(false)
+            .setLargeIcon(android.graphics.BitmapFactory.decodeResource(ctx.resources, R.drawable.edjo_face))
             .setContentTitle(title.ifBlank { "تنزيل من إدجو" })
             .setContentText(text)
             .setPriority(NotificationCompat.PRIORITY_HIGH)

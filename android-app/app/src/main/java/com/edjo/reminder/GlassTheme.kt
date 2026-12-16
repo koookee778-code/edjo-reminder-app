@@ -44,16 +44,16 @@ val PRO_GLASS_PRESETS = listOf(
     ProGlassPreset(
         id = "black",
         labelAr = "أسود نيون",
-        bgTop = Color(0xFF000000),
-        bgBottom = Color(0xFF07070A),
+        bgTop = Edjo.Color.bg,
+        bgBottom = Edjo.Color.bgAlt,
         orbA = Color(0x0A20FAFD),
         orbB = Color(0x00000000),
-        cardFill = Color(0xFF0E0E12),
-        cardBorder = Color(0xFF23232B),
-        accent = Color(0xFF20FAFD),
+        cardFill = Edjo.Color.surface,
+        cardBorder = Edjo.Color.line,
+        accent = Edjo.Color.accent,
         secondaryAccent = Color(0xFF7C4DFF),
-        textPrimary = Color(0xFFF4F6F8),
-        textSecondary = Color(0xFF9A9AA6),
+        textPrimary = Edjo.Color.text,
+        textSecondary = Edjo.Color.dim,
         isDark = true
     ),
     ProGlassPreset(
@@ -123,58 +123,14 @@ fun presetById(id: String): ProGlassPreset =
 
 @Composable
 fun ProGlassThemeWrapper(preset: ProGlassPreset, content: @Composable () -> Unit) {
-    val scheme = if (preset.isDark) {
-        darkColorScheme(
-            primary = preset.accent,
-            onPrimary = Color.White,
-            secondary = preset.secondaryAccent,
-            onSecondary = Color.White,
-            background = preset.bgTop,
-            onBackground = preset.textPrimary,
-            surface = preset.bgBottom,
-            onSurface = preset.textPrimary,
-            surfaceVariant = Color(0xFF1E293B),
-            onSurfaceVariant = preset.textSecondary,
-            outline = preset.cardBorder
-        )
-    } else {
-        lightColorScheme(
-            primary = preset.accent,
-            onPrimary = Color.White,
-            secondary = preset.secondaryAccent,
-            onSecondary = Color.White,
-            background = preset.bgTop,
-            onBackground = preset.textPrimary,
-            surface = Color.White,
-            onSurface = preset.textPrimary,
-            surfaceVariant = Color(0xFFE2E8F0),
-            onSurfaceVariant = preset.textSecondary,
-            outline = Color(0xFFCBD5E1)
-        )
-    }
-    MaterialTheme(colorScheme = scheme, content = content)
+    // one design system: the preset only decides light or dark and which accent
+    EdjoTheme(dark = preset.isDark, accent = preset.accent, content = content)
 }
 
 @Composable
 fun ProGlassBackdrop(preset: ProGlassPreset, content: @Composable BoxScope.() -> Unit) {
     ProGlassThemeWrapper(preset) {
-        Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .background(Brush.verticalGradient(listOf(preset.bgTop, preset.bgBottom)))
-        ) {
-            Box(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .background(Brush.radialGradient(colors = listOf(preset.orbA, Color.Transparent), radius = 950f))
-            )
-            Box(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .background(Brush.linearGradient(colors = listOf(Color.Transparent, preset.orbB.copy(alpha = 0.24f))))
-            )
-            content()
-        }
+        EdjoBackground { content() }
     }
 }
 
@@ -182,19 +138,9 @@ fun ProGlassBackdrop(preset: ProGlassPreset, content: @Composable BoxScope.() ->
 fun ProGlassCard(
     preset: ProGlassPreset,
     modifier: Modifier = Modifier,
-    cornerRadius: Dp = 22.dp,
-    padding: PaddingValues = PaddingValues(16.dp),
+    cornerRadius: Dp = Edjo.Radius.card,
+    padding: PaddingValues = PaddingValues(Edjo.Space.md),
     content: @Composable ColumnScope.() -> Unit
 ) {
-    val shape = RoundedCornerShape(cornerRadius)
-    Surface(
-        modifier = modifier.clip(shape),
-        shape = shape,
-        color = preset.cardFill,
-        border = BorderStroke(1.dp, preset.cardBorder),
-        tonalElevation = 0.dp,
-        shadowElevation = 0.dp
-    ) {
-        Column(modifier = Modifier.padding(padding), content = content)
-    }
+    EdjoCard(modifier = modifier, corner = cornerRadius, padding = padding, content = content)
 }

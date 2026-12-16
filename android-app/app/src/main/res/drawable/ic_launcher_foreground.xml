@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app mark: Edjo's two eyes at the measured proportions, cyan on the black ground.
+     108 viewport, safe zone 72; eye side 27.4 (25.4% of the screen), gap 12 (0.44x), corner 8.2 (0.30x). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FF20FAFD"
+        android:pathData="M20.6,39.3 h27.4 a8.2,8.2 0 0 1 8.2,8.2 v27.4 a8.2,8.2 0 0 1 -8.2,8.2 h-27.4 a8.2,8.2 0 0 1 -8.2,-8.2 v-27.4 a8.2,8.2 0 0 1 8.2,-8.2 z" />
+    <path
+        android:fillColor="#FF20FAFD"
+        android:pathData="M60,39.3 h27.4 a8.2,8.2 0 0 1 8.2,8.2 v27.4 a8.2,8.2 0 0 1 -8.2,8.2 h-27.4 a8.2,8.2 0 0 1 -8.2,-8.2 v-27.4 a8.2,8.2 0 0 1 8.2,-8.2 z" />
+</vector>

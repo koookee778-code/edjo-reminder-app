@@ -100,7 +100,10 @@ class RingingService : Service() {
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
         return NotificationCompat.Builder(this, CH_RINGING)
-            .setSmallIcon(android.R.drawable.ic_lock_idle_alarm)
+            .setSmallIcon(R.drawable.ic_stat_edjo)
+            .setColor(0xFF20FAFD.toInt())
+            .setColorized(false)
+            .setLargeIcon(android.graphics.BitmapFactory.decodeResource(resources, R.drawable.edjo_face))
             .setContentTitle(title)
             .setContentText(body.ifBlank { "حان الموعد" })
             .setPriority(NotificationCompat.PRIORITY_MAX)
