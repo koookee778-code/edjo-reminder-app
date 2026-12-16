@@ -465,7 +465,8 @@ internal fun DrawScope.drawFace(
     drawEye(pose, face, rcx, cy, eyeW, eyeH, shrink = 1f, spinnerDeg, mirror = -1f,
         closed = pose.eyes == EyeStyle.WINK)
 
-    // the mouth: an exception, only the states that ask for it get one
+    // the mouth: off by default (Mido's rule), and only the states that ask for one draw it
+    if (!EdjoLook.SHOW_MOUTH) return
     if (pose.mouthLine > 0.02f && pose.mouthOpen <= 0.02f) {
         // a line, or a curve when the state is sad: still the same colours as the eyes
         val halfW = side * 0.11f

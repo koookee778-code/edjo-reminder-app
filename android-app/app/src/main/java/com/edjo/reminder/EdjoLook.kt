@@ -19,4 +19,11 @@ object EdjoLook {
      * [EdjoFaceSpec]. The pack and its 94 states stay in assets/face, unused, behind this flag.
      */
     const val USE_LOTTIE_PACK = false
+
+    /**
+     * The mouth. Mido's rule from the start: no mouth at all. It is drawn only when this is
+     * true, so one line turns it back on if he wants a speaking mouth after all. Off = the eyes
+     * carry everything, which is how EMO reads.
+     */
+    const val SHOW_MOUTH = false
 }
