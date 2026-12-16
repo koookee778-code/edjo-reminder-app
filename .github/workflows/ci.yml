@@ -129,13 +129,19 @@ jobs:
           emulator-options: -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none
           script: |
             set +e
+            adb shell svc power stayon true || true
+            adb shell input keyevent KEYCODE_WAKEUP || true
+            adb shell wm dismiss-keyguard || true
             gradle -p android-app connectedDebugAndroidTest --no-daemon --stacktrace > /tmp/androidTest.log 2>&1
             RC=$?
             echo "gradle rc=$RC"
             tail -120 /tmp/androidTest.log
             adb shell dumpsys notification --noredact > /tmp/notif-dump.txt || true
-            # the frames the device test captured, so they can be looked at afterwards
-            adb pull /sdcard/Pictures/edjo /tmp/shots || true
+            # the frames the device test captured, read out of the app's own folder
+            mkdir -p /tmp/shots
+            for f in $(adb shell run-as com.edjo.reminder ls files/screens 2>/dev/null | tr -d '\r'); do
+              adb exec-out run-as com.edjo.reminder cat "files/screens/$f" > "/tmp/shots/$f" || true
+            done
             ls -l /tmp/shots || true
             exit $RC
 
@@ -222,6 +228,9 @@ jobs:
           emulator-options: -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none
           script: |
             set -x
+            adb shell svc power stayon true || true
+            adb shell input keyevent KEYCODE_WAKEUP || true
+            adb shell wm dismiss-keyguard || true
             mkdir -p shots
             gradle -p android-app assembleDebug --no-daemon
             APK=android-app/app/build/outputs/apk/debug/app-debug.apk

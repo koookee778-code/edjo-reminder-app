@@ -37,6 +37,8 @@ class DeviceScreensTest {
     @Before
     fun prepare() {
         // The emulator boots locked; a locked device never gives an activity window focus.
+        instrument.uiAutomation.executeShellCommand("svc power stayon true").close()
+        instrument.uiAutomation.executeShellCommand("input keyevent KEYCODE_WAKEUP").close()
         instrument.uiAutomation.executeShellCommand("wm dismiss-keyguard").close()
         instrument.uiAutomation.executeShellCommand("input keyevent 82").close()
         Thread.sleep(500)
@@ -114,6 +116,30 @@ class DeviceScreensTest {
         return false
     }
 
+    /** What the face band actually contains, so a red run says something useful. */
+    private fun describeFaceArea(bmp: Bitmap, fromFraction: Double, toFraction: Double): String {
+        var brightest = 0
+        var cyanish = 0
+        var lit = 0
+        var y = (bmp.height * fromFraction).toInt()
+        val end = (bmp.height * toFraction).toInt()
+        while (y < end) {
+            var x = 0
+            while (x < bmp.width) {
+                val c = bmp.getPixel(x, y)
+                val r = Color.red(c)
+                val g = Color.green(c)
+                val b = Color.blue(c)
+                if (r + g + b > brightest) brightest = r + g + b
+                if (g > 140 && b > 140) cyanish++
+                if (r + g + b > 60) lit++
+                x += 2
+            }
+            y += 2
+        }
+        return "band ${(fromFraction * 100).toInt()}%-${(toFraction * 100).toInt()}%: lit=$lit cyan-ish=$cyanish brightest=#${Integer.toHexString(brightest)} size=${bmp.width}x${bmp.height}"
+    }
+
     private fun openTab(tab: String?, name: String): Bitmap {
         val intent = Intent(ctx, MainActivity::class.java).apply {
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
@@ -138,7 +164,10 @@ class DeviceScreensTest {
         assertTrue("the chat screen came up blank", nonBlackRatio(bmp) > 0.02)
         // the eyes are the one cyan in the design system: 32 / 250 / 253
         // the eyes sit in the upper half, where nothing else on this screen is cyan
-        assertTrue("no cyan eye pixels in the face area: the face did not draw", hasCyan(bmp, 0.12, 0.55))
+        assertTrue(
+            "no cyan eye pixels in the face area: the face did not draw. " + describeFaceArea(bmp, 0.12, 0.55),
+            hasCyan(bmp, 0.12, 0.55),
+        )
     }
 
     @Test
