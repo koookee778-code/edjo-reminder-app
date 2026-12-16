@@ -189,6 +189,9 @@ fun EdjoRobot(mood: EdjoMood, modifier: Modifier = Modifier) {
 /** set only while the loading spinner is on screen */
 private var drawSpinnerAngle: Float = 0f
 
+/** The face's horizontal centre, derived so a narrower or wider screen still lines up. */
+internal fun EdjoFaceSpec.faceMidX(): Float = (eyeLeftX + eyeRightX) / 2f
+
 private val Ink = Color(0xFF0B0B14)
 private val White = Color(0xFFF2F4FF)
 private val Visor = Color(0xFF0F0F1E)
@@ -197,7 +200,11 @@ private val Cyan = Color(0xFF22D3EE)
 private val Gold = Color(0xFFF0C86E)
 private const val OUTLINE = 14f
 
-internal fun DrawScope.drawEdjoRobotFrame(pose: RobotPose, spinnerDeg: Float = 0f) {
+internal fun DrawScope.drawEdjoRobotFrame(
+    pose: RobotPose,
+    spinnerDeg: Float = 0f,
+    face: EdjoFaceSpec = EdjoFace.current
+) {
     translate(0f, pose.bodyBob) {
         // antenna (own glow)
         rounded(433f, 135f, 33f, 31f, 8f, Violet)
@@ -237,110 +244,111 @@ internal fun DrawScope.drawEdjoRobotFrame(pose: RobotPose, spinnerDeg: Float = 0
                 radius = 150f,
                 center = Offset(330f, 250f)
             )
-            rounded(300f, 250f, 300f, 250f, 70f, Visor)
+            rounded(face.screenX, face.screenY, face.screenW, face.screenH, face.screenCorner, face.screen)
 
-            drawEyes(pose, spinnerDeg)
-            drawBrows(pose)
-            drawMouth(pose)
-            drawIndicator(pose)
+            drawEyes(pose, spinnerDeg, face)
+            drawBrows(pose, face)
+            drawMouth(pose, face)
+            drawIndicator(pose, face)
         }
     }
 }
 
-private fun DrawScope.drawEyes(pose: RobotPose, spinnerDeg: Float) {
-    val dx = pose.lookX * 14f
-    val dy = pose.lookY * 14f
-    val lx = 368f + dx
-    val rx = 531f + dx
-    val cy = 359f + dy
+private fun DrawScope.drawEyes(pose: RobotPose, spinnerDeg: Float, face: EdjoFaceSpec) {
+    val dx = pose.lookX * face.eyeLookShift
+    val dy = pose.lookY * face.eyeLookShift
+    val lx = face.eyeLeftX + dx
+    val rx = face.eyeRightX + dx
+    val cy = face.eyeY + dy
+    val halfW = face.eyeW / 2f
     when (pose.eyes) {
         EyeStyle.OPEN, EyeStyle.CLOSED -> {
-            val h = 88f * pose.eyeOpen.coerceIn(0.05f, 1f)
+            val h = face.eyeH * pose.eyeOpen.coerceIn(0.05f, 1f)
             listOf(lx, rx).forEach { cx ->
                 drawRoundRect(
-                    color = White,
-                    topLeft = Offset(cx - 44f, cy - h / 2f),
-                    size = Size(88f, h),
-                    cornerRadius = CornerRadius(44f, 44f)
+                    color = face.highlight,
+                    topLeft = Offset(cx - halfW, cy - h / 2f),
+                    size = Size(face.eyeW, h),
+                    cornerRadius = CornerRadius(halfW, halfW)
                 )
             }
         }
         EyeStyle.SQUINT -> {
             listOf(lx, rx).forEach { cx ->
                 drawRoundRect(
-                    color = White,
-                    topLeft = Offset(cx - 44f, cy - 18f),
-                    size = Size(88f, 36f),
-                    cornerRadius = CornerRadius(18f, 18f)
+                    color = face.highlight,
+                    topLeft = Offset(cx - halfW, cy - face.squintH / 2f),
+                    size = Size(face.eyeW, face.squintH),
+                    cornerRadius = CornerRadius(face.squintH / 2f, face.squintH / 2f)
                 )
             }
         }
         EyeStyle.ARC -> {
-            listOf(lx - 44f, rx - 44f).forEach { x ->
+            listOf(lx - halfW, rx - halfW).forEach { x ->
                 val p = Path().apply {
-                    moveTo(x, cy + 26f)
-                    quadraticBezierTo(x + 44f, cy - 46f, x + 88f, cy + 26f)
+                    moveTo(x, cy + face.arcLift)
+                    quadraticBezierTo(x + halfW, cy - face.arcDip, x + face.eyeW, cy + face.arcLift)
                 }
-                drawPath(p, White, style = Stroke(width = 18f, cap = StrokeCap.Round))
+                drawPath(p, face.highlight, style = Stroke(width = face.arcStroke, cap = StrokeCap.Round))
             }
         }
         EyeStyle.HEART -> {
-            listOf(lx, rx).forEach { cx -> heart(cx, cy, 1f) }
+            listOf(lx, rx).forEach { cx -> heart(cx, cy, face.heartScale, face.warn) }
         }
         EyeStyle.STAR -> {
-            listOf(lx, rx).forEach { cx -> star(cx, cy, 44f) }
+            listOf(lx, rx).forEach { cx -> star(cx, cy, face.starRadius, face.accent) }
         }
         EyeStyle.SPINNER -> {
             listOf(lx, rx).forEach { cx ->
-                drawCircle(White, radius = 34f, center = Offset(cx, cy), style = Stroke(width = 12f))
+                drawCircle(face.highlight, radius = face.spinnerRadius, center = Offset(cx, cy), style = Stroke(width = face.spinnerStroke))
                 drawArc(
-                    color = Gold,
+                    color = face.accent,
                     startAngle = spinnerDeg,
                     sweepAngle = 110f,
                     useCenter = false,
-                    topLeft = Offset(cx - 34f, cy - 34f),
-                    size = Size(68f, 68f),
-                    style = Stroke(width = 12f, cap = StrokeCap.Round)
+                    topLeft = Offset(cx - face.spinnerRadius, cy - face.spinnerRadius),
+                    size = Size(face.spinnerRadius * 2f, face.spinnerRadius * 2f),
+                    style = Stroke(width = face.spinnerStroke, cap = StrokeCap.Round)
                 )
             }
         }
     }
 }
 
-private fun DrawScope.drawBrows(pose: RobotPose) {
+private fun DrawScope.drawBrows(pose: RobotPose, face: EdjoFaceSpec) {
     if (pose.brow <= 0f) return
-    val lift = 60f * pose.brow
-    listOf(320f to 1f, 492f to -1f).forEach { (x, dir) ->
+    val lift = face.browLift * pose.brow
+    listOf(face.browLeftX to 1f, face.browRightX to -1f).forEach { (x, dir) ->
         val p = Path().apply {
-            moveTo(x, 292f + lift * 0.3f)
-            lineTo(x + 78f, 292f - lift * dir * 0.3f)
+            moveTo(x, face.browY + lift * 0.3f)
+            lineTo(x + face.browLength, face.browY - lift * dir * 0.3f)
         }
-        drawPath(p, White.copy(alpha = 0.9f), style = Stroke(width = 14f, cap = StrokeCap.Round))
+        drawPath(p, face.highlight.copy(alpha = 0.9f), style = Stroke(width = face.browStroke, cap = StrokeCap.Round))
     }
 }
 
-private fun DrawScope.drawMouth(pose: RobotPose) {
+private fun DrawScope.drawMouth(pose: RobotPose, face: EdjoFaceSpec) {
     if (pose.mouthOpen > 0.08f) {
         // open mouth: a rounded shape whose height follows the voice
-        val h = 18f + 62f * pose.mouthOpen
-        val w = 96f
+        val h = face.mouthOpenBase + face.mouthOpenGain * pose.mouthOpen
+        val w = face.mouthOpenWidth
         drawRoundRect(
-            color = White,
-            topLeft = Offset(450f - w / 2f, 448f),
+            color = face.highlight,
+            topLeft = Offset(face.faceMidX() - w / 2f, face.mouthOpenTop),
             size = Size(w, h),
             cornerRadius = CornerRadius(w / 2f, h / 2f)
         )
         return
     }
-    val curve = 50f * pose.smile
+    val curve = face.mouthCurve * pose.smile
     val p = Path().apply {
-        moveTo(392f, 462f)
-        quadraticBezierTo(466f, 462f + curve, 540f, 462f)
+        moveTo(face.faceMidX() - face.mouthHalfWidth, face.mouthY)
+        quadraticBezierTo(face.faceMidX(), face.mouthY + curve, face.faceMidX() + face.mouthHalfWidth, face.mouthY)
     }
-    drawPath(p, White, style = Stroke(width = 16f, cap = StrokeCap.Round))
+    drawPath(p, face.highlight, style = Stroke(width = face.mouthStroke, cap = StrokeCap.Round))
 }
 
-private fun DrawScope.drawIndicator(pose: RobotPose) {
+private fun DrawScope.drawIndicator(pose: RobotPose, face: EdjoFaceSpec) {
     when (pose.indicator) {
         FaceIndicator.NONE -> Unit
         FaceIndicator.HOURGLASS -> {
@@ -351,35 +359,35 @@ private fun DrawScope.drawIndicator(pose: RobotPose) {
                 moveTo(cx - 17f, cy - 20f); lineTo(cx + 17f, cy - 20f)
                 lineTo(cx - 17f, cy + 20f); lineTo(cx + 17f, cy + 20f); close()
             }
-            drawPath(p, Gold)
+            drawPath(p, face.accent)
         }
         FaceIndicator.FILE -> {
             val x = 424f; val y = 262f
-            drawRoundRect(color = White, topLeft = Offset(x, y), size = Size(52f, 60f), cornerRadius = CornerRadius(9f, 9f))
-            drawRoundRect(color = Visor, topLeft = Offset(x + 9f, y + 13f), size = Size(34f, 5f), cornerRadius = CornerRadius(2.5f, 2.5f))
-            drawRoundRect(color = Visor, topLeft = Offset(x + 9f, y + 26f), size = Size(34f, 5f), cornerRadius = CornerRadius(2.5f, 2.5f))
-            drawRoundRect(color = Visor, topLeft = Offset(x + 9f, y + 39f), size = Size(22f, 5f), cornerRadius = CornerRadius(2.5f, 2.5f))
+            drawRoundRect(color = face.highlight, topLeft = Offset(x, y), size = Size(52f, 60f), cornerRadius = CornerRadius(9f, 9f))
+            drawRoundRect(color = face.screen, topLeft = Offset(x + 9f, y + 13f), size = Size(34f, 5f), cornerRadius = CornerRadius(2.5f, 2.5f))
+            drawRoundRect(color = face.screen, topLeft = Offset(x + 9f, y + 26f), size = Size(34f, 5f), cornerRadius = CornerRadius(2.5f, 2.5f))
+            drawRoundRect(color = face.screen, topLeft = Offset(x + 9f, y + 39f), size = Size(22f, 5f), cornerRadius = CornerRadius(2.5f, 2.5f))
         }
         FaceIndicator.BROWSE -> {
             val cx = 450f; val cy = 286f
-            drawCircle(White, radius = 24f, center = Offset(cx, cy), style = Stroke(width = 7f))
-            drawLine(White, Offset(cx - 24f, cy), Offset(cx + 24f, cy), strokeWidth = 6f)
-            drawOval(White, topLeft = Offset(cx - 11f, cy - 24f), size = Size(22f, 48f), style = Stroke(width = 6f))
+            drawCircle(face.highlight, radius = 24f, center = Offset(cx, cy), style = Stroke(width = 7f))
+            drawLine(face.highlight, Offset(cx - 24f, cy), Offset(cx + 24f, cy), strokeWidth = 6f)
+            drawOval(face.highlight, topLeft = Offset(cx - 11f, cy - 24f), size = Size(22f, 48f), style = Stroke(width = 6f))
         }
         FaceIndicator.CHECK -> {
             val p = Path().apply {
                 moveTo(424f, 292f); lineTo(444f, 312f); lineTo(478f, 268f)
             }
-            drawPath(p, Color(0xFF3DDC84), style = Stroke(width = 14f, cap = StrokeCap.Round))
+            drawPath(p, face.success, style = Stroke(width = 14f, cap = StrokeCap.Round))
         }
         FaceIndicator.CROSS -> {
-            drawLine(Color(0xFFFF6B6B), Offset(430f, 272f), Offset(472f, 308f), strokeWidth = 14f, cap = StrokeCap.Round)
-            drawLine(Color(0xFFFF6B6B), Offset(472f, 272f), Offset(430f, 308f), strokeWidth = 14f, cap = StrokeCap.Round)
+            drawLine(face.warn, Offset(430f, 272f), Offset(472f, 308f), strokeWidth = 14f, cap = StrokeCap.Round)
+            drawLine(face.warn, Offset(472f, 272f), Offset(430f, 308f), strokeWidth = 14f, cap = StrokeCap.Round)
         }
         FaceIndicator.WAIT -> {
             // three small dots, the "I'm listening" tell
             listOf(424f, 450f, 476f).forEachIndexed { i, x ->
-                drawCircle(White.copy(alpha = 0.55f + 0.15f * i), radius = 7f, center = Offset(x, 288f))
+                drawCircle(face.highlight.copy(alpha = 0.55f + 0.15f * i), radius = 7f, center = Offset(x, 288f))
             }
         }
     }
@@ -407,17 +415,17 @@ private fun DrawScope.drawArm(x: Float, y: Float, angle: Float) {
     }
 }
 
-private fun DrawScope.heart(cx: Float, cy: Float, scale: Float) {
+private fun DrawScope.heart(cx: Float, cy: Float, scale: Float, color: Color) {
     val p = Path().apply {
         moveTo(cx, cy + 34f * scale)
         cubicTo(cx - 54f * scale, cy - 4f * scale, cx - 40f * scale, cy - 44f * scale, cx, cy - 18f * scale)
         cubicTo(cx + 40f * scale, cy - 44f * scale, cx + 54f * scale, cy - 4f * scale, cx, cy + 34f * scale)
         close()
     }
-    drawPath(p, Color(0xFFFF6B8B))
+    drawPath(p, color)
 }
 
-private fun DrawScope.star(cx: Float, cy: Float, r: Float) {
+private fun DrawScope.star(cx: Float, cy: Float, r: Float, color: Color) {
     val p = Path()
     for (i in 0 until 10) {
         val angle = Math.toRadians((i * 36 - 90).toDouble())
@@ -427,7 +435,7 @@ private fun DrawScope.star(cx: Float, cy: Float, r: Float) {
         if (i == 0) p.moveTo(x, y) else p.lineTo(x, y)
     }
     p.close()
-    drawPath(p, Gold)
+    drawPath(p, color)
 }
 
 /**
