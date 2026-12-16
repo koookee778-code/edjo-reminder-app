@@ -78,6 +78,18 @@ object Prefs {
     }
 
     fun paymentSoundEnabled(ctx: Context): Boolean = sp(ctx).getBoolean("payment_sound", true)
+
+    /** The alarm sound he picked; the phone's own default alarm until he changes it. */
+    fun alarmSoundUri(ctx: Context): String {
+        val saved = sp(ctx).getString("alarm_sound_uri", "").orEmpty()
+        if (saved.isNotBlank()) return saved
+        val def = android.media.RingtoneManager.getDefaultUri(android.media.RingtoneManager.TYPE_ALARM)
+            ?: android.media.RingtoneManager.getDefaultUri(android.media.RingtoneManager.TYPE_NOTIFICATION)
+        return def?.toString().orEmpty()
+    }
+
+    fun setAlarmSoundUri(ctx: Context, uri: String) =
+        sp(ctx).edit().putString("alarm_sound_uri", uri).apply()
     fun setPaymentSoundEnabled(ctx: Context, on: Boolean) = sp(ctx).edit().putBoolean("payment_sound", on).apply()
 
     /** True after a payment was confirmed without a PIN, until he sets one or says later. */

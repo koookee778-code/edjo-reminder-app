@@ -17,6 +17,8 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
@@ -1024,6 +1026,7 @@ class MainActivity : ComponentActivity() {
             }
 
             item { PaymentSecurityCard(preset) }
+            item { AlarmSoundCard(preset) }
 
             item {
                 ProGlassCard(preset = preset) {
@@ -1166,6 +1169,74 @@ class MainActivity : ComponentActivity() {
                     showDialog = false
                 },
                 title = if (hasPin) "تغيير رمز التأكيد" else "تعيين رمز التأكيد"
+            )
+        }
+    }
+
+    @Composable
+    private fun AlarmSoundCard(preset: ProGlassPreset) {
+        var current by remember { mutableStateOf(Prefs.alarmSoundUri(this@MainActivity)) }
+        var showPicker by remember { mutableStateOf(false) }
+        ProGlassCard(preset = preset) {
+            Text("صوت المنبه", color = preset.textPrimary, fontWeight = FontWeight.Bold, fontSize = 16.sp)
+            Spacer(Modifier.height(4.dp))
+            Text(
+                "إدجو بيرن بالصوت اللي تختاره، وبأعلى درجة صوت المنبه في التليفون. تقدر تسمعه قبل ما تختاره.",
+                color = preset.textSecondary,
+                fontSize = 12.sp
+            )
+            Spacer(Modifier.height(10.dp))
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text("الصوت الحالي", color = preset.textSecondary, fontSize = 11.sp)
+                    Text(
+                        AlarmSounds.nameOf(this@MainActivity, current),
+                        color = preset.textPrimary,
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.SemiBold
+                    )
+                }
+                TextButton(onClick = { showPicker = true }) {
+                    Text("تغيير", color = preset.accent, fontWeight = FontWeight.Bold)
+                }
+                TextButton(onClick = { AlarmSounds.preview(this@MainActivity, current) }) {
+                    Text("اسمع", color = preset.accent, fontSize = 12.sp)
+                }
+            }
+        }
+        if (showPicker) {
+            val sounds = remember { AlarmSounds.list(this@MainActivity) }
+            AlertDialog(
+                onDismissRequest = { AlarmSounds.stopPreview(); showPicker = false },
+                title = { Text("اختار صوت المنبه") },
+                text = {
+                    Column(Modifier.heightIn(max = 360.dp).verticalScroll(rememberScrollState())) {
+                        sounds.forEach { snd ->
+                            Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                                Text(
+                                    snd.name,
+                                    color = if (snd.uri == current) preset.accent else preset.textPrimary,
+                                    fontSize = 14.sp,
+                                    modifier = Modifier.weight(1f)
+                                )
+                                TextButton(onClick = { AlarmSounds.preview(this@MainActivity, snd.uri) }) {
+                                    Text("اسمع", color = preset.accent, fontSize = 12.sp)
+                                }
+                                TextButton(onClick = {
+                                    Prefs.setAlarmSoundUri(this@MainActivity, snd.uri)
+                                    current = snd.uri
+                                    AlarmSounds.stopPreview()
+                                    showPicker = false
+                                }) {
+                                    Text(if (snd.uri == current) "مختار ✓" else "اختار", color = preset.textPrimary, fontSize = 12.sp)
+                                }
+                            }
+                        }
+                    }
+                },
+                confirmButton = {
+                    TextButton(onClick = { AlarmSounds.stopPreview(); showPicker = false }) { Text("تم") }
+                }
             )
         }
     }

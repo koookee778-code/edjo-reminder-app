@@ -171,6 +171,26 @@ class ApprovalRobolectricTest {
     }
 
     @Test
+    fun aDownloadRequestGoesToThePhonesDownloadManager() {
+        val dm = ctx.getSystemService(Context.DOWNLOAD_SERVICE) as android.app.DownloadManager
+        val item = ReminderItem(
+            id = "test_dl_1",
+            kind = "download",
+            title = "أغنية",
+            body = "نزّل لي الملف ده",
+            url = "https://example.com/song.mp3",
+            fileName = "song.mp3"
+        )
+        val before = shadowOf(dm).requestCount
+        FileDownloader.start(ctx, item)
+        assertEquals(
+            "the download was not handed to the phone's download manager: " + FileDownloader.lastError,
+            before + 1,
+            shadowOf(dm).requestCount
+        )
+    }
+
+    @Test
     fun aDownloadWithNoUsableLinkIsRefusedInsteadOfQueued() {
         val dm = ctx.getSystemService(Context.DOWNLOAD_SERVICE) as android.app.DownloadManager
         val before = shadowOf(dm).requestCount

@@ -91,6 +91,18 @@ class AlarmReceiver : BroadcastReceiver() {
             )
         }
 
+        // The sound starts here, on its own, so it rings even if the screen never opens.
+        val ring = Intent(context, RingingService::class.java).apply {
+            putExtra("alarm_id", id)
+            putExtra("title", title)
+            putExtra("body", body)
+            putExtra("snooze_minutes", snoozeMins)
+        }
+        runCatching {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) context.startForegroundService(ring)
+            else context.startService(ring)
+        }
+
         val callIntent = Intent(context, CallActivity::class.java).apply {
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP)
             putExtra("event_id", id)
