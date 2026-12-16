@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: ci-${{ github.ref }}
@@ -111,8 +111,13 @@ jobs:
           emulator-options: -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none
           script: |
             cd android-app
-            gradle connectedDebugAndroidTest --no-daemon --stacktrace
+            set +e
+            gradle connectedDebugAndroidTest --no-daemon --stacktrace > /tmp/androidTest.log 2>&1
+            RC=$?
+            echo "gradle rc=$RC"
+            tail -120 /tmp/androidTest.log
             adb shell dumpsys notification --noredact > /tmp/notif-dump.txt || true
+            exit $RC
 
       - name: Publish the instrumented results
         if: always()
@@ -124,6 +129,25 @@ jobs:
             android-app/app/build/reports/androidTests/**
             android-app/app/build/outputs/androidTest-results/**
             /tmp/notif-dump.txt
+
+      - name: Publish the evidence to the ci-evidence branch
+        if: always()
+        run: |
+          mkdir -p ci-out
+          cp /tmp/androidTest.log ci-out/gradle.log 2>/dev/null || true
+          cp /tmp/notif-dump.txt ci-out/notif-dump.txt 2>/dev/null || true
+          cp -r android-app/app/build/outputs/androidTest-results/connected ci-out/results 2>/dev/null || true
+          cp -r android-app/app/build/reports/androidTests ci-out/reports 2>/dev/null || true
+          { echo "run ${GITHUB_RUN_NUMBER} sha ${GITHUB_SHA}"; date -u;
+            find android-app/app/build/outputs/androidTest-results -name '*.xml' -print -exec head -c 6000 {} \; 2>/dev/null;
+          } > ci-out/summary.txt || true
+          head -c 4000 ci-out/summary.txt || true
+          git config user.name edjo-ci
+          git config user.email ci@edjo.local
+          git checkout -B ci-evidence
+          git add -f ci-out
+          git commit -m "instrumented evidence from run ${GITHUB_RUN_NUMBER}" || true
+          git push -f origin ci-evidence || true
 
       - name: Fail if any instrumented test failed
         if: always()
