@@ -1461,55 +1461,40 @@ class MainActivity : ComponentActivity() {
         val lastReply = messages.lastOrNull()?.takeIf { it.role == "edjo" }?.text.orEmpty()
         val device = rememberDeviceState()
         val mood = when {
-            busy -> EdjoMood.THINK
-            draft.isNotBlank() -> EdjoMood.HELLO
+            busy -> EdjoMood.thinking
+            draft.isNotBlank() -> EdjoMood.greeting
             lastReply.isNotBlank() -> moodFromReply(lastReply)
             // nothing to say, so the face shows the phone itself instead of an error message
-            device.charging -> EdjoMood.CHARGING
-            device.batteryPercent in 0..14 -> EdjoMood.LOW_BATTERY
-            !device.online -> EdjoMood.OFFLINE
-            else -> EdjoMood.IDLE
+            device.charging -> EdjoMood.charging
+            device.batteryPercent in 0..14 -> EdjoMood.low_battery
+            !device.online -> EdjoMood.offline
+            else -> EdjoMood.idle
         }
         val moodLine = when (mood) {
-            EdjoMood.THINK -> "إدجو بيفكر…"
-            EdjoMood.HELLO -> "إدجو بيسمعك…"
-            EdjoMood.LISTEN -> "إدجو بيسمعك…"
-            EdjoMood.TALK -> "إدجو بيتكلم…"
-            EdjoMood.HAPPY -> "إدجو مبسوط"
-            EdjoMood.LOVE -> "إدجو بيحبك"
-            EdjoMood.SAD -> "إدجو متأثر"
-            EdjoMood.ANGRY -> "إدجو مش مبسوط"
-            EdjoMood.SUCCESS -> "تم بنجاح"
-            EdjoMood.FAIL -> "حصلت مشكلة"
-            EdjoMood.LOADING -> "بيحمّل…"
-            EdjoMood.BROWSING -> "بيدوّر…"
-            EdjoMood.READING -> "بيقرا ملف…"
-            EdjoMood.IDLE -> "إدجو معاك"
-            EdjoMood.SLEEP -> "إدجو نايم"
-            EdjoMood.WAKE -> "إدجو صحي"
-            EdjoMood.CHARGING -> "إدجو بيشحن"
-            EdjoMood.LOW_BATTERY -> "البطارية بتخلص"
-            EdjoMood.OFFLINE -> "إدجو مش متصل"
-            EdjoMood.FIRST_RUN -> "أهلاً بيك"
-            EdjoMood.EXCITED -> "إدجو متحمس"
-            EdjoMood.WINK -> "إدجو بيغمز"
-            EdjoMood.PAT -> "إدجو مبسوط منك"
-            EdjoMood.BORED -> "إدجو زهقان"
-            EdjoMood.YAWN -> "إدجو بيتاوب"
-            EdjoMood.EAT -> "إدجو بياكل"
-            EdjoMood.DANCE -> "إدجو بيرقص"
-            EdjoMood.SING -> "إدجو بيغني"
-            EdjoMood.LASER -> "عيون ليزر"
-            EdjoMood.COVER_EYES -> "إدجو مغطي عينيه"
-            EdjoMood.PAYMENT -> "مستني تأكيد الدفع"
-            EdjoMood.REMINDER -> "إدجو بيفكّرك"
-            EdjoMood.CALL -> "مكالمة شغالة"
+            EdjoMood.thinking -> "إدجو بيفكر…"
+            EdjoMood.greeting -> "إدجو بيسمعك…"
+            EdjoMood.listen -> "إدجو بيسمعك…"
+            EdjoMood.speaking -> "إدجو بيتكلم…"
+            EdjoMood.happy -> "إدجو مبسوط"
+            EdjoMood.love -> "إدجو بيحبك"
+            EdjoMood.sad -> "إدجو متأثر"
+            EdjoMood.angry -> "إدجو مش مبسوط"
+            EdjoMood.done -> "تم بنجاح"
+            EdjoMood.error -> "حصلت مشكلة"
+            EdjoMood.loading -> "بيحمّل…"
+            EdjoMood.browsing -> "بيدوّر…"
+            EdjoMood.reading -> "بيقرا ملف…"
+            EdjoMood.charging -> "إدجو بيشحن"
+            EdjoMood.low_battery -> "البطارية بتخلص"
+            EdjoMood.offline -> "إدجو مش متصل"
+            EdjoMood.sleep -> "إدجو نايم"
+            EdjoMood.approval_wait -> "مستني تأكيد الدفع"
+            EdjoMood.idle -> "إدجو معاك"
+            else -> "إدجو معاك"
         }
 
         Column(modifier.fillMaxSize().padding(horizontal = 14.dp)) {
             Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-                EdjoCharacter(mood = mood, modifier = Modifier.size(128.dp))
-                Spacer(Modifier.width(10.dp))
                 Column(Modifier.weight(1f)) {
                     Text(
                         "الدردشة مع إدجو",
@@ -1526,6 +1511,10 @@ class MainActivity : ComponentActivity() {
                 TextButton(onClick = {
                     scope.launch { busy = true; refresh(); busy = false }
                 }) { Text(if (busy) "بيزامن…" else "تحديث", color = preset.accent, fontSize = 12.sp) }
+            }
+            // the character is the hero of this screen: its own row, above the conversation
+            Box(Modifier.fillMaxWidth().padding(vertical = 4.dp), contentAlignment = Alignment.Center) {
+                EdjoCharacter(mood = mood, modifier = Modifier.size(200.dp))
             }
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 listOf("فكرني بكرة", "نزّل لي ملف", "اتصل بي").forEach { chip ->

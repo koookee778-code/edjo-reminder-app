@@ -30,18 +30,18 @@ class RobotFramesTest {
         val cell = 420
         // the states the face spec puts first, plus Edjo's own payment moment
         val moods = listOf(
-            EdjoMood.IDLE, EdjoMood.LISTEN, EdjoMood.THINK, EdjoMood.TALK,
-            EdjoMood.SUCCESS, EdjoMood.FAIL, EdjoMood.SLEEP, EdjoMood.CHARGING,
-            EdjoMood.OFFLINE, EdjoMood.HELLO, EdjoMood.HAPPY, EdjoMood.SAD,
-            EdjoMood.ANGRY, EdjoMood.LOVE, EdjoMood.WINK, EdjoMood.PAYMENT
+            EdjoMood.idle, EdjoMood.listen, EdjoMood.thinking, EdjoMood.speaking,
+            EdjoMood.done, EdjoMood.error, EdjoMood.sleep, EdjoMood.charging,
+            EdjoMood.offline, EdjoMood.greeting, EdjoMood.happy, EdjoMood.sad,
+            EdjoMood.angry, EdjoMood.love, EdjoMood.happy, EdjoMood.approval_wait
         )
         val frames = ArrayList<Pair<String, (androidx.compose.ui.graphics.drawscope.DrawScope) -> Unit>>()
         moods.forEach { m ->
             val pose = poseFor(m)
             frames.add(m.name to { d: androidx.compose.ui.graphics.drawscope.DrawScope -> d.drawEdjoRobotFrame(pose, 40f) })
         }
-        val half = poseFor(EdjoMood.IDLE).copy(eyeOpen = 0.45f)
-        val shut = poseFor(EdjoMood.IDLE).copy(eyeOpen = 0.05f)
+        val half = poseFor(EdjoMood.idle).copy(eyeOpen = 0.45f)
+        val shut = poseFor(EdjoMood.idle).copy(eyeOpen = 0.05f)
         frames.add("blink half" to { d: androidx.compose.ui.graphics.drawscope.DrawScope -> d.drawEdjoRobotFrame(half) })
         frames.add("blink shut" to { d: androidx.compose.ui.graphics.drawscope.DrawScope -> d.drawEdjoRobotFrame(shut) })
         val cols = 4

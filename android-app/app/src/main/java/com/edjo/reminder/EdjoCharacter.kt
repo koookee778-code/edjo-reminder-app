@@ -45,7 +45,7 @@ fun EdjoCharacter(
                     val tilt = base.headTilt + 1.4f * kotlin.math.sin(t * 2f * Math.PI.toFloat() / 3.4f)
                     val phase = t % 5.6f
                     val blink = if (phase > 4.7f && phase < 4.95f) 0.05f else 1f
-                    val mouth = if (mood == EdjoMood.TALK) {
+                    val mouth = if (mood == EdjoMood.speaking) {
                         0.55f + 0.4f * kotlin.math.sin(t * 2f * Math.PI.toFloat() / 0.36f)
                     } else base.mouthOpen
                     view?.update(

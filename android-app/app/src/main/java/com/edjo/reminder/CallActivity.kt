@@ -646,10 +646,10 @@ class CallActivity : ComponentActivity() {
                                     // eyes close while he listens, the mouth moves while he talks
                                     EdjoCharacter(
                                         mood = when {
-                                            isSpeakingReply -> EdjoMood.TALK
-                                            isHearingSpeech -> EdjoMood.LISTEN
-                                            callPhase == "ringing" -> EdjoMood.HELLO
-                                            else -> EdjoMood.IDLE
+                                            isSpeakingReply -> EdjoMood.speaking
+                                            isHearingSpeech -> EdjoMood.listen
+                                            callPhase == "ringing" -> EdjoMood.greeting
+                                            else -> EdjoMood.idle
                                         },
                                         modifier = Modifier.fillMaxSize()
                                     )

@@ -30,19 +30,35 @@ import kotlin.math.exp
 import kotlin.math.sin
 import kotlin.random.Random
 
-/** Everything Edjo can be doing. The first six are the everyday states; the rest are moments. */
+/**
+ * The face's states, named exactly as the EMO animation catalog names them, so the two documents
+ * and the code use one vocabulary. The catalog's 40 come first; [charging] and [reminder] are
+ * Edjo's own (a charging phone and a reminder have to show something, and the catalog has no
+ * state for either).
+ */
 enum class EdjoMood {
-    // layer 1: most of the time
-    IDLE, LISTEN, THINK, TALK, SUCCESS, FAIL,
-    // layer 2: the device
-    SLEEP, WAKE, CHARGING, LOW_BATTERY, OFFLINE, FIRST_RUN,
-    // layer 3: a person did something
-    HELLO, HAPPY, SAD, ANGRY, LOVE, EXCITED, WINK, PAT,
-    // layer 4: character
-    BORED, YAWN, EAT, DANCE, SING, LASER, COVER_EYES,
-    // Edjo's own moments
-    PAYMENT, REMINDER, CALL, LOADING, BROWSING, READING
+    // 1-14: the work loop
+    idle, thinking, listen, speaking, loading, file_open, reading, browsing, done, error,
+    confused, approval_wait, quiet, sleep,
+    // 15-24: feelings
+    happy, sad, angry, love, startled, scared, excited, upset, laser, greeting,
+    // 25-35: work detail
+    memory_search, tool_run, download, upload, screenshot, voice_call, wake_up,
+    low_battery, offline,
+    // 36-40: showing something
+    info_card, image_view, data_view, source_view, media_playing, celebrate, explore,
+    // Edjo's own
+    charging, reminder
 }
+
+/**
+ * The catalog's families Edjo does not build in this version: animals, games, holidays and the
+ * music set. They stay here, switched off, so the vocabulary is complete and nothing looks
+ * forgotten. Nothing reads this list at runtime.
+ */
+val EDJO_DISABLED_FAMILIES: List<String> = listOf(
+    "animals (16)", "music (8)", "games (11)", "holidays (16)", "other (2)"
+)
 
 /** How the eyes are drawn. The eyes are the face, so every state is one of these plus a pose. */
 enum class EyeStyle { CAPSULE, ARC, LINE, HEART, DOT, WINK, LASER, SPIN, CHECK, CROSS }
@@ -80,43 +96,52 @@ data class RobotPose(
 )
 
 /**
- * The pose each state asks for. Shapes and small offsets come from the state table in the face
- * spec; the motion on top of them (blink, saccade, breathing) lives in [EdjoRobot].
+ * The pose each state asks for. Shapes and small offsets come from the state table in the
+ * catalog; the motion on top of them (blink, saccade, breathing) lives in [rememberFacePose].
  */
 fun poseFor(mood: EdjoMood): RobotPose = when (mood) {
-    EdjoMood.IDLE -> RobotPose()
-    EdjoMood.LISTEN -> RobotPose(eyeStretch = 1.06f, lookX = 0.03f, lookY = -0.02f, glow = 0.5f)
-    EdjoMood.THINK -> RobotPose(eyeStretch = 0.88f, eyeSquare = 0.2f, lookY = -0.03f, glow = 0.2f)
-    EdjoMood.TALK -> RobotPose(mouthOpen = 0.5f)
-    EdjoMood.SUCCESS -> RobotPose(eyes = EyeStyle.CHECK, mouthOpen = 0.35f, glow = 0.6f, flash = 0.15f)
-    EdjoMood.FAIL -> RobotPose(eyes = EyeStyle.CROSS, eyeAsym = 0.2f, eyeTilt = -4f)
-    EdjoMood.SLEEP -> RobotPose(eyes = EyeStyle.LINE, screenDim = 0.2f)
-    EdjoMood.WAKE -> RobotPose(eyeStretch = 1.08f, flash = 0.5f)
-    EdjoMood.CHARGING -> RobotPose(lookY = 0.04f, glow = 0.7f)
-    EdjoMood.LOW_BATTERY -> RobotPose(eyeStretch = 0.8f, eyeFade = 0.5f, lookY = 0.03f)
-    EdjoMood.OFFLINE -> RobotPose(eyes = EyeStyle.DOT)
-    EdjoMood.FIRST_RUN -> RobotPose(eyeStretch = 1.05f, glow = 0.5f)
-    EdjoMood.HELLO -> RobotPose(eyeStretch = 1.1f, mouthOpen = 0.25f, glow = 0.6f, armL = -38f)
-    EdjoMood.HAPPY -> RobotPose(eyes = EyeStyle.ARC, glow = 0.5f, antennaGlow = 0.8f)
-    EdjoMood.SAD -> RobotPose(eyeTilt = 9f, eyeStretch = 0.94f, headTilt = 3f, mouthLine = 1f, smile = -1f)
-    EdjoMood.ANGRY -> RobotPose(eyeStretch = 0.75f, eyeSquare = 0.5f, eyeTilt = -9f, mouthLine = 1f)
-    EdjoMood.LOVE -> RobotPose(eyes = EyeStyle.HEART, glow = 0.8f, antennaGlow = 0.9f)
-    EdjoMood.EXCITED -> RobotPose(eyes = EyeStyle.ARC, eyeStretch = 1.15f, glow = 0.7f, antennaGlow = 1f)
-    EdjoMood.WINK -> RobotPose(eyes = EyeStyle.WINK, glow = 0.4f)
-    EdjoMood.PAT -> RobotPose(eyes = EyeStyle.ARC, glow = 0.5f)
-    EdjoMood.BORED -> RobotPose(eyeOpen = 0.45f, lookY = 0.02f)
-    EdjoMood.YAWN -> RobotPose(eyes = EyeStyle.LINE, mouthOpen = 0.9f)
-    EdjoMood.EAT -> RobotPose(mouthOpen = 0.4f)
-    EdjoMood.DANCE -> RobotPose(eyes = EyeStyle.ARC, armL = -30f, armR = 30f, antennaGlow = 1f)
-    EdjoMood.SING -> RobotPose(eyes = EyeStyle.ARC, mouthOpen = 0.6f, glow = 0.5f)
-    EdjoMood.LASER -> RobotPose(eyes = EyeStyle.LASER, glow = 0.9f)
-    EdjoMood.COVER_EYES -> RobotPose(eyes = EyeStyle.LINE, eyeOpen = 0.15f)
-    EdjoMood.PAYMENT -> RobotPose(eyeStretch = 0.92f, eyeSquare = 0.2f, lookY = 0.03f, glow = 0.6f)
-    EdjoMood.REMINDER -> RobotPose(eyeStretch = 1.04f, glow = 0.5f, antennaGlow = 0.6f)
-    EdjoMood.CALL -> RobotPose(glow = 0.4f)
-    EdjoMood.LOADING -> RobotPose(eyes = EyeStyle.SPIN, glow = 0.3f)
-    EdjoMood.BROWSING -> RobotPose(lookX = -0.05f, lookY = -0.02f)
-    EdjoMood.READING -> RobotPose(eyeStretch = 0.7f, eyeOpen = 0.9f, lookY = 0.03f)
+    EdjoMood.idle -> RobotPose()
+    EdjoMood.thinking -> RobotPose(eyeStretch = 0.88f, eyeSquare = 0.2f, lookY = -0.03f, glow = 0.2f)
+    EdjoMood.listen -> RobotPose(eyeStretch = 1.06f, lookX = 0.03f, lookY = -0.02f, glow = 0.5f)
+    EdjoMood.speaking -> RobotPose(mouthOpen = 0.5f)
+    EdjoMood.loading -> RobotPose(eyes = EyeStyle.SPIN, glow = 0.3f)
+    EdjoMood.file_open -> RobotPose(eyeStretch = 0.75f, lookY = 0.02f, glow = 0.3f)
+    EdjoMood.reading -> RobotPose(eyeStretch = 0.7f, eyeOpen = 0.9f, lookY = 0.03f)
+    EdjoMood.browsing -> RobotPose(lookX = -0.05f, lookY = -0.02f)
+    EdjoMood.done -> RobotPose(eyes = EyeStyle.CHECK, mouthOpen = 0.35f, glow = 0.6f, flash = 0.15f)
+    EdjoMood.error -> RobotPose(eyes = EyeStyle.CROSS, eyeAsym = 0.2f, eyeTilt = -4f)
+    EdjoMood.confused -> RobotPose(eyeAsym = 0.35f, eyeTilt = -8f, eyeStretch = 0.95f)
+    EdjoMood.approval_wait -> RobotPose(eyeStretch = 0.92f, eyeSquare = 0.2f, lookY = 0.03f, glow = 0.6f)
+    EdjoMood.quiet -> RobotPose(eyeOpen = 0.45f, lookY = 0.02f)
+    EdjoMood.sleep -> RobotPose(eyes = EyeStyle.LINE, screenDim = 0.2f)
+    EdjoMood.happy -> RobotPose(eyes = EyeStyle.ARC, glow = 0.5f, antennaGlow = 0.8f)
+    EdjoMood.sad -> RobotPose(eyeTilt = 9f, eyeStretch = 0.94f, headTilt = 3f, mouthLine = 1f, smile = -1f)
+    EdjoMood.angry -> RobotPose(eyeStretch = 0.75f, eyeSquare = 0.5f, eyeTilt = -9f, mouthLine = 1f)
+    EdjoMood.love -> RobotPose(eyes = EyeStyle.HEART, glow = 0.8f, antennaGlow = 0.9f)
+    EdjoMood.startled -> RobotPose(eyeStretch = 1.15f, flash = 0.5f)
+    EdjoMood.scared -> RobotPose(eyeStretch = 1.1f, eyeSquare = 0.1f, flash = 0.3f)
+    EdjoMood.excited -> RobotPose(eyes = EyeStyle.ARC, eyeStretch = 1.15f, glow = 0.7f, antennaGlow = 1f)
+    EdjoMood.upset -> RobotPose(eyeSquare = 0.3f, eyeTilt = -6f, mouthLine = 1f, smile = -0.4f)
+    EdjoMood.laser -> RobotPose(eyes = EyeStyle.LASER, glow = 0.9f)
+    EdjoMood.greeting -> RobotPose(eyeStretch = 1.1f, mouthOpen = 0.25f, glow = 0.6f, armL = -38f)
+    EdjoMood.memory_search -> RobotPose(eyeSquare = 0.1f, lookX = 0.02f, glow = 0.3f)
+    EdjoMood.tool_run -> RobotPose(eyeStretch = 0.85f, eyeSquare = 0.25f, glow = 0.2f)
+    EdjoMood.download -> RobotPose(eyeStretch = 0.8f, lookY = 0.04f, glow = 0.3f)
+    EdjoMood.upload -> RobotPose(eyeStretch = 0.8f, lookY = -0.04f, glow = 0.3f)
+    EdjoMood.screenshot -> RobotPose(eyeOpen = 0.8f, flash = 0.5f)
+    EdjoMood.voice_call -> RobotPose(glow = 0.4f)
+    EdjoMood.wake_up -> RobotPose(eyeStretch = 1.08f, flash = 0.5f)
+    EdjoMood.low_battery -> RobotPose(eyeStretch = 0.8f, eyeFade = 0.5f, lookY = 0.03f)
+    EdjoMood.offline -> RobotPose(eyes = EyeStyle.DOT)
+    EdjoMood.info_card -> RobotPose(eyeFade = 0.7f, lookY = 0.02f)
+    EdjoMood.image_view -> RobotPose(eyeFade = 0.8f)
+    EdjoMood.data_view -> RobotPose(eyeFade = 0.7f, lookY = 0.02f)
+    EdjoMood.source_view -> RobotPose(eyeFade = 0.6f, lookY = 0.03f)
+    EdjoMood.media_playing -> RobotPose(eyes = EyeStyle.ARC, glow = 0.4f)
+    EdjoMood.celebrate -> RobotPose(eyes = EyeStyle.ARC, armL = -30f, armR = 30f, antennaGlow = 1f)
+    EdjoMood.explore -> RobotPose(lookX = -0.05f, lookY = -0.02f)
+    EdjoMood.charging -> RobotPose(lookY = 0.04f, glow = 0.7f)
+    EdjoMood.reminder -> RobotPose(eyeStretch = 1.04f, glow = 0.5f, antennaGlow = 0.6f)
 }
 
 /**
@@ -162,12 +187,12 @@ internal fun rememberFacePose(mood: EdjoMood, face: EdjoFaceSpec = EdjoFace.curr
     var asleep by remember { mutableStateOf(false) }
     LaunchedEffect(mood) {
         asleep = false
-        if (mood == EdjoMood.IDLE) {
+        if (mood == EdjoMood.idle) {
             kotlinx.coroutines.delay(180_000)
             asleep = true
         }
     }
-    val shown = if (asleep) EdjoMood.SLEEP else mood
+    val shown = if (asleep) EdjoMood.sleep else mood
     var pose by remember { mutableStateOf(poseFor(shown)) }
 
     if (reduceMotion) {
@@ -256,10 +281,10 @@ internal fun rememberFacePose(mood: EdjoMood, face: EdjoFaceSpec = EdjoFace.curr
                     }
 
                     // browsing: the eyes roll left and right at different speeds
-                    val browsing = shown == EdjoMood.BROWSING
+                    val browsing = shown == EdjoMood.browsing
                     val split = if (browsing) 0.028f * sin(t * 2.3f) else cur.lookSplit
                     val sweepLookX = if (browsing) 0.02f * sin(t * 1.1f) else lookX
-                    val sweepLookY = if (shown == EdjoMood.READING) 0.03f * sin(t * 1.7f) else lookY
+                    val sweepLookY = if (shown == EdjoMood.reading) 0.03f * sin(t * 1.7f) else lookY
 
                     pose = cur.copy(
                         eyeOpen = cur.eyeOpen * open,
@@ -613,17 +638,17 @@ private fun DrawScope.heart(cx: Float, cy: Float, scale: Float, color: Color) {
  * calm rather than guessing a mood.
  */
 fun moodFromReply(text: String): EdjoMood {
-    if (text.isBlank()) return EdjoMood.IDLE
+    if (text.isBlank()) return EdjoMood.idle
     val t = text.lowercase()
     fun any(vararg words: String) = words.any { t.contains(it) }
 
-    if (any("معلش", "زعل", "حزين", "للأسف", "خسارة", "sorry", "sad")) return EdjoMood.SAD
-    if (any("ممنوع", "غلط", "خطأ", "مرفوض", "مش هينفع", "مش مسموح", "angry")) return EdjoMood.ANGRY
-    if (any("بحبك", "حبيبي", "قلبي", "أحبك", "love", "وحشتني")) return EdjoMood.LOVE
-    if (any("خلص", "اتعمل", "نجحت", "تم بنجاح", "done", "success")) return EdjoMood.SUCCESS
-    if (any("فشل", "معرفتش", "failed", "error")) return EdjoMood.FAIL
-    if (any("بفتح الملف", "بقرا", "reading")) return EdjoMood.READING
-    if (any("ببحث", "بدور", "browsing")) return EdjoMood.BROWSING
-    if (any("مبروك", "تمام", "جاهز", "great")) return EdjoMood.HAPPY
-    return EdjoMood.IDLE
+    if (any("معلش", "زعل", "حزين", "للأسف", "خسارة", "sorry", "sad")) return EdjoMood.sad
+    if (any("ممنوع", "غلط", "خطأ", "مرفوض", "مش هينفع", "مش مسموح", "angry")) return EdjoMood.angry
+    if (any("بحبك", "حبيبي", "قلبي", "أحبك", "love", "وحشتني")) return EdjoMood.love
+    if (any("خلص", "اتعمل", "نجحت", "تم بنجاح", "done", "success")) return EdjoMood.done
+    if (any("فشل", "معرفتش", "failed", "error")) return EdjoMood.error
+    if (any("بفتح الملف", "بقرا", "reading")) return EdjoMood.reading
+    if (any("ببحث", "بدور", "browsing")) return EdjoMood.browsing
+    if (any("مبروك", "تمام", "جاهز", "great")) return EdjoMood.happy
+    return EdjoMood.idle
 }
