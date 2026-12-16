@@ -11,10 +11,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.viewinterop.AndroidView
 
 /**
- * Edjo's character on screen. The drawn 2D vector robot is the character users see; the 3D head
- * is kept in the code behind [EdjoLook.USE_3D_HEAD] and is off, so nothing here can show it
- * unless that constant is changed on purpose. There is no parameter to switch it on from a call
- * site and no automatic fallback towards it.
+ * Edjo's character on screen: the face screen, a dark rounded screen with two eyes.
+ *
+ * The old 2D robot and the 3D head are both still in the repo, but neither is used: Mido's
+ * decision (Dec 16) is that the screen alone is the character. The 3D head stays behind
+ * [EdjoLook.USE_3D_HEAD], which is off, so nothing here can show it by accident.
  */
 @Composable
 fun EdjoCharacter(
@@ -59,6 +60,6 @@ fun EdjoCharacter(
             }
         }
     } else {
-        EdjoRobot(mood = mood, modifier = modifier)
+        EdjoFaceScreen(mood = mood, modifier = modifier)
     }
 }

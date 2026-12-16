@@ -622,60 +622,37 @@ class CallActivity : ComponentActivity() {
                             )
                         }
 
-                        // Center Interactive Orb (Tap anytime during Edjo's reply to Barge-In / Interrupt!)
+                        // Edjo's face: the whole character is the screen now, and tapping it
+                        // still interrupts a reply.
                         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.fillMaxWidth()) {
                             Box(
                                 contentAlignment = Alignment.Center,
                                 modifier = Modifier
-                                    .size(152.dp)
+                                    .size(200.dp)
                                     .scale(if (isHearingSpeech || isSpeakingReply || callPhase == "ringing") scale else 1f)
-                                    .background(
-                                        Brush.radialGradient(
-                                            listOf(
-                                                (when {
-                                                    isHearingSpeech -> Color(0xFF1ED760)
-                                                    isSpeakingReply -> Color(0xFF0A84FF)
-                                                    isMandatory -> Color(0xFFFF9500)
-                                                    else -> preset.accent
-                                                }).copy(alpha = 0.45f),
-                                                Color.Transparent
-                                            )
-                                        ),
-                                        shape = CircleShape
-                                    )
                                     .clickable(enabled = callPhase == "connected") {
                                         if (isSpeakingReply || isProcessing) {
                                             interruptEdjoNow()
                                         }
                                     }
                             ) {
-                                Surface(
-                                    shape = CircleShape,
-                                    color = preset.cardFill,
-                                    border = BorderStroke(
-                                        2.dp,
-                                        if (isHearingSpeech) Color(0xFF1ED760) else if (isSpeakingReply) Color(0xFF0A84FF) else preset.accent
-                                    ),
-                                    modifier = Modifier.size(100.dp)
-                                ) {
-                                    Box(contentAlignment = Alignment.Center) {
-                                        if (isProcessing) {
-                                            CircularProgressIndicator(color = Color.White, modifier = Modifier.size(34.dp), strokeWidth = 3.dp)
-                                        } else {
-                                            // Edjo's face, reacting to the call: eyes close while he
-                                            // listens, mouth moves while he talks.
-                                            EdjoCharacter(
-                                                mood = when {
-                                                    isProcessing -> EdjoMood.THINK
-                                                    isSpeakingReply -> EdjoMood.TALK
-                                                    isHearingSpeech -> EdjoMood.LISTEN
-                                                    callPhase == "ringing" -> EdjoMood.HELLO
-                                                    else -> EdjoMood.IDLE
-                                                },
-                                                modifier = Modifier.size(150.dp)
-                                            )
-                                        }
-                                    }
+                                if (isProcessing) {
+                                    CircularProgressIndicator(
+                                        color = Color.White,
+                                        modifier = Modifier.size(34.dp),
+                                        strokeWidth = 3.dp
+                                    )
+                                } else {
+                                    // eyes close while he listens, the mouth moves while he talks
+                                    EdjoCharacter(
+                                        mood = when {
+                                            isSpeakingReply -> EdjoMood.TALK
+                                            isHearingSpeech -> EdjoMood.LISTEN
+                                            callPhase == "ringing" -> EdjoMood.HELLO
+                                            else -> EdjoMood.IDLE
+                                        },
+                                        modifier = Modifier.fillMaxSize()
+                                    )
                                 }
                             }
 

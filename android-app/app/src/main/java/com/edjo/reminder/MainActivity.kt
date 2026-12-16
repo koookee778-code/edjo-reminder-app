@@ -1459,10 +1459,15 @@ class MainActivity : ComponentActivity() {
         // The face follows the real state of the conversation, never a timer.
         // The robot follows the real state of the conversation, never a timer.
         val lastReply = messages.lastOrNull()?.takeIf { it.role == "edjo" }?.text.orEmpty()
+        val device = rememberDeviceState()
         val mood = when {
             busy -> EdjoMood.THINK
             draft.isNotBlank() -> EdjoMood.HELLO
             lastReply.isNotBlank() -> moodFromReply(lastReply)
+            // nothing to say, so the face shows the phone itself instead of an error message
+            device.charging -> EdjoMood.CHARGING
+            device.batteryPercent in 0..14 -> EdjoMood.LOW_BATTERY
+            !device.online -> EdjoMood.OFFLINE
             else -> EdjoMood.IDLE
         }
         val moodLine = when (mood) {
@@ -1503,7 +1508,7 @@ class MainActivity : ComponentActivity() {
 
         Column(modifier.fillMaxSize().padding(horizontal = 14.dp)) {
             Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-                EdjoCharacter(mood = mood, modifier = Modifier.size(120.dp))
+                EdjoCharacter(mood = mood, modifier = Modifier.size(128.dp))
                 Spacer(Modifier.width(10.dp))
                 Column(Modifier.weight(1f)) {
                     Text(
