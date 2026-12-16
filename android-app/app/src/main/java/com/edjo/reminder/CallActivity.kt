@@ -664,11 +664,15 @@ class CallActivity : ComponentActivity() {
                                         } else {
                                             // Edjo's face, reacting to the call: eyes close while he
                                             // listens, mouth moves while he talks.
-                                            EdjoFace(
-                                                listening = isHearingSpeech,
-                                                speaking = isSpeakingReply,
-                                                tint = if (isHearingSpeech) Color(0xFF1ED760) else preset.accent,
-                                                modifier = Modifier.size(78.dp)
+                                            EdjoRobot(
+                                                mood = when {
+                                                    isProcessing -> EdjoMood.THINK
+                                                    isSpeakingReply -> EdjoMood.HAPPY
+                                                    isHearingSpeech -> EdjoMood.IDLE
+                                                    callPhase == "ringing" -> EdjoMood.WAVE
+                                                    else -> EdjoMood.IDLE
+                                                },
+                                                modifier = Modifier.size(120.dp)
                                             )
                                         }
                                     }
@@ -1094,63 +1098,5 @@ class CallActivity : ComponentActivity() {
         GentleAudio.stopRinging()
         GentleAudio.stopMp3()
         super.onDestroy()
-    }
-}
-
-/** Edjo's face on the call screen: a simple character that shows what he is doing. */
-@Composable
-fun EdjoFace(
-    listening: Boolean,
-    speaking: Boolean,
-    tint: Color,
-    modifier: Modifier = Modifier
-) {
-    Canvas(modifier = modifier) {
-        val w = size.width
-        val h = size.height
-        val cx = w / 2f
-        val cy = h / 2f
-        val faceR = minOf(w, h) / 2f
-
-        // head
-        drawCircle(
-            brush = Brush.radialGradient(
-                colors = listOf(tint.copy(alpha = 0.35f), tint.copy(alpha = 0.10f)),
-                center = Offset(cx, cy),
-                radius = faceR
-            ),
-            radius = faceR,
-            center = Offset(cx, cy)
-        )
-        drawCircle(color = tint.copy(alpha = 0.85f), radius = faceR, center = Offset(cx, cy), style = Stroke(width = faceR * 0.06f))
-
-        // eyes: narrow while listening (paying attention), round and open otherwise
-        val eyeY = cy - faceR * 0.18f
-        val eyeDx = faceR * 0.30f
-        val eyeRx = faceR * 0.11f
-        val eyeRy = if (listening) faceR * 0.045f else faceR * 0.13f
-        drawOval(color = tint, topLeft = Offset(cx - eyeDx - eyeRx, eyeY - eyeRy), size = Size(eyeRx * 2, eyeRy * 2))
-        drawOval(color = tint, topLeft = Offset(cx + eyeDx - eyeRx, eyeY - eyeRy), size = Size(eyeRx * 2, eyeRy * 2))
-
-        // mouth: open oval while he speaks, a calm smile otherwise
-        if (speaking) {
-            val mRx = faceR * 0.20f
-            val mRy = faceR * 0.15f
-            drawOval(
-                color = tint,
-                topLeft = Offset(cx - mRx, cy + faceR * 0.18f - mRy),
-                size = Size(mRx * 2, mRy * 2)
-            )
-        } else {
-            drawArc(
-                color = tint,
-                startAngle = 20f,
-                sweepAngle = 140f,
-                useCenter = false,
-                topLeft = Offset(cx - faceR * 0.34f, cy + faceR * 0.02f),
-                size = Size(faceR * 0.68f, faceR * 0.42f),
-                style = Stroke(width = faceR * 0.07f, cap = StrokeCap.Round)
-            )
-        }
     }
 }

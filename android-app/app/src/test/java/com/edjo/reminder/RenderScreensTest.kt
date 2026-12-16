@@ -33,6 +33,11 @@ class RenderScreensTest {
     fun setUp() {
         ctx = ApplicationProvider.getApplicationContext()
         Prefs.setPin(ctx, null)
+        // Reduced motion: the robot then draws its resting pose, so the harness does not
+        // wait on an animation that never ends.
+        android.provider.Settings.Global.putFloat(
+            ctx.contentResolver, android.provider.Settings.Global.ANIMATOR_DURATION_SCALE, 0f
+        )
         Biometrics.overrideForTests = null
     }
 
@@ -120,7 +125,8 @@ class RenderScreensTest {
             listOf(
                 ChatMessage("r1", 1000, "user", "whatsapp", "صباح الخير يا إدجو، فكرني بالدوا"),
                 ChatMessage("r2", 2000, "edjo", "app", "صباح النور يا ميدو. فاكرك الساعة ٩ بالليل."),
-                ChatMessage("r3", 3000, "user", "app", "تمام، ونزّل لي الأغنية")
+                ChatMessage("r3", 3000, "user", "app", "تمام، ونزّل لي الأغنية"),
+                ChatMessage("r4", 4000, "edjo", "app", "أهو نزل على تليفونك في مجلد التنزيلات. تحب أفكرك بحاجة تانية؟")
             )
         )
         val app = ApplicationProvider.getApplicationContext<android.app.Application>()

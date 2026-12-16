@@ -1345,18 +1345,49 @@ class MainActivity : ComponentActivity() {
             busy = false
         }
 
+        // The face follows the real state of the conversation, never a timer.
+        // The robot follows the real state of the conversation, never a timer.
+        val mood = when {
+            busy -> EdjoMood.THINK
+            draft.isNotBlank() -> EdjoMood.WAVE
+            messages.lastOrNull()?.role == "edjo" -> EdjoMood.HAPPY
+            else -> EdjoMood.IDLE
+        }
+        val moodLine = when (mood) {
+            EdjoMood.THINK -> "إدجو بيفكر…"
+            EdjoMood.WAVE -> "إدجو بيسمعك…"
+            EdjoMood.HAPPY -> "إدجو بيرد…"
+            EdjoMood.IDLE -> "إدجو معاك"
+        }
+
         Column(modifier.fillMaxSize().padding(horizontal = 14.dp)) {
             Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-                Text(
-                    "الدردشة مع إدجو",
-                    color = preset.textPrimary,
-                    fontWeight = FontWeight.Bold,
-                    fontSize = 18.sp,
-                    modifier = Modifier.weight(1f)
-                )
+                EdjoRobot(mood = mood, modifier = Modifier.size(52.dp))
+                Spacer(Modifier.width(10.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(
+                        "الدردشة مع إدجو",
+                        color = preset.textPrimary,
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 17.sp
+                    )
+                    Text(
+                        moodLine,
+                        color = preset.accent,
+                        fontSize = 11.sp
+                    )
+                }
                 TextButton(onClick = {
                     scope.launch { busy = true; refresh(); busy = false }
                 }) { Text(if (busy) "بيزامن…" else "تحديث", color = preset.accent, fontSize = 12.sp) }
+            }
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                listOf("فكرني بكرة", "نزّل لي ملف", "اتصل بي").forEach { chip ->
+                    AssistChip(
+                        onClick = { draft = chip },
+                        label = { Text(chip, fontSize = 11.sp, color = preset.textPrimary) }
+                    )
+                }
             }
             if (note.isNotBlank()) {
                 Text(note, color = Color(0xFFFFB020), fontSize = 11.sp, modifier = Modifier.padding(bottom = 4.dp))
@@ -1373,6 +1404,11 @@ class MainActivity : ComponentActivity() {
             } else {
                 LazyColumn(Modifier.weight(1f).fillMaxWidth()) {
                     items(messages) { m -> ChatBubble(preset, m) }
+                    if (busy) {
+                        item {
+                            Text("إدجو بيكتب…", color = preset.accent, fontSize = 11.sp, modifier = Modifier.padding(8.dp))
+                        }
+                    }
                 }
             }
             Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
