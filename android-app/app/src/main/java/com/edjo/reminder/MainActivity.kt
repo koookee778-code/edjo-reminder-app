@@ -1462,7 +1462,20 @@ class MainActivity : ComponentActivity() {
         val lastReply = messages.lastOrNull()?.takeIf { it.role == "edjo" }?.text.orEmpty()
         val device = rememberDeviceState()
         var showLicence by remember { mutableStateOf(false) }
+        // the task line: one line above the conversation, refreshed once a second from the mirror
+        var taskLine by remember { mutableStateOf<String?>(null) }
+        var activeTasks by remember { mutableStateOf<List<EdjoTask>>(emptyList()) }
+        var showTasks by remember { mutableStateOf(false) }
         val licenceCtx = LocalContext.current
+        LaunchedEffect(Unit) {
+            EdjoTasks.load(licenceCtx)
+            while (true) {
+                EdjoTasks.syncFromDownloads(licenceCtx)
+                taskLine = EdjoTasks.headline()
+                activeTasks = EdjoTasks.active()
+                kotlinx.coroutines.delay(1_000)
+            }
+        }
         val licenceText = remember(licenceCtx) {
             runCatching {
                 licenceCtx.assets.open("face/NOTICE.txt").bufferedReader().use { it.readText() }
@@ -1519,6 +1532,55 @@ class MainActivity : ComponentActivity() {
                 TextButton(onClick = {
                     scope.launch { busy = true; refresh(); busy = false }
                 }) { Text(if (busy) "بيزامن…" else "تحديث", color = preset.accent, fontSize = 12.sp) }
+            }
+            // one quiet line while Edjo is working on something: never blocks the conversation
+            val line = taskLine
+            if (line != null) {
+                Row(
+                    Modifier.fillMaxWidth()
+                        .padding(vertical = 4.dp)
+                        .background(preset.cardFill, RoundedCornerShape(14.dp))
+                        .padding(horizontal = 12.dp, vertical = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Box(Modifier.size(8.dp).background(preset.accent, CircleShape))
+                    Spacer(Modifier.width(8.dp))
+                    Text("بشتغل على: $line", color = preset.textPrimary, fontSize = 11.sp, modifier = Modifier.weight(1f))
+                    TextButton(onClick = { showTasks = true }) {
+                        Text("تفاصيل", color = preset.accent, fontSize = 11.sp)
+                    }
+                }
+            }
+            if (showTasks) {
+                AlertDialog(
+                    onDismissRequest = { showTasks = false },
+                    title = { Text("الشغل اللي شغال", color = Color.White) },
+                    text = {
+                        Column(Modifier.heightIn(max = 320.dp).verticalScroll(rememberScrollState())) {
+                            activeTasks.forEach { t ->
+                                Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                                    Text(
+                                        t.label.ifBlank { t.title },
+                                        color = Color(0xFFD6D6E0),
+                                        fontSize = 12.sp,
+                                        modifier = Modifier.weight(1f)
+                                    )
+                                    if (t.cancellable) {
+                                        TextButton(onClick = {
+                                            EdjoTasks.cancel(licenceCtx, t.id)
+                                            activeTasks = EdjoTasks.active()
+                                            taskLine = EdjoTasks.headline()
+                                        }) { Text("إلغاء", color = Color(0xFFFF8A80), fontSize = 11.sp) }
+                                    }
+                                }
+                            }
+                            if (activeTasks.isEmpty()) {
+                                Text("مفيش حاجة شغالة دلوقتي", color = Color(0xFFA0A0B0), fontSize = 12.sp)
+                            }
+                        }
+                    },
+                    confirmButton = { TextButton(onClick = { showTasks = false }) { Text("تمام") } }
+                )
             }
             // the character is the hero of this screen: its own row, above the conversation
             Box(Modifier.fillMaxWidth().padding(vertical = 4.dp), contentAlignment = Alignment.Center) {

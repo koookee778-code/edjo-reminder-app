@@ -120,6 +120,22 @@ class RenderScreensTest {
 
     @Test
     fun renderTheAppWithTheChatTab() {
+        // a real running download is what puts the task line on screen
+        EdjoTasks.resetForTests()
+        DownloadStore.save(
+            ctx,
+            listOf(
+                DownloadRecord(
+                    id = "dl_render",
+                    url = "https://example.invalid/song.mp3",
+                    fileName = "اغنية-الصبح.mp3",
+                    status = "downloading",
+                    bytes = 37,
+                    totalBytes = 100,
+                    startedAtMs = 1000L
+                )
+            )
+        )
         ChatStore.saveCache(
             ctx,
             listOf(

@@ -111,6 +111,53 @@ object EdjoTasks {
         return if (progress.isBlank()) "$label$suffix" else "$label — $progress$suffix"
     }
 
+    /**
+     * The downloads the app is running right now, as tasks. A download is the one long job the app
+     * already does itself, so the chat line has something real to show before the server sends
+     * its own tasks. Nothing here touches the download code: it reads the store it already keeps.
+     */
+    @Synchronized
+    fun syncFromDownloads(ctx: Context) {
+        val records = runCatching { DownloadStore.all(ctx) }.getOrDefault(emptyList())
+        val live = HashSet<String>()
+        records.forEach { r ->
+            val id = "download:" + r.id
+            val active = r.status == "queued" || r.status == "downloading" || r.status == "running"
+            if (active) {
+                live.add(id)
+                // the download already knows its own percent, so the label carries it and the
+                // step/total pair stays empty (a byte count would read as a fake 37 of 100)
+                val label = if (r.progress > 0) "بنزّل ${r.fileName} (${r.progress}%)" else "بنزّل ${r.fileName}"
+                val stored = tasks[id]
+                if (stored == null || stored.state != "running" || stored.label != label) {
+                    tasks[id] = EdjoTask(
+                        id = id,
+                        title = r.fileName,
+                        state = "running",
+                        step = 0,
+                        total = 0,
+                        label = label,
+                        createdAt = if (r.startedAtMs > 0) r.startedAtMs else System.currentTimeMillis(),
+                        updatedAt = System.currentTimeMillis(),
+                        cancellable = true
+                    )
+                }
+            } else {
+                val stored = tasks[id] ?: return@forEach
+                if (stored.isActive) {
+                    tasks[id] = stored.copy(
+                        state = if (r.status == "done") "done" else "failed",
+                        label = if (r.status == "done") "خلص تنزيل ${r.fileName}" else "فشل تنزيل ${r.fileName}",
+                        updatedAt = System.currentTimeMillis()
+                    )
+                }
+            }
+        }
+        // a mirror entry whose download vanished from the store is stale
+        val stale = tasks.keys.filter { it.startsWith("download:") && it !in live && tasks[it]?.isActive == true }
+        stale.forEach { tasks[it] = tasks.getValue(it).copy(state = "cancelled", updatedAt = System.currentTimeMillis()) }
+    }
+
     /** Test seam: the mirror is a singleton, so tests start from empty. */
     @Synchronized
     internal fun resetForTests() {

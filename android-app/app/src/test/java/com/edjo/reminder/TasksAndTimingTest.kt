@@ -23,6 +23,47 @@ class TasksAndTimingTest {
     }
 
     @Test
+    fun aRunningDownloadShowsUpAsATaskAndFinishesItself() {
+        val c = ctx()
+        DownloadStore.save(
+            c,
+            listOf(
+                DownloadRecord(
+                    id = "dl1", url = "https://example.invalid/a.mp3", fileName = "a.mp3",
+                    status = "downloading", bytes = 40, totalBytes = 100, startedAtMs = 5L
+                )
+            )
+        )
+        EdjoTasks.syncFromDownloads(c)
+        val line = EdjoTasks.headline()
+        assertTrue("the running download must show up: $line", line!!.contains("a.mp3"))
+        assertTrue("progress must be in the line: $line", line.contains("40%"))
+        assertTrue(EdjoTasks.active().any { it.id == "download:dl1" && it.cancellable })
+
+        // it reaches the store as done: the line must clear on its own, without the app guessing
+        DownloadStore.save(
+            c,
+            listOf(
+                DownloadRecord(
+                    id = "dl1", url = "https://example.invalid/a.mp3", fileName = "a.mp3",
+                    status = "done", bytes = 100, totalBytes = 100, startedAtMs = 5L
+                )
+            )
+        )
+        EdjoTasks.syncFromDownloads(c)
+        assertNull("a finished download must leave the line: ${EdjoTasks.headline()}", EdjoTasks.headline())
+    }
+
+    @Test
+    fun aCancelledTaskIsDroppedFromTheLine() {
+        val c = ctx()
+        EdjoTasks.upsert(c, EdjoTask(id = "download:dl2", title = "b.mp3", state = "running", cancellable = true, label = "بنزّل b.mp3"))
+        assertTrue(EdjoTasks.headline()!!.contains("b.mp3"))
+        EdjoTasks.cancel(c, "download:dl2")
+        assertNull("a cancelled task must not stay on the line", EdjoTasks.headline())
+    }
+
+    @Test
     fun activeTasksHeadlineCountsProgressAndTheRest() {
         val c = ctx()
         EdjoTasks.upsert(c, EdjoTask(id = "a", title = "تنزيل الملف", state = "running", step = 1, total = 3, label = "بنزّل الملف"))
