@@ -107,10 +107,23 @@ class DownloadFlowTest {
         return DownloadManager.STATUS_PAUSED to 0L
     }
 
-    private fun downloadedFile(dmId: Long): File? {
-        val uri: Uri? = dm.getUriForDownloadedFile(dmId)
-        val path = uri?.path ?: return null
-        return File(path)
+    /**
+     * The file the system actually wrote, read through the DownloadManager's own handle: that is
+     * the only route the enqueuing app is guaranteed, and its size proves the bytes are there.
+     */
+    private fun sizeOnDisk(dmId: Long): Long {
+        val pfd = dm.openDownloadedFile(dmId) ?: return -1
+        return pfd.use { it.statSize }
+    }
+
+    /** Where the system put it, when it reports a plain file path. */
+    private fun localPath(dmId: Long): String? {
+        val cursor = dm.query(DownloadManager.Query().setFilterById(dmId))
+        cursor.use {
+            if (!it.moveToFirst()) return null
+            val value = it.getString(it.getColumnIndexOrThrow(DownloadManager.COLUMN_LOCAL_URI)) ?: return null
+            return if (value.startsWith("file://")) Uri.parse(value).path else null
+        }
     }
 
     private fun assertDownloaded(path: String, name: String, expected: Int) {
@@ -119,10 +132,14 @@ class DownloadFlowTest {
         val (status, bytes) = awaitFinished(id)
         assertEquals("$name did not finish: status=$status bytes=$bytes", DownloadManager.STATUS_SUCCESSFUL, status)
         assertEquals("$name arrived the wrong size", expected.toLong(), bytes)
-        val file = downloadedFile(id)
-        assertTrue("$name is not in the Downloads folder", file != null && file.exists())
-        assertEquals("$name on disk is the wrong size", expected.toLong(), file!!.length())
-        assertTrue("$name landed outside Downloads", file.absolutePath.contains(Environment.DIRECTORY_DOWNLOADS))
+        assertEquals("$name on disk is the wrong size", expected.toLong(), sizeOnDisk(id))
+        val path = localPath(id)
+        if (path != null) {
+            val file = File(path)
+            assertTrue("$name is not on disk at $path", file.exists())
+            assertEquals("$name on disk is the wrong size", expected.toLong(), file.length())
+            assertTrue("$name landed outside Downloads: $path", path.contains(Environment.DIRECTORY_DOWNLOADS))
+        }
         dm.remove(id)
     }
 
