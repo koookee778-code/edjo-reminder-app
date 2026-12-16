@@ -133,6 +133,9 @@ jobs:
             echo "gradle rc=$RC"
             tail -120 /tmp/androidTest.log
             adb shell dumpsys notification --noredact > /tmp/notif-dump.txt || true
+            # the frames the device test captured, so they can be looked at afterwards
+            adb pull /sdcard/Pictures/edjo /tmp/shots || true
+            ls -l /tmp/shots || true
             exit $RC
 
       - name: Publish the instrumented results
@@ -152,6 +155,7 @@ jobs:
           mkdir -p ci-out
           cp /tmp/androidTest.log ci-out/gradle.log 2>/dev/null || true
           cp /tmp/notif-dump.txt ci-out/notif-dump.txt 2>/dev/null || true
+          cp -r /tmp/shots ci-out/shots 2>/dev/null || true
           cp -r android-app/app/build/outputs/androidTest-results/connected ci-out/results 2>/dev/null || true
           cp -r android-app/app/build/reports/androidTests ci-out/reports 2>/dev/null || true
           { echo "run ${GITHUB_RUN_NUMBER} sha ${GITHUB_SHA}"; date -u;

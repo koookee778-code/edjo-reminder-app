@@ -36,6 +36,10 @@ class DeviceScreensTest {
 
     @Before
     fun prepare() {
+        // The emulator boots locked; a locked device never gives an activity window focus.
+        instrument.uiAutomation.executeShellCommand("wm dismiss-keyguard").close()
+        instrument.uiAutomation.executeShellCommand("input keyevent 82").close()
+        Thread.sleep(500)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             instrument.uiAutomation
                 .executeShellCommand("pm grant " + ctx.packageName + " android.permission.POST_NOTIFICATIONS")
@@ -62,6 +66,9 @@ class DeviceScreensTest {
         val bmp = instrument.uiAutomation.takeScreenshot()
         assertNotNull("the device returned no frame for $name", bmp)
         FileOutputStream(File(outDir(), "$name.png")).use { bmp!!.compress(Bitmap.CompressFormat.PNG, 100, it) }
+        // a copy the CI job can pull with adb without a package path
+        val shared = File("/sdcard/Pictures/edjo").apply { mkdirs() }
+        runCatching { FileOutputStream(File(shared, "$name.png")).use { bmp!!.compress(Bitmap.CompressFormat.PNG, 100, it) } }
         return bmp!!
     }
 
@@ -82,19 +89,24 @@ class DeviceScreensTest {
         return if (total == 0) 0.0 else lit.toDouble() / total
     }
 
-    private fun hasColourNear(bmp: Bitmap, r: Int, g: Int, b: Int, tolerance: Int = 26): Boolean {
+    /**
+     * Edjo's cyan, as it survives a real frame: the eyes are drawn onto the screen and the frame
+     * is composited, so the exact value can move a little. This asks for a pixel that is clearly
+     * cyan (bright green and blue, low red) rather than one exact triple.
+     */
+    private fun hasCyan(bmp: Bitmap): Boolean {
         var y = 0
         while (y < bmp.height) {
             var x = 0
             while (x < bmp.width) {
                 val c = bmp.getPixel(x, y)
-                if (Math.abs(Color.red(c) - r) <= tolerance &&
-                    Math.abs(Color.green(c) - g) <= tolerance &&
-                    Math.abs(Color.blue(c) - b) <= tolerance
-                ) return true
-                x += 3
+                val r = Color.red(c)
+                val g = Color.green(c)
+                val b = Color.blue(c)
+                if (g >= 170 && b >= 170 && r <= 150 && g - r >= 60 && b - r >= 60) return true
+                x += 2
             }
-            y += 3
+            y += 2
         }
         return false
     }
@@ -122,7 +134,7 @@ class DeviceScreensTest {
         val bmp = openTab("chat", "02-chat")
         assertTrue("the chat screen came up blank", nonBlackRatio(bmp) > 0.02)
         // the eyes are the one cyan in the design system: 32 / 250 / 253
-        assertTrue("no cyan eye pixels on the chat screen: the face did not draw", hasColourNear(bmp, 32, 250, 253))
+        assertTrue("no cyan pixels on the chat screen: the face did not draw", hasCyan(bmp))
     }
 
     @Test

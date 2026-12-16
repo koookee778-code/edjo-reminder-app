@@ -36,6 +36,11 @@ class ApprovalFlowTest {
 
     @Before
     fun prepare() {
+        // A locked device shows the activity but never gives it window focus, and Espresso then
+        // waits ten seconds and fails on a root that cannot take focus.
+        InstrumentationRegistry.getInstrumentation().uiAutomation.executeShellCommand("wm dismiss-keyguard").close()
+        InstrumentationRegistry.getInstrumentation().uiAutomation.executeShellCommand("input keyevent 82").close()
+        Thread.sleep(500)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             InstrumentationRegistry.getInstrumentation().uiAutomation
                 .executeShellCommand("pm grant " + ctx.packageName + " android.permission.POST_NOTIFICATIONS")
@@ -76,9 +81,15 @@ class ApprovalFlowTest {
         val posted = awaitPosted("test_ci_notif".hashCode())
         assertNotNull("payment notification was not posted", posted)
         assertEquals(ApprovalNotifier.CH_PAYMENT, posted!!.channelId)
-        assertEquals(2, posted.actions.size)
+        // Two choices, then the direction box: all three answer without opening the app.
+        assertEquals(3, posted.actions.size)
         assertEquals("تأكيد الدفع ✅", posted.actions[0].title.toString())
         assertEquals("تأكيد عدم الدفع ❌", posted.actions[1].title.toString())
+        assertEquals("توجيه ✍️", posted.actions[2].title.toString())
+        assertTrue(
+            "the direction action carries no text box",
+            (posted.actions[2].remoteInputs?.size ?: 0) > 0,
+        )
 
         val channel = nm.getNotificationChannel(ApprovalNotifier.CH_PAYMENT)
         assertNotNull("payment channel missing", channel)
