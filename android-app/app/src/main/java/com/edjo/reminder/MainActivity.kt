@@ -1347,16 +1347,20 @@ class MainActivity : ComponentActivity() {
 
         // The face follows the real state of the conversation, never a timer.
         // The robot follows the real state of the conversation, never a timer.
+        val lastReply = messages.lastOrNull()?.takeIf { it.role == "edjo" }?.text.orEmpty()
         val mood = when {
             busy -> EdjoMood.THINK
             draft.isNotBlank() -> EdjoMood.WAVE
-            messages.lastOrNull()?.role == "edjo" -> EdjoMood.HAPPY
+            lastReply.isNotBlank() -> moodFromReply(lastReply)
             else -> EdjoMood.IDLE
         }
         val moodLine = when (mood) {
             EdjoMood.THINK -> "إدجو بيفكر…"
             EdjoMood.WAVE -> "إدجو بيسمعك…"
-            EdjoMood.HAPPY -> "إدجو بيرد…"
+            EdjoMood.HAPPY -> "إدجو مبسوط"
+            EdjoMood.SAD -> "إدجو متأثر"
+            EdjoMood.ANGRY -> "إدجو مش مبسوط"
+            EdjoMood.LOVE -> "إدجو بيحبك"
             EdjoMood.IDLE -> "إدجو معاك"
         }
 

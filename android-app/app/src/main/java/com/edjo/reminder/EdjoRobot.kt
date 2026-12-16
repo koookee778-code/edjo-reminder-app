@@ -2,6 +2,8 @@ package com.edjo.reminder
 
 import android.provider.Settings
 import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.keyframes
+import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
@@ -24,7 +26,7 @@ import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.platform.LocalContext
 
 /** What Edjo is doing right now, taken from the real state of the call or the conversation. */
-enum class EdjoMood { IDLE, WAVE, THINK, HAPPY }
+enum class EdjoMood { IDLE, WAVE, THINK, HAPPY, ANGRY, SAD, LOVE }
 
 /**
  * The Edjo robot as drawn in the mascot package / hero poster: white head with a dark visor,
@@ -43,27 +45,58 @@ fun EdjoRobot(mood: EdjoMood, modifier: Modifier = Modifier) {
 
     val breath: Float
     val blink: Float
+    val tilt: Float
+    val wave: Float
     if (reduceMotion) {
-        breath = 1f
-        blink = 1f
+        breath = 1f; blink = 1f; tilt = 0f; wave = 0f
     } else {
         val t = rememberInfiniteTransition(label = "edjo")
         breath = t.animateFloat(
-            0.985f, 1.015f,
-            infiniteRepeatable(tween(2600, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+            0.982f, 1.018f,
+            infiniteRepeatable(
+                tween(3200, easing = CubicBezierEasing(0.37f, 0f, 0.63f, 1f)),
+                RepeatMode.Reverse
+            ),
             label = "breath"
+        ).value
+        tilt = t.animateFloat(
+            -1.6f, 1.6f,
+            infiniteRepeatable(
+                tween(3400, easing = CubicBezierEasing(0.45f, 0f, 0.55f, 1f)),
+                RepeatMode.Reverse
+            ),
+            label = "tilt"
         ).value
         blink = t.animateFloat(
             1f, 1f,
-            infiniteRepeatable(tween(5600, easing = FastOutSlowInEasing), RepeatMode.Restart),
+            infiniteRepeatable(
+                keyframes {
+                    durationMillis = 5600
+                    1f at 0
+                    1f at 4700
+                    0.06f at 4860 using CubicBezierEasing(0.4f, 0f, 0.2f, 1f)
+                    1f at 5060 using CubicBezierEasing(0.4f, 0f, 0.2f, 1f)
+                },
+                RepeatMode.Restart
+            ),
             label = "blink"
         ).value
+        wave = if (mood == EdjoMood.WAVE) {
+            t.animateFloat(
+                -38f, -14f,
+                infiniteRepeatable(
+                    tween(700, easing = CubicBezierEasing(0.45f, 0f, 0.55f, 1f)),
+                    RepeatMode.Reverse
+                ),
+                label = "wave"
+            ).value
+        } else 0f
     }
 
     Canvas(modifier = modifier) {
         val s = size.width / 900f
         scale(s, s, pivot = Offset.Zero) {
-            drawRobot(mood, breath, blink)
+            drawEdjoRobotFrame(mood, breath, blink, tilt, wave)
         }
     }
 }
@@ -87,8 +120,14 @@ private fun DrawScope.circleOutlined(cx: Float, cy: Float, r: Float, fill: Color
     drawCircle(color = fill, radius = r, center = Offset(cx, cy))
 }
 
-private fun DrawScope.drawRobot(mood: EdjoMood, breath: Float, blink: Float) {
-    scale(breath, breath, pivot = Offset(450f, 700f)) {
+internal fun DrawScope.drawEdjoRobotFrame(
+    mood: EdjoMood,
+    breath: Float = 1f,
+    blink: Float = 1f,
+    tilt: Float = 0f,
+    wave: Float = 0f
+) {
+    scale(breath, breath, pivot = Offset(450f, 760f)) {
         // antenna
         rounded(433f, 135f, 33f, 31f, 8f, Violet)
         circleOutlined(450f, 103f, 35f, Gold)
@@ -108,12 +147,13 @@ private fun DrawScope.drawRobot(mood: EdjoMood, breath: Float, blink: Float) {
         rounded(397f, 610f, 105f, 66f, 16f, Cyan)
 
         // arms and hands (the left one waves in the wave state)
-        drawArm(x = 281f, y = 611f, waving = mood == EdjoMood.WAVE)
-        drawArm(x = 560f, y = 611f, waving = false)
+        drawArm(x = 281f, y = 611f, waveDeg = wave)
+        drawArm(x = 560f, y = 611f, waveDeg = 0f)
         circleOutlined(302f, 729f, 26f, White)
         circleOutlined(596f, 729f, 26f, White)
 
-        // head
+        // head tilts a hair with the breathing, around its own centre
+        rotate(tilt, pivot = Offset(450f, 360f)) {
         rounded(235f, 181f, 429f, 358f, 100f, White)
         rounded(300f, 250f, 300f, 250f, 70f, Visor)
 
@@ -122,6 +162,18 @@ private fun DrawScope.drawRobot(mood: EdjoMood, breath: Float, blink: Float) {
             EdjoMood.HAPPY -> {
                 happyEye(324f)
                 happyEye(487f)
+            }
+            EdjoMood.ANGRY -> {
+                angryEye(324f, left = true)
+                angryEye(487f, left = false)
+            }
+            EdjoMood.SAD -> {
+                sadEye(368f)
+                sadEye(531f)
+            }
+            EdjoMood.LOVE -> {
+                heartEye(368f, 359f)
+                heartEye(531f, 359f)
             }
             else -> {
                 val lift = if (mood == EdjoMood.THINK) -12f else 0f
@@ -149,10 +201,23 @@ private fun DrawScope.drawRobot(mood: EdjoMood, breath: Float, blink: Float) {
 
         // smile
         val smile = Path().apply {
-            moveTo(392f, 462f)
-            quadraticBezierTo(466f, 512f, 540f, 462f)
+            when (mood) {
+                EdjoMood.ANGRY, EdjoMood.SAD -> {
+                    moveTo(392f, 486f)
+                    quadraticBezierTo(466f, 436f, 540f, 486f)
+                }
+                EdjoMood.LOVE -> {
+                    moveTo(400f, 470f)
+                    quadraticBezierTo(466f, 528f, 532f, 470f)
+                }
+                else -> {
+                    moveTo(392f, 462f)
+                    quadraticBezierTo(466f, 512f, 540f, 462f)
+                }
+            }
         }
         drawPath(smile, White, style = Stroke(width = 16f, cap = StrokeCap.Round))
+        }
 
         // thinking dots above the head
         if (mood == EdjoMood.THINK) {
@@ -169,11 +234,44 @@ private fun DrawScope.drawRobot(mood: EdjoMood, breath: Float, blink: Float) {
     }
 }
 
-private fun DrawScope.drawArm(x: Float, y: Float, waving: Boolean) {
+private fun DrawScope.drawArm(x: Float, y: Float, waveDeg: Float) {
     val pivot = Offset(x + 29f, y + 10f)
-    rotate(if (waving) -35f else 0f, pivot = pivot) {
+    rotate(waveDeg, pivot = pivot) {
         rounded(x, y, 58f, 88f, 28f, White)
     }
+}
+
+private fun DrawScope.angryEye(x: Float, left: Boolean) {
+    val p = Path().apply {
+        if (left) {
+            moveTo(x + 8f, 396f)
+            lineTo(x + 88f, 348f)
+        } else {
+            moveTo(x, 348f)
+            lineTo(x + 80f, 396f)
+        }
+    }
+    drawPath(p, White, style = Stroke(width = 22f, cap = StrokeCap.Round))
+}
+
+private fun DrawScope.sadEye(cx: Float) {
+    drawCircle(White, radius = 40f, center = Offset(cx, 366f))
+    drawRoundRect(
+        color = Visor,
+        topLeft = Offset(cx - 44f, 318f),
+        size = Size(88f, 34f),
+        cornerRadius = CornerRadius(20f, 20f)
+    )
+}
+
+private fun DrawScope.heartEye(cx: Float, cy: Float) {
+    val p = Path().apply {
+        moveTo(cx, cy + 34f)
+        cubicTo(cx - 54f, cy - 4f, cx - 40f, cy - 44f, cx, cy - 18f)
+        cubicTo(cx + 40f, cy - 44f, cx + 54f, cy - 4f, cx, cy + 34f)
+        close()
+    }
+    drawPath(p, Color(0xFFFF6B8B))
 }
 
 private fun DrawScope.happyEye(x: Float) {
@@ -193,4 +291,21 @@ private fun DrawScope.sparkle(cx: Float, cy: Float, r: Float) {
         quadraticBezierTo(cx - r * 0.22f, cy - r * 0.22f, cx, cy - r)
     }
     drawPath(p, Gold)
+}
+
+/**
+ * Reads the tone of Edjo's own reply so the face matches what he just said, instead of a
+ * random timer. The word lists stay short and obvious on purpose: when nothing matches the
+ * face stays calm rather than guessing a mood.
+ */
+fun moodFromReply(text: String): EdjoMood {
+    if (text.isBlank()) return EdjoMood.IDLE
+    val t = text.lowercase()
+    fun any(vararg words: String) = words.any { t.contains(it) }
+
+    if (any("معلش", "زعل", "حزين", "للأسف", "خسارة", "sorry", "sad")) return EdjoMood.SAD
+    if (any("ممنوع", "غلط", "خطأ", "مرفوض", "مش هينفع", "مش مسموح", "angry", "not allowed")) return EdjoMood.ANGRY
+    if (any("بحبك", "حبيبي", "قلبي", "أحبك", "love", "وحشتني")) return EdjoMood.LOVE
+    if (any("مبروك", "تمام", "خلص", "اتعمل", "جاهز", "نجحت", "done", "great")) return EdjoMood.HAPPY
+    return EdjoMood.IDLE
 }
