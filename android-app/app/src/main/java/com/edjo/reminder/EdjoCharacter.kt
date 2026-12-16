@@ -11,10 +11,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.viewinterop.AndroidView
 
 /**
- * Edjo's character on screen: the face screen, a dark rounded screen with two eyes.
+ * Edjo's character on screen: the packed Lottie face (MIT, see assets/face/NOTICE.txt) inside a
+ * dark rounded screen.
  *
- * The old 2D robot and the 3D head are both still in the repo, but neither is used: Mido's
- * decision (Dec 16) is that the screen alone is the character. The 3D head stays behind
+ * The hand-drawn face screen, the 2D robot and the 3D head all stay in the repo but none of them
+ * is used any more: Mido's decision (Dec 16) is the packed face. The 3D head is still behind
  * [EdjoLook.USE_3D_HEAD], which is off, so nothing here can show it by accident.
  */
 @Composable
@@ -60,6 +61,10 @@ fun EdjoCharacter(
             }
         }
     } else {
-        EdjoFaceScreen(mood = mood, modifier = modifier)
+        // the packed face: one Lottie state at a time, inside the dark screen
+        EdjoFace(
+            state = EdjoFacePack.packStateFor(mood),
+            modifier = modifier
+        )
     }
 }

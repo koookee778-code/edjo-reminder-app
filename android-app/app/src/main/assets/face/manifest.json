@@ -1,0 +1,804 @@
+{
+ "agent_id": "AGT-EMO-001",
+ "name": "Edjo EMO",
+ "style": "led",
+ "identity": {
+  "agent_id": "AGT-EMO-001",
+  "name": "Edjo EMO",
+  "style": "led",
+  "eye_shape": "dot",
+  "eye_render": "fill",
+  "face_scale": 0.86,
+  "eye_size": 0.15,
+  "eye_spacing": 0.64,
+  "eye_y": 0.12,
+  "mouth_rest": "flat",
+  "mouth_width": 0.04,
+  "mouth_y": 0.34,
+  "stroke": 0.075,
+  "panel": false,
+  "panel_color": null,
+  "bezel_width": 2,
+  "bezel_opacity": 55,
+  "grid": 0,
+  "primary": "#F2F6FA",
+  "secondary": "#BFE3FF",
+  "accent": "#FF8A5B",
+  "danger": "#FF5C5C",
+  "blush": "#F3A6B8",
+  "background": "#0B0B14",
+  "glow": 0.35,
+  "pixel": false,
+  "tempo": 1.0,
+  "breathe": 2,
+  "personality": "playful_robot"
+ },
+ "states": {
+  "idle": {
+   "file": "lottie/agt-emo-001-idle.json",
+   "png": "png/idle.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "status",
+   "bytes": 44918
+  },
+  "happy": {
+   "file": "lottie/agt-emo-001-happy.json",
+   "png": "png/happy.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 58266
+  },
+  "neutral": {
+   "file": "lottie/agt-emo-001-neutral.json",
+   "png": "png/neutral.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "status",
+   "bytes": 44916
+  },
+  "content": {
+   "file": "lottie/agt-emo-001-content.json",
+   "png": "png/content.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 45028
+  },
+  "laugh": {
+   "file": "lottie/agt-emo-001-laugh.json",
+   "png": "png/laugh.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 66722
+  },
+  "lol": {
+   "file": "lottie/agt-emo-001-lol.json",
+   "png": "png/lol.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 53234
+  },
+  "wink": {
+   "file": "lottie/agt-emo-001-wink.json",
+   "png": "png/wink.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 55172
+  },
+  "blush": {
+   "file": "lottie/agt-emo-001-blush.json",
+   "png": "png/blush.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 52046
+  },
+  "shy": {
+   "file": "lottie/agt-emo-001-shy.json",
+   "png": "png/shy.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 60348
+  },
+  "proud": {
+   "file": "lottie/agt-emo-001-proud.json",
+   "png": "png/proud.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 58514
+  },
+  "smug": {
+   "file": "lottie/agt-emo-001-smug.json",
+   "png": "png/smug.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 61684
+  },
+  "cool": {
+   "file": "lottie/agt-emo-001-cool.json",
+   "png": "png/cool.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 57800
+  },
+  "love": {
+   "file": "lottie/agt-emo-001-love.json",
+   "png": "png/love.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 59718
+  },
+  "in-love": {
+   "file": "lottie/agt-emo-001-in-love.json",
+   "png": "png/in-love.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 53350
+  },
+  "starstruck": {
+   "file": "lottie/agt-emo-001-starstruck.json",
+   "png": "png/starstruck.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 59784
+  },
+  "party": {
+   "file": "lottie/agt-emo-001-party.json",
+   "png": "png/party.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 74622
+  },
+  "angel": {
+   "file": "lottie/agt-emo-001-angel.json",
+   "png": "png/angel.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 62524
+  },
+  "devil": {
+   "file": "lottie/agt-emo-001-devil.json",
+   "png": "png/devil.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 56676
+  },
+  "cheeky": {
+   "file": "lottie/agt-emo-001-cheeky.json",
+   "png": "png/cheeky.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 59566
+  },
+  "sparkle-eyes": {
+   "file": "lottie/agt-emo-001-sparkle-eyes.json",
+   "png": "png/sparkle-eyes.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 57170
+  },
+  "surprised": {
+   "file": "lottie/agt-emo-001-surprised.json",
+   "png": "png/surprised.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 61058
+  },
+  "shocked": {
+   "file": "lottie/agt-emo-001-shocked.json",
+   "png": "png/shocked.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 61788
+  },
+  "mind-blown": {
+   "file": "lottie/agt-emo-001-mind-blown.json",
+   "png": "png/mind-blown.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 70602
+  },
+  "confused": {
+   "file": "lottie/agt-emo-001-confused.json",
+   "png": "png/confused.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 56096
+  },
+  "skeptical": {
+   "file": "lottie/agt-emo-001-skeptical.json",
+   "png": "png/skeptical.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 52752
+  },
+  "suspicious": {
+   "file": "lottie/agt-emo-001-suspicious.json",
+   "png": "png/suspicious.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 63172
+  },
+  "hmm": {
+   "file": "lottie/agt-emo-001-hmm.json",
+   "png": "png/hmm.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 60634
+  },
+  "idea": {
+   "file": "lottie/agt-emo-001-idea.json",
+   "png": "png/idea.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 67084
+  },
+  "curious": {
+   "file": "lottie/agt-emo-001-curious.json",
+   "png": "png/curious.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 56764
+  },
+  "thinking": {
+   "file": "lottie/agt-emo-001-thinking.json",
+   "png": "png/thinking.png",
+   "seconds": 6.0,
+   "kind": "loop",
+   "category": "work",
+   "bytes": 75104
+  },
+  "blank": {
+   "file": "lottie/agt-emo-001-blank.json",
+   "png": "png/blank.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "status",
+   "bytes": 36084
+  },
+  "alert": {
+   "file": "lottie/agt-emo-001-alert.json",
+   "png": "png/alert.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 60906
+  },
+  "worried": {
+   "file": "lottie/agt-emo-001-worried.json",
+   "png": "png/worried.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 60364
+  },
+  "nervous": {
+   "file": "lottie/agt-emo-001-nervous.json",
+   "png": "png/nervous.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 61208
+  },
+  "scared": {
+   "file": "lottie/agt-emo-001-scared.json",
+   "png": "png/scared.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 65424
+  },
+  "sad": {
+   "file": "lottie/agt-emo-001-sad.json",
+   "png": "png/sad.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 64964
+  },
+  "crying": {
+   "file": "lottie/agt-emo-001-crying.json",
+   "png": "png/crying.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 68856
+  },
+  "disappointed": {
+   "file": "lottie/agt-emo-001-disappointed.json",
+   "png": "png/disappointed.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 62200
+  },
+  "annoyed": {
+   "file": "lottie/agt-emo-001-annoyed.json",
+   "png": "png/annoyed.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 56408
+  },
+  "angry": {
+   "file": "lottie/agt-emo-001-angry.json",
+   "png": "png/angry.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 57736
+  },
+  "furious": {
+   "file": "lottie/agt-emo-001-furious.json",
+   "png": "png/furious.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 66404
+  },
+  "grumpy": {
+   "file": "lottie/agt-emo-001-grumpy.json",
+   "png": "png/grumpy.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 62512
+  },
+  "pleading": {
+   "file": "lottie/agt-emo-001-pleading.json",
+   "png": "png/pleading.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 63392
+  },
+  "heartbroken": {
+   "file": "lottie/agt-emo-001-heartbroken.json",
+   "png": "png/heartbroken.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 58434
+  },
+  "bored": {
+   "file": "lottie/agt-emo-001-bored.json",
+   "png": "png/bored.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 37304
+  },
+  "tired": {
+   "file": "lottie/agt-emo-001-tired.json",
+   "png": "png/tired.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 45636
+  },
+  "yawn": {
+   "file": "lottie/agt-emo-001-yawn.json",
+   "png": "png/yawn.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 66054
+  },
+  "dead": {
+   "file": "lottie/agt-emo-001-dead.json",
+   "png": "png/dead.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 56812
+  },
+  "dizzy": {
+   "file": "lottie/agt-emo-001-dizzy.json",
+   "png": "png/dizzy.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 61746
+  },
+  "sick": {
+   "file": "lottie/agt-emo-001-sick.json",
+   "png": "png/sick.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 48348
+  },
+  "speechless": {
+   "file": "lottie/agt-emo-001-speechless.json",
+   "png": "png/speechless.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 47062
+  },
+  "zipped": {
+   "file": "lottie/agt-emo-001-zipped.json",
+   "png": "png/zipped.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "reaction",
+   "bytes": 47776
+  },
+  "working": {
+   "file": "lottie/agt-emo-001-working.json",
+   "png": "png/working.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "work",
+   "bytes": 44790
+  },
+  "reading": {
+   "file": "lottie/agt-emo-001-reading.json",
+   "png": "png/reading.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "work",
+   "bytes": 37812
+  },
+  "done": {
+   "file": "lottie/agt-emo-001-done.json",
+   "png": "png/done.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "work",
+   "bytes": 65340
+  },
+  "loading": {
+   "file": "lottie/agt-emo-001-loading.json",
+   "png": "png/loading.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "work",
+   "bytes": 47106
+  },
+  "waiting": {
+   "file": "lottie/agt-emo-001-waiting.json",
+   "png": "png/waiting.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "work",
+   "bytes": 49034
+  },
+  "error": {
+   "file": "lottie/agt-emo-001-error.json",
+   "png": "png/error.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "work",
+   "bytes": 60182
+  },
+  "focus": {
+   "file": "lottie/agt-emo-001-focus.json",
+   "png": "png/focus.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "work",
+   "bytes": 36132
+  },
+  "vibing": {
+   "file": "lottie/agt-emo-001-vibing.json",
+   "png": "png/vibing.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 40208
+  },
+  "singing": {
+   "file": "lottie/agt-emo-001-singing.json",
+   "png": "png/singing.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 42670
+  },
+  "sleepy": {
+   "file": "lottie/agt-emo-001-sleepy.json",
+   "png": "png/sleepy.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "mood",
+   "bytes": 38618
+  },
+  "sleeping": {
+   "file": "lottie/agt-emo-001-sleeping.json",
+   "png": "png/sleeping.png",
+   "seconds": 4.0,
+   "kind": "loop",
+   "category": "status",
+   "bytes": 46570
+  },
+  "listening": {
+   "file": "lottie/agt-emo-001-listening.json",
+   "png": "png/listening.png",
+   "seconds": 4.0,
+   "kind": "loop",
+   "category": "presence",
+   "bytes": 62710
+  },
+  "speaking": {
+   "file": "lottie/agt-emo-001-speaking.json",
+   "png": "png/speaking.png",
+   "seconds": 4.0,
+   "kind": "loop",
+   "category": "presence",
+   "bytes": 57784
+  },
+  "nod": {
+   "file": "lottie/agt-emo-001-nod.json",
+   "png": "png/nod.png",
+   "seconds": 3.0,
+   "kind": "oneshot",
+   "category": "presence",
+   "bytes": 49548
+  },
+  "shake-no": {
+   "file": "lottie/agt-emo-001-shake-no.json",
+   "png": "png/shake-no.png",
+   "seconds": 3.0,
+   "kind": "oneshot",
+   "category": "presence",
+   "bytes": 48998
+  },
+  "greeting": {
+   "file": "lottie/agt-emo-001-greeting.json",
+   "png": "png/greeting.png",
+   "seconds": 3.0,
+   "kind": "oneshot",
+   "category": "presence",
+   "bytes": 54540
+  },
+  "goodbye": {
+   "file": "lottie/agt-emo-001-goodbye.json",
+   "png": "png/goodbye.png",
+   "seconds": 3.0,
+   "kind": "oneshot",
+   "category": "presence",
+   "bytes": 62722
+  },
+  "muted": {
+   "file": "lottie/agt-emo-001-muted.json",
+   "png": "png/muted.png",
+   "seconds": 4.0,
+   "kind": "loop",
+   "category": "presence",
+   "bytes": 50480
+  },
+  "connecting": {
+   "file": "lottie/agt-emo-001-connecting.json",
+   "png": "png/connecting.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "presence",
+   "bytes": 51972
+  },
+  "reconnecting": {
+   "file": "lottie/agt-emo-001-reconnecting.json",
+   "png": "png/reconnecting.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "presence",
+   "bytes": 45920
+  },
+  "recording": {
+   "file": "lottie/agt-emo-001-recording.json",
+   "png": "png/recording.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "presence",
+   "bytes": 50036
+  },
+  "asleep": {
+   "file": "lottie/agt-emo-001-asleep.json",
+   "png": "png/asleep.png",
+   "seconds": 6.0,
+   "kind": "loop",
+   "category": "device",
+   "bytes": 36218
+  },
+  "wake": {
+   "file": "lottie/agt-emo-001-wake.json",
+   "png": "png/wake.png",
+   "seconds": 2.0,
+   "kind": "oneshot",
+   "category": "device",
+   "bytes": 54308
+  },
+  "listening-level": {
+   "file": "lottie/agt-emo-001-listening-level.json",
+   "png": "png/listening-level.png",
+   "seconds": 2.0,
+   "kind": "ramp",
+   "category": "device",
+   "bytes": 36952
+  },
+  "speaking-level": {
+   "file": "lottie/agt-emo-001-speaking-level.json",
+   "png": "png/speaking-level.png",
+   "seconds": 2.0,
+   "kind": "ramp",
+   "category": "device",
+   "bytes": 36808
+  },
+  "didnt-catch": {
+   "file": "lottie/agt-emo-001-didnt-catch.json",
+   "png": "png/didnt-catch.png",
+   "seconds": 2.5,
+   "kind": "oneshot",
+   "category": "device",
+   "bytes": 49430
+  },
+  "processing": {
+   "file": "lottie/agt-emo-001-processing.json",
+   "png": "png/processing.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "device",
+   "bytes": 41550
+  },
+  "still-working": {
+   "file": "lottie/agt-emo-001-still-working.json",
+   "png": "png/still-working.png",
+   "seconds": 4.0,
+   "kind": "loop",
+   "category": "device",
+   "bytes": 40568
+  },
+  "done-settle": {
+   "file": "lottie/agt-emo-001-done-settle.json",
+   "png": "png/done-settle.png",
+   "seconds": 1.5,
+   "kind": "oneshot",
+   "category": "device",
+   "bytes": 45186
+  },
+  "no-network": {
+   "file": "lottie/agt-emo-001-no-network.json",
+   "png": "png/no-network.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "device",
+   "bytes": 51224
+  },
+  "charging": {
+   "file": "lottie/agt-emo-001-charging.json",
+   "png": "png/charging.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "device",
+   "bytes": 50406
+  },
+  "low-battery": {
+   "file": "lottie/agt-emo-001-low-battery.json",
+   "png": "png/low-battery.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "device",
+   "bytes": 40506
+  },
+  "updating": {
+   "file": "lottie/agt-emo-001-updating.json",
+   "png": "png/updating.png",
+   "seconds": 4.0,
+   "kind": "loop",
+   "category": "device",
+   "bytes": 38438
+  },
+  "booting": {
+   "file": "lottie/agt-emo-001-booting.json",
+   "png": "png/booting.png",
+   "seconds": 2.5,
+   "kind": "oneshot",
+   "category": "device",
+   "bytes": 45652
+  },
+  "shutdown": {
+   "file": "lottie/agt-emo-001-shutdown.json",
+   "png": "png/shutdown.png",
+   "seconds": 2.0,
+   "kind": "oneshot",
+   "category": "device",
+   "bytes": 43392
+  },
+  "volume-up": {
+   "file": "lottie/agt-emo-001-volume-up.json",
+   "png": "png/volume-up.png",
+   "seconds": 1.3,
+   "kind": "oneshot",
+   "category": "device",
+   "bytes": 54606
+  },
+  "volume-down": {
+   "file": "lottie/agt-emo-001-volume-down.json",
+   "png": "png/volume-down.png",
+   "seconds": 1.3,
+   "kind": "oneshot",
+   "category": "device",
+   "bytes": 54602
+  },
+  "dnd": {
+   "file": "lottie/agt-emo-001-dnd.json",
+   "png": "png/dnd.png",
+   "seconds": 4.0,
+   "kind": "loop",
+   "category": "device",
+   "bytes": 37974
+  },
+  "timer-running": {
+   "file": "lottie/agt-emo-001-timer-running.json",
+   "png": "png/timer-running.png",
+   "seconds": 3.0,
+   "kind": "loop",
+   "category": "device",
+   "bytes": 48162
+  },
+  "timer-done": {
+   "file": "lottie/agt-emo-001-timer-done.json",
+   "png": "png/timer-done.png",
+   "seconds": 2.0,
+   "kind": "oneshot",
+   "category": "device",
+   "bytes": 56692
+  },
+  "nudge": {
+   "file": "lottie/agt-emo-001-nudge.json",
+   "png": "png/nudge.png",
+   "seconds": 2.5,
+   "kind": "oneshot",
+   "category": "device",
+   "bytes": 49992
+  },
+  "shoot": {
+   "file": "lottie/agt-emo-001-shoot.json",
+   "png": "png/shoot.png",
+   "seconds": 3.6,
+   "kind": "oneshot",
+   "category": "reaction",
+   "bytes": 81308
+  }
+ },
+ "aliases": {
+  "success": "done",
+  "offline": "no-network",
+  "connection_lost": "reconnecting",
+  "processing-long": "still-working",
+  "grin": "lol",
+  "tongue": "cheeky",
+  "sparkle": "sparkle-eyes",
+  "excited": "party",
+  "warning": "alert",
+  "bullet": "shoot",
+  "shooting": "shoot",
+  "got-shot": "shoot"
+ }
+}
