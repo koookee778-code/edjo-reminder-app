@@ -62,8 +62,10 @@ data class EdjoFaceSpec(
             glow = Color(0xFF7C4DFF),
             eyeTop = Color(0xFFE8FFFF),
             eyeBottom = Color(0xFF20FAFD),
-            eyeWidth = 0.25f,
-            eyeHeight = 0.25f,
+            // the eye is 25.4% of the screen width, which is EMO's own measured share: 16 px of a
+            // 63 px screen in LivingAI's front-facing render
+            eyeWidth = 0.254f,
+            eyeHeight = 0.254f,
             eyeGap = 0.11f,
             eyeCentreY = 0.49f,
             eyeCorner = 0.30f,

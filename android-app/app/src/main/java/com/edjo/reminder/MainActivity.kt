@@ -28,8 +28,10 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
@@ -43,6 +45,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.input.KeyboardType
@@ -1574,24 +1577,21 @@ class MainActivity : ComponentActivity() {
             else -> "إدجو معاك"
         }
 
-        Column(modifier.fillMaxSize().padding(horizontal = 14.dp)) {
-            Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+        Column(modifier.fillMaxSize().padding(horizontal = 16.dp)) {
+            // a light header: the name and its state, nothing else
+            Row(Modifier.fillMaxWidth().padding(top = 6.dp, bottom = 2.dp), verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text(
-                        "الدردشة مع إدجو",
+                        Prefs.agentName(this@MainActivity),
                         color = preset.textPrimary,
-                        fontWeight = FontWeight.Bold,
-                        fontSize = 17.sp
+                        fontWeight = FontWeight.SemiBold,
+                        fontSize = 15.sp
                     )
-                    Text(
-                        moodLine,
-                        color = preset.accent,
-                        fontSize = 11.sp
-                    )
+                    Text(moodLine, color = preset.textSecondary, fontSize = 11.sp)
                 }
                 TextButton(onClick = {
                     scope.launch { busy = true; refresh(); busy = false }
-                }) { Text(if (busy) "بيزامن…" else "تحديث", color = preset.accent, fontSize = 12.sp) }
+                }) { Text(if (busy) "بيزامن…" else "تحديث", color = preset.textSecondary, fontSize = 12.sp) }
             }
             // one quiet line while Edjo is working on something: never blocks the conversation,
             // and it slides in and out instead of popping
@@ -1647,9 +1647,15 @@ class MainActivity : ComponentActivity() {
                     confirmButton = { TextButton(onClick = { showTasks = false }) { Text("تمام") } }
                 )
             }
-            // the character is the hero of this screen: its own row, above the conversation
-            Box(Modifier.fillMaxWidth().padding(vertical = 4.dp), contentAlignment = Alignment.Center) {
-                EdjoCharacter(mood = mood, modifier = Modifier.size(200.dp))
+            // the screen is the device, as in EMO: the face runs edge to edge, so the eyes keep
+            // the measured share of the whole screen width instead of a card's share of a square
+            Box(Modifier.fillMaxWidth().padding(vertical = 2.dp), contentAlignment = Alignment.Center) {
+                EdjoFaceScreen(
+                    mood = mood,
+                    modifier = Modifier.fillMaxWidth().aspectRatio(1f),
+                    bleed = true,
+                    level = 0f
+                )
             }
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 listOf("فكرني بكرة", "نزّل لي ملف", "اتصل بي").forEach { chip ->
@@ -1695,7 +1701,16 @@ class MainActivity : ComponentActivity() {
                     )
                 }
             } else {
-                LazyColumn(Modifier.weight(1f).fillMaxWidth()) {
+                val listState = rememberLazyListState()
+                LaunchedEffect(messages.size) {
+                    if (messages.isNotEmpty()) listState.animateScrollToItem(messages.size - 1)
+                }
+                LazyColumn(
+                    state = listState,
+                    modifier = Modifier.weight(1f).fillMaxWidth(),
+                    verticalArrangement = Arrangement.spacedBy(2.dp),
+                    contentPadding = PaddingValues(vertical = 6.dp)
+                ) {
                     items(messages) { m -> ChatBubble(preset, m) }
                     if (busy) {
                         item {
@@ -1704,39 +1719,60 @@ class MainActivity : ComponentActivity() {
                     }
                 }
             }
-            Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-                OutlinedTextField(
+            // one wide rounded field with the send control inside it, the way the chat apps do it
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(vertical = 10.dp)
+                    .background(Color(0xFF1A1A1F), RoundedCornerShape(26.dp))
+                    .padding(start = 6.dp, end = 6.dp, top = 4.dp, bottom = 4.dp),
+                verticalAlignment = Alignment.Bottom
+            ) {
+                BasicTextField(
                     value = draft,
                     onValueChange = { draft = it },
-                    modifier = Modifier.weight(1f),
-                    placeholder = { Text("اكتب لإدجو…", fontSize = 13.sp) },
-                    maxLines = 4
-                )
-                Spacer(Modifier.width(8.dp))
-                Button(
-                    onClick = {
-                        val t = draft
-                        draft = ""
-                        scope.launch {
-                            busy = true
-                            sentAt = System.currentTimeMillis()
-                            repliedAt = 0L
-                            val r = ChatStore.send(ctx, t)
-                            messages = ChatStore.cached(ctx)
-                            if (!r.ok && r.message.isNotBlank()) note = r.message
-                            val answer = ChatStore.cached(ctx).lastOrNull { it.role == "edjo" }
-                            replyChars = answer?.text?.length ?: 0
-                            repliedAt = System.currentTimeMillis()
-                            busy = false
+                    modifier = Modifier.weight(1f).padding(horizontal = 10.dp, vertical = 12.dp),
+                    textStyle = TextStyle(color = preset.textPrimary, fontSize = 15.sp),
+                    maxLines = 5,
+                    decorationBox = { inner ->
+                        if (draft.isBlank()) {
+                            Text("اسأل إدجو أي حاجة…", color = preset.textSecondary, fontSize = 15.sp)
                         }
-                    },
-                    shape = RoundedCornerShape(12.dp),
-                    colors = ButtonDefaults.buttonColors(
-                        containerColor = Color(0xFF101014),
-                        contentColor = preset.accent
-                    ),
-                    border = BorderStroke(1.dp, preset.accent.copy(alpha = 0.5f))
-                ) { Text("ابعت", fontWeight = FontWeight.Bold) }
+                        inner()
+                    }
+                )
+                Box(
+                    modifier = Modifier
+                        .size(36.dp)
+                        .background(
+                            if (draft.isBlank()) Color(0xFF2A2A31) else preset.accent,
+                            CircleShape
+                        )
+                        .clickable(enabled = draft.isNotBlank()) {
+                            val t = draft
+                            draft = ""
+                            scope.launch {
+                                busy = true
+                                sentAt = System.currentTimeMillis()
+                                repliedAt = 0L
+                                val r = ChatStore.send(ctx, t)
+                                messages = ChatStore.cached(ctx)
+                                if (!r.ok && r.message.isNotBlank()) note = r.message
+                                val answer = ChatStore.cached(ctx).lastOrNull { it.role == "edjo" }
+                                replyChars = answer?.text?.length ?: 0
+                                repliedAt = System.currentTimeMillis()
+                                busy = false
+                            }
+                        },
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        Icons.Rounded.Send,
+                        null,
+                        tint = if (draft.isBlank()) preset.textSecondary else Color(0xFF06232A),
+                        modifier = Modifier.size(18.dp)
+                    )
+                }
             }
         }
     }
@@ -1744,36 +1780,45 @@ class MainActivity : ComponentActivity() {
     @Composable
     private fun ChatBubble(preset: ProGlassPreset, m: ChatMessage) {
         val mine = m.role == "user"
-        Row(
-            Modifier.fillMaxWidth().padding(vertical = 3.dp),
-            horizontalArrangement = if (mine) Arrangement.End else Arrangement.Start
-        ) {
-            Column(
-                horizontalAlignment = if (mine) Alignment.End else Alignment.Start,
-                modifier = Modifier.widthIn(max = 300.dp)
+        // like the conversation Mido pointed at: Edjo's answer is plain text on the background,
+        // the user's line is one quiet bubble. No card, no border, wide spacing.
+        if (mine) {
+            Row(
+                Modifier.fillMaxWidth().padding(vertical = 8.dp),
+                horizontalArrangement = Arrangement.End
             ) {
-                Box(
-                    Modifier
-                        .background(
-                            if (mine) preset.accent.copy(alpha = 0.16f) else Color(0xFF14141A),
-                            RoundedCornerShape(14.dp)
-                        )
-                        .padding(horizontal = 12.dp, vertical = 8.dp)
-                ) {
-                    Text(m.text, color = preset.textPrimary, fontSize = 14.sp)
+                Column(horizontalAlignment = Alignment.End, modifier = Modifier.widthIn(max = 300.dp)) {
+                    Box(
+                        Modifier
+                            .background(Color(0xFF232329), RoundedCornerShape(20.dp))
+                            .padding(horizontal = 14.dp, vertical = 10.dp)
+                    ) {
+                        Text(m.text, color = preset.textPrimary, fontSize = 15.sp, lineHeight = 22.sp)
+                    }
+                    if (m.pending) {
+                        Text("بيتبعت…", color = preset.textSecondary, fontSize = 10.sp, modifier = Modifier.padding(top = 3.dp))
+                    }
                 }
-                // files Edjo sent with this message, each with its own state and its own action
-                m.attachments.forEach { a ->
-                    Spacer(Modifier.height(6.dp))
-                    AttachmentCard(preset, a)
-                }
+            }
+        } else {
+            Column(Modifier.fillMaxWidth().padding(vertical = 10.dp)) {
                 Text(
-                    (if (mine) "أنت" else "إدجو") + " · " +
-                        (if (m.channel == "whatsapp") "واتساب" else "التطبيق") +
-                        (if (m.pending) " · بيتبعت…" else ""),
-                    color = preset.textSecondary,
-                    fontSize = 10.sp
+                    m.text,
+                    color = preset.textPrimary,
+                    fontSize = 15.5.sp,
+                    lineHeight = 24.sp,
+                    modifier = Modifier.fillMaxWidth(0.94f)
                 )
+                if (m.attachments.isNotEmpty()) {
+                    Spacer(Modifier.height(10.dp))
+                    m.attachments.forEach { a ->
+                        AttachmentCard(preset, a)
+                        Spacer(Modifier.height(6.dp))
+                    }
+                }
+                if (m.channel == "whatsapp") {
+                    Text("من واتساب", color = preset.textSecondary, fontSize = 10.sp, modifier = Modifier.padding(top = 4.dp))
+                }
             }
         }
     }

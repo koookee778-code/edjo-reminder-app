@@ -57,7 +57,9 @@ fun EdjoFaceScreen(
     modifier: Modifier = Modifier,
     face: EdjoFaceSpec = EdjoFace.current,
     content: EdjoScreenContent? = null,
-    level: Float = 0f
+    level: Float = 0f,
+    /** the screen is the device, as in EMO: no floating card, the dark area is the edge itself */
+    bleed: Boolean = false
 ) {
     val pose = rememberFacePose(mood, face)
     Box(modifier, contentAlignment = Alignment.Center) {
@@ -65,8 +67,10 @@ fun EdjoFaceScreen(
             val side = minOf(size.width, size.height)
             val left = (size.width - side) / 2f
             val top = (size.height - side) / 2f
-            val radius = side * SCREEN_CORNER
-            val bezel = side * 0.012f
+            // full-bleed: the screen runs to the edges, so the eye keeps EMO's share of the
+            // whole screen instead of a card's share of a smaller square
+            val radius = if (bleed) 0f else side * SCREEN_CORNER
+            val bezel = if (bleed) 0f else side * 0.012f
             // the bezel: a thin, slightly lighter edge, so the screen reads as a display
             drawRoundRect(
                 color = BEZEL,
