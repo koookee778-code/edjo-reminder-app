@@ -53,6 +53,7 @@ class EdjoHeadView(context: Context) : GLSurfaceView(context) {
         private var uGlow = 0
 
         private lateinit var box: Mesh
+        private lateinit var shell: Mesh
         private lateinit var sphere: Mesh
         private lateinit var cylinder: Mesh
 
@@ -77,6 +78,7 @@ class EdjoHeadView(context: Context) : GLSurfaceView(context) {
             uGlow = GLES20.glGetUniformLocation(program, "uGlow")
 
             box = Mesh.box(1f, 1f, 1f)
+            shell = Mesh.roundedBox(1.175f, 1.0f, 0.575f, 0.43f, 7)
             sphere = Mesh.sphere(1f, 20, 14)
             cylinder = Mesh.cylinder(1f, 1f, 18)
 
@@ -103,41 +105,43 @@ class EdjoHeadView(context: Context) : GLSurfaceView(context) {
             Matrix.rotateM(model, 0, p.headTilt * 1.6f, 0f, 1f, 0f)
             Matrix.rotateM(model, 0, p.lookY * -4f, 1f, 0f, 0f)
 
-            // shell: a rounded box built from a box plus a bevel sphere would be heavy, so the
-            // box is scaled and the corners are hidden by the visor and ears
-            drawPart(box, scale(2.35f, 2.0f, 1.15f), WHITE, glow = 0f)
+            // Numbers below are the poster's own proportions: the poster head is 429 px wide,
+            // so 1 poster pixel = 2.35 / 429 world units, and the poster head centre is (0,0).
 
-            // visor
-            push(scale(1.65f, 1.35f, 0.42f), translateZ(0.62f)) {
+            // shell: rounded box, corner radius from the poster's 100 px corner
+            drawPart(shell, identity(), WHITE, glow = 0f)
+
+            // visor: 300 x 250 poster px, sitting just proud of the shell
+            push(scale(0.825f, 0.6875f, 0.15f), translateY(-0.08f) then translateZ(0.45f)) {
                 drawPart(box, it, VISOR, glow = 0f)
             }
 
-            // eyes: two spheres, flattened vertically when blinking
+            // eyes: poster radius 44 px -> 0.24 world, centres 81.5 px off centre -> +-0.446
             val eyeSquash = 0.14f + 0.86f * p.eyeOpen.coerceIn(0f, 1f)
-            listOf(-0.44f, 0.44f).forEach { x ->
-                push(scale(0.30f, 0.30f * eyeSquash, 0.16f), translateX(x) then translateZ(0.86f)) {
+            listOf(-0.446f, 0.446f).forEach { x ->
+                push(scale(0.24f, 0.24f * eyeSquash, 0.14f), translateX(x) then translateZ(0.58f)) {
                     drawPart(sphere, it, WHITE, glow = 0f)
                 }
             }
 
-            // mouth: a capsule that opens and closes
-            val mouthH = 0.08f + 0.26f * p.mouthOpen
-            push(scale(0.42f, mouthH, 0.14f), translateY(-0.46f) then translateZ(0.86f)) {
+            // mouth: a thin bar that opens when he talks (poster arc is 148 px wide)
+            val mouthH = 0.045f + 0.28f * p.mouthOpen
+            push(scale(0.405f, mouthH, 0.10f), translateY(-0.64f) then translateZ(0.58f)) {
                 drawPart(sphere, it, WHITE, glow = 0f)
             }
 
-            // ears
-            listOf(-1.28f, 1.28f).forEach { x ->
-                push(scale(0.22f, 0.55f, 0.5f), translateX(x)) {
+            // ears: poster 37 x 94 px, 52 px proud of the head, axis along X
+            listOf(-1.364f, 1.364f).forEach { x ->
+                push(scale(0.10f, 0.26f, 0.10f), translateX(x) then rotateZ(90f)) {
                     drawPart(cylinder, it, VIOLET, glow = 0f)
                 }
             }
 
-            // antenna: stem + gold tip that glows when Edjo is excited
-            push(scale(0.07f, 0.55f, 0.07f), translateY(1.28f)) {
+            // antenna: poster stem 33 px wide, 31 px tall, ball radius 35 px
+            push(scale(0.09f, 0.17f, 0.09f), translateY(1.155f)) {
                 drawPart(cylinder, it, VIOLET, glow = 0f)
             }
-            push(scale(0.19f, 0.19f, 0.19f), translateY(1.72f)) {
+            push(scale(0.193f, 0.193f, 0.193f), translateY(1.414f)) {
                 drawPart(sphere, it, GOLD, glow = 0.25f + 0.75f * p.antennaGlow)
             }
         }
@@ -160,6 +164,8 @@ class EdjoHeadView(context: Context) : GLSurfaceView(context) {
             mesh.draw(aPos, aNormal)
         }
 
+        private fun identity() = FloatArray(16).also { Matrix.setIdentityM(it, 0) }
+
         private fun scale(x: Float, y: Float, z: Float) = FloatArray(16).also {
             Matrix.setIdentityM(it, 0); Matrix.scaleM(it, 0, x, y, z)
         }
@@ -174,6 +180,10 @@ class EdjoHeadView(context: Context) : GLSurfaceView(context) {
 
         private fun translateZ(z: Float) = FloatArray(16).also {
             Matrix.setIdentityM(it, 0); Matrix.translateM(it, 0, 0f, 0f, z)
+        }
+
+        private fun rotateZ(deg: Float) = FloatArray(16).also {
+            Matrix.setIdentityM(it, 0); Matrix.rotateM(it, 0, deg, 0f, 0f, 1f)
         }
 
         private infix fun FloatArray.then(other: FloatArray): FloatArray {
@@ -269,6 +279,55 @@ class EdjoHeadView(context: Context) : GLSurfaceView(context) {
                 return Mesh(buffer(arr), arr.size / 6)
             }
 
+            /** A box with rounded edges, from one mesh: the shell needs a soft silhouette. */
+            fun roundedBox(hx: Float, hy: Float, hz: Float, radius: Float, seg: Int): Mesh {
+                val out = ArrayList<Float>()
+                val r = radius.coerceAtMost(minOf(hx, hy, hz) * 0.98f)
+                val ix = hx - r; val iy = hy - r; val iz = hz - r
+
+                fun emit(a: FloatArray, b: FloatArray, c: FloatArray) {
+                    listOf(a, b, c).forEach { v ->
+                        val px = v[0]; val py = v[1]; val pz = v[2]
+                        val cx = px.coerceIn(-ix, ix)
+                        val cy = py.coerceIn(-iy, iy)
+                        val cz = pz.coerceIn(-iz, iz)
+                        var dx = px - cx; var dy = py - cy; var dz = pz - cz
+                        val len = kotlin.math.sqrt(dx * dx + dy * dy + dz * dz)
+                        if (len > 0.00001f) { dx /= len; dy /= len; dz /= len } else { dy = 1f }
+                        out.add(cx + dx * r); out.add(cy + dy * r); out.add(cz + dz * r)
+                        out.add(dx); out.add(dy); out.add(dz)
+                    }
+                }
+
+                val axes = listOf(
+                    Triple(0, 1, 2), Triple(0, 2, 1),
+                    Triple(1, 0, 2), Triple(1, 2, 0),
+                    Triple(2, 0, 1), Triple(2, 1, 0)
+                )
+                axes.forEachIndexed { faceIdx, t ->
+                    val a = t.first; val b = t.second; val c = t.third
+                    val sign = if (faceIdx % 2 == 0) 1f else -1f
+                    val half = floatArrayOf(hx, hy, hz)
+                    for (i in 0 until seg) {
+                        for (j in 0 until seg) {
+                            fun point(u: Float, v: Float): FloatArray {
+                                val p = FloatArray(3)
+                                p[a] = sign * half[a]
+                                p[b] = (-1f + 2f * u) * half[b]
+                                p[c] = (-1f + 2f * v) * half[c]
+                                return p
+                            }
+                            val u0 = i.toFloat() / seg; val u1 = (i + 1).toFloat() / seg
+                            val v0 = j.toFloat() / seg; val v1 = (j + 1).toFloat() / seg
+                            emit(point(u0, v0), point(u1, v0), point(u1, v1))
+                            emit(point(u0, v0), point(u1, v1), point(u0, v1))
+                        }
+                    }
+                }
+                val arr = out.toFloatArray()
+                return Mesh(buffer(arr), arr.size / 6)
+            }
+
             fun cylinder(r: Float, h: Float, segments: Int): Mesh {
                 val out = ArrayList<Float>()
                 val half = h / 2f
@@ -289,6 +348,23 @@ class EdjoHeadView(context: Context) : GLSurfaceView(context) {
                         floatArrayOf(x0, half, z0) + n0
                     ).forEach { out.addAll(it.toList()) }
                     j++
+                }
+                // caps, so the ears and the antenna are not hollow tubes
+                var k = 0
+                while (k < segments) {
+                    val t0 = 2 * Math.PI * k / segments
+                    val t1 = 2 * Math.PI * (k + 1) / segments
+                    val x0 = (Math.cos(t0) * r).toFloat(); val z0 = (Math.sin(t0) * r).toFloat()
+                    val x1 = (Math.cos(t1) * r).toFloat(); val z1 = (Math.sin(t1) * r).toFloat()
+                    listOf(
+                        floatArrayOf(0f, half, 0f, 0f, 1f, 0f),
+                        floatArrayOf(x0, half, z0, 0f, 1f, 0f),
+                        floatArrayOf(x1, half, z1, 0f, 1f, 0f),
+                        floatArrayOf(0f, -half, 0f, 0f, -1f, 0f),
+                        floatArrayOf(x1, -half, z1, 0f, -1f, 0f),
+                        floatArrayOf(x0, -half, z0, 0f, -1f, 0f)
+                    ).forEach { out.addAll(it.toList()) }
+                    k++
                 }
                 val arr = out.toFloatArray()
                 return Mesh(buffer(arr), arr.size / 6)
