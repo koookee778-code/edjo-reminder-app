@@ -53,6 +53,8 @@ class DeviceScreensTest {
             .close()
         Prefs.setPin(ctx, null)
         Prefs.setPermissionsGatePassed(ctx, true)
+        // without a pairing the app shows the pairing screen, whose cyan button looks like an eye
+        Prefs.savePairing(ctx, "http://127.0.0.1:9", "test-token", "إدجو")
     }
 
     private fun outDir(): File {
@@ -94,9 +96,10 @@ class DeviceScreensTest {
      * is composited, so the exact value can move a little. This asks for a pixel that is clearly
      * cyan (bright green and blue, low red) rather than one exact triple.
      */
-    private fun hasCyan(bmp: Bitmap): Boolean {
-        var y = 0
-        while (y < bmp.height) {
+    private fun hasCyan(bmp: Bitmap, fromFraction: Double = 0.0, toFraction: Double = 1.0): Boolean {
+        var y = (bmp.height * fromFraction).toInt()
+        val end = (bmp.height * toFraction).toInt()
+        while (y < end) {
             var x = 0
             while (x < bmp.width) {
                 val c = bmp.getPixel(x, y)
@@ -134,7 +137,8 @@ class DeviceScreensTest {
         val bmp = openTab("chat", "02-chat")
         assertTrue("the chat screen came up blank", nonBlackRatio(bmp) > 0.02)
         // the eyes are the one cyan in the design system: 32 / 250 / 253
-        assertTrue("no cyan pixels on the chat screen: the face did not draw", hasCyan(bmp))
+        // the eyes sit in the upper half, where nothing else on this screen is cyan
+        assertTrue("no cyan eye pixels in the face area: the face did not draw", hasCyan(bmp, 0.12, 0.55))
     }
 
     @Test

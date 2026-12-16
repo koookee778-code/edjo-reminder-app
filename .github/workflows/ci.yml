@@ -233,7 +233,8 @@ jobs:
               name="$1"; shift
               adb shell am force-stop com.edjo.reminder || true
               sleep 2
-              adb shell am start -n com.edjo.reminder/.MainActivity --ez test_gate_passed true "$@" || true
+              adb shell am start -n com.edjo.reminder/.MainActivity --ez test_gate_passed true \
+                --es test_server_url http://127.0.0.1:9 --es test_token CI_TEST_TOKEN "$@" || true
               sleep 6
               adb exec-out screencap -p > "shots/$name.png" || true
               ls -l "shots/$name.png" || true
