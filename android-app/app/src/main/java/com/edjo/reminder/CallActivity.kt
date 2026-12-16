@@ -664,7 +664,7 @@ class CallActivity : ComponentActivity() {
                                         } else {
                                             // Edjo's face, reacting to the call: eyes close while he
                                             // listens, mouth moves while he talks.
-                                            EdjoRobot(
+                                            EdjoCharacter(
                                                 mood = when {
                                                     isProcessing -> EdjoMood.THINK
                                                     isSpeakingReply -> EdjoMood.TALK

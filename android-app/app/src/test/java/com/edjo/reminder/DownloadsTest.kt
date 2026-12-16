@@ -67,6 +67,26 @@ class DownloadsTest {
     }
 
     @Test
+    fun theDownloadNotificationShowsRealProgressOnAHeadsUpChannel() {
+        DownloadNotifier.ensureChannel(ctx)
+        val nm = ctx.getSystemService(Context.NOTIFICATION_SERVICE) as android.app.NotificationManager
+        val channel = nm.getNotificationChannel(DownloadNotifier.CH_DOWNLOADS)
+        assertTrue(
+            "the download channel is not heads-up",
+            channel.importance == android.app.NotificationManager.IMPORTANCE_HIGH
+        )
+
+        DownloadNotifier.post(ctx, "محاضرة.mp4", 5_000_000, 10_000_000, "بينزل…")
+        val posted = org.robolectric.Shadows.shadowOf(nm).allNotifications
+            .firstOrNull { it.channelId == DownloadNotifier.CH_DOWNLOADS }
+        assertTrue("no download notification posted", posted != null)
+        val progress = posted!!.extras.getInt(android.app.Notification.EXTRA_PROGRESS)
+        val max = posted.extras.getInt(android.app.Notification.EXTRA_PROGRESS_MAX)
+        assertTrue("progress is not real: " + progress + "/" + max, progress == 50 && max == 100)
+        DownloadNotifier.cancel(ctx)
+    }
+
+    @Test
     fun theDeviceFactsAreRealValues() {
         val s = DeviceInfo.summary()
         assertTrue("no model: " + s, s.contains("model="))

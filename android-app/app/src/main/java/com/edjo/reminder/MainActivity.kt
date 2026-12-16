@@ -1484,7 +1484,7 @@ class MainActivity : ComponentActivity() {
 
         Column(modifier.fillMaxSize().padding(horizontal = 14.dp)) {
             Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-                EdjoRobot(mood = mood, modifier = Modifier.size(84.dp))
+                EdjoCharacter(mood = mood, modifier = Modifier.size(120.dp))
                 Spacer(Modifier.width(10.dp))
                 Column(Modifier.weight(1f)) {
                     Text(

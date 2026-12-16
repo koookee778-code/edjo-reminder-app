@@ -44,7 +44,15 @@ object FileDownloader {
                 .setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, name)
                 .setAllowedOverMetered(true)
                 .setAllowedOverRoaming(true)
-            (ctx.getSystemService(Context.DOWNLOAD_SERVICE) as DownloadManager).enqueue(request)
+            val dmId = (ctx.getSystemService(Context.DOWNLOAD_SERVICE) as DownloadManager).enqueue(request)
+            if (dmId != 0L) {
+                DownloadNotifier.start(
+                    ctx,
+                    DownloadRecord(id = "dm_" + dmId, url = url, fileName = name),
+                    dmId
+                )
+            }
+            dmId
         }.onFailure { lastError = it.toString() }.getOrDefault(0L)
     }
 
