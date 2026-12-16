@@ -1,0 +1,170 @@
+package com.edjo.reminder
+
+import android.app.NotificationManager
+import android.content.Context
+import android.content.Intent
+import android.graphics.Bitmap
+import android.graphics.Color
+import android.os.Build
+import androidx.lifecycle.Lifecycle
+import androidx.test.core.app.ActivityScenario
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+import java.io.File
+import java.io.FileOutputStream
+
+/**
+ * Runs on the Android 14 emulator in CI, not on the JVM. It proves the screens really draw on a
+ * device: each tab is opened, the real frame is captured, and the pixels are checked (a screen
+ * that came up blank or black fails here). The captures are written to the app's external files
+ * directory so the CI job can pull them as evidence.
+ */
+@RunWith(AndroidJUnit4::class)
+class DeviceScreensTest {
+    private val ctx: Context
+        get() = ApplicationProvider.getApplicationContext()
+
+    private val instrument
+        get() = InstrumentationRegistry.getInstrumentation()
+
+    @Before
+    fun prepare() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            instrument.uiAutomation
+                .executeShellCommand("pm grant " + ctx.packageName + " android.permission.POST_NOTIFICATIONS")
+                .close()
+        }
+        instrument.uiAutomation
+            .executeShellCommand("pm grant " + ctx.packageName + " android.permission.RECORD_AUDIO")
+            .close()
+        instrument.uiAutomation
+            .executeShellCommand("appops set " + ctx.packageName + " SYSTEM_ALERT_WINDOW allow")
+            .close()
+        Prefs.setPin(ctx, null)
+        Prefs.setPermissionsGatePassed(ctx, true)
+    }
+
+    private fun outDir(): File {
+        val dir = File(ctx.getExternalFilesDir(null) ?: ctx.filesDir, "screens").apply { mkdirs() }
+        return dir
+    }
+
+    /** The frame as the device really shows it, after letting Compose settle. */
+    private fun capture(name: String): Bitmap {
+        Thread.sleep(2_500)
+        val bmp = instrument.uiAutomation.takeScreenshot()
+        assertNotNull("the device returned no frame for $name", bmp)
+        FileOutputStream(File(outDir(), "$name.png")).use { bmp!!.compress(Bitmap.CompressFormat.PNG, 100, it) }
+        return bmp!!
+    }
+
+    private fun nonBlackRatio(bmp: Bitmap): Double {
+        var lit = 0
+        var total = 0
+        var y = 0
+        while (y < bmp.height) {
+            var x = 0
+            while (x < bmp.width) {
+                val c = bmp.getPixel(x, y)
+                if (Color.red(c) + Color.green(c) + Color.blue(c) > 36) lit++
+                total++
+                x += 4
+            }
+            y += 4
+        }
+        return if (total == 0) 0.0 else lit.toDouble() / total
+    }
+
+    private fun hasColourNear(bmp: Bitmap, r: Int, g: Int, b: Int, tolerance: Int = 26): Boolean {
+        var y = 0
+        while (y < bmp.height) {
+            var x = 0
+            while (x < bmp.width) {
+                val c = bmp.getPixel(x, y)
+                if (Math.abs(Color.red(c) - r) <= tolerance &&
+                    Math.abs(Color.green(c) - g) <= tolerance &&
+                    Math.abs(Color.blue(c) - b) <= tolerance
+                ) return true
+                x += 3
+            }
+            y += 3
+        }
+        return false
+    }
+
+    private fun openTab(tab: String?, name: String): Bitmap {
+        val intent = Intent(ctx, MainActivity::class.java).apply {
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            putExtra("test_gate_passed", true)
+            if (tab != null) putExtra("tab", tab)
+        }
+        ActivityScenario.launch<MainActivity>(intent).use { scenario ->
+            assertEquals("$name did not reach RESUMED", Lifecycle.State.RESUMED, scenario.state)
+            return capture(name)
+        }
+    }
+
+    @Test
+    fun theHomeScreenDrawsOnADevice() {
+        val bmp = openTab(null, "01-home")
+        assertTrue("the home screen came up blank (lit pixels: " + nonBlackRatio(bmp) + ")", nonBlackRatio(bmp) > 0.02)
+    }
+
+    @Test
+    fun theChatScreenDrawsEdjosFaceInCyan() {
+        val bmp = openTab("chat", "02-chat")
+        assertTrue("the chat screen came up blank", nonBlackRatio(bmp) > 0.02)
+        // the eyes are the one cyan in the design system: 32 / 250 / 253
+        assertTrue("no cyan eye pixels on the chat screen: the face did not draw", hasColourNear(bmp, 32, 250, 253))
+    }
+
+    @Test
+    fun theVoicesScreenDraws() {
+        val bmp = openTab("settings", "03-voices")
+        assertTrue("the voices screen came up blank", nonBlackRatio(bmp) > 0.02)
+    }
+
+    @Test
+    fun theDownloadsScreenDraws() {
+        val bmp = openTab("downloads", "04-downloads")
+        assertTrue("the downloads screen came up blank", nonBlackRatio(bmp) > 0.02)
+    }
+
+    @Test
+    fun thePaymentNotificationCarriesEdjosMarkAndCyan() {
+        val nm = ctx.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+        val id = "test_ci_mark".hashCode()
+        nm.cancel(id)
+        ApprovalNotifier.show(
+            ctx,
+            ReminderItem(
+                id = "test_ci_mark",
+                kind = "approval",
+                title = "تأكيد دفع • إدجو",
+                body = "طلب تجريبي",
+                amount = "150.00",
+                currency = "EGP",
+                merchant = "متجر تجريبي",
+                reason = "اختبار",
+                expiresAtMs = System.currentTimeMillis() + 600_000L
+            )
+        )
+        val end = System.currentTimeMillis() + 8_000
+        var posted: android.app.Notification? = null
+        while (System.currentTimeMillis() < end) {
+            posted = nm.activeNotifications.firstOrNull { it.id == id }?.notification
+            if (posted != null) break
+            Thread.sleep(200)
+        }
+        assertNotNull("the payment notification was not posted", posted)
+        assertEquals("the notification does not use Edjo's mark", R.drawable.ic_stat_edjo, posted!!.smallIcon.resId)
+        assertEquals("the notification accent is not the design system's cyan", 0xFF20FAFD.toInt(), posted.color)
+    }
+}
