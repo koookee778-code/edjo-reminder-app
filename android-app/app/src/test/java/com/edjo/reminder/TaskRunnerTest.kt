@@ -26,6 +26,16 @@ class TaskRunnerTest {
         )
     }
 
+    /** Polls a condition for up to five seconds: a slow machine must not decide the result. */
+    private fun awaitUntil(what: String, timeoutMs: Long = 5_000, check: () -> Boolean) {
+        val deadline = System.currentTimeMillis() + timeoutMs
+        while (System.currentTimeMillis() < deadline) {
+            if (check()) return
+            Thread.sleep(20)
+        }
+        throw AssertionError("timed out after ${timeoutMs}ms waiting for: $what")
+    }
+
     @Test
     fun aThirdJobWaitsInLineAndThenRuns() {
         val gate = CountDownLatch(1)
@@ -36,12 +46,14 @@ class TaskRunnerTest {
         EdjoTaskRunner.submitShort("b") { started.incrementAndGet(); gate.await(5, TimeUnit.SECONDS); finished.incrementAndGet() }
         EdjoTaskRunner.submitShort("c") { started.incrementAndGet(); finished.incrementAndGet() }
 
-        Thread.sleep(150)
+        // Wait for the state instead of guessing how long a loaded CI runner needs: the
+        // assertion is the same, it just stops racing the scheduler.
+        awaitUntil("two jobs started") { started.get() == 2 }
         assertEquals("only two may start", 2, started.get())
         assertEquals("the third must be waiting", 1, EdjoTaskRunner.queuedCount())
 
         gate.countDown()
-        Thread.sleep(300)
+        awaitUntil("the third job ran") { started.get() == 3 }
         assertEquals("the third runs once a slot is free", 3, started.get())
         assertEquals(0, EdjoTaskRunner.queuedCount())
         assertEquals("and every slot is given back", 0, EdjoTaskRunner.runningCount())

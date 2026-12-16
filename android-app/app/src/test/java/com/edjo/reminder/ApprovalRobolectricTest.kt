@@ -160,11 +160,19 @@ class ApprovalRobolectricTest {
         input.setText("sk-test-123")
         activity.findViewById<Button>(R.id.provider_save).performClick()
         org.robolectric.shadows.ShadowLooper.idleMainLooper()
-        Thread.sleep(300)
-        org.robolectric.shadows.ShadowLooper.idleMainLooper()
+        // the save runs off the main thread; wait for the screen to answer instead of sleeping
+        val statusView = activity.findViewById<TextView>(R.id.provider_status)
+        val sending = statusView.text.toString()
+        val deadline = System.currentTimeMillis() + 5_000
+        while (System.currentTimeMillis() < deadline) {
+            org.robolectric.shadows.ShadowLooper.idleMainLooper()
+            // it starts on "بيبعت…"; the answer is whatever replaces it
+            if (statusView.text.toString() != sending) break
+            Thread.sleep(20)
+        }
 
         // Not paired in this test: it must say so, and the key must not be kept anywhere on the phone.
-        val status = activity.findViewById<TextView>(R.id.provider_status).text.toString()
+        val status = statusView.text.toString()
         assertTrue("no honest message shown: " + status, status.contains("مش مربوط"))
         assertEquals("", Prefs.lastNote(ctx, "evt_prov_1"))
         assertTrue("the key leaked into the ack record", !Prefs.lastAck(ctx).contains("sk-test"))
