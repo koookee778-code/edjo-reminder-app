@@ -60,6 +60,22 @@ jobs:
             android-app/app/build/reports/lint-results-debug.html
             android-app/app/build/reports/lint-results-debug.xml
 
+      - name: Publish the JVM evidence to the ci-evidence branch
+        if: always()
+        run: |
+          mkdir -p ci-out
+          cp -r android-app/app/build/test-results/testDebugUnitTest ci-out/unit-results 2>/dev/null || true
+          cp android-app/app/build/reports/lint-results-debug.xml ci-out/lint.xml 2>/dev/null || true
+          { echo "run ${GITHUB_RUN_NUMBER} sha ${GITHUB_SHA}"; date -u;
+            find android-app/app/build/test-results -name '*.xml' -print -exec head -c 8000 {} \; 2>/dev/null;
+          } > ci-out/unit-summary.txt || true
+          git config user.name edjo-ci
+          git config user.email ci@edjo.local
+          git checkout -B ci-evidence
+          git add -f ci-out
+          git commit -m "unit evidence from run ${GITHUB_RUN_NUMBER}" || true
+          git push -f origin ci-evidence || true
+
       - name: Fail if the unit tests reported a failure
         if: always()
         run: |
