@@ -67,15 +67,6 @@ object ApiClient {
 
     private val JSON_MEDIA = "application/json; charset=utf-8".toMediaType()
 
-    val DEFAULT_VOICES = listOf(
-        GroqVoiceOption("abdullah", "عبدالله (الافتراضي)", "male", "أهلاً يا ميدو، أنا إدجو بصوت عبدالله، جاهز لأي مهمة."),
-        GroqVoiceOption("fahad", "فهد", "male", "حياك الله يا ميدو، أنا معاك الآن لتنفيذ أوامرك."),
-        GroqVoiceOption("sultan", "سلطان", "male", "أبشر يا ميدو، تم ضبط التذكير وكل الأمور تمام."),
-        GroqVoiceOption("lulwa", "لولوة", "female", "أهلاً بك يا ميدو، معك إدجو للمساعدة والتذكير."),
-        GroqVoiceOption("noura", "نورة", "female", "مرحباً يا ميدو، هل تود أن أذكرك بموعدك القادم؟"),
-        GroqVoiceOption("aisha", "عائشة", "female", "أهلاً ميدو، كل المهام والتنبيهات جاهزة الآن.")
-    )
-
     fun decodePairingToken(raw: String): DecodedPairing? {
         val trimmed = raw.trim()
         if (!trimmed.startsWith("EDJO1.")) return null
@@ -170,7 +161,27 @@ object ApiClient {
         }
     }
 
-    suspend fun fetchVoices(serverUrl: String, token: String): Pair<String, List<GroqVoiceOption>> = withContext(Dispatchers.IO) {
+    /** What the provider actually gave us — never a list we made up. */
+    enum class VoicesStatus { OK, NOT_PAIRED, UNREACHABLE, EMPTY }
+
+    data class VoicesResult(
+        val status: VoicesStatus,
+        val activeVoice: String = "",
+        val provider: String = "",
+        val voices: List<GroqVoiceOption> = emptyList(),
+        val note: String = ""
+    )
+
+    /**
+     * Asks the paired server which voices its configured provider offers right now.
+     *
+     * There is no built-in catalogue on purpose: if the provider is not reachable, or returns no
+     * voices, the screen says so instead of showing names that may not exist.
+     */
+    suspend fun fetchVoices(serverUrl: String, token: String): VoicesResult = withContext(Dispatchers.IO) {
+        if (serverUrl.isBlank() || token.isBlank()) {
+            return@withContext VoicesResult(VoicesStatus.NOT_PAIRED, note = "مفيش اقتران بالسيرفر")
+        }
         try {
             val req = Request.Builder()
                 .url("${serverUrl.trimEnd('/')}/companion/voices")
@@ -178,20 +189,36 @@ object ApiClient {
                 .get()
                 .build()
             http.newCall(req).execute().use { res ->
-                if (!res.isSuccessful) return@withContext ("abdullah" to DEFAULT_VOICES)
+                if (!res.isSuccessful) {
+                    return@withContext VoicesResult(VoicesStatus.UNREACHABLE, note = "السيرفر رد بـ" + res.code)
+                }
                 val json = JSONObject(res.body?.string().orEmpty())
-                val active = json.optString("activeVoice", "abdullah")
+                val active = json.optString("activeVoice", "")
+                val provider = json.optString("provider", "")
                 val arr = json.optJSONArray("voices")
                 val list = if (arr != null) {
-                    (0 until arr.length()).map { i ->
-                        val o = arr.getJSONObject(i)
-                        GroqVoiceOption(o.optString("id"), o.optString("nameAr"), o.optString("gender"), o.optString("sampleText"))
+                    (0 until arr.length()).mapNotNull { i ->
+                        val o = arr.optJSONObject(i) ?: return@mapNotNull null
+                        val id = o.optString("id")
+                        if (id.isBlank()) return@mapNotNull null
+                        GroqVoiceOption(
+                            id = id,
+                            nameAr = o.optString("nameAr").ifBlank { id },
+                            gender = o.optString("gender"),
+                            sampleText = o.optString("sampleText")
+                        )
                     }
-                } else DEFAULT_VOICES
-                active to list
+                } else emptyList()
+                VoicesResult(
+                    status = if (list.isEmpty()) VoicesStatus.EMPTY else VoicesStatus.OK,
+                    activeVoice = active,
+                    provider = provider,
+                    voices = list,
+                    note = if (list.isEmpty()) "المزوّد رجع قائمة فاضية" else ""
+                )
             }
-        } catch (_: Exception) {
-            "abdullah" to DEFAULT_VOICES
+        } catch (e: Exception) {
+            VoicesResult(VoicesStatus.UNREACHABLE, note = e.message.orEmpty().take(80))
         }
     }
 

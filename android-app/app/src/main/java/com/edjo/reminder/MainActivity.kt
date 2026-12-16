@@ -938,19 +938,27 @@ class MainActivity : ComponentActivity() {
     ) {
         var alpha by remember { mutableFloatStateOf(Prefs.overlayAlpha(this@MainActivity)) }
         var gentle by remember { mutableStateOf(Prefs.gentleToneEnabled(this@MainActivity)) }
-        var voices by remember { mutableStateOf(ApiClient.DEFAULT_VOICES) }
+        // no built-in list: the screen shows what the chosen provider returns, or says it cannot
+        var voices by remember { mutableStateOf<List<GroqVoiceOption>>(emptyList()) }
         var activeVoice by remember(voiceVersion) { mutableStateOf(Prefs.activeVoice(this@MainActivity)) }
         var testingVoiceId by remember { mutableStateOf("") }
         val scope = rememberCoroutineScope()
 
-        LaunchedEffect(Unit) {
+        var voicesStatus by remember { mutableStateOf(ApiClient.VoicesStatus.NOT_PAIRED) }
+        var voicesNote by remember { mutableStateOf("") }
+        var voicesProvider by remember { mutableStateOf("") }
+        var voicesLoads by remember { mutableIntStateOf(0) }
+        LaunchedEffect(voicesLoads) {
             val url = ApiClient.activeUrl(this@MainActivity)
             val token = Prefs.deviceToken(this@MainActivity)
-            if (url.isNotBlank() && token.isNotBlank()) {
-                val (cur, list) = ApiClient.fetchVoices(url, token)
-                activeVoice = cur
-                Prefs.setActiveVoice(this@MainActivity, cur)
-                if (list.isNotEmpty()) voices = list
+            val r = ApiClient.fetchVoices(url, token)
+            voicesStatus = r.status
+            voicesNote = r.note
+            voicesProvider = r.provider
+            voices = r.voices
+            if (r.activeVoice.isNotBlank()) {
+                activeVoice = r.activeVoice
+                Prefs.setActiveVoice(this@MainActivity, r.activeVoice)
             }
         }
 
@@ -965,9 +973,30 @@ class MainActivity : ComponentActivity() {
 
             item {
                 ProGlassCard(preset = preset) {
-                    Text("أصوات Groq العربية للمكالمات", color = preset.textPrimary, fontWeight = FontWeight.Bold, fontSize = 16.sp)
+                    Text(
+                        if (voicesProvider.isBlank()) "أصوات المزوّد" else "أصوات " + voicesProvider,
+                        color = preset.textPrimary, fontWeight = FontWeight.Bold, fontSize = 16.sp
+                    )
                     Spacer(Modifier.height(4.dp))
-                    Text("الافتراضي: عبدالله — يمكنك التجربة والتبديل فوراً أو طلب ذلك من إدجو", color = preset.textSecondary, fontSize = 12.sp)
+                    Text(
+                        when (voicesStatus) {
+                            ApiClient.VoicesStatus.OK -> "الأصوات دي جاية من المزوّد المختار في الإعدادات، مش قايمة ثابتة."
+                            ApiClient.VoicesStatus.NOT_PAIRED -> "مفيش اقتران بالسيرفر، فمش عارف أعرض أصوات."
+                            ApiClient.VoicesStatus.UNREACHABLE -> "مش قادر أوصل للسيرفر، فمش عارف أعرض أصوات."
+                            ApiClient.VoicesStatus.EMPTY -> "المزوّد رد من غير أي صوت."
+                        },
+                        color = preset.textSecondary, fontSize = 12.sp
+                    )
+                    if (voicesStatus != ApiClient.VoicesStatus.OK) {
+                        if (voicesNote.isNotBlank()) {
+                            Spacer(Modifier.height(4.dp))
+                            Text(voicesNote, color = Color(0xFFFFB020), fontSize = 11.sp)
+                        }
+                        Spacer(Modifier.height(8.dp))
+                        OutlinedButton(onClick = { voicesLoads++ }, shape = RoundedCornerShape(10.dp)) {
+                            Text("حاول تاني", color = preset.accent, fontSize = 12.sp)
+                        }
+                    }
                     Spacer(Modifier.height(10.dp))
                     voices.forEach { v ->
                         val isSelected = activeVoice == v.id
