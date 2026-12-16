@@ -138,9 +138,6 @@ class CallActivity : ComponentActivity() {
                 val replyQueue = remember { Channel<ByteArray>(Channel.UNLIMITED) }
                 var endAfterReply by remember { mutableStateOf(false) }
 
-                // the speech engine is started now, not when the first word is needed
-                LaunchedEffect(Unit) { EdjoFiller.warmUp(this@CallActivity) }
-
                 LaunchedEffect(Unit) {
                     for (clip in replyQueue) {
                         if (clip.isEmpty()) {
@@ -149,7 +146,7 @@ class CallActivity : ComponentActivity() {
                         }
                         isSpeakingReply = true
                         isProcessing = false
-                        EdjoFiller.stop()
+                        EdjoTiming.firstAudio(turnId = "turn-$activeTurnEpoch")
                         statusLabel = "إدجو بيرد (تقدر تقاطعه بالكلام)"
                         runCatching { GentleAudio.playMp3BytesAwait(this@CallActivity, clip, speakerOn) }
                         isSpeakingReply = false
@@ -219,22 +216,10 @@ class CallActivity : ComponentActivity() {
                 fun submitAudioFile(file: File, mimeType: String) {
                     val myEpoch = ++activeTurnEpoch
                     isProcessing = true
-                    // a slow turn must not sit in silence: one short local line after 600 ms,
-                    // and only if the server has not sent its own filler by then
+                    // No canned line: the first thing heard is the model's own first sentence, and
+                    // the clock below records exactly how long that took.
                     val timingId = "turn-$myEpoch"
                     EdjoTiming.start(timingId)
-                    scope.launch {
-                        kotlinx.coroutines.delay(EdjoFiller.AFTER_MS)
-                        if (myEpoch != activeTurnEpoch) return@launch
-                        val serverAudioStarted = isSpeakingReply || GentleAudio.isSpeaking
-                        if (EdjoFiller.shouldSpeak(EdjoFiller.AFTER_MS, serverAudioStarted, false)) {
-                            val said = EdjoFiller.speak(this@CallActivity, EdjoFiller.pick(myEpoch))
-                            if (said) {
-                                EdjoTiming.firstAudio(timingId, filler = true)
-                                android.util.Log.i("EdjoVoice", "local-filler spoken")
-                            }
-                        }
-                    }
                     // The moment he stops talking the screen must say Edjo is listening,
                     // never sit silent while the turn uploads and the reply is generated.
                     statusLabel = "إدجو بيسمع..."
@@ -250,13 +235,10 @@ class CallActivity : ComponentActivity() {
                             val at = SystemClock.elapsedRealtime() - turnStart
                             when (ev) {
                                 is VoiceStreamEvent.Filler -> {
-                                    android.util.Log.i("EdjoVoice", "stream-filler serverMs=${ev.ms} appMs=$at")
-                                    EdjoTiming.firstAudio(timingId, filler = true)
-                                    ev.audio?.let {
-                                        clearReplyQueue()
-                                        GentleAudio.stopMp3()
-                                        replyQueue.trySend(it)
-                                    }
+                                    // A canned "one second" is not the reply: it is not played and it
+                                    // does not count as the first audio. The first sound the owner
+                                    // hears is the model's own first sentence.
+                                    android.util.Log.i("EdjoVoice", "stream-filler-ignored serverMs=${ev.ms} appMs=$at")
                                 }
                                 is VoiceStreamEvent.Transcript -> {
                                     android.util.Log.i("EdjoVoice", "stream-transcript serverMs=${ev.ms} appMs=$at len=${ev.text.length}")
