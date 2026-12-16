@@ -36,6 +36,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.LayoutDirection
@@ -538,7 +539,10 @@ class MainActivity : ComponentActivity() {
         onOpenPermissions: () -> Unit,
         onUnpair: () -> Unit
     ) {
-        var tab by remember { mutableIntStateOf(0) }
+        // A link or a notification can open the chat directly: edjo://app?tab=chat
+        var tab by remember {
+            mutableIntStateOf(if (intent?.getStringExtra("tab") == "chat") 3 else 0)
+        }
         val connected by StreamStatus.connected.collectAsState()
         val statusMsg by StreamStatus.lastSyncMessage.collectAsState()
         val evVersion by StreamStatus.eventsVersion.collectAsState()
@@ -564,7 +568,8 @@ class MainActivity : ComponentActivity() {
                         ) {
                             BottomTabItem(preset, "الرئيسية", Icons.Rounded.NotificationsActive, tab == 0) { tab = 0 }
                             BottomTabItem(preset, "الأوامر", Icons.Rounded.Mic, tab == 1) { tab = 1 }
-                            BottomTabItem(preset, "الأصوات والثيم", Icons.Rounded.Tune, tab == 2) { tab = 2 }
+                            BottomTabItem(preset, "الأصوات", Icons.Rounded.Tune, tab == 2) { tab = 2 }
+                            BottomTabItem(preset, "الدردشة", Icons.Rounded.Chat, tab == 3) { tab = 3 }
                         }
                     }
                 }
@@ -617,6 +622,7 @@ class MainActivity : ComponentActivity() {
 
                 1 -> QuickCommandTab(preset = preset, modifier = Modifier.padding(inner))
 
+                3 -> ChatTab(preset = preset, modifier = Modifier.padding(inner))
                 2 -> VoicesAndThemesTab(
                     preset = preset,
                     modifier = Modifier.padding(inner),
@@ -644,12 +650,18 @@ class MainActivity : ComponentActivity() {
             modifier = Modifier.clickable(onClick = onClick)
         ) {
             Row(
-                modifier = Modifier.padding(horizontal = 16.dp, vertical = 9.dp),
+                modifier = Modifier.padding(horizontal = 10.dp, vertical = 9.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Icon(icon, null, tint = fg, modifier = Modifier.size(18.dp))
-                Spacer(Modifier.width(6.dp))
-                Text(label, color = fg, fontSize = 12.sp, fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium)
+                Spacer(Modifier.width(5.dp))
+                Text(
+                    label,
+                    color = fg,
+                    fontSize = 11.sp,
+                    maxLines = 1,
+                    fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium
+                )
             }
         }
     }
@@ -1238,6 +1250,116 @@ class MainActivity : ComponentActivity() {
                     TextButton(onClick = { AlarmSounds.stopPreview(); showPicker = false }) { Text("تم") }
                 }
             )
+        }
+    }
+
+    @Composable
+    private fun ChatTab(preset: ProGlassPreset, modifier: Modifier) {
+        val ctx = this@MainActivity
+        val scope = rememberCoroutineScope()
+        var messages by remember { mutableStateOf(ChatStore.cached(ctx)) }
+        var draft by remember { mutableStateOf("") }
+        var busy by remember { mutableStateOf(false) }
+        var note by remember { mutableStateOf("") }
+
+        suspend fun refresh() {
+            val r = ChatStore.sync(ctx)
+            messages = ChatStore.cached(ctx)
+            note = r.message
+        }
+
+        LaunchedEffect(Unit) {
+            busy = true
+            refresh()
+            busy = false
+        }
+
+        Column(modifier.fillMaxSize().padding(horizontal = 14.dp)) {
+            Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    "الدردشة مع إدجو",
+                    color = preset.textPrimary,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 18.sp,
+                    modifier = Modifier.weight(1f)
+                )
+                TextButton(onClick = {
+                    scope.launch { busy = true; refresh(); busy = false }
+                }) { Text(if (busy) "بيزامن…" else "تحديث", color = preset.accent, fontSize = 12.sp) }
+            }
+            if (note.isNotBlank()) {
+                Text(note, color = Color(0xFFFFB020), fontSize = 11.sp, modifier = Modifier.padding(bottom = 4.dp))
+            }
+            if (messages.isEmpty()) {
+                Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
+                    Text(
+                        "لسه مفيش رسائل. اكتب لإدجو من هنا، وأي رسالة بتبعتها على واتساب هتلاقيها هنا كمان.",
+                        color = preset.textSecondary,
+                        fontSize = 13.sp,
+                        textAlign = TextAlign.Center
+                    )
+                }
+            } else {
+                LazyColumn(Modifier.weight(1f).fillMaxWidth()) {
+                    items(messages) { m -> ChatBubble(preset, m) }
+                }
+            }
+            Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                OutlinedTextField(
+                    value = draft,
+                    onValueChange = { draft = it },
+                    modifier = Modifier.weight(1f),
+                    placeholder = { Text("اكتب لإدجو…", fontSize = 13.sp) },
+                    maxLines = 4
+                )
+                Spacer(Modifier.width(8.dp))
+                Button(
+                    onClick = {
+                        val t = draft
+                        draft = ""
+                        scope.launch {
+                            busy = true
+                            val r = ChatStore.send(ctx, t)
+                            messages = ChatStore.cached(ctx)
+                            if (!r.ok && r.message.isNotBlank()) note = r.message
+                            busy = false
+                        }
+                    },
+                    shape = RoundedCornerShape(12.dp)
+                ) { Text("ابعت", color = Color.White, fontWeight = FontWeight.Bold) }
+            }
+        }
+    }
+
+    @Composable
+    private fun ChatBubble(preset: ProGlassPreset, m: ChatMessage) {
+        val mine = m.role == "user"
+        Row(
+            Modifier.fillMaxWidth().padding(vertical = 3.dp),
+            horizontalArrangement = if (mine) Arrangement.End else Arrangement.Start
+        ) {
+            Column(
+                horizontalAlignment = if (mine) Alignment.End else Alignment.Start,
+                modifier = Modifier.widthIn(max = 300.dp)
+            ) {
+                Box(
+                    Modifier
+                        .background(
+                            if (mine) preset.accent.copy(alpha = 0.22f) else Color(0xFF16233B),
+                            RoundedCornerShape(14.dp)
+                        )
+                        .padding(horizontal = 12.dp, vertical = 8.dp)
+                ) {
+                    Text(m.text, color = preset.textPrimary, fontSize = 14.sp)
+                }
+                Text(
+                    (if (mine) "أنت" else "إدجو") + " · " +
+                        (if (m.channel == "whatsapp") "واتساب" else "التطبيق") +
+                        (if (m.pending) " · بيتبعت…" else ""),
+                    color = preset.textSecondary,
+                    fontSize = 10.sp
+                )
+            }
         }
     }
 

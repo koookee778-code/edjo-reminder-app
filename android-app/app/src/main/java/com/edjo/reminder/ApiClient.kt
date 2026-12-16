@@ -236,6 +236,63 @@ object ApiClient {
         }
     }
 
+    data class ChatPage(val ok: Boolean, val messages: List<ChatMessage>, val nextCursor: String = "")
+
+    suspend fun fetchChat(serverUrl: String, token: String, since: String = ""): ChatPage = withContext(Dispatchers.IO) {
+        try {
+            val url = "${serverUrl.trimEnd('/')}/companion/chat?limit=50" + if (since.isNotBlank()) "&since=$since" else ""
+            val req = Request.Builder()
+                .url(url)
+                .addHeader("Authorization", "Bearer $token")
+                .get()
+                .build()
+            http.newCall(req).execute().use { res ->
+                if (!res.isSuccessful) return@withContext ChatPage(false, emptyList())
+                val json = JSONObject(res.body?.string().orEmpty())
+                val arr = json.optJSONArray("messages") ?: return@withContext ChatPage(true, emptyList())
+                val msgs = (0 until arr.length()).mapNotNull { i ->
+                    val o = arr.optJSONObject(i) ?: return@mapNotNull null
+                    ChatMessage(
+                        id = o.optString("id"),
+                        ts = o.optLong("ts"),
+                        role = o.optString("role", "edjo"),
+                        channel = o.optString("channel", "app"),
+                        text = o.optString("text")
+                    )
+                }
+                ChatPage(true, msgs, json.optString("nextCursor", ""))
+            }
+        } catch (_: Exception) {
+            ChatPage(false, emptyList())
+        }
+    }
+
+    suspend fun sendChat(serverUrl: String, token: String, text: String, clientMsgId: String): ChatMessage? =
+        withContext(Dispatchers.IO) {
+            try {
+                val payload = JSONObject().put("text", text).put("clientMsgId", clientMsgId)
+                val req = Request.Builder()
+                    .url("${serverUrl.trimEnd('/')}/companion/chat")
+                    .addHeader("Authorization", "Bearer $token")
+                    .post(payload.toString().toRequestBody(JSON_MEDIA))
+                    .build()
+                http.newCall(req).execute().use { res ->
+                    if (!res.isSuccessful) return@withContext null
+                    val o = JSONObject(res.body?.string().orEmpty()).optJSONObject("message")
+                        ?: return@withContext null
+                    ChatMessage(
+                        id = o.optString("id", clientMsgId),
+                        ts = o.optLong("ts", System.currentTimeMillis()),
+                        role = o.optString("role", "user"),
+                        channel = o.optString("channel", "app"),
+                        text = o.optString("text", text)
+                    )
+                }
+            } catch (_: Exception) {
+                null
+            }
+        }
+
     suspend fun fetchPendingEvents(serverUrl: String, token: String): List<ReminderItem> = withContext(Dispatchers.IO) {
         try {
             val req = Request.Builder()

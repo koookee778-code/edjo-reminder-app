@@ -42,7 +42,7 @@ data class OfflineAlarmItem(
 object Prefs {
     private const val FILE = "edjo_reminder_prefs"
 
-    private fun sp(ctx: Context) = ctx.getSharedPreferences(FILE, Context.MODE_PRIVATE)
+    internal fun sp(ctx: Context) = ctx.getSharedPreferences(FILE, Context.MODE_PRIVATE)
 
     fun serverUrl(ctx: Context): String = sp(ctx).getString("server_url", "") ?: ""
     fun localUrl(ctx: Context): String = sp(ctx).getString("local_url", "") ?: ""

@@ -114,6 +114,30 @@ class RenderScreensTest {
     }
 
     @Test
+    fun renderTheAppWithTheChatTab() {
+        ChatStore.saveCache(
+            ctx,
+            listOf(
+                ChatMessage("r1", 1000, "user", "whatsapp", "صباح الخير يا إدجو، فكرني بالدوا"),
+                ChatMessage("r2", 2000, "edjo", "app", "صباح النور يا ميدو. فاكرك الساعة ٩ بالليل."),
+                ChatMessage("r3", 3000, "user", "app", "تمام، ونزّل لي الأغنية")
+            )
+        )
+        val app = ApplicationProvider.getApplicationContext<android.app.Application>()
+        shadowOf(app).grantPermissions(
+            android.Manifest.permission.POST_NOTIFICATIONS,
+            android.Manifest.permission.RECORD_AUDIO
+        )
+        org.robolectric.shadows.ShadowSettings.setCanDrawOverlays(true)
+        Prefs.setPermissionsGatePassed(ctx, true)
+        Prefs.savePairing(ctx, "http://127.0.0.1:9", "test-token", "إدجو")
+        val intent = Intent(ctx, MainActivity::class.java).putExtra("tab", "chat")
+        val activity = Robolectric.buildActivity(MainActivity::class.java, intent).setup().get()
+        shadowOf(activity.mainLooper).idle()
+        shoot(activity.window.decorView, "5-app-chat-tab")
+    }
+
+    @Test
     fun renderProviderKeyScreen() {
         val intent = Intent(Intent.ACTION_VIEW, Uri.parse("edjo://provider?id=groq&name=Groq&event=evt_prov_1"))
         val activity = Robolectric.buildActivity(ProviderKeyActivity::class.java, intent).setup().get()
