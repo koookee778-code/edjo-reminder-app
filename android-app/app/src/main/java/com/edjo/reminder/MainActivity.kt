@@ -1428,6 +1428,9 @@ class MainActivity : ComponentActivity() {
         var sentAt by remember { mutableStateOf(0L) }
         var repliedAt by remember { mutableStateOf(0L) }
         var replyChars by remember { mutableStateOf(0) }
+        // the id of the last reply the face has already reacted to, so every new one is reacted
+        // to once — including a reply that arrives from the server while the screen was idle
+        var reactedTo by remember { mutableStateOf("") }
         var nowMs by remember { mutableStateOf(System.currentTimeMillis()) }
         LaunchedEffect(Unit) {
             while (true) {
@@ -1446,6 +1449,17 @@ class MainActivity : ComponentActivity() {
             busy = true
             refresh()
             busy = false
+        }
+
+        // A new reply anywhere in the thread makes the face speak, then settle: the reaction is
+        // tied to the message id, so the same bubble never plays twice.
+        LaunchedEffect(messages.size, messages.lastOrNull()?.id) {
+            val last = messages.lastOrNull()
+            if (last != null && last.role == "edjo" && last.id != reactedTo) {
+                reactedTo = last.id
+                replyChars = last.text.length
+                repliedAt = System.currentTimeMillis()
+            }
         }
 
         // The face follows the real state of the conversation, never a timer.
@@ -1592,6 +1606,13 @@ class MainActivity : ComponentActivity() {
                     modifier = Modifier.fillMaxWidth().aspectRatio(1f),
                     bleed = true,
                     level = 0f
+                )
+            }
+            // while it works, the screen says so: the face thinks and three dots breathe
+            if (busy || phase == EdjoFaceFlow.Phase.THINKING) {
+                EdjoThinkingDots(
+                    modifier = Modifier.fillMaxWidth().padding(bottom = 2.dp),
+                    label = if (busy) "شغال على طلبك…" else "بيفكر…"
                 )
             }
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {

@@ -19,6 +19,12 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.tween
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.MaterialTheme
@@ -28,6 +34,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -425,6 +432,31 @@ fun EdjoChip(text: String, selected: Boolean, modifier: Modifier = Modifier, onC
             fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal,
             maxLines = 1
         )
+    }
+}
+
+/**
+ * Edjo thinking: three dots that breathe in order, next to a one-line label. Shown while the
+ * agent works, so the screen is never a still face with no sign of life.
+ */
+@Composable
+fun EdjoThinkingDots(modifier: Modifier = Modifier, label: String = "بيفكر…") {
+    val p = edjo()
+    val pulse = rememberInfiniteTransition(label = "thinking")
+    val dot1 by pulse.animateFloat(0.25f, 1f, infiniteRepeatable(tween(520, easing = LinearEasing), RepeatMode.Reverse), label = "d1")
+    val dot2 by pulse.animateFloat(0.25f, 1f, infiniteRepeatable(tween(520, delayMillis = 160, easing = LinearEasing), RepeatMode.Reverse), label = "d2")
+    val dot3 by pulse.animateFloat(0.25f, 1f, infiniteRepeatable(tween(520, delayMillis = 320, easing = LinearEasing), RepeatMode.Reverse), label = "d3")
+    Row(modifier = modifier, verticalAlignment = Alignment.CenterVertically) {
+        Text(label, color = p.dim, fontSize = Edjo.Type.caption)
+        Spacer(Modifier.width(Edjo.Space.xs))
+        listOf(dot1, dot2, dot3).forEach { alpha ->
+            Box(
+                Modifier
+                    .padding(horizontal = 1.5.dp)
+                    .size(5.dp)
+                    .background(p.accent.copy(alpha = alpha), CircleShape)
+            )
+        }
     }
 }
 
