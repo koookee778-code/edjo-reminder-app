@@ -31,6 +31,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalLayoutDirection
@@ -1460,6 +1461,13 @@ class MainActivity : ComponentActivity() {
         // The robot follows the real state of the conversation, never a timer.
         val lastReply = messages.lastOrNull()?.takeIf { it.role == "edjo" }?.text.orEmpty()
         val device = rememberDeviceState()
+        var showLicence by remember { mutableStateOf(false) }
+        val licenceCtx = LocalContext.current
+        val licenceText = remember(licenceCtx) {
+            runCatching {
+                licenceCtx.assets.open("face/NOTICE.txt").bufferedReader().use { it.readText() }
+            }.getOrDefault("agent-face — MIT License — https://github.com/oyekamal/agent-face")
+        }
         val mood = when {
             busy -> EdjoMood.thinking
             draft.isNotBlank() -> EdjoMood.greeting
@@ -1526,6 +1534,29 @@ class MainActivity : ComponentActivity() {
             }
             if (note.isNotBlank()) {
                 Text(note, color = Color(0xFFFFB020), fontSize = 11.sp, modifier = Modifier.padding(bottom = 4.dp))
+            }
+            // the face pack is MIT: its notice has to be reachable inside the app
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
+                TextButton(onClick = { showLicence = true }) {
+                    Text("تراخيص", color = preset.textSecondary, fontSize = 11.sp)
+                }
+            }
+            if (showLicence) {
+                AlertDialog(
+                    onDismissRequest = { showLicence = false },
+                    title = { Text("تراخيص الأصول", color = Color.White) },
+                    text = {
+                        Text(
+                            licenceText,
+                            color = Color(0xFFD6D6E0),
+                            fontSize = 11.sp,
+                            modifier = Modifier.verticalScroll(rememberScrollState())
+                        )
+                    },
+                    confirmButton = {
+                        TextButton(onClick = { showLicence = false }) { Text("تمام") }
+                    }
+                )
             }
             if (messages.isEmpty()) {
                 Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
