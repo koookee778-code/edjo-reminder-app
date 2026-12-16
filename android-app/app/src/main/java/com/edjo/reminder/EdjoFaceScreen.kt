@@ -1,16 +1,47 @@
 package com.edjo.reminder
 
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+/**
+ * What the screen can show instead of a face. The catalog's info_card / image_view states use
+ * these: the eyes step back, the content comes up, and the eyes come back when it leaves.
+ */
+sealed interface EdjoScreenContent {
+    /** a short piece of information: a title and up to a few lines */
+    data class Card(val title: String, val lines: List<String>) : EdjoScreenContent
+
+    /** a picture, filling the screen */
+    data class Picture(val image: ImageBitmap) : EdjoScreenContent
+}
 
 /**
  * Edjo's character, as Mido settled it (Dec 16): a square dark screen with rounded corners and
@@ -25,7 +56,7 @@ fun EdjoFaceScreen(
     mood: EdjoMood,
     modifier: Modifier = Modifier,
     face: EdjoFaceSpec = EdjoFace.current,
-    content: (@Composable BoxScope.() -> Unit)? = null
+    content: EdjoScreenContent? = null
 ) {
     val pose = rememberFacePose(mood, face)
     Box(modifier, contentAlignment = Alignment.Center) {
@@ -61,7 +92,42 @@ fun EdjoFaceScreen(
                 drawScreen = false
             )
         }
-        content?.invoke(this)
+        // the content layer: fades and grows in over 220 ms, and the eyes stay faded behind it
+        AnimatedVisibility(
+            visible = content != null,
+            enter = fadeIn(tween(220)) + scaleIn(tween(220), initialScale = 0.92f),
+            exit = fadeOut(tween(180)) + scaleOut(tween(180), targetScale = 0.94f)
+        ) {
+            Box(Modifier.fillMaxSize().padding(14.dp), contentAlignment = Alignment.Center) {
+                when (val shown = content) {
+                    is EdjoScreenContent.Card -> CardFace(shown)
+                    is EdjoScreenContent.Picture -> Image(
+                        bitmap = shown.image,
+                        contentDescription = null,
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier.fillMaxSize().clip(RoundedCornerShape(22.dp))
+                    )
+                    null -> Unit
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun CardFace(card: EdjoScreenContent.Card) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(22.dp))
+            .background(Color(0xFF15151F))
+            .padding(horizontal = 16.dp, vertical = 14.dp),
+        verticalArrangement = Arrangement.spacedBy(6.dp)
+    ) {
+        Text(card.title, color = Color(0xFFF2F4FF), fontSize = 16.sp, fontWeight = FontWeight.Bold)
+        card.lines.forEach { line ->
+            Text(line, color = Color(0xFFC9B8FF), fontSize = 13.sp)
+        }
     }
 }
 
