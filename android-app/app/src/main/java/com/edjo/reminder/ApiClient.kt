@@ -284,7 +284,8 @@ object ApiClient {
                         ts = o.optLong("ts"),
                         role = o.optString("role", "edjo"),
                         channel = o.optString("channel", "app"),
-                        text = o.optString("text")
+                        text = o.optString("text"),
+                        attachments = ChatAttachment.list(o.optJSONArray("attachments"))
                     )
                 }
                 ChatPage(true, msgs, json.optString("nextCursor", ""))

@@ -11,7 +11,8 @@ data class ChatMessage(
     val role: String,      // "user" or "edjo"
     val channel: String,   // "app" or "whatsapp"
     val text: String,
-    val pending: Boolean = false
+    val pending: Boolean = false,
+    val attachments: List<ChatAttachment> = emptyList()
 )
 
 data class ChatSyncResult(val ok: Boolean, val message: String = "", val added: Int = 0)
@@ -36,7 +37,8 @@ object ChatStore {
                     role = o.optString("role", "edjo"),
                     channel = o.optString("channel", "app"),
                     text = o.optString("text"),
-                    pending = o.optBoolean("pending", false)
+                    pending = o.optBoolean("pending", false),
+                    attachments = ChatAttachment.list(o.optJSONArray("attachments"))
                 )
             }
         }.getOrDefault(emptyList())
@@ -53,6 +55,7 @@ object ChatStore {
                     .put("channel", m.channel)
                     .put("text", m.text)
                     .put("pending", m.pending)
+                    .put("attachments", ChatAttachment.array(m.attachments))
             )
         }
         Prefs.sp(ctx).edit().putString(KEY, arr.toString()).apply()

@@ -21,6 +21,7 @@ import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -51,6 +52,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
 class MainActivity : ComponentActivity() {
@@ -1760,6 +1762,11 @@ class MainActivity : ComponentActivity() {
                 ) {
                     Text(m.text, color = preset.textPrimary, fontSize = 14.sp)
                 }
+                // files Edjo sent with this message, each with its own state and its own action
+                m.attachments.forEach { a ->
+                    Spacer(Modifier.height(6.dp))
+                    AttachmentCard(preset, a)
+                }
                 Text(
                     (if (mine) "أنت" else "إدجو") + " · " +
                         (if (m.channel == "whatsapp") "واتساب" else "التطبيق") +
@@ -1768,6 +1775,84 @@ class MainActivity : ComponentActivity() {
                     fontSize = 10.sp
                 )
             }
+        }
+    }
+
+    @Composable
+    private fun AttachmentCard(preset: ProGlassPreset, a: ChatAttachment) {
+        val ctx = this@MainActivity
+        val scope = rememberCoroutineScope()
+        var state by remember(a.id) { mutableStateOf(ChatAttachmentStore.state(ctx, a)) }
+        var askBig by remember(a.id) { mutableStateOf(false) }
+
+        fun start() {
+            scope.launch {
+                withContext(Dispatchers.IO) { ChatAttachmentStore.download(ctx, a) }
+                state = ChatAttachmentStore.state(ctx, a)
+            }
+        }
+
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .background(Color(0xFF101016), RoundedCornerShape(12.dp))
+                .border(1.dp, preset.cardBorder, RoundedCornerShape(12.dp))
+                .clickable {
+                    when (state.state) {
+                        AttachmentState.READY -> {
+                            val intent = ChatAttachmentStore.openIntent(ctx, a, state)
+                            if (intent != null) runCatching { ctx.startActivity(intent) }
+                        }
+                        AttachmentState.DOWNLOADING -> Unit
+                        else -> if (a.isBig()) askBig = true else start()
+                    }
+                }
+                .padding(horizontal = 10.dp, vertical = 9.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            val icon = when {
+                a.mime.startsWith("image/") -> Icons.Rounded.Image
+                a.mime.contains("pdf") -> Icons.Rounded.PictureAsPdf
+                a.mime.contains("zip") || a.mime.contains("compressed") -> Icons.Rounded.FolderZip
+                a.mime.startsWith("audio/") -> Icons.Rounded.VolumeUp
+                else -> Icons.Rounded.InsertDriveFile
+            }
+            Icon(icon, null, tint = preset.accent, modifier = Modifier.size(20.dp))
+            Spacer(Modifier.width(10.dp))
+            Column(Modifier.weight(1f)) {
+                Text(a.name, color = preset.textPrimary, fontSize = 13.sp, fontWeight = FontWeight.Medium, maxLines = 2)
+                Text(
+                    when (state.state) {
+                        AttachmentState.READY -> a.sizeText() + " · اتفتح بالضغط"
+                        AttachmentState.DOWNLOADING -> "بينزل…"
+                        AttachmentState.FAILED -> "فشل التنزيل" + (if (state.error.isNotBlank()) " · " + state.error else "")
+                        AttachmentState.REMOTE -> a.sizeText() + " · اضغط للتنزيل"
+                    },
+                    color = if (state.state == AttachmentState.FAILED) Color(0xFFFF8A80) else preset.textSecondary,
+                    fontSize = 10.sp
+                )
+            }
+            if (state.state == AttachmentState.READY) {
+                Icon(Icons.Rounded.CheckCircle, null, tint = preset.accent, modifier = Modifier.size(16.dp))
+            }
+        }
+
+        if (askBig) {
+            AlertDialog(
+                onDismissRequest = { askBig = false },
+                title = { Text("الملف كبير", color = Color.White) },
+                text = {
+                    Text(
+                        a.name + " — " + a.sizeText() + "\n" + a.mime +
+                            "\n\nمحتاج أنزّله الأول عشان يفتح. تحب أنزّله دلوقتي؟",
+                        color = Color(0xFFD6D6E0), fontSize = 13.sp
+                    )
+                },
+                confirmButton = {
+                    TextButton(onClick = { askBig = false; start() }) { Text("نزّله", color = preset.accent) }
+                },
+                dismissButton = { TextButton(onClick = { askBig = false }) { Text("لأ") } }
+            )
         }
     }
 

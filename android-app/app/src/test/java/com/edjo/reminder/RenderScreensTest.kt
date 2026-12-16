@@ -142,7 +142,14 @@ class RenderScreensTest {
                 ChatMessage("r1", 1000, "user", "whatsapp", "صباح الخير يا إدجو، فكرني بالدوا"),
                 ChatMessage("r2", 2000, "edjo", "app", "صباح النور يا ميدو. فاكرك الساعة ٩ بالليل."),
                 ChatMessage("r3", 3000, "user", "app", "تمام، ونزّل لي الأغنية"),
-                ChatMessage("r4", 4000, "edjo", "app", "أهو نزل على تليفونك في مجلد التنزيلات. تحب أفكرك بحاجة تانية؟")
+                ChatMessage("r4", 4000, "edjo", "app", "أهو نزل على تليفونك في مجلد التنزيلات. تحب أفكرك بحاجة تانية؟"),
+                ChatMessage(
+                    "r5", 5000, "edjo", "app", "جهزت لك التقرير والفواتير، نزّلهم من هنا:",
+                    attachments = listOf(
+                        ChatAttachment("att_1", "تقرير-المصاريف.pdf", "application/pdf", 482_000, "https://example.invalid/a.pdf"),
+                        ChatAttachment("att_2", "فواتير-ديسمبر.xlsx", "application/vnd.ms-excel", 12_400_000, "https://example.invalid/b.xlsx")
+                    )
+                )
             )
         )
         val app = ApplicationProvider.getApplicationContext<android.app.Application>()
@@ -173,6 +180,37 @@ class RenderScreensTest {
         val activity = Robolectric.buildActivity(MainActivity::class.java, intent).setup().get()
         shadowOf(activity.mainLooper).idle()
         shoot(activity.window.decorView, "9-settings-tab")
+    }
+
+    @Test
+    fun renderTheChatWithFiles() {
+        EdjoTasks.resetForTests()
+        ChatStore.saveCache(
+            ctx,
+            listOf(
+                ChatMessage("f1", 1000, "user", "app", "ابعتلي تقرير الشهر وفواتير ديسمبر"),
+                ChatMessage(
+                    "f2", 2000, "edjo", "app", "أهو التقرير والفواتير:",
+                    attachments = listOf(
+                        ChatAttachment("att_1", "تقرير-المصاريف.pdf", "application/pdf", 482_000, "https://example.invalid/a.pdf"),
+                        ChatAttachment("att_2", "فواتير-ديسمبر.xlsx", "application/vnd.ms-excel", 12_400_000, "https://example.invalid/b.xlsx"),
+                        ChatAttachment("att_3", "صورة-الإيصال.jpg", "image/jpeg", 890_000, "https://example.invalid/c.jpg")
+                    )
+                )
+            )
+        )
+        val app = ApplicationProvider.getApplicationContext<android.app.Application>()
+        shadowOf(app).grantPermissions(
+            android.Manifest.permission.POST_NOTIFICATIONS,
+            android.Manifest.permission.RECORD_AUDIO
+        )
+        org.robolectric.shadows.ShadowSettings.setCanDrawOverlays(true)
+        Prefs.setPermissionsGatePassed(ctx, true)
+        Prefs.savePairing(ctx, "http://127.0.0.1:9", "test-token", "إدجو")
+        val intent = Intent(ctx, MainActivity::class.java).putExtra("tab", "chat")
+        val activity = Robolectric.buildActivity(MainActivity::class.java, intent).setup().get()
+        shadowOf(activity.mainLooper).idle()
+        shoot(activity.window.decorView, "10-chat-files")
     }
 
     @Test
