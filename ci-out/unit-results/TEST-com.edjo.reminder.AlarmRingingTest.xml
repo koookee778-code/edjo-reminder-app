@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.AlarmRingingTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-17T04:47:10" hostname="runnervm5g69j" time="5.918">
+<testsuite name="com.edjo.reminder.AlarmRingingTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-17T05:10:47" hostname="runnervm5g69j" time="4.434">
   <properties/>
-  <testcase name="ringingPostsAnAlarmWithStopAndSnooze" classname="com.edjo.reminder.AlarmRingingTest" time="5.724"/>
-  <testcase name="theDefaultIsThePhonesOwnAlarmSound" classname="com.edjo.reminder.AlarmRingingTest" time="0.064"/>
-  <testcase name="aSoundListIsAlwaysOfferedAndTheChoiceIsRemembered" classname="com.edjo.reminder.AlarmRingingTest" time="0.078"/>
-  <testcase name="anAlarmScheduledNowStartsTheRingingService" classname="com.edjo.reminder.AlarmRingingTest" time="0.052"/>
+  <testcase name="ringingPostsAnAlarmWithStopAndSnooze" classname="com.edjo.reminder.AlarmRingingTest" time="4.25"/>
+  <testcase name="theDefaultIsThePhonesOwnAlarmSound" classname="com.edjo.reminder.AlarmRingingTest" time="0.066"/>
+  <testcase name="aSoundListIsAlwaysOfferedAndTheChoiceIsRemembered" classname="com.edjo.reminder.AlarmRingingTest" time="0.076"/>
+  <testcase name="anAlarmScheduledNowStartsTheRingingService" classname="com.edjo.reminder.AlarmRingingTest" time="0.041"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
