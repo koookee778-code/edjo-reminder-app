@@ -190,8 +190,10 @@ jobs:
             adb shell svc power stayon true || true
             adb shell input keyevent KEYCODE_WAKEUP || true
             adb shell wm dismiss-keyguard || true
-            gradle -p android-app connectedDebugAndroidTest --no-daemon --stacktrace > /tmp/androidTest.log 2>&1
-            RC=$?
+            # `|| RC=$?` is not cosmetic: the emulator action aborts the whole script when a command
+            # returns non-zero, even with `set +e`, so a failing test used to kill the frame pull below.
+            RC=0
+            gradle -p android-app connectedDebugAndroidTest --no-daemon --stacktrace > /tmp/androidTest.log 2>&1 || RC=$?
             echo "gradle rc=$RC"
             tail -120 /tmp/androidTest.log
             adb shell dumpsys notification --noredact > /tmp/notif-dump.txt || true
