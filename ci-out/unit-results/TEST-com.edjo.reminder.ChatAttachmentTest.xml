@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.ChatAttachmentTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T08:03:23" hostname="runnervm5g69j" time="0.094">
+<testsuite name="com.edjo.reminder.ChatAttachmentTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T08:12:57" hostname="runnervmee2he" time="0.159">
   <properties/>
-  <testcase name="aGoodAttachmentIsRead" classname="com.edjo.reminder.ChatAttachmentTest" time="0.02"/>
-  <testcase name="aLinkThatIsNotHttpIsRefused" classname="com.edjo.reminder.ChatAttachmentTest" time="0.019"/>
-  <testcase name="theNameOnDiskCannotEscapeTheAppFolder" classname="com.edjo.reminder.ChatAttachmentTest" time="0.022"/>
-  <testcase name="aBigFileAsksFirst" classname="com.edjo.reminder.ChatAttachmentTest" time="0.017"/>
-  <testcase name="anEntryWithoutIdOrNameIsDropped" classname="com.edjo.reminder.ChatAttachmentTest" time="0.016"/>
+  <testcase name="aGoodAttachmentIsRead" classname="com.edjo.reminder.ChatAttachmentTest" time="0.038"/>
+  <testcase name="aLinkThatIsNotHttpIsRefused" classname="com.edjo.reminder.ChatAttachmentTest" time="0.034"/>
+  <testcase name="theNameOnDiskCannotEscapeTheAppFolder" classname="com.edjo.reminder.ChatAttachmentTest" time="0.032"/>
+  <testcase name="aBigFileAsksFirst" classname="com.edjo.reminder.ChatAttachmentTest" time="0.027"/>
+  <testcase name="anEntryWithoutIdOrNameIsDropped" classname="com.edjo.reminder.ChatAttachmentTest" time="0.026"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

@@ -1,94 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.ApprovalRobolectricTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-17T08:03:21" hostname="runnervm5g69j" time="2.746">
+<testsuite name="com.edjo.reminder.ApprovalRobolectricTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-17T08:12:54" hostname="runnervmee2he" time="2.505">
   <properties/>
-  <testcase name="confirmingWithoutAPinAsksHimToSetOneNextTime" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.051"/>
-  <testcase name="paymentNotificationIsPostedWithTwoActionsAndASoundChannel" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.101"/>
-  <testcase name="confirmingWithAPinDoesNotNagAgain" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.157"/>
-  <testcase name="pinScreenRejectsAWrongPinAndAcceptsTheRightOne" classname="com.edjo.reminder.ApprovalRobolectricTest" time="1.616"/>
-  <testcase name="silentSettingSwitchesToTheSilentChannel" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.056"/>
-  <testcase name="aTypedDirectionIsRecordedAsANoteAgainstTheEvent" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.052"/>
-  <testcase name="theChoicesTheEventCarriesAreTheOnesShown" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.036"/>
-  <testcase name="aDownloadRequestGoesToThePhonesDownloadManager" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.042"/>
-  <testcase name="theProviderLinkOpensAKeyScreenAndRefusesWhenNotPaired" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.255"/>
-  <testcase name="aDownloadWithNoUsableLinkIsRefusedInsteadOfQueued" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.035"/>
-  <testcase name="theDirectionBoxIsOnTheNotificationAndAnswersWithoutOpeningTheApp" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.037"/>
-  <testcase name="whenThePhoneHasAFingerprintTheGateAsksForItFirst" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.172"/>
-  <testcase name="withoutAFingerprintOrAPinTheTypedCodeScreenIsTheGate" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.131"/>
+  <testcase name="confirmingWithoutAPinAsksHimToSetOneNextTime" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.074"/>
+  <testcase name="paymentNotificationIsPostedWithTwoActionsAndASoundChannel" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.097"/>
+  <testcase name="confirmingWithAPinDoesNotNagAgain" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.104"/>
+  <testcase name="pinScreenRejectsAWrongPinAndAcceptsTheRightOne" classname="com.edjo.reminder.ApprovalRobolectricTest" time="1.489"/>
+  <testcase name="silentSettingSwitchesToTheSilentChannel" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.052"/>
+  <testcase name="aTypedDirectionIsRecordedAsANoteAgainstTheEvent" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.046"/>
+  <testcase name="theChoicesTheEventCarriesAreTheOnesShown" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.038"/>
+  <testcase name="aDownloadRequestGoesToThePhonesDownloadManager" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.036"/>
+  <testcase name="theProviderLinkOpensAKeyScreenAndRefusesWhenNotPaired" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.222"/>
+  <testcase name="aDownloadWithNoUsableLinkIsRefusedInsteadOfQueued" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.036"/>
+  <testcase name="theDirectionBoxIsOnTheNotificationAndAnswersWithoutOpeningTheApp" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.044"/>
+  <testcase name="whenThePhoneHasAFingerprintTheGateAsksForItFirst" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.146"/>
+  <testcase name="withoutAFingerprintOrAPinTheTypedCodeScreenIsTheGate" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.115"/>
   <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[System.logW: A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-java.lang.Throwable: Explicit termination method 'AbstractCursor.close' not called
-	at dalvik.system.CloseGuard.$$robo$$dalvik_system_CloseGuard$openWithCallSite(CloseGuard.java:288)
-	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java)
-	at dalvik.system.CloseGuard.$$robo$$dalvik_system_CloseGuard$open(CloseGuard.java:257)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at org.robolectric.shadows.ShadowCloseGuard$CloseGuardReflector$$Reflector38.open(Unknown Source)
-	at org.robolectric.shadows.ShadowCloseGuard.open(ShadowCloseGuard.java:38)
-	at dalvik.system.CloseGuard.open(CloseGuard.java)
-	at android.database.AbstractCursor.$$robo$$android_database_AbstractCursor$__constructor__(AbstractCursor.java:227)
-	at android.database.AbstractCursor.<init>(AbstractCursor.java:225)
-	at com.android.internal.database.SortCursor.<init>(SortCursor.java:60)
-	at android.media.RingtoneManager.$$robo$$android_media_RingtoneManager$getCursor(RingtoneManager.java:451)
-	at android.media.RingtoneManager.getCursor(RingtoneManager.java)
-	at com.edjo.reminder.AlarmSounds.list(AlarmSounds.kt:23)
-	at com.edjo.reminder.AlarmSounds.nameOf(AlarmSounds.kt:36)
-	at com.edjo.reminder.AlarmRingingTest.aSoundListIsAlwaysOfferedAndTheChoiceIsRemembered(AlarmRingingTest.kt:35)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
-	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
-	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
-	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
-	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
-	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
-	at org.robolectric.RobolectricTestRunner$HelperTestRunner$1.evaluate(RobolectricTestRunner.java:489)
-	at org.robolectric.internal.SandboxTestRunner$2.lambda$evaluate$2(SandboxTestRunner.java:291)
-	at org.robolectric.internal.bytecode.Sandbox.lambda$runOnMainThread$0(Sandbox.java:104)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-
-System.logW: A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-java.lang.Throwable: Explicit termination method 'AbstractCursor.close' not called
-	at dalvik.system.CloseGuard.$$robo$$dalvik_system_CloseGuard$openWithCallSite(CloseGuard.java:288)
-	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java)
-	at dalvik.system.CloseGuard.$$robo$$dalvik_system_CloseGuard$open(CloseGuard.java:257)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at org.robolectric.shadows.ShadowCloseGuard$CloseGuardReflector$$Reflector38.open(Unknown Source)
-	at org.robolectric.shadows.ShadowCloseGuard.open(ShadowCloseGuard.java:38)
-	at dalvik.system.CloseGuard.open(CloseGuard.java)
-	at android.database.AbstractCursor.$$robo$$android_database_AbstractCursor$__constructor__(AbstractCursor.java:227)
-	at android.database.AbstractCursor.<init>(AbstractCursor.java:225)
-	at com.android.internal.database.SortCursor.<init>(SortCursor.java:60)
-	at android.media.RingtoneManager.$$robo$$android_media_RingtoneManager$getCursor(RingtoneManager.java:451)
-	at android.media.RingtoneManager.getCursor(RingtoneManager.java)
-	at com.edjo.reminder.AlarmSounds.list(AlarmSounds.kt:23)
-	at com.edjo.reminder.AlarmRingingTest.aSoundListIsAlwaysOfferedAndTheChoiceIsRemembered(AlarmRingingTest.kt:31)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
-	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
-	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
-	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
-	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
-	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
-	at org.robolectric.RobolectricTestRunner$HelperTestRunner$1.evaluate(RobolectricTestRunner.java:489)
-	at org.robolectric.internal.SandboxTestRunner$2.lambda$evaluate$2(SandboxTestRunner.java:291)
-	at org.robolectric.internal.bytecode.Sandbox.lambda$runOnMainThread$0(Sandbox.java:104)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-
-]]></system-err>
+  <system-err><![CDATA[]]></system-err>
 </testsuite>

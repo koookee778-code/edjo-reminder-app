@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.FaceFlowTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-17T08:05:33" hostname="runnervm5g69j" time="0.001">
+<testsuite name="com.edjo.reminder.FaceFlowTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-17T08:14:47" hostname="runnervmee2he" time="0.001">
   <properties/>
-  <testcase name="theAnswerShowsDoneThenGoesQuiet" classname="com.edjo.reminder.FaceFlowTest" time="0.001"/>
+  <testcase name="theAnswerShowsDoneThenGoesQuiet" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
   <testcase name="silenceNeverOpensTheMouth" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
   <testcase name="theSpeakingWindowIsBounded" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
   <testcase name="aMessageInFlightIsThinking" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
