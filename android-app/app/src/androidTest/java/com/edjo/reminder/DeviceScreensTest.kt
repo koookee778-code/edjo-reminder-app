@@ -73,9 +73,11 @@ class DeviceScreensTest {
         FileOutputStream(File(outDir(), "$name.png")).use { bmp!!.compress(Bitmap.CompressFormat.PNG, 100, it) }
         // Also put it where the CI job can simply `adb pull` it: the shell user can read the app's
         // own folder through run-as, and /sdcard/Download is readable from outside.
+        // /data/local/tmp survives the app being uninstalled at the end of the run, and the shell
+        // user owns the redirect, so this is the copy CI can actually pull off the device.
         runCatching {
             instrument.uiAutomation
-                .executeShellCommand("run-as ${ctx.packageName} cp files/screens/$name.png /sdcard/Download/edjo-$name.png")
+                .executeShellCommand("run-as ${ctx.packageName} cat files/screens/$name.png > /data/local/tmp/edjo-$name.png")
                 .close()
         }
         return bmp!!
