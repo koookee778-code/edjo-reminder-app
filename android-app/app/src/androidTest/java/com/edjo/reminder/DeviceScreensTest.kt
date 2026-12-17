@@ -57,6 +57,10 @@ class DeviceScreensTest {
             .executeShellCommand("appops set " + ctx.packageName + " SYSTEM_ALERT_WINDOW allow")
             .close()
         Prefs.setPin(ctx, null)
+        // The app suggests a PIN after a payment was approved without one, and that card covers the
+        // middle of the chat screen. These tests are about the screens themselves, so the suggestion
+        // is cleared; the PIN gate has its own tests.
+        Prefs.setPinSuggestionPending(ctx, false)
         Prefs.setPermissionsGatePassed(ctx, true)
         // without a pairing the app shows the pairing screen, whose cyan button looks like an eye
         Prefs.savePairing(ctx, "http://127.0.0.1:9", "test-token", "إدجو")
