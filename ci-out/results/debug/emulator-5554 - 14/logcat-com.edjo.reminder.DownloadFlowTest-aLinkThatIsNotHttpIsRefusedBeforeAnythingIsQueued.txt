@@ -1,0 +1,5 @@
+12-17 03:17:45.737  5067  5104 I TestRunner: started: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
+12-17 03:17:45.765  5067  5104 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 03:17:45.786   334  6305 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-17 03:17:45.788  5067  5104 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-17 03:17:45.790  5067  5104 I TestRunner: finished: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)

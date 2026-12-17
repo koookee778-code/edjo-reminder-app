@@ -1,0 +1,62 @@
+12-17 03:17:39.935  5067  5104 I TestRunner: started: anApkDownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
+12-17 03:17:39.938  5067  5104 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 03:17:39.940  5882  5935 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 715245]
+12-17 03:17:39.988   334  6182 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-17 03:17:39.991  5067  5104 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-17 03:17:39.994  5882  5935 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 715299]
+12-17 03:17:40.002   334  6185 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
+12-17 03:17:40.016  5882  5935 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 715320]
+12-17 03:17:40.023   521   904 D ConnectivityService: requestNetwork for uid/pid:1000/521 asUid: 10192 activeRequest: null callbackRequest: 141 [NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-17 03:17:40.025   521   759 D ConnectivityService: NetReassign [142 : null → 100] [c 0] [a 1] [i 0]
+12-17 03:17:40.025   521   752 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 03:17:40.027   521   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 03:17:40.028   521   752 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 03:17:40.029   521   752 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 03:17:40.040  2330  6187 D DownloadManager: [14] Starting
+12-17 03:17:40.054  2330  2696 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10087; state: ENABLED
+12-17 03:17:40.064   334  6188 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10087 0}
+12-17 03:17:40.065  2330  6187 D TrafficStats: tagSocket(81) with statsTag=0xffffff01, statsUid=10192
+12-17 03:17:40.066  5067  6184 D TrafficStats: tagSocket(94) with statsTag=0xffffffff, statsUid=-1
+12-17 03:17:40.071  5882  5888 I .gms.persistent: Background concurrent copying GC freed 293390(16MB) AllocSpace objects, 7(140KB) LOS objects, 49% free, 12MB/25MB, paused 16.434ms,11us total 948.827ms
+12-17 03:17:40.080   334  6191 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
+12-17 03:17:40.100  1699  2436 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 03:17:40.102  5882  5954 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10131; state: ENABLED
+12-17 03:17:40.117  5882  5910 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 155 [CONTEXT service_id=218 ]
+12-17 03:17:40.121  5882  5997 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 11 uptime_millis: 11 exec_start_elapsed_seconds: 155 [CONTEXT service_id=218 ]
+12-17 03:17:40.144  2330  6187 D DownloadManager: [14] Finished with status SUCCESS
+12-17 03:17:40.153  1699  3955 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 03:17:40.154  1699  3955 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.soundpicker. Reason: owner_package_changed:/storage/emulated/0/Download/تطبيق.apk
+12-17 03:17:40.172  5882  5928 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 155 [CONTEXT service_id=218 ]
+12-17 03:17:40.175  5882  5928 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 11 uptime_millis: 11 exec_start_elapsed_seconds: 155 [CONTEXT service_id=218 ]
+12-17 03:17:40.236   521   521 D FlashNotifController: requestStartFlashNotification
+12-17 03:17:40.236   521   521 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 03:17:40.236   521   521 D FlashNotifController: Flash notification is disabled
+12-17 03:17:40.245  1698  2092 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 03:17:40.245  1698  2092 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 03:17:40.282   832   905 D EGL_emulation: app_time_stats: avg=429.82ms min=30.79ms max=1184.24ms count=4
+12-17 03:17:40.288   469   872 D NuPlayerDriver: NuPlayerDriver(0x7888b28fb790) created, clientPid(832)
+12-17 03:17:40.289   136   136 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 03:17:40.289   469   872 D MediaPlayerService: OMX service is not available
+12-17 03:17:40.316   469  6196 D GenericSource: FileSource remote
+12-17 03:17:40.317   832   901 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 03:17:40.322   521   904 I MediaFocusControl: requestAudioFocus() from uid/pid 10165/832 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@27e3777 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
+12-17 03:17:40.323   521   904 I AudioService.FadeOutManager: unfadeOutUid() uid:10165
+12-17 03:17:40.333   832   901 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 03:17:40.336   832   832 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-17 03:17:40.351   521   521 D FlashNotifController: requestStartFlashNotification
+12-17 03:17:40.352   521   521 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 03:17:40.352   521   521 D FlashNotifController: Flash notification is disabled
+12-17 03:17:40.357  1698  2092 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 03:17:40.357  2330  2453 V DownloadManager: Deleting /storage/emulated/0/Download/تطبيق.apk via provider delete
+12-17 03:17:40.360   832   832 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-17 03:17:40.360   832   832 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-17 03:17:40.361  1698  2092 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 03:17:40.362   832   832 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-17 03:17:40.368  1698  2092 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 03:17:40.368  1698  2092 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 03:17:40.389  1698  2092 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 03:17:40.389  1698  2092 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 03:17:40.406  1699  2280 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.providers.downloads.ui
+12-17 03:17:40.418  1699  3955 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/تطبيق.apk: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/تطبيق.apk
+12-17 03:17:40.420  1699  3955 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 3ms, 0 inserts 0 updates 0 deletes
+12-17 03:17:40.462  5067  5104 I TestRunner: finished: anApkDownloadsAndLands(com.edjo.reminder.DownloadFlowTest)

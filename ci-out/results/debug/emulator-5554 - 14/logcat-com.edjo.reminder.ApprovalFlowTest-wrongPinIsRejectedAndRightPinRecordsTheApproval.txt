@@ -1,0 +1,906 @@
+12-17 03:17:03.713  5067  5104 I TestRunner: started: wrongPinIsRejectedAndRightPinRecordsTheApproval(com.edjo.reminder.ApprovalFlowTest)
+12-17 03:17:03.722  1436  3520 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:03.723  1436  3520 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:03.723  1436  3520 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:03.723  1436  3520 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:03.724  1436  4849 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 03:17:03.737   832  5183 W RingtonePlayer: Notification sound delayed by 1916msecs
+12-17 03:17:03.738   832  5183 W RingtonePlayer: Notification stop delayed by 1428msecs
+12-17 03:17:03.805  1436  4810 W CCTFlatFileLogStore: Excessive logging: 256 events, 113449 bytes from log source PHENOTYPE last 7s
+12-17 03:17:03.820   469  3238 D NuPlayerDriver: stop(0x7888b28f9d50)
+12-17 03:17:03.838   832  5183 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-17 03:17:03.838   832  5183 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-17 03:17:03.839  1091  1091 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=119135000000, downTime=119135000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 03:17:03.839   469  3238 D NuPlayerDriver: reset(0x7888b28f9d50) at state 8
+12-17 03:17:03.853  4228  4617 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-17 03:17:03.897  4228  4405 I BuglePhenotype: onReceive for bugle package [CONTEXT package_name="com.google.android.apps.messaging#com.google.android.apps.messaging" ]
+12-17 03:17:03.897  4228  4405 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@ef3d632
+12-17 03:17:03.903  4228  4323 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-17 03:17:03.911  4228  4324 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-17 03:17:03.912  4228  4325 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-17 03:17:03.913  4228  4228 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.messaging#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+12-17 03:17:03.922  1484  2853 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-17 03:17:03.924  4228  4615 I BugleRcsProvisioning: RcsProvisioningTrigger: Schedule provisioning on system binding.
+12-17 03:17:03.925  4228  4615 I BugleRcsProvisioning: scheduleProvisioning using legacy code path
+12-17 03:17:03.925  4228  4615 W BugleRcsEngine: [81] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-17 03:17:03.925  4228  4615 I BugleRcsProvisioning: RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-17 03:17:03.926  4228  4617 W BugleRcsEngine: [82] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-17 03:17:03.927  4228  4380 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.rcsprovisioning.RcsProvisioningBroadcastReceiver@be57d5c
+12-17 03:17:03.927  4228  4617 I BugleRcsEngine: [82] zzm.run: Skipping provisioning scheduling since RCS is disabled
+12-17 03:17:03.934  4228  4323 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-17 03:17:03.939  4731  4731 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.search.lens.user#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-17 03:17:03.950  1436  3520 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:03.950  1436  4883 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 03:17:03.951  1436  4877 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 03:17:03.952  1436  3520 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:03.952  1436  3520 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:03.953  1436  3520 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:03.957  1436  4883 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 03:17:03.957  1436  3520 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:03.957  1436  3520 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:03.958  1436  3520 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:03.958  1436  3520 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:03.962  1784  1784 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-17 03:17:03.965  1436  1525 W BpBinder: Large outgoing transaction of 323636 bytes, interface descriptor , code 4
+12-17 03:17:03.986  1436  4883 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 03:17:03.992  1091  1091 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=119135000000, downTime=119135000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 03:17:03.994  1091  1091 D TaplTarget: Opening options popup on key up
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag bindle_flags__bloblobber_blob to integer.
+12-17 03:17:04.161  1784  2329 W A       : Can't format flag bindle_flags__velour_jar to integer.
+12-17 03:17:04.210   469  5248 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-17 03:17:04.222   832   832 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-17 03:17:04.223   832   832 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 03:17:04.233   832   832 I Choreographer: Skipped 52 frames!  The application may be doing too much work on its main thread.
+12-17 03:17:04.237   469  5248 I CCodec  : setting up 'default' as default (vendor) store
+12-17 03:17:04.239  1784  2305 W earchbox:search: Long monitor contention with owner Blocking Thread #20 (2909) at void com.google.android.apps.gsa.j.d.d(com.google.android.apps.gsa.j.c)(PG:16) waiters=0 in void com.google.android.apps.gsa.j.d.d(com.google.android.apps.gsa.j.c) for 260ms
+12-17 03:17:04.240   832  2545 I OpenGLRenderer: Davey! duration=1559ms; Flags=0, FrameTimelineVsyncId=5536, IntendedVsync=117910949039, Vsync=118627615677, InputEventId=0, HandleInputStart=118638664381, AnimationStart=118638664851, PerformTraversalsStart=118653471612, DrawStart=118653842756, FrameDeadline=118644282343, FrameInterval=118637958581, FrameStartTime=16666666, SyncQueued=118654289518, SyncStart=118697750324, IssueDrawCommandsStart=118697880898, SwapBuffers=119413464606, FrameCompleted=119513861160, DequeueBufferDuration=3879, QueueBufferDuration=674351, GpuCompleted=119513809443, SwapBuffersCompleted=119513861160, DisplayPresentTime=0, CommandSubmissionCompleted=119413464606,
+12-17 03:17:04.241  1784  2909 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-17 03:17:04.251  1436  1531 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 03:17:04.264   469  5248 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-17 03:17:04.265   469  5248 D CCodecConfig: read media type: audio/vorbis
+12-17 03:17:04.266   469  5248 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-17 03:17:04.266   469  5248 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-17 03:17:04.266   469  5248 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-17 03:17:04.266   469  5248 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-17 03:17:04.266   469  5248 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-17 03:17:04.266   469  5248 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-17 03:17:04.266   469  5248 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-17 03:17:04.268   469  5248 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 03:17:04.268   469  5248 D CCodecConfig: c2 config diff is Dict {
+12-17 03:17:04.268   469  5248 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-17 03:17:04.268   469  5248 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-17 03:17:04.268   469  5248 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-17 03:17:04.268   469  5248 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-17 03:17:04.268   469  5248 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-17 03:17:04.268   469  5248 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-17 03:17:04.268   469  5248 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-17 03:17:04.268   469  5248 D CCodecConfig: }
+12-17 03:17:04.278   832   905 D EGL_emulation: app_time_stats: avg=888.03ms min=842.30ms max=933.76ms count=2
+12-17 03:17:04.278   469  5248 D MediaCodec: flushMediametrics
+12-17 03:17:04.281   469  5248 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-17 03:17:04.281   469  5248 D CCodecConfig: no c2 equivalents for durationUs
+12-17 03:17:04.281   469  5248 D CCodecConfig: no c2 equivalents for csd-1
+12-17 03:17:04.282   469  5248 D CCodecConfig: no c2 equivalents for flags
+12-17 03:17:04.283  5067  5104 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 03:17:04.284   469  5248 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
+12-17 03:17:04.285   469  5248 W Codec2Client: query -- param skipped: index = 1107298332.
+12-17 03:17:04.285   469  5248 D CCodec  : encoding statistics level = 0
+12-17 03:17:04.285   469  5248 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-17 03:17:04.285   469  5248 D CCodec  :   int32_t bitrate = 70000
+12-17 03:17:04.285   469  5248 D CCodec  :   int32_t channel-count = 1
+12-17 03:17:04.285   469  5248 D CCodec  :   int32_t max-input-size = 32768
+12-17 03:17:04.285   469  5248 D CCodec  :   string mime = "audio/vorbis"
+12-17 03:17:04.285   469  5248 D CCodec  :   int32_t sample-rate = 48000
+12-17 03:17:04.285   469  5248 D CCodec  : }
+12-17 03:17:04.285   469  5248 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-17 03:17:04.285   469  5248 D CCodec  :   int32_t channel-count = 1
+12-17 03:17:04.285   469  5248 D CCodec  :   string mime = "audio/raw"
+12-17 03:17:04.285   469  5248 D CCodec  :   int32_t sample-rate = 48000
+12-17 03:17:04.285   469  5248 D CCodec  :   int32_t channel-mask = 1
+12-17 03:17:04.285   469  5248 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-17 03:17:04.285   469  5248 D CCodec  : }
+12-17 03:17:04.285   469  5248 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 03:17:04.285   469  5248 I MediaCodec: MediaCodec will operate in async mode
+12-17 03:17:04.285   469  5247 D MediaCodec: keep callback message for reclaim
+12-17 03:17:04.293   469  5248 W Codec2Client: query -- param skipped: index = 1342179345.
+12-17 03:17:04.293   469  5248 W Codec2Client: query -- param skipped: index = 2415921170.
+12-17 03:17:04.323   832  2545 I OpenGLRenderer: Davey! duration=878ms; Flags=0, FrameTimelineVsyncId=5536, IntendedVsync=117910949039, Vsync=118627615677, InputEventId=0, HandleInputStart=118638664381, AnimationStart=118638664851, PerformTraversalsStart=118653471612, DrawStart=118707467465, FrameDeadline=118694282341, FrameInterval=118637958581, FrameStartTime=16666666, SyncQueued=118707529877, SyncStart=119515397274, IssueDrawCommandsStart=119515434774, SwapBuffers=119579090738, FrameCompleted=119597611664, DequeueBufferDuration=6667, QueueBufferDuration=200240, GpuCompleted=119597611664, SwapBuffersCompleted=119587280514, DisplayPresentTime=0, CommandSubmissionCompleted=119579090738,
+12-17 03:17:04.325   469  5248 D C2Store : Using DMABUF Heaps
+12-17 03:17:04.336  1091  1878 D EGL_emulation: app_time_stats: avg=96.14ms min=30.69ms max=234.05ms count=11
+12-17 03:17:04.419   469  5248 D CCodecBufferChannel: [c2.android.vorbis.decoder#655] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+12-17 03:17:04.442   521   534 W system_server: Long monitor contention with owner CachedAppOptimizerThread (610) at void com.android.server.am.CachedAppOptimizer$FreezeHandler.handleMessage(android.os.Message)(CachedAppOptimizer.java:2144) waiters=3 in android.content.Intent com.android.server.am.ActivityManagerService.registerReceiverWithFeature(android.app.IApplicationThread, java.lang.String, java.lang.String, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int) for 141ms
+12-17 03:17:04.445   832   832 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 03:17:04.445   832   832 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 03:17:04.454   832   832 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-17 03:17:04.462   521   624 D BufferPoolAccessor2.0: bufferpool2 0x70ce570130c8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/18 (fetch/transfer)
+12-17 03:17:04.462   521   624 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x70ce570130c8 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 18, 67% unfetched
+12-17 03:17:04.462   521   624 D BufferPoolAccessor2.0: bufferpool2 0x70ce570294e8 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/24 (fetch/transfer)
+12-17 03:17:04.462   521   624 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x70ce570294e8 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 24, 79% unfetched
+12-17 03:17:04.462   521   624 D BufferPoolAccessor2.0: bufferpool2 0x70ce570155c8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/26 (fetch/transfer)
+12-17 03:17:04.462   521   624 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x70ce570155c8 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 26, 77% unfetched
+12-17 03:17:04.463   521   624 D BufferPoolAccessor2.0: bufferpool2 0x70ce5701f7a8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/24 (fetch/transfer)
+12-17 03:17:04.463   521   624 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x70ce5701f7a8 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 24, 75% unfetched
+12-17 03:17:04.463   521   624 D BufferPoolAccessor2.0: bufferpool2 0x70ce570129d8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/34 (fetch/transfer)
+12-17 03:17:04.463   521   624 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x70ce570129d8 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 34, 82% unfetched
+12-17 03:17:04.463   521   624 D BufferPoolAccessor2.0: bufferpool2 0x70ce57009828 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/34 (fetch/transfer)
+12-17 03:17:04.463   521   624 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x70ce57009828 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 34, 85% unfetched
+12-17 03:17:04.468   832   832 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 03:17:04.468   832   832 D vol.VolumeDialogImpl: dismissH: skipping dismiss because isAnimatingDismiss is true and showingStateInconsistent is false
+12-17 03:17:04.487   469  5248 I CCodecBufferChannel: [c2.android.vorbis.decoder#655] Created output block pool with allocatorID 16 => poolID 26 - OK
+12-17 03:17:04.491   469  5248 D CCodecBufferChannel: [c2.android.vorbis.decoder#655] Configured output block pool ids 26 => OK
+12-17 03:17:04.491   469  5248 I DMABUFHEAPS: Using DMA-BUF heap named: system
+12-17 03:17:04.498   832  2545 I OpenGLRenderer: Davey! duration=1025ms; Flags=0, FrameTimelineVsyncId=5701, IntendedVsync=118660949009, Vsync=119527615641, InputEventId=0, HandleInputStart=119544254230, AnimationStart=119544255021, PerformTraversalsStart=119546042622, DrawStart=119552299578, FrameDeadline=119544282307, FrameInterval=119538299561, FrameStartTime=16666666, SyncQueued=119552691332, SyncStart=119588404275, IssueDrawCommandsStart=119589055994, SwapBuffers=119662710573, FrameCompleted=119722185929, DequeueBufferDuration=3062, QueueBufferDuration=3886175, GpuCompleted=119722123210, SwapBuffersCompleted=119722185929, DisplayPresentTime=0, CommandSubmissionCompleted=119662710573,
+12-17 03:17:04.505   832  1214 D BufferPoolAccessor2.0: bufferpool2 0x70ce56fc28b8 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/36 (fetch/transfer)
+12-17 03:17:04.507   832  1214 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x70ce56fc28b8 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 36, 86% unfetched
+12-17 03:17:04.508   832  1214 D BufferPoolAccessor2.0: bufferpool2 0x70ce56fc7068 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/38 (fetch/transfer)
+12-17 03:17:04.508   832  1214 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x70ce56fc7068 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 38, 84% unfetched
+12-17 03:17:04.508   832  1214 D BufferPoolAccessor2.0: bufferpool2 0x70ce56fc2418 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/18 (fetch/transfer)
+12-17 03:17:04.513   832  1214 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x70ce56fc2418 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 18, 72% unfetched
+12-17 03:17:04.516   832   832 I ImeTracker: com.android.systemui:f08c82e: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-17 03:17:04.516   832   832 I ImeTracker: com.android.systemui:f08c82e: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-17 03:17:04.522   469  5248 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 03:17:04.522   475   484 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 03:17:04.523   475  1307 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x742f4f67c728 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+12-17 03:17:04.523   469  5248 D MediaCodec: flushMediametrics
+12-17 03:17:04.523   469  5186 D NuPlayerDriver: notifyResetComplete(0x7888b28f9d50)
+12-17 03:17:04.525  1436  1531 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 03:17:04.525  1436  1531 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 03:17:04.526   832   832 I ImeTracker: com.android.systemui:aff71642: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-17 03:17:04.526   832   832 I ImeTracker: com.android.systemui:aff71642: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-17 03:17:04.532   469  3238 W AMessage: failed to post message as target looper for handler 0 is gone.
+12-17 03:17:04.583  1784  1784 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-17 03:17:04.585   832  2846 I OpenGLRenderer: Davey! duration=1048ms; Flags=0, FrameTimelineVsyncId=5701, IntendedVsync=118660949009, Vsync=119527615641, InputEventId=0, HandleInputStart=119544254230, AnimationStart=119544255021, PerformTraversalsStart=119546042622, DrawStart=119590613843, FrameDeadline=119627615637, FrameInterval=119538299561, FrameStartTime=16666666, SyncQueued=119590675583, SyncStart=119740665744, IssueDrawCommandsStart=119740702349, SwapBuffers=119823832873, FrameCompleted=119859631098, DequeueBufferDuration=2263, QueueBufferDuration=108521, GpuCompleted=119859631098, SwapBuffersCompleted=119838584419, DisplayPresentTime=0, CommandSubmissionCompleted=119823832873,
+12-17 03:17:04.589   521  2526 I MediaFocusControl: abandonAudioFocus() from uid/pid 10165/832 clientId=android.media.AudioManager@fd3f7e4
+12-17 03:17:04.676  1784  2341 I A       : Refusing EXCLUSIVE task 24, it is already pending. Try again in 305 seconds.
+12-17 03:17:04.697  4228  4615 I BugleRcsProvisioning: BugleSystemBindingManager: onBuglePhenotypeFlagChanged
+12-17 03:17:04.704  4228  4615 I BugleTransport: onBuglePhenotypeFlagChanged: kicking off updateActiveTransport
+12-17 03:17:04.704  4228  4613 W BugleRcsEngine: [79] bpxc.w: Unable to send diagnostic log
+12-17 03:17:04.704  4228  4390 I BugleRcsEngine: [55] brnl.h: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
+12-17 03:17:04.705  4228  4390 I BugleTransport: isChatAvailable: RcsAvailability is DISABLED_VIA_GSERVICES (RCS is disabled for this carrier by Google)
+12-17 03:17:04.705  4228  4617 W BugleAction: Null config in BugleSharedPrefs
+12-17 03:17:04.705  4228  4617 W BugleAction: Failed to get msisdn from Bugle
+12-17 03:17:04.705  4228  4617 W BugleAction: Failed to get msisdn from RcsProfileService
+12-17 03:17:04.705  4228  4617 W BugleAction: cksi: Jibe SDK Service not available. Is the Jibe SDK service running? Did you call connect() and wait for the notification before calling an API function?
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at cksa.b(PG:2)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at com.google.android.rcs.client.profile.RcsProfileService.g(PG:1)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at com.google.android.rcs.client.profile.RcsProfileService.getMsisdn(PG:3)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at awsw.aj(PG:17)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at awsw.z(PG:2)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at aule.k(PG:1)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at aulc.call(Unknown Source:2)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at cnsg.a(PG:1)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at cnpm.a(PG:3)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at ctfv.a(PG:1)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at ctet.run(PG:4)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at ctfx.run(PG:1)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at bxfd.run(PG:1)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at bxef.run(PG:2)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 03:17:04.705  4228  4617 W BugleAction: 	at bxfj.run(PG:5)
+12-17 03:17:04.706  1784  1784 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 358 seconds.
+12-17 03:17:04.714  4228  4617 W BugleAction: No default number, returning empty msisdn
+12-17 03:17:04.714  4228  4390 I BugleTransport: updateActiveTransport: refreshing chat transport
+12-17 03:17:04.714  4228  4390 I BugleRcsEngine: [55] brnl.h: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
+12-17 03:17:04.714  4228  4390 I BugleTransport: RCS Configuration is empty. Enabled transport is Dual Reg [CONTEXT ratelimit_period="5 SECONDS" skipped=3 ]
+12-17 03:17:04.714  4228  4390 I BugleTransport: refreshChatTransport: isChatAvailable: false, enabledTransport: 1, configuration: <empty>
+12-17 03:17:04.715  4228  4613 I RcsClientLib: Connecting RcsEngineLifecycleService
+12-17 03:17:04.715  4228  4613 W RcsClientLib: No CS.apk RCS service found. Is RCS running in Bugle?
+12-17 03:17:04.716  4228  4613 I RcsClientLib: shouldUseCarrierServicesJibeService: false, CarrierServices rcs service found: false
+12-17 03:17:04.717  4228  4345 I BugleRcsEngine: [48] bptz.run: SystemBindingManager: SystemBinding enabled: true
+12-17 03:17:04.717  4228  4345 I BugleRcsEngine: [48] bpua.b: System Binding updated
+12-17 03:17:04.717  4228  4390 W BugleRcsEngine: [55] bpxc.w: Unable to send diagnostic log
+12-17 03:17:04.728  1436  3520 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:04.728  1436  3520 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:04.729  1436  3520 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:04.729  1436  3520 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:04.729  1436  3520 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:04.729  1436  3520 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:04.729  1436  3520 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:04.729  1436  3520 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:04.730  4228  4614 I RcsClientLib: com.google.android.rcs.client.lifecycle.RcsEngineLifecycleService connected
+12-17 03:17:04.731  1784  2343 I FedAssExpListener: Fed-ass not supported for signed out users.
+12-17 03:17:04.732  4618  4894 I BugleRcsEngine: [83] RcsEngineImpl.triggerStopRcsStack: RcsEngineImpl[DUAL_REG]:[3812dad6-a5de]: triggerStopRcsStack for msisdn:redacted-pii:phone_number[chars:0,last2:]
+12-17 03:17:04.763  5067  5272 D ProfileInstaller: Installing profile for com.edjo.reminder
+12-17 03:17:04.775   832   832 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-17 03:17:04.782   469  3238 D NuPlayerDriver: NuPlayerDriver(0x7888b28f6010) created, clientPid(832)
+12-17 03:17:04.787  1784  2343 I FedAssExpListener: Successfully processed experiments changed.
+12-17 03:17:04.792  1784  2341 I OpaEligibilityChecker: send OpaEligibilityChange broadcast to CommonBroadcastReceiver
+12-17 03:17:04.797   136   136 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 03:17:04.797   469  3238 D MediaPlayerService: OMX service is not available
+12-17 03:17:04.827  1784  2319 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: Invalid input from icing corpus JSON flag.
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.checkLenient(JsonReader.java:840)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.nextInArray(JsonReader.java:615)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.peek(JsonReader.java:345)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.hasNext(JsonReader.java:321)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.k.c(PG:7)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.j.a(Unknown Source:2)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.search.core.i.r.run(PG:5)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at com.google.android.libraries.gsa.k.a.h.run(PG:2)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at com.google.android.libraries.i.ae.run(PG:1)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at com.google.android.libraries.i.k.run(PG:2)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at com.google.android.libraries.i.p.run(PG:4)
+12-17 03:17:04.841  1784  2341 W CorpusConfigHelper: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 03:17:04.865  5067  5272 W m.edjo.reminder: Verification of androidx.profileinstaller.DeviceProfileWriter androidx.profileinstaller.DeviceProfileWriter.addMetadata(androidx.profileinstaller.DexProfileData[], byte[]) took 101.243ms (760.54 bytecodes/s) (3464B approximate peak alloc)
+12-17 03:17:04.871  1436  4850 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 03:17:04.875  1484  1585 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+12-17 03:17:04.876  1484  3593 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+12-17 03:17:04.881  1484  4833 W Icing   : No valid account for uploading user actions
+12-17 03:17:04.887  1436  4850 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 03:17:04.895  4618  4875 I BugleRcsEngine: [81] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[3812dad6-a5de]>Handler: handleMessage processing message:[STOP_RCS_STACK] with [non-null]:RcsEngineImpl reference
+12-17 03:17:04.895  4618  4875 I BugleRcsEngine: [81] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[3812dad6-a5de]>Handler: RCS engine STOP RCS stack
+12-17 03:17:04.896  4618  4875 W BugleRcsEngine: [81] RcsEngineImpl.e: RcsEngineImpl[DUAL_REG]:[3812dad6-a5de]: imsModule is null, shutdown not required
+12-17 03:17:04.896  4618  4875 I BugleRcsEngine: [81] RcsEngineImpl.stopRcsStackInternal: RcsEngineImpl[DUAL_REG]:[3812dad6-a5de]: skipping imsModule.stop
+12-17 03:17:04.896  4618  4875 I BugleRcsEngine: [81] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[3812dad6-a5de]>Handler: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference
+12-17 03:17:04.896  4228  4405 I RcsClientLib: Disconnecting RcsEngineLifecycleService
+12-17 03:17:04.897  4618  4875 I BugleRcsEngine: [81] brnl.h: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
+12-17 03:17:04.939   832   832 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@3fc0baa
+12-17 03:17:04.939   832   832 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@3fc0baa
+12-17 03:17:04.940   832   832 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@d5af39b
+12-17 03:17:04.940   832   832 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@d5af39b
+12-17 03:17:04.940   832   832 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@ad52338
+12-17 03:17:04.940   832   832 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@ad52338
+12-17 03:17:04.940   832   832 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@2cb3f11
+12-17 03:17:04.941   832   832 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@2cb3f11
+12-17 03:17:04.966  1484  4833 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-17 03:17:04.994   469  5275 D GenericSource: FileSource remote
+12-17 03:17:05.007  1436  4850 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 03:17:05.017  1484  4833 W Icing   : No valid account for uploading user actions
+12-17 03:17:05.017   832   832 D DLObserver: onDockEvent mDockState = 0
+12-17 03:17:05.022   832   832 D DLObserver: onDockEvent mDockState = 0
+12-17 03:17:05.022   832   832 D DLObserver: onDockEvent mDockState = 0
+12-17 03:17:05.022   832   832 D DLObserver: onDockEvent mDockState = 0
+12-17 03:17:05.058   521   592 I MediaFocusControl: requestAudioFocus() from uid/pid 10165/832 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@5e73876 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
+12-17 03:17:05.058   521   592 I AudioService.FadeOutManager: unfadeOutUid() uid:10165
+12-17 03:17:05.072  1484  4833 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-17 03:17:05.147  1436  4862 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 03:17:05.189  1436  4862 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 03:17:05.221  1436  4862 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 03:17:05.254  5067  5104 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-17 03:17:05.266  1784  2909 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
+12-17 03:17:05.271  1784  2305 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-17 03:17:05.278  1784  1784 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-17 03:17:05.284   832   884 D SplashScreenView: Build android.window.SplashScreenView{5edbf49 V.E...... ......ID 0,0-0,0}
+12-17 03:17:05.284   832   884 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-17 03:17:05.284   832   884 D SplashScreenView: Branding: view: android.view.View{1f8e04e G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-17 03:17:05.287  2303  2989 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.gms.clearcut_client#com.google.android.dialer
+12-17 03:17:05.309   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-17 03:17:05.317  1784  1784 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-17 03:17:05.318  1484  4833 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-17 03:17:05.343  1436  3520 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:05.350  1436  3520 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:05.366  1436  3520 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:05.372  1436  3520 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:05.373  1436  3520 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:05.374  1436  3520 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:05.375  1436  3520 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:05.377  1436  3520 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:05.391  2303  2303 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.icing.mdd#com.google.android.dialer which doesn't use ProcessStable flags.
+12-17 03:17:05.394  5067  5280 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-17 03:17:05.395  5067  5280 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-17 03:17:05.432  1484  4833 I Icing   : Indexing done com.google.android.gms-apps
+12-17 03:17:05.451  1091  1878 D EGL_emulation: app_time_stats: avg=278.66ms min=45.04ms max=926.53ms count=4
+12-17 03:17:05.455  1784  2909 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-17 03:17:05.461  5067  5067 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.PinGateActivity@69b165e in: PRE_ON_CREATE
+12-17 03:17:05.465  5067  5067 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-17 03:17:05.513   832   859 D KeyguardService: setOccluded(true)
+12-17 03:17:05.513   832   859 D KeyguardViewMediator: setOccluded(true)
+12-17 03:17:05.513   832   832 D KeyguardViewMediator: handleSetOccluded(true)
+12-17 03:17:05.519   832   832 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-17 03:17:05.567  5067  5280 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-17 03:17:05.572  2303  5101 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.notifications.platform#com.google.android.dialer
+12-17 03:17:05.605   832   832 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 03:17:05.605   832   832 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 03:17:05.676  1484  4833 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-17 03:17:05.680  1555  1555 I PhenotypeBackgroundRecv: Skipping com.google.android.inputmethod.latin#com.google.android.inputmethod.latin which doesn't use ProcessStable flags.
+12-17 03:17:05.684   469  5274 I GenericSource: start
+12-17 03:17:05.685   832  5183 W RingtonePlayer: Notification sound delayed by 2797msecs
+12-17 03:17:05.685   832  5183 W RingtonePlayer: Notification stop delayed by 2032msecs
+12-17 03:17:05.700   469  3238 D NuPlayerDriver: stop(0x7888b28f6010)
+12-17 03:17:05.714  1436  3520 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:05.718  1436  3520 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:05.718  1436  3520 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:05.718  1436  3520 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:05.718  1436  3520 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:05.718  1436  3520 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:05.718  1436  3520 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:05.718  1436  3520 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:05.732   469  5287 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-17 03:17:05.740  1484  4833 I Icing   : Indexing done com.google.android.gms-apps
+12-17 03:17:05.740  1484  4833 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-17 03:17:05.744   832  5183 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-17 03:17:05.744   832  5183 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-17 03:17:05.754   469  3238 D NuPlayerDriver: reset(0x7888b28f6010) at state 8
+12-17 03:17:05.759   469  5287 I CCodec  : setting up 'default' as default (vendor) store
+12-17 03:17:05.786   469  5287 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-17 03:17:05.786   469  5287 D CCodecConfig: read media type: audio/vorbis
+12-17 03:17:05.789   469  5287 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-17 03:17:05.789   469  5287 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-17 03:17:05.789   469  5287 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-17 03:17:05.789   469  5287 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-17 03:17:05.789   469  5287 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-17 03:17:05.789   469  5287 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-17 03:17:05.789   469  5287 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-17 03:17:05.790   469  5287 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 03:17:05.790   469  5287 D CCodecConfig: c2 config diff is Dict {
+12-17 03:17:05.790   469  5287 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-17 03:17:05.790   469  5287 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-17 03:17:05.790   469  5287 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-17 03:17:05.790   469  5287 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-17 03:17:05.790   469  5287 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-17 03:17:05.790   469  5287 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-17 03:17:05.790   469  5287 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-17 03:17:05.790   469  5287 D CCodecConfig: }
+12-17 03:17:05.791   469  5287 D MediaCodec: flushMediametrics
+12-17 03:17:05.791   469  5287 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-17 03:17:05.791   469  5287 D CCodecConfig: no c2 equivalents for durationUs
+12-17 03:17:05.791   469  5287 D CCodecConfig: no c2 equivalents for csd-1
+12-17 03:17:05.791   469  5287 D CCodecConfig: no c2 equivalents for flags
+12-17 03:17:05.791   469  5287 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
+12-17 03:17:05.791   469  5287 W Codec2Client: query -- param skipped: index = 1107298332.
+12-17 03:17:05.793   832   905 D EGL_emulation: app_time_stats: avg=377.75ms min=113.21ms max=1032.80ms count=4
+12-17 03:17:05.795  2303  2989 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-17 03:17:05.801  1436  3222 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:05.802   469  5287 D CCodec  : encoding statistics level = 0
+12-17 03:17:05.802   469  5287 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-17 03:17:05.802   469  5287 D CCodec  :   int32_t bitrate = 70000
+12-17 03:17:05.802   469  5287 D CCodec  :   int32_t channel-count = 1
+12-17 03:17:05.802   469  5287 D CCodec  :   int32_t max-input-size = 32768
+12-17 03:17:05.802   469  5287 D CCodec  :   string mime = "audio/vorbis"
+12-17 03:17:05.802   469  5287 D CCodec  :   int32_t sample-rate = 48000
+12-17 03:17:05.802   469  5287 D CCodec  : }
+12-17 03:17:05.802   469  5287 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-17 03:17:05.802   469  5287 D CCodec  :   int32_t channel-count = 1
+12-17 03:17:05.802   469  5287 D CCodec  :   string mime = "audio/raw"
+12-17 03:17:05.802   469  5287 D CCodec  :   int32_t sample-rate = 48000
+12-17 03:17:05.802   469  5287 D CCodec  :   int32_t channel-mask = 1
+12-17 03:17:05.802   469  5287 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-17 03:17:05.802   469  5287 D CCodec  : }
+12-17 03:17:05.803  5067  5067 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10192; state: ENABLED
+12-17 03:17:05.805   469  5287 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 03:17:05.812  1436  4850 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 03:17:05.818  1436  3222 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:05.818  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:05.818  1436  3222 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:05.818  1436  3222 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:05.819  1436  3222 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:05.819  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:05.819  1436  3222 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:05.845  2330  5292 D DownloadManager: [5] Starting
+12-17 03:17:05.853  5067  5067 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.PinGateActivity@69b165e in: CREATED
+12-17 03:17:05.853  5067  5067 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.edjo.reminder.PinGateActivity@69b165e
+12-17 03:17:05.855  5067  5067 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.PinGateActivity@69b165e in: STARTED
+12-17 03:17:05.855  5067  5067 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.edjo.reminder.PinGateActivity@69b165e
+12-17 03:17:05.856  5067  5067 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.PinGateActivity@69b165e in: RESUMED
+12-17 03:17:05.856  5067  5067 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.edjo.reminder.PinGateActivity@69b165e
+12-17 03:17:05.857   334  5293 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10087 0}
+12-17 03:17:05.858   334  5294 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 03:17:05.858   334  5294 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7a8886c09a10
+12-17 03:17:05.858   334  5294 I resolv  : doQuery: rcode=0, ancount=8, return value=257
+12-17 03:17:05.858   334  5295 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 03:17:05.858   334  5295 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7a8956c0bdf0
+12-17 03:17:05.858   334  5295 I resolv  : doQuery: rcode=0, ancount=8, return value=161
+12-17 03:17:05.860  2330  5292 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10129
+12-17 03:17:05.863  5067  5067 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10192; state: DISABLED
+12-17 03:17:05.864  5067  5067 W OpenGLRenderer: Unknown dataspace 0
+12-17 03:17:05.871   469  5287 I MediaCodec: MediaCodec will operate in async mode
+12-17 03:17:05.871   469  5286 D MediaCodec: keep callback message for reclaim
+12-17 03:17:05.871   469  5287 W Codec2Client: query -- param skipped: index = 1342179345.
+12-17 03:17:05.872   469  5287 W Codec2Client: query -- param skipped: index = 2415921170.
+12-17 03:17:05.872   469  5287 D CCodecBufferChannel: [c2.android.vorbis.decoder#131] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
+12-17 03:17:05.872   469  5287 I CCodecBufferChannel: [c2.android.vorbis.decoder#131] Created output block pool with allocatorID 16 => poolID 27 - OK
+12-17 03:17:05.872   469  5287 D CCodecBufferChannel: [c2.android.vorbis.decoder#131] Configured output block pool ids 27 => OK
+12-17 03:17:05.873   475  5288 D SimpleC2Component: Using output block pool with poolID 27 => got 27 - 0
+12-17 03:17:05.874  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 03:17:05.875   475   487 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x742f4f67c038 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+12-17 03:17:05.875   475   487 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 03:17:05.875   469  5286 D MediaCodec: flushMediametrics
+12-17 03:17:05.876   469  5298 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 03:17:05.879  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 03:17:05.879  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+12-17 03:17:05.884  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+12-17 03:17:05.884  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+12-17 03:17:05.884  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+12-17 03:17:05.884  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 03:17:05.884  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 03:17:05.884  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 03:17:05.884  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 03:17:05.897  1436  1525 W BpBinder: Large outgoing transaction of 323636 bytes, interface descriptor , code 4
+12-17 03:17:05.897  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
+12-17 03:17:05.897  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
+12-17 03:17:05.897  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
+12-17 03:17:05.897  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
+12-17 03:17:05.897  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-17 03:17:05.897  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
+12-17 03:17:05.897  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
+12-17 03:17:05.897  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
+12-17 03:17:05.897  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
+12-17 03:17:05.897  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
+12-17 03:17:05.899  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
+12-17 03:17:05.899  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
+12-17 03:17:05.899  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
+12-17 03:17:05.899  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
+12-17 03:17:05.899  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
+12-17 03:17:05.899  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
+12-17 03:17:05.899  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
+12-17 03:17:05.899  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
+12-17 03:17:05.899  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
+12-17 03:17:05.899  1784  2343 W A       : Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
+12-17 03:17:05.899  1784  2343 W A       : Can't format flag bindle_flags__bloblobber_blob to integer.
+12-17 03:17:05.899  1784  2343 W A       : Can't format flag bindle_flags__velour_jar to integer.
+12-17 03:17:05.903  1436  3222 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:05.903  1436  3222 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:05.904  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:05.904  1436  3222 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:05.904  1436  3222 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:05.904  1436  3222 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:05.904  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:05.904  1436  3222 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:05.921  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 03:17:05.921  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 03:17:05.921  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 03:17:05.921  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 03:17:05.925  1484  4833 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-17 03:17:05.930   401   808 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10192 pid=5067
+12-17 03:17:05.930   401   808 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10192 => denied (138 us)
+12-17 03:17:05.930   401   619 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10192 pid=0
+12-17 03:17:05.930   401   619 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10192 => denied (401 us)
+12-17 03:17:05.930   401   619 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10192 pid=0
+12-17 03:17:05.930   401   619 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10192 => denied (57 us)
+12-17 03:17:05.930   401   619 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10192 pid=0
+12-17 03:17:05.930   401   619 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10192 => denied (80 us)
+12-17 03:17:05.931   469  5274 D NuPlayerDriver: notifyResetComplete(0x7888b28f6010)
+12-17 03:17:05.931   469  3238 W AMessage: failed to post message as target looper for handler 0 is gone.
+12-17 03:17:05.932   521  1769 I MediaFocusControl: abandonAudioFocus() from uid/pid 10165/832 clientId=android.media.AudioManager@5e73876
+12-17 03:17:05.937   401   808 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10192 pid=5067
+12-17 03:17:05.937   401   808 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10192 => denied (7010 us)
+12-17 03:17:05.939  5067  5067 D AutofillManager: notifyViewEnteredForFillDialog:1073741824
+12-17 03:17:05.960  1784  2341 I A       : Refusing EXCLUSIVE task 24, it is already pending. Try again in 303 seconds.
+12-17 03:17:05.962  5067  5277 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-17 03:17:05.968   832   832 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 03:17:05.996  1784  2329 I FedAssExpListener: Fed-ass not supported for signed out users.
+12-17 03:17:05.996  1784  2329 I FedAssExpListener: Successfully processed experiments changed.
+12-17 03:17:05.997  1784  2329 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-17 03:17:05.997  1784  2341 I OpaEligibilityChecker: send OpaEligibilityChange broadcast to CommonBroadcastReceiver
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: Invalid input from icing corpus JSON flag.
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.checkLenient(JsonReader.java:840)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.nextInArray(JsonReader.java:615)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.peek(JsonReader.java:345)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.hasNext(JsonReader.java:321)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.k.c(PG:7)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.j.a(Unknown Source:2)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.search.core.i.r.run(PG:5)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at com.google.android.libraries.gsa.k.a.h.run(PG:2)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at com.google.android.libraries.i.ae.run(PG:1)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at com.google.android.libraries.i.k.run(PG:2)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at com.google.android.libraries.i.p.run(PG:4)
+12-17 03:17:05.998  1784  2341 W CorpusConfigHelper: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 03:17:06.013  1784  1784 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 358 seconds.
+12-17 03:17:06.019  2330  5307 D DownloadManager: [6] Starting
+12-17 03:17:06.020   136   136 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 03:17:06.021  5067  5277 I Gralloc4: mapper 4.x is not supported
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: Failed to set whitelist for augmented autofill service.
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: java.lang.SecurityException: caller is not user's Augmented Autofill Service
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at android.view.autofill.AutofillManager.setAugmentedAutofillWhitelist(AutofillManager.java:2676)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at cjj.c(PG:7)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at cju.g(PG:8)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at ckd.c(PG:18)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at eoz.g(PG:3)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at fde.a(PG:3)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at jen.t(PG:18)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at jen.c(PG:35)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at gfo.run(PG:14)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at dgq.run(PG:67)
+12-17 03:17:06.023  1698  2868 W AiAiAutofill: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 03:17:06.027  1436  4805 W .gms.persistent: Long monitor contention with owner lowpool[10] (3093) at java.util.Map aakb.m(dhkg)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):33) waiters=0 in void aaiw.f(android.content.Context) for 1.163s
+12-17 03:17:06.050  2330  5307 D TrafficStats: tagSocket(82) with statsTag=0xffffff01, statsUid=10129
+12-17 03:17:06.098  1484  3593 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+12-17 03:17:06.098  1484  1585 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+12-17 03:17:06.100  2330  5292 D DownloadManager: [5] Finished with status SUCCESS
+12-17 03:17:06.104  1484  4833 W Icing   : No valid account for uploading user actions
+12-17 03:17:06.113  4618  4673 I BugleRcsEngine: [54] ProvisioningEventReceiver.d: Received Provisioning Event: [Bugle information (100)]
+12-17 03:17:06.113  4618  4673 I BugleRcsEngine: [54] ProvisioningEventReceiver.d: JibeService is running, passing event to provisioning engine.
+12-17 03:17:06.127  2330  5307 D DownloadManager: [6] Finished with status SUCCESS
+12-17 03:17:06.138   832   832 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 03:17:06.139   832   832 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 03:17:06.144   832   832 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 03:17:06.146   832   832 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 03:17:06.149   832   832 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 03:17:06.150   832   832 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 03:17:06.151  3878  3878 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10129; state: ENABLED
+12-17 03:17:06.176  3878  4784 I ConfigUpdater: Update started
+12-17 03:17:06.180   833   833 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: com.edjo.reminder, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-17 03:17:06.192  2330  5316 D DownloadManager: [7] Starting
+12-17 03:17:06.201  2330  5316 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10129
+12-17 03:17:06.203  3878  4784 I ConfigUpdater: Update started
+12-17 03:17:06.224  2330  5318 D DownloadManager: [8] Starting
+12-17 03:17:06.228  3878  4784 I ConfigUpdater: Update started
+12-17 03:17:06.229   833   833 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: com.edjo.reminder.test, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-17 03:17:06.242  1688  1688 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 (has extras) }
+12-17 03:17:06.250  2330  5319 D DownloadManager: [9] Starting
+12-17 03:17:06.251  2330  5318 D TrafficStats: tagSocket(81) with statsTag=0xffffff01, statsUid=10129
+12-17 03:17:06.255  2330  5319 D TrafficStats: tagSocket(80) with statsTag=0xffffff01, statsUid=10129
+12-17 03:17:06.270  1688  1688 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 (has extras) }
+12-17 03:17:06.280  3878  4784 I ConfigUpdater: Update downloaded, starting installation
+12-17 03:17:06.299  2330  5316 D DownloadManager: [7] Finished with status SUCCESS
+12-17 03:17:06.316   521  2530 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10192 pid=0
+12-17 03:17:06.317   521  2530 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10192 => denied (809 us)
+12-17 03:17:06.317   521  2530 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10192 pid=0
+12-17 03:17:06.318  1091  1091 I ActivityThread: Schedule relaunch activity: com.google.android.apps.nexuslauncher.NexusLauncherActivity
+12-17 03:17:06.338  1014  1308 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-17 03:17:06.338  1014  1308 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-17 03:17:06.346  1091  2233 D OneSearchSuggestProvider: Shut down the binder channel
+12-17 03:17:06.347  1091  1113 I IPCThreadState: oneway function results for code 2 on binder at 0x70ce47006d30 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-17 03:17:06.349   521  2530 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10192 => denied (31660 us)
+12-17 03:17:06.350   521  2530 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10192 pid=0
+12-17 03:17:06.354   521  2530 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10192 => denied (4798 us)
+12-17 03:17:06.359   521   538 W ziparchive: Unable to open '/data/app/~~S21qH2DWMzd5eUS6fDBS6g==/com.edjo.reminder-UWY8AEKhxOWdR0nNBmW-0A==/base.dm': No such file or directory
+12-17 03:17:06.364   521   538 I ActivityTaskManager: Displayed com.edjo.reminder/.PinGateActivity for user 0: +1s100ms
+12-17 03:17:06.367  2330  5319 D DownloadManager: [9] Finished with status SUCCESS
+12-17 03:17:06.369  1484  4833 E native  : E0000 00:00:1797477426.369078    4833 document-store.cc:1358] Failed to update per-doc-data with usage report
+12-17 03:17:06.370  3878  4784 I ConfigUpdater: doneInstall
+12-17 03:17:06.381  1698  1698 D AugmentedAutofillService: handleOnConnected(): debug=true, verbose=false
+12-17 03:17:06.385  1091  1147 I ImeTracker: com.google.android.apps.nexuslauncher:f0118280: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-17 03:17:06.385   521  2529 I ImeTracker: com.google.android.apps.nexuslauncher:f0118280: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 03:17:06.392   832   883 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@6ca0705
+12-17 03:17:06.398  1091  1091 D b/254119092: clearActivity
+12-17 03:17:06.398  1091  1091 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+12-17 03:17:06.400  1784  3180 I PBSessionCacheImpl: Deleted sessionId[7847912453148642] from persistence.
+12-17 03:17:06.400  2330  5318 D DownloadManager: [8] Finished with status SUCCESS
+12-17 03:17:06.415  1784  2562 W SearchServiceCore: Abort, client detached.
+12-17 03:17:06.415  1784  2562 W SearchServiceCore: Abort, client detached.
+12-17 03:17:06.415  1784  2562 W SearchServiceCore: Abort, client detached.
+12-17 03:17:06.417   521  2520 W InputManager-JNI: Input channel object '51dd3b3 Splash Screen com.edjo.reminder (client)' was disposed without first being removed with the input manager!
+12-17 03:17:06.417   398   398 D audioserver: FGS Logger Transaction failed
+12-17 03:17:06.417   398   398 D audioserver: -129
+12-17 03:17:06.417  1784  2562 W SearchServiceCore: Abort, client detached.
+12-17 03:17:06.418  1784  2562 W SearchServiceCore: Abort, client detached.
+12-17 03:17:06.427  1784  2562 W SearchServiceCore: Abort, client detached.
+12-17 03:17:06.429  1784  2909 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
+12-17 03:17:06.438  1484  4833 I Icing   : Usage reports ok 0, Failed Usage reports 1, indexed 0, rejected 0
+12-17 03:17:06.474  1436  3222 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:06.475  1436  3222 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:06.476  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:06.476  1436  3222 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:06.476  1436  3222 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:06.476  1436  3222 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:06.476  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:06.476  1436  3222 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:06.498  1091  1091 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@37ce12d
+12-17 03:17:06.503  1091  1091 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-17 03:17:06.503  1091  1091 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-17 03:17:06.520  2330  2439 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/08202014-metadata.txt via provider delete
+12-17 03:17:06.525  1436  4877 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 03:17:06.556  1436  3222 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:06.556  1436  3222 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:06.557  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:06.557  1436  3222 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:06.558  1436  3222 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:06.558  1436  3222 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:06.560  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:06.560  1436  3222 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:06.561  1699  1733 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/08202014-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/08202014-metadata.txt
+12-17 03:17:06.564  1484  4833 W Icing   : No valid account for uploading user actions
+12-17 03:17:06.587  1699  1733 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 25ms, 0 inserts 0 updates 0 deletes
+12-17 03:17:06.601  1436  4877 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 03:17:06.607  1436  4877 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 03:17:06.626  1436  3520 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 03:17:06.627  1436  3520 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 03:17:06.630  1436  4883 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 03:17:06.636  1091  1147 I AiAiSuggestUi: Connecting to system intelligence module.
+12-17 03:17:06.640  1436  3222 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:06.641  1436  3222 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:06.641  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:06.641  1436  3222 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:06.641  1436  3222 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:06.641  1436  3222 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:06.641  1698  1698 I AiAiOverview: Created AiAiContentSuggestionsService.
+12-17 03:17:06.643  1091  1113 I AiAiSuggestUi: Successfully connected to system intelligence:
+12-17 03:17:06.643  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:06.643  1436  3222 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:06.654  1484  4833 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-17 03:17:06.660  1436  3523 I FontLog : Package com.edjo.reminder has no metadata [CONTEXT service_id=132 ]
+12-17 03:17:06.660  1436  4888 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-17 03:17:06.672   398   499 D audioserver: FGS Logger Transaction failed
+12-17 03:17:06.672   398   499 D audioserver: -129
+12-17 03:17:06.683  1436  3520 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-17 03:17:06.685   398  4969 D audioserver: FGS Logger Transaction failed
+12-17 03:17:06.686   398  4969 D audioserver: -129
+12-17 03:17:06.695   398   499 D AudioFlinger: mixer(0x7348633e6930) throttle end: throttle time(41)
+12-17 03:17:06.697  1436  5249 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-17 03:17:06.698  1436  5249 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-17 03:17:06.699  1436  3523 I FontLog : Package com.edjo.reminder.test has no metadata [CONTEXT service_id=132 ]
+12-17 03:17:06.711  1436  3523 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 03:17:06.728  1484  1484 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 03:17:06.728  1484  1484 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 03:17:06.731  1484  4832 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-17 03:17:06.732  1484  4832 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
+12-17 03:17:06.733  1436  3520 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 03:17:06.735  1484  4832 I BlockstoreStorage: Clearing Blockstore Data for package com.edjo.reminder [CONTEXT service_id=258 ]
+12-17 03:17:06.736  1484  4832 I BlockstoreStorage: Keyless data not found or its IsLastInstallationData = false. [CONTEXT service_id=258 ]
+12-17 03:17:06.739  1436  5249 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 03:17:06.752  1436  3093 W .gms.persistent: Long monitor contention with owner lowpool[17] (4807) at boolean aakb.v(edbb, dzdp)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):53) waiters=0 in aakd aakb.f(long, aakp) for 267ms
+12-17 03:17:06.753  2330  2439 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/08202014-pins.txt via provider delete
+12-17 03:17:06.762  1436  3222 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:06.762  1436  3222 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:06.762  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:06.762  1436  3222 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:06.763  1436  3222 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:06.763  1436  3222 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:06.763  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:06.764  1436  3222 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:06.770  1436  4883 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 03:17:06.775  1436  4888 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 03:17:06.778  1436  4825 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 03:17:06.783  1436  4888 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 03:17:06.786  1436  4877 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 03:17:06.802  1484  1484 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 03:17:06.803  1484  5234 I Dck     : doesDeviceHaveSupportedWirelessCapabilities: wccSysProp:0, wccMendel:1, deviceWccOverride:false [CONTEXT service_id=289 ]
+12-17 03:17:06.803  1484  5234 I Dck     : isDckModuleEligible: isAtLeastR:true, hasWccSupport:false, downloadAllowed:false [CONTEXT service_id=289 ]
+12-17 03:17:06.804  1484  5234 W Dck     : Dck module not eligible for asynchronous downloading [CONTEXT service_id=289 ]
+12-17 03:17:06.823  1484  4832 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-17 03:17:06.823  1484  4832 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
+12-17 03:17:06.824  1484  4832 I BlockstoreStorage: Clearing Blockstore Data for package com.edjo.reminder.test [CONTEXT service_id=258 ]
+12-17 03:17:06.824  1484  4832 I BlockstoreStorage: Keyless data not found or its IsLastInstallationData = false. [CONTEXT service_id=258 ]
+12-17 03:17:06.826  1484  4832 I Dck     : doesDeviceHaveSupportedWirelessCapabilities: wccSysProp:0, wccMendel:1, deviceWccOverride:false [CONTEXT service_id=289 ]
+12-17 03:17:06.826  1484  4832 I Dck     : isDckModuleEligible: isAtLeastR:true, hasWccSupport:false, downloadAllowed:false [CONTEXT service_id=289 ]
+12-17 03:17:06.827  1484  4832 W Dck     : Dck module not eligible for asynchronous downloading [CONTEXT service_id=289 ]
+12-17 03:17:06.834  1091  1091 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-17 03:17:06.837  1484  1484 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 03:17:06.837  1484  1484 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 03:17:06.850  1699  1733 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/08202014-pins.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/08202014-pins.txt
+12-17 03:17:06.851  1699  1733 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 93ms, 0 inserts 0 updates 0 deletes
+12-17 03:17:06.854  1091  1091 D DeviceSearchAlg: search timeout = %d200
+12-17 03:17:06.855  1091  1091 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 03:17:06.855  1091  1091 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-17 03:17:06.860   334  5341 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-17 03:17:06.864   334  5343 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 03:17:06.867  5067  5067 I Choreographer: Skipped 31 frames!  The application may be doing too much work on its main thread.
+12-17 03:17:06.869   334  5343 I resolv  : res_nsend: used send_dg 176 terrno: 0
+12-17 03:17:06.869   334  5343 I resolv  : doQuery: rcode=0, ancount=8, return value=176
+12-17 03:17:06.871  1014  1308 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-17 03:17:06.871  1014  1308 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-17 03:17:06.872  1436  1436 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.nearby.exposurenotification.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-17 03:17:06.872  1436  1436 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.nearby.exposurenotification.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-17 03:17:06.895  1484  1484 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 03:17:06.895   334  5342 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 03:17:06.903  1091  1091 I OverviewComponentObserver: updateOverviewTargets: mIsHomeDisabled=false, isDefaultHomeNull=false, mIsDefaultHome=true
+12-17 03:17:06.906   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-17 03:17:06.907   398   499 D audioserver: FGS Logger Transaction failed
+12-17 03:17:06.907   398   499 D audioserver: -129
+12-17 03:17:06.918  5067  5067 D CompatibilityChangeReporter: Compat change id reported: 163400105; UID 10192; state: ENABLED
+12-17 03:17:06.920   334  5342 I resolv  : res_nsend: used send_dg 272 terrno: 0
+12-17 03:17:06.920   334  5342 I resolv  : doQuery: rcode=0, ancount=8, return value=272
+12-17 03:17:06.921  5067  5067 I AssistStructure: Flattened final assist data: 1508 bytes, containing 1 windows, 8 views
+12-17 03:17:06.925  5067  5067 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.PinGateActivity@69b165e in: PAUSED
+12-17 03:17:06.925  5067  5067 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.edjo.reminder.PinGateActivity@69b165e
+12-17 03:17:06.932  1698  1698 I AiAiEcho: SearchContextManagerImpl::setSearchContext resultTypes=[141151] extras=[Bundle[mParcelledData.dataSize=684]] sessionId=[com.google.android.apps.nexuslauncher:6b3cb244-2c8b-4b4e-ba0e-a8f632579353,0]
+12-17 03:17:06.937  1484  4833 D TrafficStats: tagSocket(127) with statsTag=0x30004901, statsUid=10131
+12-17 03:17:06.940  1091  1147 D SearchTargetUtil:  query= size=1
+12-17 03:17:06.940  1091  1147 D SearchTargetUtil: layoutType=icon_row resultType=4096 packageName= extras=Bundle{icon_container_enabled=true,zero_state_all_apps_web_suggest_count=3,rank=1.0,key_ipc_start=122244,hide_subtitle=true,zero_state_qsb_web_suggest_count=10,}ParentID: null targetID: SESSION_INFO:0::zero_state_flags
+12-17 03:17:06.941  1436  2702 I FontLog : Received query Noto Color Emoji Compat, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-17 03:17:06.941  1436  2702 I FontLog : Query [emojicompat-emoji-font] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-17 03:17:06.942  1436  2702 I FontLog : Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-17 03:17:06.946  1091  1091 I ContentCaptureHelper: Setting logging level to DEBUG
+12-17 03:17:06.946  1091  1091 D ContentCaptureManager: setFlushViewTreeAppearingEventDisabled(): setting to false
+12-17 03:17:06.946  1091  1091 D ContentCaptureManager: updateWindowAttributes(): window flags=-2137980672
+12-17 03:17:06.947  1091  1091 D ContentCaptureManager: updateWindowAttributes(): window flags=-2137980672
+12-17 03:17:06.953  1091  1147 I ImeTracker: com.google.android.apps.nexuslauncher:1a81e360: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-17 03:17:06.954   521  2520 I ImeTracker: com.google.android.apps.nexuslauncher:1a81e360: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 03:17:06.959  1091  1091 I Choreographer: Skipped 36 frames!  The application may be doing too much work on its main thread.
+12-17 03:17:06.965  1091  1147 I ImeTracker: com.google.android.apps.nexuslauncher:64e03f75: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-17 03:17:06.968   521   535 I ImeTracker: com.google.android.apps.nexuslauncher:64e03f75: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 03:17:06.993  1436  5334 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:06.993  1436  5334 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:07.006  1784  1784 I ImeTracker: com.google.android.googlequicksearchbox:search:62943474: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-17 03:17:07.006  1784  1784 I ImeTracker: com.google.android.googlequicksearchbox:search:62943474: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-17 03:17:07.032  1436  2393 I FontLog : Pulling font file for id = 3, cache size = 3 [CONTEXT service_id=132 ]
+12-17 03:17:07.050  1436  5334 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:07.054  1436  5334 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:07.054  1436  5334 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:07.054  1436  5334 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:07.054  1436  5334 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:07.054  1436  5334 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:07.064  1436  4825 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:07.064  1436  4825 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:07.064  1436  4825 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:07.064  1436  4825 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:07.064  1436  4825 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:07.064  1436  4825 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:07.064  1436  4825 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:07.064  1436  4825 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:07.072  1563  1603 I .apps.wellbeing: Background young concurrent copying GC freed 30123(1431KB) AllocSpace objects, 0(0B) LOS objects, 11% free, 11MB/12MB, paused 15us,10us total 150.491ms
+12-17 03:17:07.078  1436  2702 I FontLog : Pulling font file for id = 3, cache size = 3 [CONTEXT service_id=132 ]
+12-17 03:17:07.099   335   335 I Zygote  : Entering forkRepeatedly native zygote loop
+12-17 03:17:07.106  1091  1091 W BcSmartspaceCard: No title view to update
+12-17 03:17:07.106  1091  1091 I BcSmartspaceCard: setFormattedContentDescription: text=null, iconDescription=null, contentDescription=null
+12-17 03:17:07.112  1091  1091 D TISBindHelper: TIS service connected
+12-17 03:17:07.115  1091  1091 D b/254119092: Set mActivity=com.google.android.apps.nexuslauncher.NexusLauncherActivity@dc8f80f
+12-17 03:17:07.115  1091  1091 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+12-17 03:17:07.117   832   884 D SplashScreenView: Build android.window.SplashScreenView{d84e7ad V.E...... ......ID 0,0-0,0}
+12-17 03:17:07.117   832   884 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-17 03:17:07.117   832   884 D SplashScreenView: Branding: view: android.view.View{cfb8ae2 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-17 03:17:07.121   335   335 D Zygote  : Forked child process 5347
+12-17 03:17:07.123  1091  1091 D MainContentCaptureSession: handleScheduleFlush(act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=1 (WAITING_FOR_SERVER), disabled=false], reason=FORCE_FLUSH): not a timeout reason because mDirectServiceInterface is not ready yet
+12-17 03:17:07.139  1784  1784 W PhoneWindow: Previously focused view reported id 2131435089 during save, but can't be found during restore.
+12-17 03:17:07.184  3878  4784 I ConfigUpdater: Update downloaded, starting installation
+12-17 03:17:07.224  5347  5347 I o.reminder.test: Late-enabling -Xcheck:jni
+12-17 03:17:07.249  5347  5347 I o.reminder.test: Using CollectorTypeCC GC.
+12-17 03:17:07.250  5347  5347 W o.reminder.test: Unexpected CPU variant for x86: x86_64.
+12-17 03:17:07.250  5347  5347 W o.reminder.test: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-17 03:17:07.278  3878  3920 I d.configupdater: Background young concurrent copying GC freed 7553(416KB) AllocSpace objects, 31(1516KB) LOS objects, 45% free, 2329KB/4307KB, paused 12us,7us total 104.084ms
+12-17 03:17:07.278   419   429 I adbd    : jdwp connection from 5347
+12-17 03:17:07.278  1784  1784 I ImeTracker: com.google.android.googlequicksearchbox:search:8d7f9b85: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-17 03:17:07.278  1784  1784 I ImeTracker: com.google.android.googlequicksearchbox:search:8d7f9b85: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-17 03:17:07.286  3878  4784 I ConfigUpdater: doneInstall
+12-17 03:17:07.289  1784  1784 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@2195f32
+12-17 03:17:07.324   521  2530 W InputManager-JNI: Input channel object 'dea656e com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)' was disposed without first being removed with the input manager!
+12-17 03:17:07.359  2330  4432 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt via provider delete
+12-17 03:17:07.360  4989  4989 W rules.WifiRx: FenceState currentState is not true
+12-17 03:17:07.386  1699  1733 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt
+12-17 03:17:07.388  1699  1733 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 2ms, 0 inserts 0 updates 0 deletes
+12-17 03:17:07.389  2330  4432 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt via provider delete
+12-17 03:17:07.391  1699  1733 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt
+12-17 03:17:07.391  1699  1733 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 0ms, 0 inserts 0 updates 0 deletes
+12-17 03:17:07.408  1698  2868 W ogle.android.as: Long monitor contention with owner aiai-autofill-0 (2869) at java.lang.Object erb.b()(PG:2) waiters=0 in java.lang.Object erb.b() for 955ms
+12-17 03:17:07.409  1698  2152 W ogle.android.as: Long monitor contention with owner aiai-autofill-0 (2869) at java.lang.Object erb.b()(PG:2) waiters=1 in java.lang.Object erb.b() for 921ms
+12-17 03:17:07.426  5347  5347 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10193; state: ENABLED
+12-17 03:17:07.427  5347  5347 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10193; state: ENABLED
+12-17 03:17:07.489  4989  4989 W rules.WifiRx: FenceState currentState is not true
+12-17 03:17:07.562   832   832 D NavigationModeController: getCurrentUserContext: contextUser=0 currentUser=0
+12-17 03:17:07.566  1698  3618 I AiAiEcho: Settings changed for uri: content://settings/secure/show_qr_code_scanner_setting
+12-17 03:17:07.566  1698  1998 I AiAiEcho: Predicting[0]:
+12-17 03:17:07.566  1698  1998 I AiAiEcho: EchoTargets:
+12-17 03:17:07.566  1698  1998 I AiAiEcho: Filtered by AiAi flag check:
+12-17 03:17:07.566  1698  1998 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-17 03:17:07.567  1698  1998 I AiAiEcho: Predicting[0]:
+12-17 03:17:07.567  1698  1998 I AiAiEcho: EchoTargets:
+12-17 03:17:07.567  1698  1998 I AiAiEcho: Filtered by AiAi flag check:
+12-17 03:17:07.567  1698  1998 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-17 03:17:07.568  1698  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 03:17:07.568  1698  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 03:17:07.627  5347  5347 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-17 03:17:07.637  5347  5347 D nativeloader: Configuring clns-6 for other apk /system/framework/android.test.mock.jar. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~je9FAZxj868qUVISDUjjpQ==/com.edjo.reminder.test-owdQk9zki-CNputMojA1pA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.edjo.reminder.test
+12-17 03:17:07.638  5347  5347 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-17 03:17:07.640  5347  5347 D nativeloader: Configuring clns-7 for other apk /system/framework/android.test.runner.jar. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~je9FAZxj868qUVISDUjjpQ==/com.edjo.reminder.test-owdQk9zki-CNputMojA1pA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.edjo.reminder.test
+12-17 03:17:07.641  5347  5347 W ziparchive: Unable to open '/data/app/~~je9FAZxj868qUVISDUjjpQ==/com.edjo.reminder.test-owdQk9zki-CNputMojA1pA==/base.dm': No such file or directory
+12-17 03:17:07.641  5347  5347 W ziparchive: Unable to open '/data/app/~~je9FAZxj868qUVISDUjjpQ==/com.edjo.reminder.test-owdQk9zki-CNputMojA1pA==/base.dm': No such file or directory
+12-17 03:17:07.716   832   863 W ndroid.systemui: Long monitor contention with owner SysUiBg (901) at android.content.res.AssetFileDescriptor android.content.res.AssetManager.openFd(java.lang.String)(AssetManager.java:932) waiters=1 in boolean android.content.res.AssetManager.getResourceValue(int, int, android.util.TypedValue, boolean) for 146ms
+12-17 03:17:07.716   832   832 W ndroid.systemui: Long monitor contention with owner SysUiBg (901) at android.content.res.AssetFileDescriptor android.content.res.AssetManager.openFd(java.lang.String)(AssetManager.java:932) waiters=2 in boolean android.content.res.AssetManager.getResourceValue(int, int, android.util.TypedValue, boolean) for 146ms
+12-17 03:17:07.717  5347  5347 D nativeloader: Configuring clns-8 for other apk /data/app/~~je9FAZxj868qUVISDUjjpQ==/com.edjo.reminder.test-owdQk9zki-CNputMojA1pA==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~je9FAZxj868qUVISDUjjpQ==/com.edjo.reminder.test-owdQk9zki-CNputMojA1pA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.edjo.reminder.test
+12-17 03:17:07.719   832   905 D EGL_emulation: app_time_stats: avg=1925.91ms min=1925.91ms max=1925.91ms count=1
+12-17 03:17:07.730   832   950 D KeyguardService: setOccluded(false)
+12-17 03:17:07.730   832   950 D KeyguardViewMediator: setOccluded(false)
+12-17 03:17:07.731  5347  5347 V GraphicsEnvironment: Currently set values for:
+12-17 03:17:07.731  5347  5347 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-17 03:17:07.731  5347  5347 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-17 03:17:07.733  5347  5347 V GraphicsEnvironment: ANGLE GameManagerService for com.edjo.reminder.test: false
+12-17 03:17:07.733  5347  5347 V GraphicsEnvironment: com.edjo.reminder.test is not listed in per-application setting
+12-17 03:17:07.734  5347  5347 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-17 03:17:07.763   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 03:17:07.763  1436  4807 W .gms.persistent: Long monitor contention with owner lowpool[10] (3093) at aakd aakb.f(long, aakp)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):18) waiters=0 in boolean aakb.v(edbb, dzdp) for 576ms
+12-17 03:17:07.763   832   832 D KeyguardViewMediator: handleSetOccluded(false)
+12-17 03:17:07.773  1436  2296 W ctxmgr  : [NetworkStateProducer] No state change for network connection context [CONTEXT service_id=47 ]
+12-17 03:17:07.814  1784  1784 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@5cf5dfb
+12-17 03:17:07.819  1484  1495 I gle.android.gms: Background young concurrent copying GC freed 141040(7246KB) AllocSpace objects, 23(996KB) LOS objects, 26% free, 19MB/26MB, paused 56.666ms,14us total 377.976ms
+12-17 03:17:07.821   832   901 I InterpreterImpl: Loaded native library: tensorflowlite_jni
+12-17 03:17:07.827   832   901 I InterpreterImpl: Didn't load native library: tensorflowlite_jni_gms_client
+12-17 03:17:07.828  1484  5327 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-17 03:17:07.832  5347  5368 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-17 03:17:07.838  5347  5368 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-17 03:17:07.856  5347  5368 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-17 03:17:07.859   521   593 W InputManager-JNI: Input channel object 'dc38bdb com.google.android.googlequicksearchbox/android.app.ContextImpl (client)' was disposed without first being removed with the input manager!
+12-17 03:17:07.946   832   905 D EGL_emulation: app_time_stats: avg=77093.13ms min=77093.13ms max=77093.13ms count=1
+12-17 03:17:07.963   832   901 I tflite  : Initialized TensorFlow Lite runtime.
+12-17 03:17:08.046  5347  5347 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10193; state: DISABLED
+12-17 03:17:08.047  5347  5347 W OpenGLRenderer: Unknown dataspace 0
+12-17 03:17:08.087  1784  1784 I A       : Constructor was called
+12-17 03:17:08.090  1784  1784 I A       : No savedInstanceState.
+12-17 03:17:08.091  1484  5327 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-17 03:17:08.091  1484  5327 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-17 03:17:08.103  1436  4825 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:08.104  1436  4825 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:08.119  1436  4825 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:08.121   521  5369 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-17 03:17:08.132  1436  4825 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:08.133  1436  4825 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:08.133  1436  4825 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:08.134  1436  4825 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:08.134  1784  1784 I A       : makeRequest: subscribing to new source
+12-17 03:17:08.135  1436  4825 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:08.156   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-17 03:17:08.167  1698  2869 W ogle.android.as: Long monitor contention with owner aiai-min-shared-0 (2152) at java.lang.Object erb.b()(PG:2) waiters=0 in java.lang.Object erb.b() for 640ms
+12-17 03:17:08.195   832   845 I ndroid.systemui: Background young concurrent copying GC freed 135797(7750KB) AllocSpace objects, 2(40KB) LOS objects, 24% free, 23MB/31MB, paused 30us,29us total 146.154ms
+12-17 03:17:08.202   401   619 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10193 pid=0
+12-17 03:17:08.202   401   619 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10193 => denied (125 us)
+12-17 03:17:08.203   401   619 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10193 pid=0
+12-17 03:17:08.203   401   619 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10193 => denied (725 us)
+12-17 03:17:08.203   401   619 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10193 pid=0
+12-17 03:17:08.203   401   619 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10193 => denied (55 us)
+12-17 03:17:08.203   401   808 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10193 pid=5347
+12-17 03:17:08.203   401   808 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10193 => denied (599 us)
+12-17 03:17:08.211   334  5373 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-17 03:17:08.212  1436  3520 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:08.212  1436  3520 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:08.214  1091  1091 I Choreographer: Skipped 42 frames!  The application may be doing too much work on its main thread.
+12-17 03:17:08.217  1436  3520 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:08.217  1436  3520 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:08.217  1436  3520 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:08.217  1436  3520 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:08.217  1436  3520 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:08.217  1436  3520 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:08.220  1784  1784 I A       : OnCreate Was Called
+12-17 03:17:08.221  1784  1784 I A       : getMinusOnePromotion
+12-17 03:17:08.225  1698  2869 I AiAiAutofill: Connected AiAiAugmentedAutofillService.
+12-17 03:17:08.229   334  5374 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 03:17:08.236   334  5374 I resolv  : res_nsend: used send_dg 261 terrno: 0
+12-17 03:17:08.236   334  5374 I resolv  : doQuery: rcode=0, ancount=8, return value=261
+12-17 03:17:08.269  1091  1113 I OpenGLRenderer: Davey! duration=852ms; Flags=0, FrameTimelineVsyncId=6599, IntendedVsync=122660948849, Vsync=122744282179, InputEventId=0, HandleInputStart=122748485718, AnimationStart=122748486219, PerformTraversalsStart=122753059288, DrawStart=122753170070, FrameDeadline=122794282177, FrameInterval=122748478860, FrameStartTime=16666666, SyncQueued=122753349827, SyncStart=122758870537, IssueDrawCommandsStart=122758994228, SwapBuffers=123300371073, FrameCompleted=123518847943, DequeueBufferDuration=6156, QueueBufferDuration=149024400, GpuCompleted=123377718290, SwapBuffersCompleted=123518847943, DisplayPresentTime=-1, CommandSubmissionCompleted=123300371073,
+12-17 03:17:08.270  1784  2343 W A       : Couldn't calculate ClientInstanceId, no account name
+12-17 03:17:08.286   334  5375 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 03:17:08.295   334  5375 I resolv  : res_nsend: used send_dg 165 terrno: 0
+12-17 03:17:08.299  5067  5074 I m.edjo.reminder: Background concurrent copying GC freed 203336(9575KB) AllocSpace objects, 17(788KB) LOS objects, 49% free, 3814KB/7628KB, paused 407us,1.296ms total 652.793ms
+12-17 03:17:08.299   334  5375 I resolv  : doQuery: rcode=0, ancount=8, return value=165
+12-17 03:17:08.300  5347  5366 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-17 03:17:08.311  1436  4079 D TrafficStats: tagSocket(254) with statsTag=0x1065fff, statsUid=10132
+12-17 03:17:08.314   136   136 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-17 03:17:08.314  5347  5366 I Gralloc4: mapper 4.x is not supported
+12-17 03:17:08.338   401   619 D PermissionCache: checking android.permission.WAKEUP_SURFACE_FLINGER for uid=10168 => granted (397 us)
+12-17 03:17:08.338   401   619 W VsyncModulator: setTransactionSchedule: Unexpected EarlyEnd
+12-17 03:17:08.382  1698  2152 I AiAiStatsd: Successfully logged feature usage for VISUAL_CORTEX.
+12-17 03:17:08.386  1436  3520 I bwir    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-17 03:17:08.416   521   538 I GnssBlocklistHelper: Update GNSS satellite blocklist:
+12-17 03:17:08.485   521  2412 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10193 pid=0
+12-17 03:17:08.485   521  2412 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10193 => denied (230 us)
+12-17 03:17:08.485   521  2412 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10193 pid=0
+12-17 03:17:08.485   521  2412 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10193 => denied (107 us)
+12-17 03:17:08.485   521  2412 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10193 pid=0
+12-17 03:17:08.486   521  2412 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10193 => denied (145 us)
+12-17 03:17:08.525  1436  1442 I .gms.persistent: Background young concurrent copying GC freed 260997(10MB) AllocSpace objects, 3(60KB) LOS objects, 34% free, 19MB/29MB, paused 13us,14us total 126.243ms
+12-17 03:17:08.527  5067  5067 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.PinGateActivity@69b165e in: STOPPED
+12-17 03:17:08.527  5067  5067 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.edjo.reminder.PinGateActivity@69b165e
+12-17 03:17:08.528  5067  5067 D AutofillManager: onActivityFinishing(): calling cancelLocked()
+12-17 03:17:08.528  5067  5067 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.PinGateActivity@69b165e in: DESTROYED
+12-17 03:17:08.530  1784  2448 I A       : #enqueuePeriodicJob: running = false
+12-17 03:17:08.528  5067  5067 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-17 03:17:08.531  5067  5067 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@357e0c7
+12-17 03:17:08.531  5067  5104 I TestRunner: finished: wrongPinIsRejectedAndRightPinRecordsTheApproval(com.edjo.reminder.ApprovalFlowTest)

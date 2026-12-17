@@ -1,0 +1,98 @@
+12-17 03:17:01.662  5067  5104 I TestRunner: started: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)
+12-17 03:17:01.687   832   901 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 03:17:01.738   832   832 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-17 03:17:01.802  1555  1792 E PhenotypeModule: PhenotypeModule.handlePhenotypeConfigurationUpdates():268 Get empty configurations.
+12-17 03:17:01.802  1555  1792 I PhenotypeModule: PhenotypeModule.lambda$fetchAndUpdate$2():220 fetchAndUpdate() : Success, hasFlags=false, fetchStatus=2026-12-17 03:17:01{reason=2, isFullFetch=false, success=true, isEmpty=true, isDelta=false, fetchedFlagsCount=0, deletedFlagsCount=0, updatedFlagsCount=0, totalTime=466}
+12-17 03:17:01.808  1091  1091 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=117040000000, downTime=117040000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 03:17:01.821  1091  1091 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=117040000000, downTime=117040000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 03:17:01.821  1091  1091 D TaplTarget: Opening options popup on key up
+12-17 03:17:01.848   832   845 W ndroid.systemui: Cleared Reference was only reachable from finalizer (only reported once)
+12-17 03:17:01.901   521   521 D FlashNotifController: requestStartFlashNotification
+12-17 03:17:01.901   521   521 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 03:17:01.901   521   521 D FlashNotifController: Flash notification is disabled
+12-17 03:17:01.915  1698  2092 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 03:17:01.915  1698  2092 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 03:17:01.940   832   845 I ndroid.systemui: Background young concurrent copying GC freed 214652(11MB) AllocSpace objects, 21(548KB) LOS objects, 38% free, 19MB/31MB, paused 296.885ms,26us total 618.687ms
+12-17 03:17:01.949   832   832 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-17 03:17:01.949   832   832 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-17 03:17:01.950   832   832 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-17 03:17:02.025  4618  4649 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10130; state: ENABLED
+12-17 03:17:02.121   469  3238 D NuPlayerDriver: NuPlayerDriver(0x7888b28f9d50) created, clientPid(832)
+12-17 03:17:02.129  1436  3093 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService finished executing. cause:5 result: 1 elapsed_millis: 981 uptime_millis: 981 exec_start_elapsed_seconds: 116 [CONTEXT service_id=218 ]
+12-17 03:17:02.138   136   136 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 03:17:02.139   469  3238 D MediaPlayerService: OMX service is not available
+12-17 03:17:02.171   832   832 I ImeTracker: com.android.systemui:cce59509: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-17 03:17:02.171   832   832 I ImeTracker: com.android.systemui:cce59509: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-17 03:17:02.218  1091  1878 D EGL_emulation: app_time_stats: avg=44.92ms min=26.79ms max=79.84ms count=21
+12-17 03:17:02.220  1436  1525 W BpBinder: Large outgoing transaction of 323636 bytes, interface descriptor , code 4
+12-17 03:17:02.221   832   832 I ImeTracker: com.android.systemui:18b71518: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-17 03:17:02.226   832   832 I ImeTracker: com.android.systemui:18b71518: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-17 03:17:02.279  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
+12-17 03:17:02.279  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
+12-17 03:17:02.279  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag bindle_flags__bloblobber_blob to integer.
+12-17 03:17:02.280  1784  2329 W A       : Can't format flag bindle_flags__velour_jar to integer.
+12-17 03:17:02.284  5067  5104 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 03:17:02.348  1436  4888 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:02.406  1784  2341 I A       : Refusing EXCLUSIVE task 24, it is already pending. Try again in 307 seconds.
+12-17 03:17:02.415  1784  2319 I FedAssExpListener: Fed-ass not supported for signed out users.
+12-17 03:17:02.417  1688  2024 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-17 03:17:02.443  1784  2319 I FedAssExpListener: Successfully processed experiments changed.
+12-17 03:17:02.451  1436  4888 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:02.454  1436  4888 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:02.455  1436  4888 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:02.479   832   832 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 03:17:02.481  1784  2343 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-17 03:17:02.487  1436  4888 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:02.488  1436  4888 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:02.490  1436  4888 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:02.499  1436  4888 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:02.502   832   905 D EGL_emulation: app_time_stats: avg=1070.20ms min=506.57ms max=1633.83ms count=2
+12-17 03:17:02.514   469  5196 D GenericSource: FileSource remote
+12-17 03:17:02.556   832   859 I OpenGLRenderer: Davey! duration=741ms; Flags=0, FrameTimelineVsyncId=5331, IntendedVsync=117060949073, Vsync=117410949059, InputEventId=0, HandleInputStart=117428673001, AnimationStart=117428673589, PerformTraversalsStart=117532764081, DrawStart=117763163526, FrameDeadline=117077615739, FrameInterval=117419357812, FrameStartTime=16666666, SyncQueued=117763525815, SyncStart=117781007172, IssueDrawCommandsStart=117781061065, SwapBuffers=117801342895, FrameCompleted=117819773958, DequeueBufferDuration=2641, QueueBufferDuration=152951, GpuCompleted=117819773958, SwapBuffersCompleted=117807051689, DisplayPresentTime=0, CommandSubmissionCompleted=117801342895,
+12-17 03:17:02.597  1784  2341 I OpaEligibilityChecker: send OpaEligibilityChange broadcast to CommonBroadcastReceiver
+12-17 03:17:02.654  2303  2303 W JobService: onNetworkChanged() not implemented in com.android.voicemail.impl.scheduling.TaskSchedulerJobService. Must override in a subclass.
+12-17 03:17:02.674  1699  1725 I FuseDaemon: Background concurrent copying GC freed 45706(2364KB) AllocSpace objects, 1(20KB) LOS objects, 49% free, 2513KB/5027KB, paused 13us,9us total 581.015ms
+12-17 03:17:02.757  1688  2024 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: Invalid input from icing corpus JSON flag.
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.checkLenient(JsonReader.java:840)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.nextInArray(JsonReader.java:615)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.peek(JsonReader.java:345)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at android.util.JsonReader.hasNext(JsonReader.java:321)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.k.c(PG:7)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.j.a(Unknown Source:2)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.search.core.i.r.run(PG:5)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at com.google.android.libraries.gsa.k.a.h.run(PG:2)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at com.google.android.libraries.i.ae.run(PG:1)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at com.google.android.libraries.i.k.run(PG:2)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at com.google.android.libraries.i.p.run(PG:4)
+12-17 03:17:02.797  1784  2341 W CorpusConfigHelper: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 03:17:02.882   521   521 D FlashNotifController: requestStartFlashNotification
+12-17 03:17:02.882   521   521 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 03:17:02.882   521   521 D FlashNotifController: Flash notification is disabled
+12-17 03:17:02.902  1698  2092 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 03:17:02.902  1698  2092 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 03:17:02.903  5067  5104 I TestRunner: finished: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)

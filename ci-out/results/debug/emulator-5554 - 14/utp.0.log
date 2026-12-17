@@ -1,0 +1,51 @@
+INFO: Constructing runner from config.
+INFO: Configuring Android Instrumentation driver: android_instrumentation_runtime {
+  instrumentation_info {
+    app_package: "com.edjo.reminder"
+    test_package: "com.edjo.reminder.test"
+    test_runner_class: "androidx.test.runner.AndroidJUnitRunner"
+  }
+  instrumentation_args {
+    args_map {
+      key: "additionalTestOutputDir"
+      value: "/sdcard/Android/media/com.edjo.reminder/additional_test_output"
+    }
+  }
+}
+am_instrument_timeout: 31536000
+
+INFO: No installables found in test fixture. Nothing to install.
+INFO: Installing [/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/apk/debug/app-debug.apk] on device emulator-5554.
+INFO: Installing [/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk] on device emulator-5554.
+INFO: Start logcat streaming.
+INFO: Running Android Instrumentation driver.
+INFO: Stop logcat streaming.
+INFO: Uninstalling com.edjo.reminder for device emulator-5554.
+INFO: Uninstalling com.edjo.reminder.test for device emulator-5554.
+INFO: Execute com.edjo.reminder.ApprovalFlowTest.silentSettingUsesTheSilentChannel: PASSED
+INFO: Execute com.edjo.reminder.ApprovalFlowTest.paymentNotificationHasTwoActionsAndASound: PASSED
+INFO: Execute com.edjo.reminder.ApprovalFlowTest.expiredPaymentHasNoButtons: PASSED
+INFO: Execute com.edjo.reminder.ApprovalFlowTest.approveWithoutPinRecordsTheApprovalAndSuggestsAPin: PASSED
+INFO: Execute com.edjo.reminder.ApprovalFlowTest.wrongPinIsRejectedAndRightPinRecordsTheApproval: PASSED
+INFO: Execute com.edjo.reminder.DeviceScreensTest.theDownloadsScreenDraws: PASSED
+SEVERE: Execute com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan: FAILED
+java.lang.AssertionError: java.lang.AssertionError: no cyan eye pixels in the face area: the face did not draw. band 12%-55%: lit=117746 cyan-ish=3106 sample=null brightestSum=738 size=1080x2340
+at org.junit.Assert.fail(Assert.java:89)
+at org.junit.Assert.assertTrue(Assert.java:42)
+at com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan(DeviceScreensTest.kt:170)
+
+java.lang.AssertionError: no cyan eye pixels in the face area: the face did not draw. band 12%-55%: lit=117746 cyan-ish=3106 sample=null brightestSum=738 size=1080x2340
+at org.junit.Assert.fail(Assert.java:89)
+at org.junit.Assert.assertTrue(Assert.java:42)
+at com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan(DeviceScreensTest.kt:170)
+INFO: Execute com.edjo.reminder.DeviceScreensTest.thePaymentNotificationCarriesEdjosMarkAndCyan: PASSED
+INFO: Execute com.edjo.reminder.DeviceScreensTest.theVoicesScreenDraws: PASSED
+INFO: Execute com.edjo.reminder.DeviceScreensTest.theHomeScreenDrawsOnADevice: PASSED
+INFO: Execute com.edjo.reminder.DownloadFlowTest.anApkDownloadsAndLands: PASSED
+INFO: Execute com.edjo.reminder.DownloadFlowTest.aTwoMegabyteFileDownloadsWhole: PASSED
+INFO: Execute com.edjo.reminder.DownloadFlowTest.aPdfDownloadsAndLands: PASSED
+INFO: Execute com.edjo.reminder.DownloadFlowTest.aMissingFileFailsAndIsRecordedAsASourceProblem: PASSED
+INFO: Execute com.edjo.reminder.DownloadFlowTest.anMp4DownloadsAndLands: PASSED
+INFO: Execute com.edjo.reminder.DownloadFlowTest.aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued: PASSED
+INFO: Execute com.edjo.reminder.DownloadFlowTest.anEmptyBodyIsNotReportedAsAFinishedFile: PASSED
+INFO: Execute com.edjo.reminder.DownloadFlowTest.anMp3DownloadsAndLands: PASSED

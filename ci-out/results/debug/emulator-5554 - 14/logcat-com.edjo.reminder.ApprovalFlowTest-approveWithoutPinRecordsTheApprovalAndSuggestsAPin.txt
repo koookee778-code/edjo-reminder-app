@@ -1,0 +1,57 @@
+12-17 03:17:02.906  5067  5104 I TestRunner: started: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
+12-17 03:17:03.063  1436  2967 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService started execution. cause:5 exec_start_elapsed_seconds: 117 [CONTEXT service_id=218 ]
+12-17 03:17:03.089  1484  3593 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+12-17 03:17:03.129  1484  1585 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+12-17 03:17:03.130  1091  1091 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=118423000000, downTime=118423000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 03:17:03.131  1484  4833 W Icing   : No valid account for uploading user actions
+12-17 03:17:03.133  1091  1091 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=118423000000, downTime=118423000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 03:17:03.134  1091  1091 D TaplTarget: Opening options popup on key up
+12-17 03:17:03.146   521  1769 I MediaFocusControl: requestAudioFocus() from uid/pid 10165/832 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@fd3f7e4 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
+12-17 03:17:03.157   521  1769 I AudioService.FadeOutManager: unfadeOutUid() uid:10165
+12-17 03:17:03.173  1484  4833 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-17 03:17:03.181  1484  4833 W Icing   : No valid account for uploading user actions
+12-17 03:17:03.220  1091  1878 D EGL_emulation: app_time_stats: avg=47.69ms min=12.44ms max=93.53ms count=18
+12-17 03:17:03.224  1436  4888 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:03.239  1436  4888 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:03.240  1436  4888 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:03.243  1436  4888 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:03.243  1436  4888 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:03.244  1436  4888 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:03.246  1436  4888 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:03.246  1436  4888 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:03.323  1784  2305 W earchbox:search: Long monitor contention with owner Blocking Thread #2 (2309) at void com.google.android.apps.gsa.j.d.d(com.google.android.apps.gsa.j.c)(PG:16) waiters=0 in void com.google.android.apps.gsa.j.d.d(com.google.android.apps.gsa.j.c) for 133ms
+12-17 03:17:03.328   832   950 I OpenGLRenderer: Davey! duration=1079ms; Flags=1, FrameTimelineVsyncId=5435, IntendedVsync=117544282387, Vsync=117777615711, InputEventId=0, HandleInputStart=117881446168, AnimationStart=117881446804, PerformTraversalsStart=117893704719, DrawStart=118505774675, FrameDeadline=117560949053, FrameInterval=117785031199, FrameStartTime=16666666, SyncQueued=118600277758, SyncStart=118600590020, IssueDrawCommandsStart=118600814987, SwapBuffers=118600938895, FrameCompleted=118624544301, DequeueBufferDuration=4391, QueueBufferDuration=2147152, GpuCompleted=118622804570, SwapBuffersCompleted=118624544301, DisplayPresentTime=0, CommandSubmissionCompleted=118600938895,
+12-17 03:17:03.333   832   832 I Choreographer: Skipped 43 frames!  The application may be doing too much work on its main thread.
+12-17 03:17:03.386   832   950 I OpenGLRenderer: Davey! duration=1115ms; Flags=1, FrameTimelineVsyncId=5435, IntendedVsync=117544282387, Vsync=117777615711, InputEventId=0, HandleInputStart=117881446168, AnimationStart=117881446804, PerformTraversalsStart=117893704719, DrawStart=118630066961, FrameDeadline=117844282375, FrameInterval=117785031199, FrameStartTime=16666666, SyncQueued=118630137662, SyncStart=118633724685, IssueDrawCommandsStart=118633773031, SwapBuffers=118639431892, FrameCompleted=118663662355, DequeueBufferDuration=2240, QueueBufferDuration=146911, GpuCompleted=118663662355, SwapBuffersCompleted=118649351469, DisplayPresentTime=0, CommandSubmissionCompleted=118639431892,
+12-17 03:17:03.438  1784  1811 I earchbox:search: JIT allocated 57KB for compiled code of java.lang.Object com.google.android.apps.gsa.binaries.velvet.app.amm.h()
+12-17 03:17:03.458  1484  4833 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-17 03:17:03.497  1436  3520 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:03.498  1436  3520 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:03.507  1436  3520 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:03.509  4228  4380 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@c1a43e2
+12-17 03:17:03.509  4228  4380 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@ff997cd
+12-17 03:17:03.509  4228  4325 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-17 03:17:03.509  4228  4325 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-17 03:17:03.510  4228  4228 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.icing.mdd#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+12-17 03:17:03.511  1436  3520 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:03.511  1436  3520 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 03:17:03.511  1436  3520 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 03:17:03.512  1436  3520 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:03.512  1436  3520 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 03:17:03.523  4228  4405 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@67ef385
+12-17 03:17:03.529  4228  4617 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.notifications.platform#com.google.android.apps.messaging
+12-17 03:17:03.558   521   530 I system_server: Background young concurrent copying GC freed 560788(23MB) AllocSpace objects, 42(816KB) LOS objects, 45% free, 28MB/51MB, paused 214us,49us total 230.806ms
+12-17 03:17:03.563  5067  5104 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 03:17:03.596  1436  4849 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 03:17:03.597  1436  3520 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 03:17:03.599  1436  3520 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 03:17:03.610  1436  3520 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 03:17:03.612  4228  4405 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@18d00e8
+12-17 03:17:03.630  4228  4228 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.messaging.auto#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+12-17 03:17:03.647  1436  3520 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 03:17:03.655  4228  4615 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-17 03:17:03.657  1784  2909 W earchbox:search: Long monitor contention with owner Blocking Thread #2 (2309) at void com.google.android.apps.gsa.j.d.d(com.google.android.apps.gsa.j.c)(PG:16) waiters=1 in void com.google.android.apps.gsa.j.d.d(com.google.android.apps.gsa.j.c) for 492ms
+12-17 03:17:03.659  1784  1784 W earchbox:search: Long monitor contention with owner Blocking Thread #20 (2909) at void com.google.android.apps.gsa.tasks.t.c()(PG:8) waiters=0 in com.google.common.util.concurrent.cw com.google.android.apps.gsa.tasks.w.b(com.google.android.apps.gsa.tasks.cn, com.google.android.apps.gsa.tasks.aq, com.google.android.apps.gsa.tasks.ag) for 405ms
+12-17 03:17:03.659  1784  1784 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
+12-17 03:17:03.706   469  5186 I GenericSource: start
+12-17 03:17:03.712  5067  5104 I TestRunner: finished: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
