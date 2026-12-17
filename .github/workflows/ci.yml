@@ -42,6 +42,24 @@ jobs:
       - name: Assemble the debug APK
         run: gradle assembleDebug --no-daemon --stacktrace
 
+      - name: Warm Robolectric's Android SDK jar
+        run: |
+          # The unit suite runs the real Android framework through Robolectric, which fetches one
+          # large jar at test time. That fetch is what made the suite fail on some runs and pass on
+          # others; fetch it here, with retries, before any test starts.
+          DIR="$HOME/.m2/repository/org/robolectric/android-all-instrumented/13-robolectric-9030017-i6"
+          JAR="$DIR/android-all-instrumented-13-robolectric-9030017-i6.jar"
+          URL="https://repo1.maven.org/maven2/org/robolectric/android-all-instrumented/13-robolectric-9030017-i6/android-all-instrumented-13-robolectric-9030017-i6.jar"
+          mkdir -p "$DIR"
+          for attempt in 1 2 3 4 5; do
+            if [ -s "$JAR" ]; then break; fi
+            echo "fetch attempt $attempt"
+            curl -fsSL --retry 3 --retry-delay 3 --max-time 300 -o "$JAR" "$URL" || true
+            sleep 5
+          done
+          ls -l "$DIR" || true
+          test -s "$JAR"
+
       - name: JVM tests
         run: gradle testDebugUnitTest --no-daemon --stacktrace
 
