@@ -1,90 +1,48 @@
-12-17 06:09:59.712  5293  5336 I TestRunner: started: anEmptyBodyIsNotReportedAsAFinishedFile(com.edjo.reminder.DownloadFlowTest)
-12-17 06:09:59.724  5293  5336 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 06:09:59.760  5293  5336 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
-12-17 06:09:59.831   335  6792 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
-12-17 06:09:59.845   834   834 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@3dd4817
-12-17 06:09:59.846   834   834 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@e913496
-12-17 06:09:59.846   834   834 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@9f8e404
-12-17 06:09:59.847   834   834 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@38a7ded
-12-17 06:09:59.847   834   834 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@34b230f
-12-17 06:09:59.847   834   834 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@a22406e
-12-17 06:09:59.850   834   898 D ControlsListingControllerImpl: Unsubscribing callback
-12-17 06:09:59.851   834   898 D ControlsListingControllerImpl: Unsubscribing callback
-12-17 06:09:59.851   834   898 D ControlsListingControllerImpl: Unsubscribing callback
-12-17 06:09:59.928  5293  5302 I m.edjo.reminder: Background concurrent copying GC freed 46106(4802KB) AllocSpace objects, 9(2604KB) LOS objects, 49% free, 6472KB/12MB, paused 24us,9us total 191.171ms
-12-17 06:09:59.940   475  5644 D BufferPoolAccessor2.0: bufferpool2 0x7437d590b378 : 0(0 size) total buffers - 0(0 size) used buffers - 42/49 (recycle/alloc) - 7/96 (fetch/transfer)
-12-17 06:09:59.940   475  5644 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
-12-17 06:09:59.941   481   832 D BufferPoolAccessor2.0: bufferpool2 0x7f1ddda57978 : 0(0 size) total buffers - 0(0 size) used buffers - 42/46 (recycle/alloc) - 4/45 (fetch/transfer)
-12-17 06:09:59.941   481   832 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
-12-17 06:10:00.027  1984  6757 D DownloadManager: [5] Finished with status SUCCESS
-12-17 06:10:00.072  1647  1989 I AiAiEcho: Predicting[0]:
-12-17 06:10:00.072  1647  1989 I AiAiEcho: EchoTargets:
-12-17 06:10:00.072  1647  1989 I AiAiEcho: Filtered by AiAi flag check:
-12-17 06:10:00.073  1647  1989 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
-12-17 06:10:00.073  1647  1989 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
-12-17 06:10:00.083   834   834 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
-12-17 06:10:00.088  5374  5998 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 543 uptime_millis: 543 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
-12-17 06:10:00.089   834   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 06:10:00.117  1984  6795 D DownloadManager: [19] Starting
-12-17 06:10:00.123   834   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 06:10:00.127  1720  2306 W BlobLobber: Not processing download id 5, not a BlobLobber blob
-12-17 06:10:00.127  1720  2306 W BlobLobber: Notification for download id 5 which we didn't know or failed
-12-17 06:10:00.165  1720  1720 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task ZIP_DOWNLOAD_PROCESSOR.
-12-17 06:10:00.167  1720  2073 I ModelDnldProcssHelpr: #handleDownloadComplete, downloadId=5
-12-17 06:10:00.168  1720  2073 E ModelDnldProcssHelpr: pending download info for pending_hotword_model_download_info is null
-12-17 06:10:00.168  1720  2073 E ModelDnldProcssHelpr: pending download info for pending_xgoogle_hotword_model_download_info is null
-12-17 06:10:00.180   335  6796 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10087 0}
-12-17 06:10:00.181  1984  6795 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10192
-12-17 06:10:00.188  5293  6791 D TrafficStats: tagSocket(92) with statsTag=0xffffffff, statsUid=-1
-12-17 06:10:00.192   335  6799 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
-12-17 06:10:00.204  1650  1974 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 06:10:00.220  1720  2102 I ZipDownloadProcessorTsk: cacheDestination: /data/user/0/com.google.android.googlequicksearchbox/app_g3_models/en-US.zip
-12-17 06:10:00.262  1647  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 06:10:00.264  1647  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 06:10:00.278  5374  5545 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService started execution. cause:5 exec_start_elapsed_seconds: 171 [CONTEXT service_id=218 ]
-12-17 06:10:00.297   834   900 D EGL_emulation: app_time_stats: avg=146.85ms min=41.68ms max=356.88ms count=7
-12-17 06:10:00.297  1984  6795 D DownloadManager: [19] Finished with status SUCCESS
-12-17 06:10:00.369  5389  5389 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
-12-17 06:10:00.370  5389  5389 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalApiService }
-12-17 06:10:00.373  1650  1677 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 06:10:00.376  1650  6800 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 06:10:00.377  1650  1677 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.soundpicker. Reason: owner_package_changed:/storage/emulated/0/Download/فاضي.pdf
-12-17 06:10:00.385  1647  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 06:10:00.386  1647  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 06:10:00.391  1984  1984 D DownloadManager: onStopJob id=19, reason=cancel() called by app, callingUid=10087 uid=10087 jobId=19
-12-17 06:10:00.395  1984  2038 V DownloadManager: Deleting /storage/emulated/0/Download/فاضي.pdf via provider delete
-12-17 06:10:00.416  1650  1974 I MediaProvider: Deleted 0 0 0 0 0 0 1 items on external_primary due to com.android.soundpicker
-12-17 06:10:00.433  1650  1895 E StorageManager: Failed to open /storage/emulated/0/Download/فاضي.pdf to set project id.: No such file or directory
-12-17 06:10:00.434  1650  1895 W MediaProvider: Failed to update quota type for /storage/emulated/0/Download/فاضي.pdf
-12-17 06:10:00.434  1650  1895 W MediaProvider: java.io.IOException: Failed to update quota type for /storage/emulated/0/Download/فاضي.pdf
-12-17 06:10:00.434  1650  1895 W MediaProvider: 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2551)
-12-17 06:10:00.434  1650  1895 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:882)
-12-17 06:10:00.434  1650  1895 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:857)
-12-17 06:10:00.434  1650  1895 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(MediaProvider.java:0)
-12-17 06:10:00.434  1650  1895 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.lambda$onUpdate$1(MediaProvider.java:956)
-12-17 06:10:00.434  1650  1895 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.$r8$lambda$d1oamlpYRGmLAqSobOWu_Cv09p8(MediaProvider.java:0)
-12-17 06:10:00.434  1650  1895 W MediaProvider: 	at com.android.providers.media.MediaProvider$5$$ExternalSyntheticLambda2.run(R8$$SyntheticClass:0)
-12-17 06:10:00.434  1650  1895 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:958)
-12-17 06:10:00.434  1650  1895 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
-12-17 06:10:00.434  1650  1895 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:205)
-12-17 06:10:00.434  1650  1895 W MediaProvider: 	at android.os.Looper.loop(Looper.java:294)
-12-17 06:10:00.434  1650  1895 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
-12-17 06:10:00.440  1650  1895 W MediaProvider: Failed to update quota for uri: content://media/external_primary/file/1000000029
-12-17 06:10:00.440  1650  1895 W MediaProvider: java.io.FileNotFoundException: No item at content://media/external_primary/file/1000000029
-12-17 06:10:00.440  1650  1895 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForSingleItem(MediaProvider.java:8574)
-12-17 06:10:00.440  1650  1895 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForDataFile(MediaProvider.java:8514)
-12-17 06:10:00.440  1650  1895 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForDataFile(MediaProvider.java:8506)
-12-17 06:10:00.440  1650  1895 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:844)
-12-17 06:10:00.440  1650  1895 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(MediaProvider.java:0)
-12-17 06:10:00.440  1650  1895 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.lambda$onUpdate$1(MediaProvider.java:956)
-12-17 06:10:00.440  1650  1895 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.$r8$lambda$d1oamlpYRGmLAqSobOWu_Cv09p8(MediaProvider.java:0)
-12-17 06:10:00.440  1650  1895 W MediaProvider: 	at com.android.providers.media.MediaProvider$5$$ExternalSyntheticLambda2.run(R8$$SyntheticClass:0)
-12-17 06:10:00.440  1650  1895 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:958)
-12-17 06:10:00.440  1650  1895 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
-12-17 06:10:00.440  1650  1895 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:205)
-12-17 06:10:00.440  1650  1895 W MediaProvider: 	at android.os.Looper.loop(Looper.java:294)
-12-17 06:10:00.440  1650  1895 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
-12-17 06:10:00.445  5374  5998 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 171 [CONTEXT service_id=218 ]
-12-17 06:10:00.459  1650  1677 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/فاضي.pdf: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/فاضي.pdf
-12-17 06:10:00.459  1650  1677 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
-12-17 06:10:00.479  5293  5336 I TestRunner: finished: anEmptyBodyIsNotReportedAsAFinishedFile(com.edjo.reminder.DownloadFlowTest)
+12-17 06:36:45.403  5802  5826 I TestRunner: started: anEmptyBodyIsNotReportedAsAFinishedFile(com.edjo.reminder.DownloadFlowTest)
+12-17 06:36:45.408  5802  5826 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 06:36:45.441  5802  5826 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-17 06:36:45.470   336  7018 I resolv  : GetHostByAddrHandler::run: {101 101 101 983141 10192 0}
+12-17 06:36:45.529  6144  6871 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 187 [CONTEXT service_id=218 ]
+12-17 06:36:45.532  6144  6871 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 101 uptime_millis: 101 exec_start_elapsed_seconds: 187 [CONTEXT service_id=218 ]
+12-17 06:36:45.638  1747  5284 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_HEAD_SUGGEST
+12-17 06:36:45.638  1747  5284 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_HEAD_SUGGEST
+12-17 06:36:45.670  2077  7019 D DownloadManager: [19] Starting
+12-17 06:36:45.724   336  7020 I resolv  : GetAddrInfoHandler::run: {101 983141 101 983141 10087 0}
+12-17 06:36:45.725  2077  7019 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10192
+12-17 06:36:45.735  5802  7017 D TrafficStats: tagSocket(99) with statsTag=0xffffffff, statsUid=-1
+12-17 06:36:45.748   336  7023 I resolv  : GetHostByAddrHandler::run: {101 101 101 983141 10192 0}
+12-17 06:36:45.754  1698  3192 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 06:36:45.773   837   903 D EGL_emulation: app_time_stats: avg=257.65ms min=135.78ms max=355.66ms count=5
+12-17 06:36:45.875  1689  2130 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 06:36:45.876  1689  2130 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 06:36:45.921  1689  2130 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 06:36:45.925  1689  2130 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 06:36:45.933   837   846 I ndroid.systemui: NativeAlloc concurrent copying GC freed 280216(16MB) AllocSpace objects, 4(80KB) LOS objects, 49% free, 20MB/40MB, paused 31us,42us total 822.236ms
+12-17 06:36:46.013  2077  7019 D DownloadManager: [19] Finished with status SUCCESS
+12-17 06:36:46.036   837   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 06:36:46.044  6144  6300 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 187 [CONTEXT service_id=218 ]
+12-17 06:36:46.084  6144  6339 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 57 uptime_millis: 57 exec_start_elapsed_seconds: 187 [CONTEXT service_id=218 ]
+12-17 06:36:46.098  1747  5275 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_BISTO
+12-17 06:36:46.099  1747  5275 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_BISTO
+12-17 06:36:46.149   837   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 06:36:46.184  1698  1750 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 06:36:46.227   342  5999 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 549440
+12-17 06:36:46.228  1698  1750 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.soundpicker. Reason: owner_package_changed:/storage/emulated/0/Download/فاضي.pdf
+12-17 06:36:46.316   521   521 D FlashNotifController: requestStartFlashNotification
+12-17 06:36:46.316   521   521 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 06:36:46.316   521   521 D FlashNotifController: Flash notification is disabled
+12-17 06:36:46.322  1689  2130 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 06:36:46.325  1689  2130 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 06:36:46.354  2077  2077 D DownloadManager: onStopJob id=19, reason=cancel() called by app, callingUid=10087 uid=10087 jobId=19
+12-17 06:36:46.360  2077  2141 V DownloadManager: Deleting /storage/emulated/0/Download/فاضي.pdf via provider delete
+12-17 06:36:46.393  1698  1750 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/فاضي.pdf: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/فاضي.pdf
+12-17 06:36:46.454   477   835 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-17 06:36:46.456   470  4996 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-17 06:36:46.457  1698  1750 I MediaProvider: Deleted 0 0 0 0 0 0 1 items on external_primary due to scan triggered by reason: REASON_DEMAND
+12-17 06:36:46.458  1698  1750 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 66ms, 0 inserts 0 updates 1 deletes
+12-17 06:36:46.466  1698  3192 I MediaProvider: Deleted 0 0 0 0 0 0 1 items on external_primary due to com.android.soundpicker
+12-17 06:36:46.474  1698  1750 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/فاضي.pdf: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/فاضي.pdf
+12-17 06:36:46.478  1698  1750 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 5ms, 0 inserts 0 updates 0 deletes
+12-17 06:36:46.489   837   903 D EGL_emulation: app_time_stats: avg=104.48ms min=25.98ms max=222.42ms count=11
+12-17 06:36:46.509   837   837 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-17 06:36:46.513  5802  5826 I TestRunner: finished: anEmptyBodyIsNotReportedAsAFinishedFile(com.edjo.reminder.DownloadFlowTest)
