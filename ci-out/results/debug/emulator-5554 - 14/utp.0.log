@@ -19,6 +19,7 @@ INFO: Installing [/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-
 INFO: Installing [/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk] on device emulator-5554.
 INFO: Start logcat streaming.
 INFO: Running Android Instrumentation driver.
+WARNING: Failed to retrieve logcat for some test cases. We retrieved logcat for 10 test cases out of 11 tests.
 INFO: Stop logcat streaming.
 INFO: Uninstalling com.edjo.reminder for device emulator-5554.
 INFO: Uninstalling com.edjo.reminder.test for device emulator-5554.
@@ -32,11 +33,4 @@ INFO: Execute com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInC
 INFO: Execute com.edjo.reminder.DeviceScreensTest.thePaymentNotificationCarriesEdjosMarkAndCyan: PASSED
 INFO: Execute com.edjo.reminder.DeviceScreensTest.theVoicesScreenDraws: PASSED
 INFO: Execute com.edjo.reminder.DeviceScreensTest.theHomeScreenDrawsOnADevice: PASSED
-INFO: Execute com.edjo.reminder.DownloadFlowTest.anApkDownloadsAndLands: PASSED
-INFO: Execute com.edjo.reminder.DownloadFlowTest.aTwoMegabyteFileDownloadsWhole: PASSED
-INFO: Execute com.edjo.reminder.DownloadFlowTest.aPdfDownloadsAndLands: PASSED
-INFO: Execute com.edjo.reminder.DownloadFlowTest.aMissingFileFailsAndIsRecordedAsASourceProblem: PASSED
-INFO: Execute com.edjo.reminder.DownloadFlowTest.anMp4DownloadsAndLands: PASSED
-INFO: Execute com.edjo.reminder.DownloadFlowTest.aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued: PASSED
-INFO: Execute com.edjo.reminder.DownloadFlowTest.anEmptyBodyIsNotReportedAsAFinishedFile: PASSED
-INFO: Execute com.edjo.reminder.DownloadFlowTest.anMp3DownloadsAndLands: PASSED
+SEVERE: Execute com.edjo.reminder.DownloadFlowTest.anApkDownloadsAndLands: FAILED
