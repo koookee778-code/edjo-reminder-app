@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.edjo.reminder.PinHashTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T03:35:47" hostname="runnervm5g69j" time="0.146">
+  <properties/>
+  <testcase name="acceptsFourToEightDigitsOnly" classname="com.edjo.reminder.PinHashTest" time="0.001"/>
+  <testcase name="hashIsStableForSameSaltAndDifferentAcrossSalts" classname="com.edjo.reminder.PinHashTest" time="0.059"/>
+  <testcase name="verifyAcceptsOnlyTheRightPin" classname="com.edjo.reminder.PinHashTest" time="0.057"/>
+  <testcase name="emptySaltOrHashNeverVerifies" classname="com.edjo.reminder.PinHashTest" time="0.014"/>
+  <testcase name="hashNeverEqualsThePin" classname="com.edjo.reminder.PinHashTest" time="0.015"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

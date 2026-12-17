@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.edjo.reminder.FaceScreenRenderTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-17T03:35:47" hostname="runnervm5g69j" time="0.173">
+  <properties/>
+  <testcase name="drawTheContentStates" classname="com.edjo.reminder.FaceScreenRenderTest" time="0.073"/>
+  <testcase name="drawTheScreenStates" classname="com.edjo.reminder.FaceScreenRenderTest" time="0.1"/>
+  <system-out><![CDATA[wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-content-card.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-content-picture.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-idle.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-thinking.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-listen.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-speaking.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-loading.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-file_open.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-reading.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-browsing.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-done.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-error.png
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

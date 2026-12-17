@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.edjo.reminder.FaceCompareRenderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T03:34:38" hostname="runnervm5g69j" time="67.815">
+  <properties/>
+  <testcase name="renderTheRestingFace" classname="com.edjo.reminder.FaceCompareRenderTest" time="67.815"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Exception in thread "SDK 33 Main Thread @coroutine#4" java.lang.OutOfMemoryError: Java heap space
+	at _COROUTINE._BOUNDARY._(CoroutineDebugging.kt:42)
+	at androidx.compose.runtime.PausableMonotonicFrameClock.withFrameNanos(PausableMonotonicFrameClock.kt:63)
+	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2.invokeSuspend(Recomposer.kt:551)
+	at androidx.compose.runtime.Recomposer$recompositionRunner$2$3.invokeSuspend(Recomposer.kt:1004)
+	at androidx.compose.runtime.Recomposer$recompositionRunner$2.invokeSuspend(Recomposer.kt:1003)
+	at androidx.compose.ui.platform.WindowRecomposer_androidKt$createLifecycleAwareWindowRecomposer$2$onStateChanged$1.invokeSuspend(WindowRecomposer.android.kt:394)
+	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.runtime.PausableMonotonicFrameClock@7506e9cb, androidx.compose.ui.platform.MotionDurationScaleImpl@10be9d39, CoroutineId(1), "coroutine#1":StandaloneCoroutine{Cancelling}@380a98e4, AndroidUiDispatcher@706f0943]
+Caused by: java.lang.OutOfMemoryError: Java heap space
+	at java.base/java.util.Arrays.copyOf(Arrays.java:3481)
+	at java.base/java.util.ArrayDeque.grow(ArrayDeque.java:149)
+	at java.base/java.util.ArrayDeque.addLast(ArrayDeque.java:307)
+	at java.base/java.util.ArrayDeque.offerLast(ArrayDeque.java:352)
+	at java.base/java.util.ArrayDeque.offer(ArrayDeque.java:508)
+	at org.robolectric.shadows.ShadowTrace.endSection(ShadowTrace.java:75)
+	at java.base/java.lang.invoke.DirectMethodHandle$Holder.invokeStatic(DirectMethodHandle$Holder)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007a818c25c400.guardWithCatch(LambdaForm$MH)
+	at java.base/java.lang.invoke.DelegatingMethodHandle$Holder.delegate(DelegatingMethodHandle$Holder)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007a818c25d400.guard(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007a818c25d800.linkToCallSite(LambdaForm$MH)
+	at android.os.Trace.endSection(Trace.java)
+	at androidx.compose.runtime.Trace.endSection(ActualAndroid.android.kt:36)
+	at androidx.compose.runtime.CompositionImpl.applyChangesInLocked(Composition.kt:1916)
+	at androidx.compose.runtime.CompositionImpl.applyChanges(Composition.kt:1005)
+	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$1.invoke(Recomposer.kt:639)
+	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$1.invoke(Recomposer.kt:551)
+	at androidx.compose.ui.platform.AndroidUiFrameClock$withFrameNanos$2$callback$1.doFrame(AndroidUiFrameClock.android.kt:41)
+	at androidx.compose.ui.platform.AndroidUiDispatcher.performFrameDispatch(AndroidUiDispatcher.android.kt:109)
+	at androidx.compose.ui.platform.AndroidUiDispatcher.access$performFrameDispatch(AndroidUiDispatcher.android.kt:41)
+	at androidx.compose.ui.platform.AndroidUiDispatcher$dispatchCallback$1.doFrame(AndroidUiDispatcher.android.kt:69)
+	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1229)
+	at java.base/java.lang.invoke.LambdaForm$DMH/0x00007a818c26bc00.invokeSpecial(LambdaForm$DMH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007a818c34e400.guardWithCatch(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007a818c327000.delegate(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007a818c34fc00.guard(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007a818c350000.linkToCallSite(LambdaForm$MH)
+	at android.view.Choreographer$CallbackRecord.run(Choreographer.java)
+	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1239)
+	at java.base/java.lang.invoke.LambdaForm$DMH/0x00007a818c18d400.invokeSpecial(LambdaForm$DMH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007a818c1a2400.guardWithCatch(LambdaForm$MH)
+	at java.base/java.lang.invoke.DelegatingMethodHandle$Holder.delegate(DelegatingMethodHandle$Holder)
+]]></system-err>
+</testsuite>

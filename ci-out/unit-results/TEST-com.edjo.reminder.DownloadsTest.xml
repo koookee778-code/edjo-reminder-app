@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.edjo.reminder.DownloadsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T03:34:38" hostname="runnervm5g69j" time="0.097">
+  <properties/>
+  <testcase name="theDownloadNotificationShowsRealProgressOnAHeadsUpChannel" classname="com.edjo.reminder.DownloadsTest" time="0.022"/>
+  <testcase name="aBrokenSourceSwitchesToTheAlternativeEdjoOffered" classname="com.edjo.reminder.DownloadsTest" time="0.023"/>
+  <testcase name="aDownloadIsRememberedWithItsStateAndSize" classname="com.edjo.reminder.DownloadsTest" time="0.02"/>
+  <testcase name="aFailureIsRetriedAndThenGivesUpHonestly" classname="com.edjo.reminder.DownloadsTest" time="0.016"/>
+  <testcase name="theDeviceFactsAreRealValues" classname="com.edjo.reminder.DownloadsTest" time="0.015"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

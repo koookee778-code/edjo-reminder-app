@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.edjo.reminder.RenderScreensTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-17T03:35:47" hostname="runnervm5g69j" time="2.198">
+  <properties/>
+  <testcase name="renderThePaymentNotificationBody" classname="com.edjo.reminder.RenderScreensTest" time="0.087"/>
+  <testcase name="renderTheSettingsTab" classname="com.edjo.reminder.RenderScreensTest" time="0.491"/>
+  <testcase name="renderProviderKeyScreen" classname="com.edjo.reminder.RenderScreensTest" time="0.28"/>
+  <testcase name="renderTheAppWithTheChatTab" classname="com.edjo.reminder.RenderScreensTest" time="0.253"/>
+  <testcase name="renderTheDownloadsTab" classname="com.edjo.reminder.RenderScreensTest" time="0.188"/>
+  <testcase name="renderTypedCodeGate" classname="com.edjo.reminder.RenderScreensTest" time="0.165"/>
+  <testcase name="renderTheChatWithFiles" classname="com.edjo.reminder.RenderScreensTest" time="0.186"/>
+  <testcase name="renderTheCallScreenWithEdjosFace" classname="com.edjo.reminder.RenderScreensTest" time="0.203"/>
+  <testcase name="renderFingerprintGate" classname="com.edjo.reminder.RenderScreensTest" time="0.144"/>
+  <testcase name="renderTheHomeTab" classname="com.edjo.reminder.RenderScreensTest" time="0.2"/>
+  <system-out><![CDATA[notification contentView is not built under Robolectric - the notification chrome needs a device
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/9-settings-tab.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/3-provider-key.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/5-app-chat-tab.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/8-downloads-tab.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/1-pin-gate.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/10-chat-files.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/6-call-face.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/2-fingerprint-gate.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/11-home-tab.png
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
