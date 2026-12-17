@@ -97,11 +97,18 @@ jobs:
           git checkout -B ci-evidence-ci origin/ci-evidence-ci 2>/dev/null || git checkout -B ci-evidence-ci
           git add -f ci-out
           git commit -m "unit evidence from run ${GITHUB_RUN_NUMBER}" || true
-          PUSH_RC=0
-          PUSH_OUT=$(git push origin ci-evidence-ci 2>&1) || PUSH_RC=$?
-          echo "$PUSH_OUT" | tail -5
+          # Two jobs publish in the same run, so the branch moves under us: rebase and retry instead of
+          # losing the evidence to a non-fast-forward rejection.
+          PUSH_RC=1
+          for attempt in 1 2 3; do
+            git fetch origin ci-evidence-ci >/dev/null 2>&1 || true
+            git pull --rebase origin ci-evidence-ci >/dev/null 2>&1 || true
+            if PUSH_OUT=$(git push origin HEAD:ci-evidence-ci 2>&1); then PUSH_RC=0; break; fi
+            echo "push attempt $attempt failed: $(echo "$PUSH_OUT" | tail -2 | tr '\n' ' ')"
+            sleep 4
+          done
           if [ $PUSH_RC -ne 0 ]; then
-            echo "::error::evidence push failed (rc=$PUSH_RC): $(echo "$PUSH_OUT" | tail -3 | tr '\n' ' ')"
+            echo "::error::evidence push failed after 3 attempts: $(echo "$PUSH_OUT" | tail -3 | tr '\n' ' ')"
           fi
           echo "::notice::evidence commit: $(git log -1 --oneline)"
           # publishing evidence must never decide whether the build passed
@@ -221,11 +228,18 @@ jobs:
           git checkout -B ci-evidence-ci origin/ci-evidence-ci 2>/dev/null || git checkout -B ci-evidence-ci
           git add -f ci-out
           git commit -m "instrumented evidence from run ${GITHUB_RUN_NUMBER}" || true
-          PUSH_RC=0
-          PUSH_OUT=$(git push origin ci-evidence-ci 2>&1) || PUSH_RC=$?
-          echo "$PUSH_OUT" | tail -5
+          # Two jobs publish in the same run, so the branch moves under us: rebase and retry instead of
+          # losing the evidence to a non-fast-forward rejection.
+          PUSH_RC=1
+          for attempt in 1 2 3; do
+            git fetch origin ci-evidence-ci >/dev/null 2>&1 || true
+            git pull --rebase origin ci-evidence-ci >/dev/null 2>&1 || true
+            if PUSH_OUT=$(git push origin HEAD:ci-evidence-ci 2>&1); then PUSH_RC=0; break; fi
+            echo "push attempt $attempt failed: $(echo "$PUSH_OUT" | tail -2 | tr '\n' ' ')"
+            sleep 4
+          done
           if [ $PUSH_RC -ne 0 ]; then
-            echo "::error::evidence push failed (rc=$PUSH_RC): $(echo "$PUSH_OUT" | tail -3 | tr '\n' ' ')"
+            echo "::error::evidence push failed after 3 attempts: $(echo "$PUSH_OUT" | tail -3 | tr '\n' ' ')"
           fi
           echo "::notice::evidence commit: $(git log -1 --oneline)"
           # publishing evidence must never decide whether the build passed
@@ -335,11 +349,18 @@ jobs:
           git checkout -B ci-evidence-ci origin/ci-evidence-ci 2>/dev/null || git checkout -B ci-evidence-ci
           git add -f ci-out
           git commit -m "screenshots from run ${GITHUB_RUN_NUMBER}" || true
-          PUSH_RC=0
-          PUSH_OUT=$(git push origin ci-evidence-ci 2>&1) || PUSH_RC=$?
-          echo "$PUSH_OUT" | tail -5
+          # Two jobs publish in the same run, so the branch moves under us: rebase and retry instead of
+          # losing the evidence to a non-fast-forward rejection.
+          PUSH_RC=1
+          for attempt in 1 2 3; do
+            git fetch origin ci-evidence-ci >/dev/null 2>&1 || true
+            git pull --rebase origin ci-evidence-ci >/dev/null 2>&1 || true
+            if PUSH_OUT=$(git push origin HEAD:ci-evidence-ci 2>&1); then PUSH_RC=0; break; fi
+            echo "push attempt $attempt failed: $(echo "$PUSH_OUT" | tail -2 | tr '\n' ' ')"
+            sleep 4
+          done
           if [ $PUSH_RC -ne 0 ]; then
-            echo "::error::evidence push failed (rc=$PUSH_RC): $(echo "$PUSH_OUT" | tail -3 | tr '\n' ' ')"
+            echo "::error::evidence push failed after 3 attempts: $(echo "$PUSH_OUT" | tail -3 | tr '\n' ' ')"
           fi
           echo "::notice::evidence commit: $(git log -1 --oneline)"
           # publishing evidence must never decide whether the build passed
