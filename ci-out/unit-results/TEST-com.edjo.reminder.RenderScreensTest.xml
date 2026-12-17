@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.RenderScreensTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-17T04:22:48" hostname="runnervm5g69j" time="2.377">
+<testsuite name="com.edjo.reminder.RenderScreensTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-17T04:49:41" hostname="runnervm5g69j" time="2.838">
   <properties/>
-  <testcase name="renderThePaymentNotificationBody" classname="com.edjo.reminder.RenderScreensTest" time="0.096"/>
-  <testcase name="renderTheSettingsTab" classname="com.edjo.reminder.RenderScreensTest" time="0.547"/>
-  <testcase name="renderProviderKeyScreen" classname="com.edjo.reminder.RenderScreensTest" time="0.271"/>
-  <testcase name="renderTheAppWithTheChatTab" classname="com.edjo.reminder.RenderScreensTest" time="0.336"/>
-  <testcase name="renderTheDownloadsTab" classname="com.edjo.reminder.RenderScreensTest" time="0.192"/>
-  <testcase name="renderTypedCodeGate" classname="com.edjo.reminder.RenderScreensTest" time="0.139"/>
-  <testcase name="renderTheChatWithFiles" classname="com.edjo.reminder.RenderScreensTest" time="0.186"/>
-  <testcase name="renderTheCallScreenWithEdjosFace" classname="com.edjo.reminder.RenderScreensTest" time="0.224"/>
-  <testcase name="renderFingerprintGate" classname="com.edjo.reminder.RenderScreensTest" time="0.165"/>
-  <testcase name="renderTheHomeTab" classname="com.edjo.reminder.RenderScreensTest" time="0.22"/>
+  <testcase name="renderThePaymentNotificationBody" classname="com.edjo.reminder.RenderScreensTest" time="0.095"/>
+  <testcase name="renderTheSettingsTab" classname="com.edjo.reminder.RenderScreensTest" time="0.668"/>
+  <testcase name="renderProviderKeyScreen" classname="com.edjo.reminder.RenderScreensTest" time="0.352"/>
+  <testcase name="renderTheAppWithTheChatTab" classname="com.edjo.reminder.RenderScreensTest" time="0.383"/>
+  <testcase name="renderTheDownloadsTab" classname="com.edjo.reminder.RenderScreensTest" time="0.24"/>
+  <testcase name="renderTypedCodeGate" classname="com.edjo.reminder.RenderScreensTest" time="0.166"/>
+  <testcase name="renderTheChatWithFiles" classname="com.edjo.reminder.RenderScreensTest" time="0.25"/>
+  <testcase name="renderTheCallScreenWithEdjosFace" classname="com.edjo.reminder.RenderScreensTest" time="0.25"/>
+  <testcase name="renderFingerprintGate" classname="com.edjo.reminder.RenderScreensTest" time="0.184"/>
+  <testcase name="renderTheHomeTab" classname="com.edjo.reminder.RenderScreensTest" time="0.246"/>
   <system-out><![CDATA[notification contentView is not built under Robolectric - the notification chrome needs a device
 wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/9-settings-tab.png
 wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/3-provider-key.png
