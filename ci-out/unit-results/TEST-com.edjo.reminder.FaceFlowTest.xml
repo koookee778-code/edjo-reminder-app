@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.FaceFlowTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-17T13:31:27" hostname="runnervm5g69j" time="0.001">
+<testsuite name="com.edjo.reminder.FaceFlowTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-17T13:55:01" hostname="ip-10-0-135-180" time="0.003">
   <properties/>
-  <testcase name="theAnswerShowsDoneThenGoesQuiet" classname="com.edjo.reminder.FaceFlowTest" time="0.001"/>
-  <testcase name="silenceNeverOpensTheMouth" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
-  <testcase name="theSpeakingWindowIsBounded" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
-  <testcase name="aMessageInFlightIsThinking" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
+  <testcase name="theAnswerShowsDoneThenGoesQuiet" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
+  <testcase name="silenceNeverOpensTheMouth" classname="com.edjo.reminder.FaceFlowTest" time="0.001"/>
+  <testcase name="theSpeakingWindowIsBounded" classname="com.edjo.reminder.FaceFlowTest" time="0.001"/>
+  <testcase name="aMessageInFlightIsThinking" classname="com.edjo.reminder.FaceFlowTest" time="0.001"/>
   <testcase name="realAudioGivesSpeakingThenDone" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
   <testcase name="aFreshAppWithNoTurnIsIdle" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
