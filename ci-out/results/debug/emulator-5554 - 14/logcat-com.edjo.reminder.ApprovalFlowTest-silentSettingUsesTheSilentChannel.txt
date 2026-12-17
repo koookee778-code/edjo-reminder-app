@@ -1,85 +1,168 @@
-12-17 03:40:21.111  5305  5337 I TestRunner: started: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)
-12-17 03:40:21.113  5305  5337 I UiAutomation: Initialized for user 0 on display 0
-12-17 03:40:21.160  1839  2319 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
-12-17 03:40:21.160  1839  2319 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
-12-17 03:40:21.167  1696  4836 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
-12-17 03:40:21.169  5305  5342 V UiAutomation: Init UiAutomation@1ec0034[id=1, displayId=0, flags=0]
-12-17 03:40:21.170  1661  3403 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
-12-17 03:40:21.172  1661  1995 I AiAiEcho: Predicting[0]:
-12-17 03:40:21.172  1661  1995 I AiAiEcho: EchoTargets:
-12-17 03:40:21.172  1661  1995 I AiAiEcho: Filtered by AiAi flag check:
-12-17 03:40:21.177  1661  1995 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
-12-17 03:40:21.177  1661  1995 I AiAiEcho: Predicting[0]:
-12-17 03:40:21.177  1661  1995 I AiAiEcho: EchoTargets:
-12-17 03:40:21.177  1661  1995 I AiAiEcho: Filtered by AiAi flag check:
-12-17 03:40:21.177  1661  1995 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
-12-17 03:40:21.178  1661  1995 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
-12-17 03:40:21.189  1661  1995 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
-12-17 03:40:21.189  1696  4836 I A       : [Memory] eligibility: StashEligibility{4}
-12-17 03:40:21.190  1696  2276 I A       : Unsubscribed to apa or classic variant change.
-12-17 03:40:21.203   830   830 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
-12-17 03:40:21.316  1082  1082 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=126968000000, downTime=126968000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 03:40:21.319  1082  1082 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=126968000000, downTime=126968000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 03:40:21.322  1082  1082 D TaplTarget: Opening options popup on key up
-12-17 03:40:21.329   830   830 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 03:40:21.377   831  4407 I PermissionControllerServiceImpl: Updating user sensitive for uid 10192
-12-17 03:40:21.377  1082  1793 D EGL_emulation: app_time_stats: avg=1556.95ms min=113.14ms max=3000.76ms count=2
-12-17 03:40:21.390  1041  1041 D CarrierSvcBindHelper: onPackageModified: com.edjo.reminder
-12-17 03:40:21.390  1041  1041 D CarrierSvcBindHelper: No carrier app for: 0
-12-17 03:40:21.395   520   610 I RoleService: Granting default roles...
-12-17 03:40:21.398   520   620 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
-12-17 03:40:21.412   831  4888 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-17 03:40:21.414  1016  1016 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
-12-17 03:40:21.415  1016  1016 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
-12-17 03:40:21.415   831  4888 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
-12-17 03:40:21.419   830   896 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
-12-17 03:40:21.420   830   896 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
-12-17 03:40:21.420   830   896 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
-12-17 03:40:21.421   831  4888 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-17 03:40:21.422   831  4888 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
-12-17 03:40:21.430   830   830 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
-12-17 03:40:21.441   831  4407 I PermissionControllerServiceImpl: Updating user sensitive for uid 10131
-12-17 03:40:21.444  1041  1340 D ImsResolver: maybeAddedImsService, packageName: com.edjo.reminder
-12-17 03:40:21.445   830   896 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
-12-17 03:40:21.448   520   620 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
-12-17 03:40:21.457  1041  1041 D CarrierSvcBindHelper: onPackageModified: com.google.android.gms
-12-17 03:40:21.458  1041  1041 D CarrierSvcBindHelper: No carrier app for: 0
-12-17 03:40:21.498  1405  1411 I .gms.persistent: Background young concurrent copying GC freed 145058(8976KB) AllocSpace objects, 0(0B) LOS objects, 31% free, 19MB/28MB, paused 20us,26us total 159.768ms
-12-17 03:40:21.502  1016  1016 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
-12-17 03:40:21.508  1661  1661 I AiAiEcho: AppFetcherImpl onPackageChanged com.edjo.reminder.
-12-17 03:40:21.509  1661  3351 I AiAiEcho: AppIndexer Package:[com.edjo.reminder] UserProfile:[0] Enabled:[true].
-12-17 03:40:21.509  1661  3351 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.edjo.reminder], userId:[0], reason:[package is updated.].
-12-17 03:40:21.512  1016  1016 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
-12-17 03:40:21.524   830   830 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
-12-17 03:40:21.546   830   896 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
-12-17 03:40:21.564  1456  5064 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
-12-17 03:40:21.585   830   896 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
-12-17 03:40:21.590  1041  1340 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gms
-12-17 03:40:21.591   830   896 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
-12-17 03:40:21.602   830   896 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
-12-17 03:40:21.607   830   896 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
-12-17 03:40:21.610   830   896 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
-12-17 03:40:21.614   830   896 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
-12-17 03:40:21.619   830   896 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
-12-17 03:40:21.619   830   896 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
-12-17 03:40:21.619   830   896 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
-12-17 03:40:21.620   830   896 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
-12-17 03:40:21.630  1661  1661 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
-12-17 03:40:21.630  1661  3350 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
-12-17 03:40:21.631  1661  3350 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
-12-17 03:40:21.637   520   529 I system_server: Background young concurrent copying GC freed 1048761(34MB) AllocSpace objects, 33(644KB) LOS objects, 43% free, 30MB/54MB, paused 42us,38us total 204.968ms
-12-17 03:40:21.699  5305  5337 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 03:40:21.706  1456  1463 I gle.android.gms: Compiler allocated 4837KB to compile java.util.ArrayList hje.c(java.util.List, boolean)
-12-17 03:40:21.794  1456  5239 I ChimeraCfgMgr: Updating module config: container:2318189190800 -> container:2318189190800
-12-17 03:40:21.795  1456  5239 E DowngradeHelper: isModuleDowngradeRequired false
-12-17 03:40:21.806  4206  4304 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
-12-17 03:40:21.807  4206  4306 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
-12-17 03:40:21.808  4206  4374 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
-12-17 03:40:21.809  4206  4328 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
-12-17 03:40:21.810  4206  4374 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
-12-17 03:40:21.811  4206  4328 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
-12-17 03:40:21.812  4206  4374 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
-12-17 03:40:21.813  4206  4374 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
-12-17 03:40:21.814  4206  4328 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
-12-17 03:40:21.815  4206  4374 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
-12-17 03:40:21.820  5305  5337 I TestRunner: finished: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)
+12-17 04:06:30.868  5142  5197 I TestRunner: started: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)
+12-17 04:06:30.871  5142  5197 I UiAutomation: Initialized for user 0 on display 0
+12-17 04:06:30.875  1422  4828 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 04:06:30.881  1614  4735 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 04:06:30.882  1614  2001 I AiAiEcho: Predicting[0]:
+12-17 04:06:30.882  1614  2001 I AiAiEcho: EchoTargets:
+12-17 04:06:30.882  1614  2001 I AiAiEcho: Filtered by AiAi flag check:
+12-17 04:06:30.883  1614  2001 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-17 04:06:30.883  1614  2001 I AiAiEcho: Predicting[0]:
+12-17 04:06:30.883  1614  2001 I AiAiEcho: EchoTargets:
+12-17 04:06:30.883  1614  2001 I AiAiEcho: Filtered by AiAi flag check:
+12-17 04:06:30.884  1614  2001 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-17 04:06:30.885  1614  2001 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 04:06:30.885  1614  2001 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 04:06:30.888  1764  2079 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-17 04:06:30.888  1764  2079 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+12-17 04:06:30.909  5142  5206 V UiAutomation: Init UiAutomation@245ed38[id=1, displayId=0, flags=0]
+12-17 04:06:30.968  1644  2118 I A       : Unsubscribed to apa or classic variant change.
+12-17 04:06:30.977  1644  1718 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+12-17 04:06:30.980   835   835 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 04:06:30.988  1644  1718 I A       : [Memory] eligibility: StashEligibility{4}
+12-17 04:06:30.990  4260  4379 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@125ebb6
+12-17 04:06:30.992  4260  4379 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@125ebb6
+12-17 04:06:30.992  4260  4379 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@125ebb6
+12-17 04:06:30.993  4260  4379 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@125ebb6
+12-17 04:06:30.994  1453  4630 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-17 04:06:30.994  1453  4630 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
+12-17 04:06:31.003  1453  1453 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 04:06:31.004  1453  1453 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 04:06:31.015  1453  4630 I BlockstoreStorage: Clearing Blockstore Data for package com.edjo.reminder [CONTEXT service_id=258 ]
+12-17 04:06:31.018  1453  4630 I BlockstoreStorage: Keyless data not found or its IsLastInstallationData = false. [CONTEXT service_id=258 ]
+12-17 04:06:31.039   835   880 D EGL_emulation: app_time_stats: avg=9575.90ms min=9575.90ms max=9575.90ms count=1
+12-17 04:06:31.039  1644  1644 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 (has extras) }
+12-17 04:06:31.040  5142  5195 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10192; state: ENABLED
+12-17 04:06:31.051  1422  4832 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 04:06:31.063   521   914 W system_server: Long monitor contention with owner android.bg (550) at void com.android.server.pm.ShortcutService.injectPostToHandlerDebounced(java.lang.Object, java.lang.Runnable)(ShortcutService.java:1768) waiters=0 in boolean com.android.server.pm.ShortcutService.hasShortcutHostPermissionInner(java.lang.String, int) for 351ms
+12-17 04:06:31.063  1453  4777 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-17 04:06:31.067  1103  1103 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=117878000000, downTime=117878000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 04:06:31.068  1422  4363 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 04:06:31.072  1103  1103 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=117878000000, downTime=117878000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 04:06:31.072  1103  1103 D TaplTarget: Opening options popup on key up
+12-17 04:06:31.077  1453  4777 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-17 04:06:31.102   835   835 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 04:06:31.103  1644  1644 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 (has extras) }
+12-17 04:06:31.113  1103  1814 D EGL_emulation: app_time_stats: avg=704.57ms min=5.28ms max=2543.69ms count=4
+12-17 04:06:31.159   835   835 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-17 04:06:31.170  1422  4363 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-17 04:06:31.171  1422  4834 I FontLog : Package com.edjo.reminder has no metadata [CONTEXT service_id=132 ]
+12-17 04:06:31.176  1422  4834 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-17 04:06:31.199  1614  1614 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.googlequicksearchbox.
+12-17 04:06:31.200  1614  3497 I AiAiEcho: AppIndexer Package:[com.google.android.googlequicksearchbox] UserProfile:[0] Enabled:[true].
+12-17 04:06:31.200  1614  3497 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.googlequicksearchbox], userId:[0], reason:[package is updated.].
+12-17 04:06:31.232  1422  4828 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 04:06:31.238  1422  4834 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-17 04:06:31.238  1422  4770 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-17 04:06:31.238  1422  4832 I FontLog : Package com.edjo.reminder.test has no metadata [CONTEXT service_id=132 ]
+12-17 04:06:31.259  2004  5202 D DownloadManager: [9] Finished with status SUCCESS
+12-17 04:06:31.264  1422  4363 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 04:06:31.265  1422  4834 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 04:06:31.270  1453  4771 I Dck     : doesDeviceHaveSupportedWirelessCapabilities: wccSysProp:0, wccMendel:1, deviceWccOverride:false [CONTEXT service_id=289 ]
+12-17 04:06:31.273  1453  4771 I Dck     : isDckModuleEligible: isAtLeastR:true, hasWccSupport:false, downloadAllowed:false [CONTEXT service_id=289 ]
+12-17 04:06:31.273  1453  4771 W Dck     : Dck module not eligible for asynchronous downloading [CONTEXT service_id=289 ]
+12-17 04:06:31.293  1422  4834 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 04:06:31.302  1614  1614 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.as.
+12-17 04:06:31.302   335  5238 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10131 0}
+12-17 04:06:31.303   335  5239 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 04:06:31.304  1614  2640 I AiAiEcho: AppIndexer Package:[com.google.android.as] UserProfile:[0] Enabled:[true].
+12-17 04:06:31.304  1614  2640 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.as], userId:[0], reason:[package is updated.].
+12-17 04:06:31.309   335  5240 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 04:06:31.311  1453  5234 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-17 04:06:31.311  1453  5234 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
+12-17 04:06:31.315  1453  5232 I BlockstoreStorage: Clearing Blockstore Data for package com.edjo.reminder.test [CONTEXT service_id=258 ]
+12-17 04:06:31.316   335  5240 I resolv  : res_nsend: used send_dg 176 terrno: 0
+12-17 04:06:31.316   335  5240 I resolv  : doQuery: rcode=0, ancount=8, return value=176
+12-17 04:06:31.320  1453  5232 I BlockstoreStorage: Keyless data not found or its IsLastInstallationData = false. [CONTEXT service_id=258 ]
+12-17 04:06:31.320  1453  5232 I Dck     : doesDeviceHaveSupportedWirelessCapabilities: wccSysProp:0, wccMendel:1, deviceWccOverride:false [CONTEXT service_id=289 ]
+12-17 04:06:31.321  1453  5232 I Dck     : isDckModuleEligible: isAtLeastR:true, hasWccSupport:false, downloadAllowed:false [CONTEXT service_id=289 ]
+12-17 04:06:31.321  1453  5232 W Dck     : Dck module not eligible for asynchronous downloading [CONTEXT service_id=289 ]
+12-17 04:06:31.321   335  5239 I resolv  : res_nsend: used send_dg 272 terrno: 0
+12-17 04:06:31.321   335  5239 I resolv  : doQuery: rcode=0, ancount=8, return value=272
+12-17 04:06:31.325  1453  4980 D TrafficStats: tagSocket(177) with statsTag=0x30004901, statsUid=10131
+12-17 04:06:31.336  1422  4770 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 04:06:31.343  1453  1453 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 04:06:31.351  1453  1453 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 04:06:31.352  1453  1453 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 04:06:31.362  1453  4984 I GmsModuleFndr: Beginning GMS chimera module scan
+12-17 04:06:31.366  2004  5241 D DownloadManager: [10] Starting
+12-17 04:06:31.369  1422  4828 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 04:06:31.373  1453  4984 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-17 04:06:31.382  1422  4828 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 04:06:31.383  1422  4828 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 04:06:31.389  1422  4770 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 04:06:31.405  2004  5241 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10129
+12-17 04:06:31.414  1453  4777 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-17 04:06:31.421  1453  1453 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 04:06:31.427  1453  4777 I Icing   : Indexing done com.google.android.gms-apps
+12-17 04:06:31.441  1453  4984 I ModuleSetMgr: Pending container module APKs: []
+12-17 04:06:31.441  1453  4984 I ModuleSetMgr: Pending non-container module APKs: []
+12-17 04:06:31.451  1453  4777 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-17 04:06:31.452  1453  4777 I Icing   : Indexing done com.google.android.gms-apps
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: Failed to set whitelist for augmented autofill service.
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: java.lang.SecurityException: caller is not user's Augmented Autofill Service
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at android.view.autofill.AutofillManager.setAugmentedAutofillWhitelist(AutofillManager.java:2676)
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at cjj.c(PG:7)
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at cju.g(PG:8)
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at cju.i(Unknown Source:3)
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at cju.h(PG:2)
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at cjv.a(PG:3)
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at dgq.run(PG:41)
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at dgq.run(PG:69)
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at dgq.run(PG:67)
+12-17 04:06:31.452  1614  2040 W AiAiAutofill: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 04:06:31.469  1422  1422 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.nearby.exposurenotification.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-17 04:06:31.469  1422  1422 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.nearby.exposurenotification.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-17 04:06:31.501  5142  5197 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 04:06:31.543  2004  5241 D DownloadManager: [10] Finished with status SUCCESS
+12-17 04:06:31.557  1042  1042 D CarrierSvcBindHelper: onPackageModified: com.edjo.reminder
+12-17 04:06:31.558  4966  4966 W rules.WifiRx: FenceState currentState is not true
+12-17 04:06:31.559  1042  1042 D CarrierSvcBindHelper: No carrier app for: 0
+12-17 04:06:31.583  1042  1303 D ImsResolver: maybeAddedImsService, packageName: com.edjo.reminder
+12-17 04:06:31.586  1453  4777 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-17 04:06:31.608   521   624 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-17 04:06:31.616   835   878 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-17 04:06:31.618  2004  5257 D DownloadManager: [11] Starting
+12-17 04:06:31.623   835   878 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-17 04:06:31.624   850  5230 I PermissionControllerServiceImpl: Updating user sensitive for uid 10192
+12-17 04:06:31.626  2004  5257 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10129
+12-17 04:06:31.633   835   878 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-17 04:06:31.656  1764  2726 I A       : Scheduled one-off task for batch; batchId=1 taskId=-1000006 corpora=[1004,1008,1014,1015]
+12-17 04:06:31.656  1764  2726 I A       : Pending callbacks: 1
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: Failed to set whitelist for augmented autofill service.
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: java.lang.SecurityException: caller is not user's Augmented Autofill Service
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at android.view.autofill.AutofillManager.setAugmentedAutofillWhitelist(AutofillManager.java:2676)
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at cjj.c(PG:7)
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at cju.g(PG:8)
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at cju.i(Unknown Source:3)
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at cju.h(PG:2)
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at cjv.a(PG:3)
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at dgq.run(PG:41)
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at dgq.run(PG:69)
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at dgq.run(PG:67)
+12-17 04:06:31.656  1614  2040 W AiAiAutofill: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 04:06:31.662   835   878 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-17 04:06:31.688  1103  1103 I Choreographer: Skipped 32 frames!  The application may be doing too much work on its main thread.
+12-17 04:06:31.727  1422  4818 W ctxmgr  : [WorkManager] Long workInfo: pkg=com.google.android.gms, lbl=DispatcherDeliver, start=2026-12-17 04:06:25.365+0000, stop=2026-12-17 04:06:31.572+0000, durtn=6207ms [CONTEXT service_id=47 ]
+12-17 04:06:31.730   835   878 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-17 04:06:31.730   835   878 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-17 04:06:31.730   835   878 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-17 04:06:31.730   835   878 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-17 04:06:31.730   835   878 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-17 04:06:31.737   835   878 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-17 04:06:31.766   835   878 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-17 04:06:31.771  3556  4765 I ConfigUpdater: Update downloaded, starting installation
+12-17 04:06:31.788  1422  4818 W ctxmgr  : [NetworkStateProducer] No state change for network connection context [CONTEXT service_id=47 ]
+12-17 04:06:31.806  1453  4777 I Icing   : Indexing done com.google.android.gms-apps
+12-17 04:06:31.917  3556  4765 I ConfigUpdater: doneInstall
+12-17 04:06:31.924  2004  4456 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/08202014-metadata.txt via provider delete
+12-17 04:06:31.929  5142  5197 I TestRunner: finished: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)

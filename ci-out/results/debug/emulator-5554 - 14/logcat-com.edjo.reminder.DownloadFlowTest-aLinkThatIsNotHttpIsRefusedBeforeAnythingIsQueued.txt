@@ -1,48 +1,21 @@
-12-17 03:41:05.135  5305  5337 I TestRunner: started: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
-12-17 03:41:05.135  5389  6513 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 03:41:05.136  1652  1714 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 03:41:05.136  5389  6513 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 03:41:05.136  5389  6513 I NamespaceManager: Package rkpd name not found! Using module version.
-12-17 03:41:05.137  5389  6513 I NamespaceManager: Package android.companion name not found! Using module version.
-12-17 03:41:05.137  5305  5337 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 03:41:05.139  5389  6513 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
-12-17 03:41:05.142   335  6517 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
-12-17 03:41:05.144  5305  5337 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
-12-17 03:41:05.151  5389  6513 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
-12-17 03:41:05.151  5389  6200 I PTCommittedOperation: Receive new configuration for com.google.android.gms.clearcut.public
-12-17 03:41:05.151  5389  6513 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
-12-17 03:41:05.154  5390  6429 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
-12-17 03:41:05.155  5389  6513 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
-12-17 03:41:05.155  5389  6513 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
-12-17 03:41:05.155  5390  6429 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
-12-17 03:41:05.156  5389  6513 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
-12-17 03:41:05.156  5389  6513 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
-12-17 03:41:05.156  5389  6513 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
-12-17 03:41:05.156  5389  6513 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
-12-17 03:41:05.156  5390  6203 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
-12-17 03:41:05.157  5390  6426 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
-12-17 03:41:05.157  5390  6426 I MdiSyncModule: flag handling is skipping irrelevant intent.
-12-17 03:41:05.158  5390  6426 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
-12-17 03:41:05.159  5390  6426 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.clearcut.public [CONTEXT service_id=340 ]
-12-17 03:41:05.159  5390  6426 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
-12-17 03:41:05.160  5390  6203 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
-12-17 03:41:05.161  5390  6426 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
-12-17 03:41:05.162  5390  6426 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
-12-17 03:41:05.166  5390  6426 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
-12-17 03:41:05.166  5389  6513 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
-12-17 03:41:05.169  5389  6513 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
-12-17 03:41:05.170  5389  6513 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
-12-17 03:41:05.171  5389  6513 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.clearcut.public [CONTEXT service_id=204 ]
-12-17 03:41:05.171  5389  6513 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.clearcut.public
-12-17 03:41:05.171  5389  6513 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 03:41:05.171  5389  6513 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 03:41:05.171  5389  6513 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
-12-17 03:41:05.171  5389  6513 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 03:41:05.171  5389  6513 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 03:41:05.171  5389  6513 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 03:41:05.171  5389  6513 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
-12-17 03:41:05.171  5389  6513 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 03:41:05.171  5389  6513 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 03:41:05.171  5389  6513 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 03:41:05.171  5389  6513 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 03:41:05.178  5305  5337 I TestRunner: finished: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
+12-17 04:07:17.049  5142  5197 I TestRunner: started: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
+12-17 04:07:17.051  5142  5197 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 04:07:17.053  1622  1906 E StorageManager: Failed to open /storage/emulated/0/Download/فيديو.mp4 to set project id.: No such file or directory
+12-17 04:07:17.054  1622  1906 W MediaProvider: Failed to update quota type for /storage/emulated/0/Download/فيديو.mp4
+12-17 04:07:17.054  1622  1906 W MediaProvider: java.io.IOException: Failed to update quota type for /storage/emulated/0/Download/فيديو.mp4
+12-17 04:07:17.054  1622  1906 W MediaProvider: 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2551)
+12-17 04:07:17.054  1622  1906 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:874)
+12-17 04:07:17.054  1622  1906 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:857)
+12-17 04:07:17.054  1622  1906 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(MediaProvider.java:0)
+12-17 04:07:17.054  1622  1906 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.lambda$onUpdate$1(MediaProvider.java:956)
+12-17 04:07:17.054  1622  1906 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.$r8$lambda$d1oamlpYRGmLAqSobOWu_Cv09p8(MediaProvider.java:0)
+12-17 04:07:17.054  1622  1906 W MediaProvider: 	at com.android.providers.media.MediaProvider$5$$ExternalSyntheticLambda2.run(R8$$SyntheticClass:0)
+12-17 04:07:17.054  1622  1906 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-17 04:07:17.054  1622  1906 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-17 04:07:17.054  1622  1906 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-17 04:07:17.054  1622  1906 W MediaProvider: 	at android.os.Looper.loop(Looper.java:294)
+12-17 04:07:17.054  1622  1906 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-17 04:07:17.063   335  6377 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
+12-17 04:07:17.064  5142  5197 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-17 04:07:17.080  1622  1686 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 04:07:17.081  5142  5197 I TestRunner: finished: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)

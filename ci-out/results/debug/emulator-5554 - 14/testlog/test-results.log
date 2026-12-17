@@ -269,7 +269,7 @@ INSTRUMENTATION_STATUS: test=anMp3DownloadsAndLands
 INSTRUMENTATION_STATUS_CODE: 0
 INSTRUMENTATION_RESULT: stream=
 
-Time: 44.852
+Time: 46.97
 There was 1 failure:
 1) theChatScreenDrawsEdjosFaceInCyan(com.edjo.reminder.DeviceScreensTest)
 java.lang.AssertionError: no cyan eye pixels in the face area: the face did not draw. band 12%-55%: lit=117746 cyan-ish=3106 sample=null brightestSum=738 size=1080x2340
