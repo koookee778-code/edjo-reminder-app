@@ -1,95 +1,978 @@
-12-17 08:10:50.032  5800  5833 I TestRunner: started: anApkDownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
-12-17 08:10:50.046   826   886 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@6e65c43
-12-17 08:10:50.048   521  2608 I ImeTracker: com.google.android.apps.nexuslauncher:b447caa7: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-12-17 08:10:50.048   521  2608 I ImeTracker: com.google.android.apps.nexuslauncher:b447caa7: onCancelled at PHASE_SERVER_SHOULD_HIDE
-12-17 08:10:50.057  1508  1508 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
-12-17 08:10:50.058   521  2578 W InputManager-JNI: Input channel object '7db81cd Splash Screen com.edjo.reminder.test (client)' was disposed without first being removed with the input manager!
-12-17 08:10:50.059  1508  1508 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
-12-17 08:10:50.060  1508  1508 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
-12-17 08:10:50.060  1508  1508 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
-12-17 08:10:50.060  1508  1508 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
-12-17 08:10:50.060  6192  6192 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@9b1321e
-12-17 08:10:50.124   521   534 W InputManager-JNI: Input channel object '468340b com.edjo.reminder.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
-12-17 08:10:50.219  5800  5833 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 08:10:50.321   336  6933 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
-12-17 08:10:50.330  5800  5833 D TrafficStats: tagSocket(94) with statsTag=0xffffffff, statsUid=-1
-12-17 08:10:50.338   336  6935 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
-12-17 08:10:50.386   521  1103 D ConnectivityService: requestNetwork for uid/pid:1000/521 asUid: 10192 activeRequest: null callbackRequest: 157 [NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
-12-17 08:10:50.387   521   756 D ConnectivityService: NetReassign [158 : null → 100] [c 0] [a 0] [i 1]
-12-17 08:10:50.387   521   749 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
-12-17 08:10:50.387   521   749 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
-12-17 08:10:50.387   521   749 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
-12-17 08:10:50.387   521   749 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
-12-17 08:10:50.396  2010  6936 D DownloadManager: [14] Starting
-12-17 08:10:50.398  2010  2378 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10087; state: ENABLED
-12-17 08:10:50.400   336  6937 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10087 0}
-12-17 08:10:50.400  2010  6936 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10192
-12-17 08:10:50.401  5800  6934 D TrafficStats: tagSocket(106) with statsTag=0xffffffff, statsUid=-1
-12-17 08:10:50.409   336  6940 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
-12-17 08:10:50.426  1622  2033 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 08:10:50.448  5912  5986 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
-12-17 08:10:50.450  5912  6323 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
-12-17 08:10:50.460  2010  6936 D DownloadManager: [14] Finished with status SUCCESS
-12-17 08:10:50.471  1622  1667 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 08:10:50.474  1622  1667 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.providers.downloads.ui. Reason: owner_package_changed:/storage/emulated/0/Download/تطبيق.apk
-12-17 08:10:50.481  6018  6018 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mobstore.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
-12-17 08:10:50.499  5912  6320 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
-12-17 08:10:50.504  5912  6320 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 14 uptime_millis: 14 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
-12-17 08:10:50.586  5912  5917 I .gms.persistent: Compiler allocated 5018KB to compile void bwhy.C(java.util.Set, long, dmuh, dmui, java.util.List, java.util.LinkedHashMap, dzew, bwhx, boolean)
-12-17 08:10:50.594   521   521 D FlashNotifController: requestStartFlashNotification
-12-17 08:10:50.594   521   521 I FlashNotifController: startFlashNotification: type=1, tag=android
-12-17 08:10:50.594   521   521 D FlashNotifController: Flash notification is disabled
-12-17 08:10:50.607  1591  2019 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 08:10:50.607  1591  2019 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 08:10:50.609  5912  5912 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.icing.LIGHTWEIGHT_INDEX_SERVICE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 08:10:50.610   475  2852 D NuPlayerDriver: NuPlayerDriver(0x7fd02d48b990) created, clientPid(826)
-12-17 08:10:50.610   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
-12-17 08:10:50.610   475  2852 D MediaPlayerService: OMX service is not available
-12-17 08:10:50.612   475  6945 D GenericSource: FileSource remote
-12-17 08:10:50.627   521   592 I MediaFocusControl: requestAudioFocus() from uid/pid 10168/826 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@6b93cde callingPack=com.android.systemui req=3 flags=0x0 sdk=34
-12-17 08:10:50.633   826   899 D EGL_emulation: app_time_stats: avg=347.92ms min=7.67ms max=769.76ms count=4
-12-17 08:10:50.634   521   592 I AudioService.FadeOutManager: unfadeOutUid() uid:10168
-12-17 08:10:50.639  6018  6018 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
-12-17 08:10:50.644   826   897 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:10:50.652   826   897 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:10:50.654   826   826 W TouchableRegionManager: onHeadsUpPinnedModeChanged
-12-17 08:10:50.659   826   826 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
-12-17 08:10:50.659   826   826 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
-12-17 08:10:50.659   826   826 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
-12-17 08:10:50.705   521  2595 V Binder  : BinderProxy map growth! bucket size = 20 total = 3058
-12-17 08:10:50.726   521   521 D FlashNotifController: requestStartFlashNotification
-12-17 08:10:50.726   521   521 I FlashNotifController: startFlashNotification: type=1, tag=android
-12-17 08:10:50.726   521   521 D FlashNotifController: Flash notification is disabled
-12-17 08:10:50.862   826   826 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@e13d4b6
-12-17 08:10:50.863   826   826 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@40535b7
-12-17 08:10:50.863   826   826 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 08:10:50.863   826   826 D DLObserver: onDockEvent mDockState = 0
-12-17 08:10:50.863   826   826 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 08:10:50.863   826   826 D DLObserver: onDockEvent mDockState = 0
-12-17 08:10:50.884  1591  2019 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 08:10:50.884  1591  2019 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 08:10:50.884  1591  2019 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 08:10:50.884  1591  2019 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 08:10:50.889   826   826 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@f14c48e
-12-17 08:10:50.891   826   826 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@38f24af
-12-17 08:10:50.891   826   826 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@f7a20bc
-12-17 08:10:50.891   826   826 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@a616845
-12-17 08:10:50.892   826   826 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 08:10:50.892   826   826 D DLObserver: onDockEvent mDockState = 0
-12-17 08:10:50.892   826   826 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 08:10:50.892   826   826 D DLObserver: onDockEvent mDockState = 0
-12-17 08:10:50.892   826   826 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 08:10:50.892   826   826 D DLObserver: onDockEvent mDockState = 0
-12-17 08:10:50.892   826   826 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 08:10:50.892   826   826 D DLObserver: onDockEvent mDockState = 0
-12-17 08:10:50.892   826   897 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
-12-17 08:10:50.892   826   897 D ControlsListingControllerImpl: Subscribing callback, service count: 0
-12-17 08:10:50.893   826   897 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
-12-17 08:10:50.894   826   897 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
-12-17 08:10:50.894   826   897 D ControlsListingControllerImpl: Subscribing callback, service count: 0
-12-17 08:10:50.894   826   897 D ControlsListingControllerImpl: Subscribing callback, service count: 0
-12-17 08:10:50.906  2010  5950 V DownloadManager: Deleting /storage/emulated/0/Download/تطبيق.apk via provider delete
-12-17 08:10:50.914  1622  4144 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.providers.downloads
-12-17 08:10:50.916  1622  1667 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/تطبيق.apk: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/تطبيق.apk
-12-17 08:10:50.916  1622  1667 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
-12-17 08:10:50.927  5800  5833 I TestRunner: finished: anApkDownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
+12-17 08:19:40.690  5479  5501 I TestRunner: started: anApkDownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
+12-17 08:19:40.692  1546  1546 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-17 08:19:40.747  5054  6002 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:40.747  5054  6002 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:40.748  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.748  5054  6002 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:40.748  5054  6002 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:40.748  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.748  5054  6002 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:40.748  5054  6002 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:40.749  5054  6002 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:40.749  5054  6002 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:40.749  5054  6002 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:40.751  5054  6002 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:40.751  5054  6002 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:40.751  5054  6002 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:40.751  5054  6002 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:40.751  5054  6002 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:40.752  5054  6002 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:40.752  5054  6002 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:40.752  5054  6002 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:40.752  5054  6002 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:40.752  5054  6002 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:40.756  5054  6002 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:40.758  5054  6002 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:40.759  5054  6002 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:40.759  5054  6002 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:40.759  5054  6002 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:40.768  5054  6002 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:40.768  5054  6002 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:40.768  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.768  5054  6002 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:40.768  5054  6002 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:40.769  5054  6002 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:40.773  5054  6002 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:40.773  5054  6002 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:40.773  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.773  5054  6002 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:40.775  5054  6002 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:40.776  5054  6002 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:40.779  5054  6002 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:40.779  5054  6002 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:40.779  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.779  5054  6002 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:40.779  5054  6002 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:40.779  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.779  5054  6002 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:40.779  5054  6002 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:40.779  5054  6002 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:40.780  5054  6002 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:40.780  5054  6002 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:40.781  5054  6002 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:40.781  5054  6002 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:40.781  5054  6002 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:40.781  5054  6002 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:40.781  5054  6002 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:40.781  5054  6002 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:40.781  5054  6002 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:40.781  5054  6002 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:40.781  5054  6002 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:40.782  5054  6002 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:40.785  1078  1092 I s.nexuslauncher: NativeAlloc concurrent copying GC freed 63460(3399KB) AllocSpace objects, 16(844KB) LOS objects, 49% free, 6766KB/13MB, paused 60.775ms,16us total 413.216ms
+12-17 08:19:40.786  5054  6002 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:40.786  5054  6002 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:40.786  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.786  5054  6002 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:40.787  5054  6002 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:40.788  5054  6002 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:40.790  5054  6002 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:40.790  5054  6002 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:40.790  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.790  5054  6002 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:40.790  5054  6002 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:40.790  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:40.791  5054  6002 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:40.804  5479  5501 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 08:19:40.809   517  2204 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-17 08:19:40.821  1078  1094 W System  : A resource failed to call release.
+12-17 08:19:40.824  1078  1094 W System  : A resource failed to call release.
+12-17 08:19:40.824  1078  1094 W System  : A resource failed to call release.
+12-17 08:19:40.852  1789  2682 I A       : #enqueuePeriodicJob: running = false
+12-17 08:19:40.866   332  6384 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-17 08:19:40.883   517   517 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-17 08:19:40.899  1789  2345 W A       : Couldn't calculate ClientInstanceId, no account name
+12-17 08:19:40.912  5479  5501 D TrafficStats: tagSocket(105) with statsTag=0xffffffff, statsUid=-1
+12-17 08:19:40.917  1789  2682 I A       : #scheduledRefresh: enable_prod_refresh is true but we have no valid refresh schedule
+12-17 08:19:40.924   827   901 D EGL_emulation: app_time_stats: avg=513.59ms min=507.85ms max=519.33ms count=2
+12-17 08:19:40.930   332  6390 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
+12-17 08:19:40.934   517  2877 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-17 08:19:40.938   517  1073 I RemoteProvisionSysSvc: Fetching key 10131 for client 10875769
+12-17 08:19:40.938   517  1073 I RegistrationProxy: getKeyAsync operation started with callback 258848958
+12-17 08:19:40.939  3773  3887 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 233300457
+12-17 08:19:40.939  3773  3887 I RkpdRegistrationBinder: Key successfully assigned to client
+12-17 08:19:40.940   517   517 I RemoteProvisionSysSvc: Successfully fetched key for client 10875769
+12-17 08:19:40.945  5054  6230 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:40.945  5054  6230 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:40.945  5054  6230 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.945  5054  6230 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:40.947  5054  6230 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:40.951  5054  6230 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:40.951  5054  6230 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:40.951  5054  6230 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:40.951  5054  6230 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:40.953  1789  2627 I A       : loading data on surface MinusOne.
+12-17 08:19:40.954  5054  6230 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:40.955  5054  6230 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:40.955  5054  6230 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:40.955  5054  6230 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:40.956  5054  6230 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:40.956  5054  6230 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:40.956  5054  6230 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:40.956  5054  6230 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:40.956  5054  6230 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:40.956  5054  6230 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:40.956  5054  6230 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:40.956  5054  6230 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:40.978  1789  1789 I Choreographer: Skipped 49 frames!  The application may be doing too much work on its main thread.
+12-17 08:19:40.984  1789  1789 I A       : onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=136, right=0, bottom=66}
+12-17 08:19:40.984  1789  1789 I A       : onApplyWindowInsets: Adjusting for display cutouts. Safe insets: left=0, top=136, right=0, bottom=0
+12-17 08:19:40.984  1789  1789 I A       : onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=136, right=0, bottom=66}
+12-17 08:19:41.017  5054  6230 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:41.018  5054  6230 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:41.018  5054  6230 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.018  5054  6230 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:41.018  5054  6230 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:41.018  5054  6230 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.018  5054  6230 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:41.018  5054  6230 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:41.019  5054  6230 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:41.019  5054  6230 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:41.019  5054  6230 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:41.019  5054  6230 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:41.019  5054  6230 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:41.023  5054  6230 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:41.024  5054  6230 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:41.024  5054  6230 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:41.024  1789  1789 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-17 08:19:41.024  5054  6230 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:41.024  5054  6230 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:41.025  5054  6230 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:41.025  5054  6230 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:41.025  5054  6230 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:41.058  1789  3085 I OpenGLRenderer: Davey! duration=868ms; Flags=0, FrameTimelineVsyncId=12299, IntendedVsync=150522424871, Vsync=151339091505, InputEventId=0, HandleInputStart=151344250916, AnimationStart=151344251767, PerformTraversalsStart=151344252017, DrawStart=151350205797, FrameDeadline=150622424867, FrameInterval=151340194776, FrameStartTime=16666666, SyncQueued=151350557502, SyncStart=151352510780, IssueDrawCommandsStart=151352574916, SwapBuffers=151352681685, FrameCompleted=151393049285, DequeueBufferDuration=5027, QueueBufferDuration=365866, GpuCompleted=151392994884, SwapBuffersCompleted=151393049285, DisplayPresentTime=0, CommandSubmissionCompleted=151352681685,
+12-17 08:19:41.184  5753  5753 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@ff6d0c
+12-17 08:19:41.278  5054  6230 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:41.278  5054  6230 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:41.278  5054  6230 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.278  5054  6230 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:41.278  5054  6230 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:41.279  5054  6230 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:41.309   517   894 D ConnectivityService: requestNetwork for uid/pid:1000/517 asUid: 10192 activeRequest: null callbackRequest: 143 [NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-17 08:19:41.312   517  2204 W InputManager-JNI: Input channel object '74186d9 com.edjo.reminder.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-17 08:19:41.319   517   751 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 08:19:41.319   517   751 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 08:19:41.319   517   751 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 08:19:41.321   517   751 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 08:19:41.321   517   758 D ConnectivityService: NetReassign [144 : null → 100] [c 1] [a 4] [i 3]
+12-17 08:19:41.334  5054  5071 I FontLog : Received query Google Sans:500, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-17 08:19:41.335  5054  5071 I FontLog : Query [Google Sans:500] resolved to {Google Sans, wdth 100.0, wght 500, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-17 08:19:41.374  5054  5068 I FontLog : Received query Google Sans, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+12-17 08:19:41.375  5054  5068 I FontLog : Query [Google Sans] resolved to {Google Sans, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-17 08:19:41.402  5054  6230 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:41.402  5054  6230 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:41.402  5054  6230 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.402  5054  6230 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:41.402  5054  6230 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:41.403  5054  5071 I FontLog : Font PFD returned from cache for {Google Sans, wdth 100.0, wght 500, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-17 08:19:41.403  5054  5071 I FontLog : Fetch {Google Sans, wdth 100.0, wght 500, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-17 08:19:41.408  5054  6230 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.408  5054  6230 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:41.408  5054  6230 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:41.408  5054  6230 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:41.408  5054  6230 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:41.409  5054  6230 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:41.409  5054  6230 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:41.409  5054  6230 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:41.409  5054  6230 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:41.409  5054  6230 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:41.409  5054  6230 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:41.409  5054  6230 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:41.409  5054  6230 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:41.409  5054  6230 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:41.409  5054  6230 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:41.409  5054  6230 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:41.409  5054  5068 I FontLog : Font PFD returned from cache for {Google Sans, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+12-17 08:19:41.409  5054  5068 I FontLog : Fetch {Google Sans, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+12-17 08:19:41.420  5054  6230 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:41.420  5054  6230 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:41.420  5054  6230 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.420  5054  6230 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:41.420  5054  6230 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:41.421  5054  6230 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:41.426  5054  5259 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:41.426  5054  5259 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:41.426  5054  5259 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.426  5054  5259 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:41.426  5054  5259 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:41.426  5054  5259 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.426  5054  5259 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:41.426  5054  5259 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:41.426  5054  5259 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:41.426  5054  5259 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:41.426  5054  5259 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:41.426  5054  5259 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:41.461  1789  2684 I A       : Using proto config with mendel
+12-17 08:19:41.468  1789  2684 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-17 08:19:41.476  5054  5259 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:41.476  5054  5259 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:41.476  5054  5259 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:41.476  5054  5259 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:41.476  5054  5259 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:41.476  5054  5259 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:41.476  5054  5259 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:41.476  5054  5259 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:41.477  5054  5259 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:41.508  5054  5068 I FontLog : Pulling font file for id = 2, cache size = 3 [CONTEXT service_id=132 ]
+12-17 08:19:41.518  1789  1799 I earchbox:search: Background young concurrent copying GC freed 369447(13MB) AllocSpace objects, 42(1712KB) LOS objects, 40% free, 21MB/36MB, paused 2.960ms,31us total 408.608ms
+12-17 08:19:41.519  5054  5071 I FontLog : Pulling font file for id = 3, cache size = 3 [CONTEXT service_id=132 ]
+12-17 08:19:41.526  2041  6393 D DownloadManager: [14] Starting
+12-17 08:19:41.600   517   517 D FlashNotifController: requestStartFlashNotification
+12-17 08:19:41.600   517   517 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 08:19:41.600   517   517 D FlashNotifController: Flash notification is disabled
+12-17 08:19:41.615  1789  2345 W SQLiteLog: (28) double-quoted string literal: "MAIN_FEED"
+12-17 08:19:41.620  1687  2212 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 08:19:41.624  1687  2212 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 08:19:41.626  1789  2345 W SQLiteLog: (28) double-quoted string literal: "Session::Current"
+12-17 08:19:41.626   517   758 D ConnectivityService: releasing NetworkRequest [ REQUEST id=134, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ] (release request)
+12-17 08:19:41.627   517   758 I ConnectivityService: Update capabilities for net 101 : -FOREGROUND
+12-17 08:19:41.631   332   369 I netd    : networkSetPermissionForNetwork(101, 1) <2.44ms>
+12-17 08:19:41.633  1078  1078 D SearchTargetUtil:  query= size=15
+12-17 08:19:41.634  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=asus x870e 9800x3d bundle newegg,group_id=web148371,response_id=a2ef4c6d-c962-4510-bcc2-1c4d80d1a320,support_query_builder=false,} searchAction=asus x870e 9800x3d bundle newegg searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 1a89523b-e1e9-47b9-bee0-fa90fa369a09
+12-17 08:19:41.634  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=pa lottery pick 3 evening,group_id=web148371,response_id=a2ef4c6d-c962-4510-bcc2-1c4d80d1a320,support_query_builder=false,} searchAction=pa lottery pick 3 evening searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: a23f7bc7-84b8-4e70-acce-dc85ab813d5e
+12-17 08:19:41.638  1078  1078 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/png;base64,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
+12-17 08:19:41.638  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=the rookie season 9 trailer,group_id=web148371,response_id=a2ef4c6d-c962-4510-bcc2-1c4d80d1a320,support_query_builder=false,} searchAction=the rookie season 9 trailer searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 22b392be-77fa-4a89-bac2-a522e2a69e38
+12-17 08:19:41.638  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=bullying christmas concert,group_id=web148371,response_id=a2ef4c6d-c962-4510-bcc2-1c4d80d1a320,support_query_builder=false,} searchAction=bullying christmas concert searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: a61dbef6-6540-4a69-a173-3c5f2e2377f8
+12-17 08:19:41.638  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=2027 nissan skyline gtr,group_id=web148371,response_id=a2ef4c6d-c962-4510-bcc2-1c4d80d1a320,support_query_builder=false,} searchAction=2027 nissan skyline gtr searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 0d13213d-e5f8-41aa-9e59-f699f84eaa5f
+12-17 08:19:41.638  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nintendo switch zelda 40th anniversary,group_id=web148371,response_id=a2ef4c6d-c962-4510-bcc2-1c4d80d1a320,support_query_builder=false,} searchAction=nintendo switch zelda 40th anniversary searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 7b9c9ba0-3e5c-4134-b667-fabbabe26d09
+12-17 08:19:41.639  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=final jeopardy,group_id=web148371,response_id=a2ef4c6d-c962-4510-bcc2-1c4d80d1a320,support_query_builder=false,} searchAction=final jeopardy searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: a3349c4c-ab4a-4827-9906-8aa4ee12500a
+12-17 08:19:41.639  1078  1078 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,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,suggestion_type=33,sugg
+12-17 08:19:41.639  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=wyatt hoffman padres retirement,group_id=web148371,response_id=a2ef4c6d-c962-4510-bcc2-1c4d80d1a320,support_query_builder=false,} searchAction=wyatt hoffman padres retirement searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: a7af4f47-4d55-40d6-a517-5f470c7763e4
+12-17 08:19:41.641  1078  1078 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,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
+12-17 08:19:41.641  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=gemini titanium ai,group_id=web148371,response_id=a2ef4c6d-c962-4510-bcc2-1c4d80d1a320,support_query_builder=false,} searchAction=gemini titanium ai searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 6460ead1-a72b-418a-a1a8-c16d752e8e6f
+12-17 08:19:41.641  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=anna archive library,group_id=web148371,response_id=a2ef4c6d-c962-4510-bcc2-1c4d80d1a320,support_query_builder=false,} searchAction=anna archive library searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 21733c76-72e4-4ffe-89ad-604fc6cb3442
+12-17 08:19:41.641  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=best christmas movies,group_id=web148371,response_id=a2ef4c6d-c962-4510-bcc2-1c4d80d1a320,support_query_builder=false,} searchAction=best christmas movies searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: ee365d36-57eb-4796-9e9b-c6940a59f9b3
+12-17 08:19:41.641  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=brandon hoyte sayreville,group_id=web148371,response_id=a2ef4c6d-c962-4510-bcc2-1c4d80d1a320,support_query_builder=false,} searchAction=brandon hoyte sayreville searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 9bfcf4b4-b150-46f2-86af-52e9ed720ad7
+12-17 08:19:41.643  1078  2135 D EGL_emulation: app_time_stats: avg=109.22ms min=35.01ms max=407.84ms count=12
+12-17 08:19:41.645  1789  2345 W SQLiteLog: (28) double-quoted string literal: "MAIN_FEED"
+12-17 08:19:41.646   468   468 D NuPlayerDriver: NuPlayerDriver(0x7a184d8b2a10) created, clientPid(827)
+12-17 08:19:41.646  1789  2345 W SQLiteLog: (28) double-quoted string literal: "Session::Current"
+12-17 08:19:41.648   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 08:19:41.651  1789  2682 I A       : group apa_head_suggest not present without account in *
+12-17 08:19:41.652   468   468 D MediaPlayerService: OMX service is not available
+12-17 08:19:41.655  1789  2682 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.028S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT2M2.668S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT1M11.654S (ONE_TO_FIVE_MINUTES))
+12-17 08:19:41.656  1789  2682 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
+12-17 08:19:41.658   827   901 D EGL_emulation: app_time_stats: avg=454.52ms min=17.49ms max=1245.69ms count=4
+12-17 08:19:41.661  1789  2345 W A       : Didn't find the session (MAIN_FEED, true)
+12-17 08:19:41.662  1789  2345 W A       : Didn't find the session (MAIN_FEED, false)
+12-17 08:19:41.672  1789  2684 I A       : Using proto config with mendel
+12-17 08:19:41.675  1789  2627 W A       : RenderableStreamDataSource#loadData - failed precheck
+12-17 08:19:41.675  1789  2627 W A       : DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@f5aa4bd)
+12-17 08:19:41.675  1789  2627 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.d(PG:16)
+12-17 08:19:41.675  1789  2627 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ap.invokeSuspend(PG:5)
+12-17 08:19:41.675  1789  2627 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ap.invoke(PG:1)
+12-17 08:19:41.675  1789  2627 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-17 08:19:41.675  1789  2627 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-17 08:19:41.675  1789  2627 W A       : 	at com.google.android.apps.search.googleapp.discover.v.bb.f(PG:2)
+12-17 08:19:41.675  1789  2627 W A       : 	at com.google.android.apps.search.googleapp.discover.v.bb.d(PG:15)
+12-17 08:19:41.675  1789  2627 W A       : 	at com.google.android.apps.search.googleapp.discover.v.an.invokeSuspend(PG:1)
+12-17 08:19:41.675  1789  2627 W A       : 	at i.c.b.a.a.resumeWith(PG:4)
+12-17 08:19:41.675  1789  2627 W A       : 	at kotlinx.coroutines.bk.run(PG:14)
+12-17 08:19:41.675  1789  2627 W A       : 	at com.google.apps.tiktok.coroutines.f.run(PG:1)
+12-17 08:19:41.675  1789  2627 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-17 08:19:41.675  1789  2627 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 08:19:41.675  1789  2627 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 08:19:41.675  1789  2627 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+12-17 08:19:41.675  1789  2627 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-17 08:19:41.675  1789  2627 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-17 08:19:41.681   332  6398 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10085 0}
+12-17 08:19:41.682  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:41.683  2041  6393 D TrafficStats: tagSocket(81) with statsTag=0xffffff01, statsUid=10192
+12-17 08:19:41.684  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:41.685  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.685  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:41.685  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:41.685  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.685  5479  6389 D TrafficStats: tagSocket(107) with statsTag=0xffffffff, statsUid=-1
+12-17 08:19:41.686   468  6399 D GenericSource: FileSource remote
+12-17 08:19:41.689  2041  2424 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10085; state: ENABLED
+12-17 08:19:41.690  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:41.691  1789  1789 I A       : StreamFragmentPeer#onPending
+12-17 08:19:41.692  1789  1789 I A       : #fetchAndStoreData() on surface MinusOne.
+12-17 08:19:41.698   332  6403 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
+12-17 08:19:41.701  1789  2627 W A       : Fetch failed. Renderable stream failure reason: USER_SIGNED_OUT
+12-17 08:19:41.701  1789  2627 W A       : DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@f5aa4bd)
+12-17 08:19:41.701  1789  2627 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.d(PG:16)
+12-17 08:19:41.701  1789  2627 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invokeSuspend(PG:5)
+12-17 08:19:41.701  1789  2627 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invoke(PG:1)
+12-17 08:19:41.701  1789  2627 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-17 08:19:41.701  1789  2627 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-17 08:19:41.701  1789  2627 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.c(PG:2)
+12-17 08:19:41.701  1789  2627 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invokeSuspend(PG:5)
+12-17 08:19:41.701  1789  2627 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invoke(PG:1)
+12-17 08:19:41.701  1789  2627 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-17 08:19:41.701  1789  2627 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-17 08:19:41.701  1789  2627 W A       : 	at com.google.android.apps.search.googleapp.discover.v.al.invokeSuspend(PG:4)
+12-17 08:19:41.701  1789  2627 W A       : 	at i.c.b.a.a.resumeWith(PG:4)
+12-17 08:19:41.701  1789  2627 W A       : 	at kotlinx.coroutines.bk.run(PG:14)
+12-17 08:19:41.701  1789  2627 W A       : 	at com.google.apps.tiktok.coroutines.f.run(PG:1)
+12-17 08:19:41.701  1789  2627 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-17 08:19:41.701  1789  2627 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 08:19:41.701  1789  2627 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 08:19:41.701  1789  2627 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+12-17 08:19:41.701  1789  2627 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-17 08:19:41.701  1789  2627 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-17 08:19:41.706   517  2204 I MediaFocusControl: requestAudioFocus() from uid/pid 10168/827 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@95ee4c3 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
+12-17 08:19:41.709  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:41.709  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:41.710  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:41.710  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:41.711   517  2204 I AudioService.FadeOutManager: unfadeOutUid() uid:10168
+12-17 08:19:41.712  1789  1789 W A       : Failed RenderableStream callback; SubscriptionCallbacks#onError(Throwable) called.
+12-17 08:19:41.712  1789  1789 W A       : com.google.android.apps.search.googleapp.discover.v.i: DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@f5aa4bd)
+12-17 08:19:41.712  1789  1789 W A       : 	at com.google.android.apps.search.googleapp.discover.v.ak.a(PG:1)
+12-17 08:19:41.712  1789  1789 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invokeSuspend(PG:17)
+12-17 08:19:41.712  1789  1789 W A       : 	at i.c.b.a.a.resumeWith(PG:4)
+12-17 08:19:41.712  1789  1789 W A       : 	at kotlinx.coroutines.bk.run(PG:14)
+12-17 08:19:41.712  1789  1789 W A       : 	at com.google.apps.tiktok.coroutines.f.run(PG:1)
+12-17 08:19:41.712  1789  1789 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-17 08:19:41.712  1789  1789 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 08:19:41.712  1789  1789 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 08:19:41.712  1789  1789 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+12-17 08:19:41.712  1789  1789 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-17 08:19:41.712  1789  1789 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-17 08:19:41.712  1789  1789 W A       : Caused by: DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@f5aa4bd)
+12-17 08:19:41.712  1789  1789 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.d(PG:16)
+12-17 08:19:41.712  1789  1789 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invokeSuspend(PG:5)
+12-17 08:19:41.712  1789  1789 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invoke(PG:1)
+12-17 08:19:41.712  1789  1789 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-17 08:19:41.712  1789  1789 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-17 08:19:41.712  1789  1789 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.c(PG:2)
+12-17 08:19:41.712  1789  1789 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invokeSuspend(PG:5)
+12-17 08:19:41.712  1789  1789 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invoke(PG:1)
+12-17 08:19:41.712  1789  1789 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-17 08:19:41.712  1789  1789 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-17 08:19:41.712  1789  1789 W A       : 	at com.google.android.apps.search.googleapp.discover.v.al.invokeSuspend(PG:4)
+12-17 08:19:41.712  1789  1789 W A       : 	... 9 more
+12-17 08:19:41.714  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:41.715  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:41.715  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:41.715  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:41.715  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:41.715  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:41.715  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:41.715  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:41.715  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:41.715  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:41.758  1789  1789 W View    : requestLayout() improperly called by android.widget.FrameLayout{58b011a V.E...... ......ID 0,0-1080,550 #7f0b0fee app:id/googleapp_discover_header_container} during layout: running second layout pass
+12-17 08:19:41.772  1680  2139 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 08:19:41.790  1789  1789 I A       : Successfully updated last shown time for signed out error.
+12-17 08:19:41.793  5054  6002 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:41.794  5054  6002 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:41.795  5054  6002 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:41.796  5054  6002 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:41.796  5054  6002 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:41.796  5054  6002 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:41.801  5054  6002 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:41.801  5054  6002 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:41.801  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.801  5054  6002 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:41.801  5054  6002 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:41.801  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.801  5054  6002 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:41.801  5054  6002 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:41.801  5054  6002 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:41.802  5054  6002 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:41.802  5054  6002 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:41.802  5054  6002 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:41.802  5054  6002 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:41.802  5054  6002 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:41.802  5054  6002 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:41.802  5054  6002 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:41.802  5054  6002 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:41.802  5054  6002 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:41.802  5054  6002 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:41.802  5054  6002 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:41.802  5054  6002 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:41.818   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:19:41.828  5054  6002 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:41.829  5054  6002 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:41.829  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.829  5054  6002 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:41.829  5054  6002 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:41.829  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.830  5054  6002 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:41.831  5054  6002 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:41.831  5054  6002 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:41.832  5054  6002 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:41.832  5054  6002 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:41.833  5054  6002 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:41.833  5054  6002 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:41.833  5054  6002 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:41.833  5054  6002 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:41.833  5054  6002 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:41.833  5054  6002 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:41.833  5054  6002 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:41.833  5054  6002 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:41.833  5054  6002 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:41.833  5054  6002 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:41.841   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:19:41.844   827   827 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-17 08:19:41.848   332  6404 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-17 08:19:41.849  2823  2936 D TrafficStats: tagSocket(120) with statsTag=0x1809, statsUid=-1
+12-17 08:19:41.850   827   827 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-17 08:19:41.850   827   827 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-17 08:19:41.850   827   827 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-17 08:19:41.851  2823  2936 D TrafficStats: tagSocket(120) with statsTag=0x1809, statsUid=-1
+12-17 08:19:41.852  2823  2936 D TrafficStats: tagSocket(120) with statsTag=0x1809, statsUid=-1
+12-17 08:19:41.949  5054  6002 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:41.951  5054  6002 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:41.957  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.958  5054  6002 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:41.958  5054  6002 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:41.958  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:41.958  5054  6002 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:41.958  5054  6002 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:41.958  5054  6002 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:41.958  5054  6002 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:41.958  5054  6002 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:41.958  5054  6002 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:41.959  5054  6002 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:41.959  5054  6002 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:41.959  5054  6002 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:41.959  5054  6002 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:41.959  5054  6002 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:41.959  5054  6002 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:41.959  5054  6002 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:41.959  5054  6002 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:41.959  5054  6002 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:42.008  1036  1036 D CarrierSvcBindHelper: onPackageModified: com.google.android.contacts
+12-17 08:19:42.008  1012  1012 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 08:19:42.008  1012  1012 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 08:19:42.014   829   948 I PermissionControllerServiceImpl: Updating user sensitive for uid 10155
+12-17 08:19:42.018  1687  2212 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 08:19:42.018  1687  2212 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 08:19:42.018  1036  1036 D CarrierSvcBindHelper: No carrier app for: 0
+12-17 08:19:42.035   827   827 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 08:19:42.038   827   827 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@f902372
+12-17 08:19:42.045   827   827 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@75803c3
+12-17 08:19:42.046   827   827 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@d713440
+12-17 08:19:42.046   827   827 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 08:19:42.046   827   827 D DLObserver: onDockEvent mDockState = 0
+12-17 08:19:42.046   827   827 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@9eef79
+12-17 08:19:42.046   827   827 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@13904be
+12-17 08:19:42.046   827   827 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@dad191f
+12-17 08:19:42.071  2823  2936 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-17 08:19:42.072  2823  2936 W libc    : Access denied finding property "service.adb.tls.port"
+12-17 08:19:42.059  2823  2823 W binder:2823_4: type=1400 audit(0.0:147): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-17 08:19:42.067  2823  2823 W binder:2823_4: type=1400 audit(0.0:148): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-17 08:19:42.084  5054  6002 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:42.084  5054  6002 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:42.085  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.085  5054  6002 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:42.085  5054  6002 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:42.085  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.086  5054  6002 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:42.086  5054  6002 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:42.086  5054  6002 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:42.087  5054  6002 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:42.087  5054  6002 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:42.087  5054  6002 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:42.087  5054  6002 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:42.088  5054  6002 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:42.088  5054  6002 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:42.088  5054  6002 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:42.088  5054  6002 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:42.088  5054  6002 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:42.088  5054  6002 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:42.088  5054  6002 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:42.088  5054  6002 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:42.098  5054  6002 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:42.098  5054  6002 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:42.098  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.098  5054  6002 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:42.099  5054  6002 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:42.099  5054  6002 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.099  5054  6002 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:42.099  5054  6002 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:42.129   517   619 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-17 08:19:42.138  5054  6172 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 152 [CONTEXT service_id=218 ]
+12-17 08:19:42.138  5479  5891 D TrafficStats: tagSocket(109) with statsTag=0xffffffff, statsUid=-1
+12-17 08:19:42.144  1687  2212 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 08:19:42.144  1687  2212 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 08:19:42.149  5479  5891 D TrafficStats: tagSocket(109) with statsTag=0xffffffff, statsUid=-1
+12-17 08:19:42.156  1036  1338 D ImsResolver: maybeAddedImsService, packageName: com.google.android.contacts
+12-17 08:19:42.168  5479  5896 D TrafficStats: tagSocket(109) with statsTag=0xffffffff, statsUid=-1
+12-17 08:19:42.178   827   827 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 08:19:42.179   827   827 D DLObserver: onDockEvent mDockState = 0
+12-17 08:19:42.179   827   827 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 08:19:42.179   827   827 D DLObserver: onDockEvent mDockState = 0
+12-17 08:19:42.179   827   827 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 08:19:42.179   827   827 D DLObserver: onDockEvent mDockState = 0
+12-17 08:19:42.179   827   827 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 08:19:42.180   827   827 D DLObserver: onDockEvent mDockState = 0
+12-17 08:19:42.180   827   827 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 08:19:42.180   827   827 D DLObserver: onDockEvent mDockState = 0
+12-17 08:19:42.182   827   898 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-17 08:19:42.187   827   898 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-17 08:19:42.195   827   898 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-17 08:19:42.215   827   898 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-17 08:19:42.224  5054  6002 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:42.224  2823  2936 W SystemServiceRegistry: No service published for: persistent_data_block
+12-17 08:19:42.226   468  6397 I GenericSource: start
+12-17 08:19:42.228  5054  6002 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:42.228  5054  6002 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:42.228  5054  6002 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:42.229  5054  6002 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:42.229  5054  6002 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:42.229  5054  6002 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:42.229  5054  6002 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:42.233  5054  6002 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:42.234  5054  6002 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:42.234  5054  6002 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:42.240  5054  6002 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:42.240  5054  6002 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:42.268   827   898 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-17 08:19:42.274  5054  5273 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 353 uptime_millis: 352 exec_start_elapsed_seconds: 152 [CONTEXT service_id=218 ]
+12-17 08:19:42.288   517   544 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-17 08:19:42.288   517   544 E system_server: No package ID 7f found for resource ID 0x7f150560.
+12-17 08:19:42.292  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:42.292  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:42.296  1687  1687 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.contacts.
+12-17 08:19:42.296  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.297  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:42.297  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:42.297  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.300   827   898 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-17 08:19:42.300   827   898 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-17 08:19:42.300  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:42.301  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:42.301  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:42.301  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:42.301  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:42.301  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:42.301  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:42.301  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:42.301  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:42.301  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:42.302  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:42.302  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:42.302  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:42.302  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:42.303  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:42.306  1687  4015 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
+12-17 08:19:42.306  1687  4015 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.contacts], userId:[0], reason:[package is updated.].
+12-17 08:19:42.306   827   898 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-17 08:19:42.306   827   898 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-17 08:19:42.307   827   898 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-17 08:19:42.307   827   898 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-17 08:19:42.308   827   898 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 08:19:42.308   827   898 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 08:19:42.311   827   898 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 08:19:42.311   827   898 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 08:19:42.311   827   898 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 08:19:42.311   827   898 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 08:19:42.318   827   827 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 08:19:42.318   827   827 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 08:19:42.351   468  6408 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-17 08:19:42.357  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:42.358  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:42.358  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.358  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:42.358  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:42.358  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.358  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:42.359  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:42.359  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:42.359  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:42.359  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:42.359  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:42.359  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:42.360  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:42.360  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:42.362   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:19:42.362  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:42.362  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:42.362  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:42.363  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:42.363  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:42.363  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:42.369  5054  5054 W SystemServiceRegistry: No service published for: persistent_data_block
+12-17 08:19:42.377   468  6408 I CCodec  : setting up 'default' as default (vendor) store
+12-17 08:19:42.379   468  6408 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-17 08:19:42.380   468  6408 D CCodecConfig: read media type: audio/vorbis
+12-17 08:19:42.380   468  6408 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-17 08:19:42.380   468  6408 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-17 08:19:42.380   468  6408 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-17 08:19:42.381   468  6408 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-17 08:19:42.381   468  6408 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-17 08:19:42.381   468  6408 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-17 08:19:42.381   468  6408 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-17 08:19:42.381   468  6408 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 08:19:42.381   468  6408 D CCodecConfig: c2 config diff is Dict {
+12-17 08:19:42.381   468  6408 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-17 08:19:42.381   468  6408 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-17 08:19:42.381   468  6408 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-17 08:19:42.381   468  6408 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-17 08:19:42.381   468  6408 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-17 08:19:42.381   468  6408 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-17 08:19:42.381   468  6408 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-17 08:19:42.381   468  6408 D CCodecConfig: }
+12-17 08:19:42.382   468  6408 D MediaCodec: flushMediametrics
+12-17 08:19:42.382   468  6408 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-17 08:19:42.382   468  6408 D CCodecConfig: no c2 equivalents for durationUs
+12-17 08:19:42.382   468  6408 D CCodecConfig: no c2 equivalents for csd-1
+12-17 08:19:42.382   468  6408 D CCodecConfig: no c2 equivalents for flags
+12-17 08:19:42.382   468  6408 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
+12-17 08:19:42.383   468  6408 W Codec2Client: query -- param skipped: index = 1107298332.
+12-17 08:19:42.383   468  6408 D CCodec  : encoding statistics level = 0
+12-17 08:19:42.383   468  6408 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-17 08:19:42.383   468  6408 D CCodec  :   int32_t bitrate = 70000
+12-17 08:19:42.383   468  6408 D CCodec  :   int32_t channel-count = 1
+12-17 08:19:42.383   468  6408 D CCodec  :   int32_t max-input-size = 32768
+12-17 08:19:42.383   468  6408 D CCodec  :   string mime = "audio/vorbis"
+12-17 08:19:42.383   468  6408 D CCodec  :   int32_t sample-rate = 48000
+12-17 08:19:42.383   468  6408 D CCodec  : }
+12-17 08:19:42.383   468  6408 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-17 08:19:42.383   468  6408 D CCodec  :   int32_t channel-count = 1
+12-17 08:19:42.383   468  6408 D CCodec  :   string mime = "audio/raw"
+12-17 08:19:42.383   468  6408 D CCodec  :   int32_t sample-rate = 48000
+12-17 08:19:42.383   468  6408 D CCodec  :   int32_t channel-mask = 1
+12-17 08:19:42.383   468  6408 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-17 08:19:42.383   468  6408 D CCodec  : }
+12-17 08:19:42.383   468  6408 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 08:19:42.384   468  6408 I MediaCodec: MediaCodec will operate in async mode
+12-17 08:19:42.384   468  6407 D MediaCodec: keep callback message for reclaim
+12-17 08:19:42.385   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:19:42.387   468  6408 W Codec2Client: query -- param skipped: index = 1342179345.
+12-17 08:19:42.387   468  6408 W Codec2Client: query -- param skipped: index = 2415921170.
+12-17 08:19:42.388   468  6408 D CCodecBufferChannel: [c2.android.vorbis.decoder#905] Created input block pool with allocatorID 16 => poolID 19 - OK (0)
+12-17 08:19:42.389   468  5571 D BufferPoolAccessor2.0: bufferpool2 0x7a185d8b1728 : 0(0 size) total buffers - 0(0 size) used buffers - 95/103 (recycle/alloc) - 8/198 (fetch/transfer)
+12-17 08:19:42.389   468  6408 I CCodecBufferChannel: [c2.android.vorbis.decoder#905] Created output block pool with allocatorID 16 => poolID 28 - OK
+12-17 08:19:42.389   468  6408 D CCodecBufferChannel: [c2.android.vorbis.decoder#905] Configured output block pool ids 28 => OK
+12-17 08:19:42.391   468  5571 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7a185d8b1728 cached: 0/0M, 0/0% in use; allocs: 103, 92% recycled; transfers: 198, 96% unfetched
+12-17 08:19:42.391   474   875 D BufferPoolAccessor2.0: bufferpool2 0x743080a86098 : 0(0 size) total buffers - 0(0 size) used buffers - 93/97 (recycle/alloc) - 4/96 (fetch/transfer)
+12-17 08:19:42.391   474   875 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x743080a86098 cached: 0/0M, 0/0% in use; allocs: 97, 96% recycled; transfers: 96, 96% unfetched
+12-17 08:19:42.395   474  6409 D SimpleC2Component: Using output block pool with poolID 28 => got 28 - 0
+12-17 08:19:42.416  1789  2627 I A       : GMSCore Auth returned 0 accounts.
+12-17 08:19:42.416  1789  2627 I A       : GoogleOwnersProvider returned 0 accounts.
+12-17 08:19:42.421   393   778 D AudioFlinger: Client defaulted notificationFrames to 12512 for frameCount 25024
+12-17 08:19:42.427   393   778 D AF::TrackHandle: OpPlayAudio: track:57 usage:5 not muted
+12-17 08:19:42.437  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:42.442  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:42.442  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.442  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:42.442  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:42.442  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.456   393   409 D audioserver: FGS Logger Transaction failed
+12-17 08:19:42.456   393   409 D audioserver: -129
+12-17 08:19:42.463  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:42.464  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:42.468  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:42.468  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:42.468   468  6406 D AudioTrack: getTimestamp_l(17): device stall time corrected using current time 152829688833
+12-17 08:19:42.468  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:42.468  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:42.468  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:42.468  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:42.469  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:42.469  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:42.469  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:42.469  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:42.469  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:42.469  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:42.470  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:42.476  5054  5103 W GmsUrlRequestImpl: Content-Type header is overwritten.
+12-17 08:19:42.490  4278  4435 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@ecc1078
+12-17 08:19:42.558  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:42.558  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:42.558  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.558  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:42.558  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:42.558  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:42.559  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:42.570  5054  5400 D TrafficStats: tagSocket(198) with statsTag=0x401, statsUid=10131
+12-17 08:19:42.670  1687  2212 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 08:19:42.670  1687  2212 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 08:19:42.709  5054  6230 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 08:19:42.718  5054  6230 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 08:19:42.724  2041  6393 D DownloadManager: [14] Finished with status SUCCESS
+12-17 08:19:42.759   827   901 D EGL_emulation: app_time_stats: avg=157.24ms min=89.49ms max=284.40ms count=7
+12-17 08:19:42.760   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:19:42.770   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:19:42.796  1687  2212 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 08:19:42.796  1687  2212 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 08:19:42.797  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:42.821  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:42.821  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:42.822  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:42.868  2041  2041 D DownloadManager: onStopJob id=14, reason=cancel() called by app, callingUid=10085 uid=10085 jobId=14
+12-17 08:19:42.869  2041  5036 V DownloadManager: Deleting /storage/emulated/0/Download/تطبيق.apk via provider delete
+12-17 08:19:42.876  5054  6295 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 08:19:42.878  5054  5103 W GLSUser : [AppCertManager] Exception while requesting key:
+12-17 08:19:42.878  5054  5103 W GLSUser : java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at dlnv.s(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at dlnv.get(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at oub.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):78)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at otz.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at otu.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at otx.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at lzq.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at java.lang.Thread.run(Thread.java:1012)
+12-17 08:19:42.878  5054  5103 W GLSUser : Caused by: avvw: Parse Proto Exception.
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at avxk.onSucceeded(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at jf.onSucceeded(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):0)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at ie.run(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):4)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	... 6 more
+12-17 08:19:42.878  5054  5103 W GLSUser : Caused by: dzfz: Protocol message contained an invalid tag (zero).
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at dzdb.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):13)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at dzha.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):47)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at dzha.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):45)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at dzfd.A(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at dzex.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at dzcx.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at dzcx.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at dzcx.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at avwn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-17 08:19:42.878  5054  5103 W GLSUser : 	... 9 more
+12-17 08:19:42.911  5054  6295 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:42.991  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:42.993  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:42.994  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.000  5054  5273 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:5 result: 3 elapsed_millis: 2927 uptime_millis: 2927 exec_start_elapsed_seconds: 150 [CONTEXT service_id=218 ]
+12-17 08:19:43.045  5140  5464 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-17 08:19:43.046  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.048   827   901 D EGL_emulation: app_time_stats: avg=114.26ms min=41.15ms max=205.44ms count=10
+12-17 08:19:43.053  1680  2125 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.mtp
+12-17 08:19:43.054  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.056  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.057  1680  1701 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/تطبيق.apk: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/تطبيق.apk
+12-17 08:19:43.058  1680  1701 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-17 08:19:43.058  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.085  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.085  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.090  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.090  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.090  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.090  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.090  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.091  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.093  1680  2009 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 08:19:43.109  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.111  1680  1709 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 08:19:43.116   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:19:43.122  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.125   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:19:43.126  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.126  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.126  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.126  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.126  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.126  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.126  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.128  5140  5464 I Icing   : Indexing done com.google.android.gms-apps
+12-17 08:19:43.129  1680  2009 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/تطبيق.apk: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/تطبيق.apk
+12-17 08:19:43.131  5140  5464 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-17 08:19:43.136  1680  2009 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to scan triggered by reason: REASON_DEMAND
+12-17 08:19:43.139  1680  1915 W MediaProvider: Failed to update quota for uri: content://media/external_primary/file/1000000023
+12-17 08:19:43.139  1680  1915 W MediaProvider: java.io.FileNotFoundException: No item at content://media/external_primary/file/1000000023
+12-17 08:19:43.139  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForSingleItem(MediaProvider.java:8574)
+12-17 08:19:43.139  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForDataFile(MediaProvider.java:8514)
+12-17 08:19:43.139  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForDataFile(MediaProvider.java:8506)
+12-17 08:19:43.139  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:844)
+12-17 08:19:43.139  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(MediaProvider.java:0)
+12-17 08:19:43.139  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.lambda$onInsert$0(MediaProvider.java:916)
+12-17 08:19:43.139  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.$r8$lambda$fpXVCCb4tNgN0rBFXazZWCUznbc(MediaProvider.java:0)
+12-17 08:19:43.139  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider$5$$ExternalSyntheticLambda1.run(R8$$SyntheticClass:0)
+12-17 08:19:43.139  1680  1915 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-17 08:19:43.139  1680  1915 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-17 08:19:43.139  1680  1915 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-17 08:19:43.139  1680  1915 W MediaProvider: 	at android.os.Looper.loop(Looper.java:294)
+12-17 08:19:43.139  1680  1915 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-17 08:19:43.141  1680  2009 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 12ms, 0 inserts 0 updates 1 deletes
+12-17 08:19:43.142  5140  5464 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-17 08:19:43.142  1680  1709 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/تطبيق.apk: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/تطبيق.apk
+12-17 08:19:43.146  1680  1709 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 5ms, 0 inserts 0 updates 0 deletes
+12-17 08:19:43.154  1680  1915 W MediaProvider: Failed to update quota for uri: content://media/external_primary/file/1000000023
+12-17 08:19:43.154  1680  1915 W MediaProvider: java.io.FileNotFoundException: No item at content://media/external_primary/file/1000000023
+12-17 08:19:43.154  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForSingleItem(MediaProvider.java:8574)
+12-17 08:19:43.154  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForDataFile(MediaProvider.java:8514)
+12-17 08:19:43.154  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForDataFile(MediaProvider.java:8506)
+12-17 08:19:43.154  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:844)
+12-17 08:19:43.154  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(MediaProvider.java:0)
+12-17 08:19:43.154  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.lambda$onUpdate$1(MediaProvider.java:956)
+12-17 08:19:43.154  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.$r8$lambda$d1oamlpYRGmLAqSobOWu_Cv09p8(MediaProvider.java:0)
+12-17 08:19:43.154  1680  1915 W MediaProvider: 	at com.android.providers.media.MediaProvider$5$$ExternalSyntheticLambda2.run(R8$$SyntheticClass:0)
+12-17 08:19:43.154  1680  1915 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-17 08:19:43.154  1680  1915 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-17 08:19:43.154  1680  1915 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-17 08:19:43.154  1680  1915 W MediaProvider: 	at android.os.Looper.loop(Looper.java:294)
+12-17 08:19:43.154  1680  1915 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-17 08:19:43.167  5479  5501 I TestRunner: finished: anApkDownloadsAndLands(com.edjo.reminder.DownloadFlowTest)

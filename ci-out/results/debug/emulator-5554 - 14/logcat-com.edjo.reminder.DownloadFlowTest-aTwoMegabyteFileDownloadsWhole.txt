@@ -1,565 +1,532 @@
-12-17 08:10:50.931  5800  5833 I TestRunner: started: aTwoMegabyteFileDownloadsWhole(com.edjo.reminder.DownloadFlowTest)
-12-17 08:10:50.933  5800  5833 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 08:10:50.938  5800  5833 D TrafficStats: tagSocket(94) with statsTag=0xffffffff, statsUid=-1
-12-17 08:10:51.000  2010  6957 D DownloadManager: [15] Starting
-12-17 08:10:51.015  2010  6957 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10192
-12-17 08:10:51.056  5800  5852 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10192; state: ENABLED
-12-17 08:10:51.066  5800  6953 D TrafficStats: tagSocket(109) with statsTag=0xffffffff, statsUid=-1
-12-17 08:10:51.139  5800  5808 I m.edjo.reminder: Background young concurrent copying GC freed 42305(2278KB) AllocSpace objects, 15(2156KB) LOS objects, 34% free, 8494KB/12MB, paused 21us,10us total 205.009ms
-12-17 08:10:51.169   475  6944 I GenericSource: start
-12-17 08:10:51.174   336  6960 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
-12-17 08:10:51.176   826   826 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 08:10:51.176   826   826 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 08:10:51.189   475  2835 D NuPlayerDriver: NuPlayerDriver(0x7fd02d487390) created, clientPid(826)
-12-17 08:10:51.190   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
-12-17 08:10:51.190   475  2835 D MediaPlayerService: OMX service is not available
-12-17 08:10:51.191  5912  6323 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
-12-17 08:10:51.194  1537  1537 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.wellbeing.device#com.google.android.apps.wellbeing which doesn't use ProcessStable flags.
-12-17 08:10:51.199  5912  5912 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
-12-17 08:10:51.211  5912  5912 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.devicesyncservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
-12-17 08:10:51.215  5912  6897 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 08:10:51.216  5912  6897 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 08:10:51.218  5912  6897 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 08:10:51.220  5912  6897 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 08:10:51.225  5912  6897 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 08:10:51.226  5912  6897 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 08:10:51.228  5912  6897 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 08:10:51.228  5912  6897 I NamespaceManager: Package rkpd name not found! Using module version.
-12-17 08:10:51.228  5912  6897 I NamespaceManager: Package android.companion name not found! Using module version.
-12-17 08:10:51.230  1591  2019 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 08:10:51.230  1591  2019 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 08:10:51.233  5912  6897 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
-12-17 08:10:51.236  5912  6897 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
-12-17 08:10:51.237  5912  6897 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
-12-17 08:10:51.237  5912  6897 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
-12-17 08:10:51.237  5912  6897 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
-12-17 08:10:51.237  5912  6897 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
-12-17 08:10:51.237  5912  6897 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
-12-17 08:10:51.237  5912  6897 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
-12-17 08:10:51.238  5912  6897 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
-12-17 08:10:51.238  5912  6897 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
-12-17 08:10:51.238  5912  6897 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
-12-17 08:10:51.239  5912  6897 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
-12-17 08:10:51.247  2723  2952 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.tts
-12-17 08:10:51.274   475  6968 D CCodec  : allocate(c2.android.vorbis.decoder)
-12-17 08:10:51.276   475  6968 I CCodec  : setting up 'default' as default (vendor) store
-12-17 08:10:51.276   475  6968 I CCodec  : Created component [c2.android.vorbis.decoder]
-12-17 08:10:51.276   475  6968 D CCodecConfig: read media type: audio/vorbis
-12-17 08:10:51.277   475  6968 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
-12-17 08:10:51.277   475  6968 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
-12-17 08:10:51.277   475  6968 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
-12-17 08:10:51.277   475  6968 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
-12-17 08:10:51.277   475  6968 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
-12-17 08:10:51.277   475  6968 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
-12-17 08:10:51.277   475  6968 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
-12-17 08:10:51.279   475  6968 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 08:10:51.279   475  6968 D CCodecConfig: c2 config diff is Dict {
-12-17 08:10:51.279   475  6968 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
-12-17 08:10:51.279   475  6968 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
-12-17 08:10:51.279   475  6968 D CCodecConfig:   c2::u32 input.delay.value = 0
-12-17 08:10:51.279   475  6968 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
-12-17 08:10:51.279   475  6968 D CCodecConfig:   string output.media-type.value = "audio/raw"
-12-17 08:10:51.279   475  6968 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
-12-17 08:10:51.279   475  6968 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
-12-17 08:10:51.279   475  6968 D CCodecConfig: }
-12-17 08:10:51.279   475  6968 D MediaCodec: flushMediametrics
-12-17 08:10:51.279   475  6968 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
-12-17 08:10:51.279   475  6968 D CCodecConfig: no c2 equivalents for durationUs
-12-17 08:10:51.279   475  6968 D CCodecConfig: no c2 equivalents for csd-1
-12-17 08:10:51.279   475  6968 D CCodecConfig: no c2 equivalents for flags
-12-17 08:10:51.280   475  6968 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
-12-17 08:10:51.280   475  6968 W Codec2Client: query -- param skipped: index = 1107298332.
-12-17 08:10:51.280   475  6968 D CCodec  : encoding statistics level = 0
-12-17 08:10:51.280   475  6968 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
-12-17 08:10:51.280   475  6968 D CCodec  :   int32_t bitrate = 70000
-12-17 08:10:51.280   475  6968 D CCodec  :   int32_t channel-count = 1
-12-17 08:10:51.280   475  6968 D CCodec  :   int32_t max-input-size = 32768
-12-17 08:10:51.280   475  6968 D CCodec  :   string mime = "audio/vorbis"
-12-17 08:10:51.280   475  6968 D CCodec  :   int32_t sample-rate = 48000
-12-17 08:10:51.280   475  6968 D CCodec  : }
-12-17 08:10:51.280   475  6968 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
-12-17 08:10:51.280   475  6968 D CCodec  :   int32_t channel-count = 1
-12-17 08:10:51.280   475  6968 D CCodec  :   string mime = "audio/raw"
-12-17 08:10:51.280   475  6968 D CCodec  :   int32_t sample-rate = 48000
-12-17 08:10:51.280   475  6968 D CCodec  :   int32_t channel-mask = 1
-12-17 08:10:51.280   475  6968 D CCodec  :   int32_t android._config-pcm-encoding = 2
-12-17 08:10:51.280   475  6968 D CCodec  : }
-12-17 08:10:51.280   475  6968 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 08:10:51.281   475  6968 I MediaCodec: MediaCodec will operate in async mode
-12-17 08:10:51.281   475  6967 D MediaCodec: keep callback message for reclaim
-12-17 08:10:51.310  5912  6320 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 225 uptime_millis: 225 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
-12-17 08:10:51.341  1622  2067 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 08:10:51.350   336  6987 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10156 0}
-12-17 08:10:51.354   336  6989 I resolv  : res_nmkquery: (QUERY, IN, A)
-12-17 08:10:51.354   336  6989 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x75cf6500ddd0
-12-17 08:10:51.354   336  6989 I resolv  : doQuery: rcode=0, ancount=8, return value=169
-12-17 08:10:51.359   475  6968 W Codec2Client: query -- param skipped: index = 1342179345.
-12-17 08:10:51.359   475  6968 W Codec2Client: query -- param skipped: index = 2415921170.
-12-17 08:10:51.361   482   482 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x76cf3591c788 cached: 0/0M, 0/0% in use; allocs: 97, 96% recycled; transfers: 96, 96% unfetched
-12-17 08:10:51.361   475  6968 D CCodecBufferChannel: [c2.android.vorbis.decoder#496] Created input block pool with allocatorID 16 => poolID 20 - OK (0)
-12-17 08:10:51.362   475  6968 I CCodecBufferChannel: [c2.android.vorbis.decoder#496] Created output block pool with allocatorID 16 => poolID 29 - OK
-12-17 08:10:51.362   475  6805 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7fd18d48aed8 cached: 0/0M, 0/0% in use; allocs: 101, 92% recycled; transfers: 198, 96% unfetched
-12-17 08:10:51.362   475  6968 D CCodecBufferChannel: [c2.android.vorbis.decoder#496] Configured output block pool ids 29 => OK
-12-17 08:10:51.363   336  6988 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
-12-17 08:10:51.363   336  6988 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x75ced5017250
-12-17 08:10:51.363   336  6988 I resolv  : doQuery: rcode=0, ancount=8, return value=265
-12-17 08:10:51.371   475  6990 D GenericSource: FileSource remote
-12-17 08:10:51.384  1591  2019 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 08:10:51.384  1591  2019 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 08:10:51.385   482  6981 D SimpleC2Component: Using output block pool with poolID 29 => got 29 - 0
-12-17 08:10:51.414  2723  3027 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.gms.clearcut_client#com.google.android.tts
-12-17 08:10:51.418  5912  6674 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 08:10:51.426  5912  6674 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 08:10:51.431  5912  6674 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 08:10:51.471  1537  1627 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-17 08:10:51.471  5912  6674 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: Could not register for notifications with InnerTube:
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: abqx: zvm: Precondition check failed.
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at abqn.apply(Unknown Source:4)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at yyi.r(PG:5)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at yyi.b(PG:2)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at abqp.d(PG:4)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at agsb.c(PG:63)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at agsb.j(PG:38)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at agsb.d(PG:3)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at agrz.run(Unknown Source:2)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at smg.run(PG:2)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at snu.run(PG:5)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: Caused by: zvm: Precondition check failed.
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at abpb.e(PG:5)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at zhp.f(PG:1)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at zhp.e(PG:1)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at zgl.run(PG:19)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at aosb.run(PG:3)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at yxr.run(PG:11)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: Caused by: efc
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	at zgl.run(PG:13)
-12-17 08:10:51.472  1741  2658 W YouTubeMusic: 	... 5 more
-12-17 08:10:51.472  5912  6674 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 08:10:51.490  5912  6674 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 08:10:51.490  5912  6674 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 08:10:51.490  5912  6674 I NamespaceManager: Package rkpd name not found! Using module version.
-12-17 08:10:51.490  5912  6674 I NamespaceManager: Package android.companion name not found! Using module version.
-12-17 08:10:51.490  5912  6674 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
-12-17 08:10:51.490  5912  6674 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
-12-17 08:10:51.490  5912  6674 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
-12-17 08:10:51.490  5912  6674 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
-12-17 08:10:51.491  5912  6674 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
-12-17 08:10:51.491  5912  6674 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
-12-17 08:10:51.491  5912  6674 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
-12-17 08:10:51.491  5912  6674 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
-12-17 08:10:51.491  5912  6674 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
-12-17 08:10:51.491  5912  6674 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
-12-17 08:10:51.491  5912  6674 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
-12-17 08:10:51.491  5912  6674 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
-12-17 08:10:51.501  4383  4534 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
-12-17 08:10:51.505   397   397 D AudioFlinger: Client defaulted notificationFrames to 12512 for frameCount 25024
-12-17 08:10:51.511  4383  4520 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
-12-17 08:10:51.512  4383  4539 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@312b02
-12-17 08:10:51.516   397   397 D AF::TrackHandle: OpPlayAudio: track:57 usage:5 not muted
-12-17 08:10:51.519  4383  4539 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@80a6d5b
-12-17 08:10:51.522   826   897 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:10:51.524   397  3939 D audioserver: FGS Logger Transaction failed
-12-17 08:10:51.524   397  3939 D audioserver: -129
-12-17 08:10:51.526   475  6963 D AudioTrack: getTimestamp_l(17): device stall time corrected using current time 155289852690
-12-17 08:10:51.528  4383  4530 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.notifications.platform#com.google.android.apps.messaging
-12-17 08:10:51.530  6018  6018 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.cryptauth.cryptauthservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
-12-17 08:10:51.534  4383  4564 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@4214d36
-12-17 08:10:51.543  1537  1648 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.apps.wellbeing
-12-17 08:10:51.550   826   897 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:10:51.554   826  1852 W MessageQueue: Handler (android.media.MediaPlayer$EventHandler) {bae260a} sending message to a Handler on a dead thread
-12-17 08:10:51.554   826  1852 W MessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaPlayer$EventHandler) {bae260a} sending message to a Handler on a dead thread
-12-17 08:10:51.554   826  1852 W MessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:560)
-12-17 08:10:51.554   826  1852 W MessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:786)
-12-17 08:10:51.554   826  1852 W MessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:735)
-12-17 08:10:51.554   826  1852 W MessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:705)
-12-17 08:10:51.554   826  1852 W MessageQueue: 	at android.os.Handler.sendMessage(Handler.java:643)
-12-17 08:10:51.554   826  1852 W MessageQueue: 	at android.media.MediaPlayer.postEventFromNative(MediaPlayer.java:3868)
-12-17 08:10:51.555   826  1852 W MessageQueue: Handler (android.media.MediaPlayer$EventHandler) {bae260a} sending message to a Handler on a dead thread
-12-17 08:10:51.555   826  1852 W MessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaPlayer$EventHandler) {bae260a} sending message to a Handler on a dead thread
-12-17 08:10:51.555   826  1852 W MessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:560)
-12-17 08:10:51.555   826  1852 W MessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:786)
-12-17 08:10:51.555   826  1852 W MessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:735)
-12-17 08:10:51.555   826  1852 W MessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:705)
-12-17 08:10:51.555   826  1852 W MessageQueue: 	at android.os.Handler.sendMessage(Handler.java:643)
-12-17 08:10:51.555   826  1852 W MessageQueue: 	at android.media.MediaPlayer.postEventFromNative(MediaPlayer.java:3868)
-12-17 08:10:51.563   826   897 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:10:51.568   826   897 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: Could not register for notifications with InnerTube:
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: abqx: zvm: Precondition check failed.
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at abqn.apply(Unknown Source:4)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at yyi.r(PG:5)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at yyi.b(PG:2)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at abqp.d(PG:4)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at agsb.c(PG:63)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at agsb.i(PG:4)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at agsb.c(PG:92)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at agsb.j(PG:38)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at agsb.d(PG:3)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at agrz.run(Unknown Source:2)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at smg.run(PG:2)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at snu.run(PG:5)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: Caused by: zvm: Precondition check failed.
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at abpb.e(PG:5)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at zhp.f(PG:1)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at zhp.e(PG:1)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at zgl.run(PG:19)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at aosb.run(PG:3)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at yxr.run(PG:11)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: Caused by: efc
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	at zgl.run(PG:13)
-12-17 08:10:51.590  1741  2658 W YouTubeMusic: 	... 5 more
-12-17 08:10:51.601   397   505 D AudioFlinger: mixer(0x7f7fbc41a930) throttle end: throttle time(6)
-12-17 08:10:51.620  1537  5132 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-17 08:10:51.654   826   899 D EGL_emulation: app_time_stats: avg=145.73ms min=55.26ms max=209.99ms count=7
-12-17 08:10:51.658  5912  6897 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 08:10:51.659  5912  6897 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 08:10:51.664  5912  6897 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 08:10:51.676  5912  6897 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 08:10:51.676  5912  6897 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 08:10:51.677  5912  6897 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 08:10:51.677  5912  6897 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 08:10:51.677  5912  6897 I NamespaceManager: Package rkpd name not found! Using module version.
-12-17 08:10:51.677  5912  6897 I NamespaceManager: Package android.companion name not found! Using module version.
-12-17 08:10:51.677  5912  6897 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
-12-17 08:10:51.677  5912  6897 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
-12-17 08:10:51.677  5912  6897 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
-12-17 08:10:51.677  5912  6897 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
-12-17 08:10:51.677  5912  6897 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
-12-17 08:10:51.677  5912  6897 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
-12-17 08:10:51.677  5912  6897 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
-12-17 08:10:51.677  5912  6897 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
-12-17 08:10:51.677  5912  6897 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
-12-17 08:10:51.677  5912  6897 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
-12-17 08:10:51.689  5912  6897 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
-12-17 08:10:51.689  5912  6897 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
-12-17 08:10:51.691  4383  4553 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-17 08:10:51.702  4383  4530 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.apps.messaging
-12-17 08:10:51.726  4383  4524 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
-12-17 08:10:51.730  4383  4525 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
-12-17 08:10:51.731  4383  4534 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
-12-17 08:10:51.742  4383  4564 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@abae9b1
-12-17 08:10:51.747  4383  4383 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.messaging.auto#com.google.android.apps.messaging which doesn't use ProcessStable flags.
-12-17 08:10:51.760  5912  6897 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 08:10:51.791  1591  2019 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 08:10:51.791  1591  2019 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 08:10:51.792  5912  6897 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 08:10:51.792  5912  6897 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 08:10:51.792  5912  6897 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 08:10:51.792  5912  6897 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 08:10:51.792  5912  6897 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 08:10:51.792  5912  6897 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 08:10:51.793  5912  6897 I NamespaceManager: Package rkpd name not found! Using module version.
-12-17 08:10:51.793  5912  6897 I NamespaceManager: Package android.companion name not found! Using module version.
-12-17 08:10:51.793  5912  6897 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
-12-17 08:10:51.793  5912  6897 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
-12-17 08:10:51.793  5912  6897 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
-12-17 08:10:51.793  5912  6897 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
-12-17 08:10:51.793  5912  6897 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
-12-17 08:10:51.793  5912  6897 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
-12-17 08:10:51.793  5912  6897 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
-12-17 08:10:51.793  5912  6897 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
-12-17 08:10:51.793  5912  6897 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
-12-17 08:10:51.793  5912  6897 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
-12-17 08:10:51.793  5912  6897 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
-12-17 08:10:51.793  5912  6897 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
-12-17 08:10:51.795  5912  6897 I bwir    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
-12-17 08:10:51.817  3315  3315 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
-12-17 08:10:51.826   826  2994 W MessageQueue: Handler (android.media.MediaPlayer$EventHandler) {bae260a} sending message to a Handler on a dead thread
-12-17 08:10:51.826   826  2994 W MessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaPlayer$EventHandler) {bae260a} sending message to a Handler on a dead thread
-12-17 08:10:51.826   826  2994 W MessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:560)
-12-17 08:10:51.826   826  2994 W MessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:786)
-12-17 08:10:51.826   826  2994 W MessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:735)
-12-17 08:10:51.826   826  2994 W MessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:705)
-12-17 08:10:51.826   826  2994 W MessageQueue: 	at android.os.Handler.sendMessage(Handler.java:643)
-12-17 08:10:51.826   826  2994 W MessageQueue: 	at android.media.MediaPlayer.postEventFromNative(MediaPlayer.java:3868)
-12-17 08:10:51.828  4383  4553 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-17 08:10:51.849  3315  3508 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-17 08:10:51.857   826   899 D EGL_emulation: app_time_stats: avg=98.47ms min=33.14ms max=193.62ms count=11
-12-17 08:10:51.861  4383  4564 I BuglePhenotype: onReceive for bugle package [CONTEXT package_name="com.google.android.apps.messaging#com.google.android.apps.messaging" ]
-12-17 08:10:51.861  4383  4564 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@d941de9
-12-17 08:10:51.927  4383  4383 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.messaging#com.google.android.apps.messaging which doesn't use ProcessStable flags.
-12-17 08:10:51.967   826   897 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:10:51.973   826   897 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:10:51.977   475  6966 I GenericSource: start
-12-17 08:10:51.978   475   475 D NuPlayerDriver: pause(0x7fd02d48b990)
-12-17 08:10:51.979   826  2994 W MessageQueue: Handler (android.media.MediaPlayer$EventHandler) {bae260a} sending message to a Handler on a dead thread
-12-17 08:10:51.979   826  2994 W MessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaPlayer$EventHandler) {bae260a} sending message to a Handler on a dead thread
-12-17 08:10:51.979   826  2994 W MessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:560)
-12-17 08:10:51.979   826  2994 W MessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:786)
-12-17 08:10:51.979   826  2994 W MessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:735)
-12-17 08:10:51.979   826  2994 W MessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:705)
-12-17 08:10:51.979   826  2994 W MessageQueue: 	at android.os.Handler.sendMessage(Handler.java:643)
-12-17 08:10:51.979   826  2994 W MessageQueue: 	at android.media.MediaPlayer.postEventFromNative(MediaPlayer.java:3868)
-12-17 08:10:51.980   826  2994 W MessageQueue: Handler (android.media.MediaPlayer$EventHandler) {bae260a} sending message to a Handler on a dead thread
-12-17 08:10:51.980   826  2994 W MessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaPlayer$EventHandler) {bae260a} sending message to a Handler on a dead thread
-12-17 08:10:51.980   826  2994 W MessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:560)
-12-17 08:10:51.980   826  2994 W MessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:786)
-12-17 08:10:51.980   826  2994 W MessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:735)
-12-17 08:10:51.980   826  2994 W MessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:705)
-12-17 08:10:51.980   826  2994 W MessageQueue: 	at android.os.Handler.sendMessage(Handler.java:643)
-12-17 08:10:51.980   826  2994 W MessageQueue: 	at android.media.MediaPlayer.postEventFromNative(MediaPlayer.java:3868)
-12-17 08:10:51.989  4383  4564 I BuglePhenotype: onReceive for cslib package [CONTEXT package_name="com.google.android.ims.library" ]
-12-17 08:10:51.991  4383  4564 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@4e83f7a
-12-17 08:10:52.004   826   826 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 08:10:52.011   826   826 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 08:10:52.067   826   826 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 08:10:52.067   826   826 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 08:10:52.081   826  6964 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-12-17 08:10:52.081   826  6964 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-12-17 08:10:52.092   475   475 D NuPlayerDriver: reset(0x7fd02d48b990) at state 6
-12-17 08:10:52.093   475  6968 D CCodecBuffers: [c2.android.vorbis.decoder#496:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 0
-12-17 08:10:52.094   475  6968 D CCodecBuffers: [c2.android.vorbis.decoder#496:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 1
-12-17 08:10:52.094   475  6968 D CCodecBuffers: [c2.android.vorbis.decoder#496:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 2
-12-17 08:10:52.100   475  6999 D CCodec  : allocate(c2.android.vorbis.decoder)
-12-17 08:10:52.100   475  6999 I CCodec  : setting up 'default' as default (vendor) store
-12-17 08:10:52.119  3315  3508 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-17 08:10:52.119  4383  4383 I PhenotypeBackgroundRecv: Skipping com.google.android.ims.library which doesn't use ProcessStable flags.
-12-17 08:10:52.141  5912  6223 W BpBinder: Large outgoing transaction of 356964 bytes, interface descriptor , code 4
-12-17 08:10:52.147   397   505 D audioserver: FGS Logger Transaction failed
-12-17 08:10:52.147   397   505 D audioserver: -129
-12-17 08:10:52.174   475  6968 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 08:10:52.174   482  6800 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 08:10:52.176   475  6967 D MediaCodec: flushMediametrics
-12-17 08:10:52.176   475  6999 I CCodec  : Created component [c2.android.vorbis.decoder]
-12-17 08:10:52.177   475  6944 D NuPlayerDriver: notifyResetComplete(0x7fd02d48b990)
-12-17 08:10:52.178   475   475 W AMessage: failed to post message as target looper for handler 0 is gone.
-12-17 08:10:52.178   475  6999 D CCodecConfig: read media type: audio/vorbis
-12-17 08:10:52.178   826  6941 W RingtonePlayer: Notification sound delayed by 1407msecs
-12-17 08:10:52.179   826  6941 W RingtonePlayer: Notification stop delayed by 1251msecs
-12-17 08:10:52.180   475  3108 D NuPlayerDriver: stop(0x7fd02d487390)
-12-17 08:10:52.182   826  6941 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-12-17 08:10:52.182   826  6941 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-12-17 08:10:52.183   397   505 D audioserver: FGS Logger Transaction failed
-12-17 08:10:52.183   397   505 D audioserver: -129
-12-17 08:10:52.183   475  3108 D NuPlayerDriver: reset(0x7fd02d487390) at state 8
-12-17 08:10:52.184   475  6999 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
-12-17 08:10:52.185   475  6999 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
-12-17 08:10:52.185   475  6999 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
-12-17 08:10:52.185   475  6999 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
-12-17 08:10:52.185   475  6999 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
-12-17 08:10:52.185   475  6999 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
-12-17 08:10:52.185   475  6999 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
-12-17 08:10:52.186   475  6999 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 08:10:52.186   475  6999 D CCodecConfig: c2 config diff is Dict {
-12-17 08:10:52.186   475  6999 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
-12-17 08:10:52.186   475  6999 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
-12-17 08:10:52.186   475  6999 D CCodecConfig:   c2::u32 input.delay.value = 0
-12-17 08:10:52.186   475  6999 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
-12-17 08:10:52.186   475  6999 D CCodecConfig:   string output.media-type.value = "audio/raw"
-12-17 08:10:52.186   475  6999 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
-12-17 08:10:52.186   475  6999 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
-12-17 08:10:52.186   475  6999 D CCodecConfig: }
-12-17 08:10:52.196   475  6999 D MediaCodec: flushMediametrics
-12-17 08:10:52.196   475  6999 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
-12-17 08:10:52.196   475  6999 D CCodecConfig: no c2 equivalents for durationUs
-12-17 08:10:52.196   475  6999 D CCodecConfig: no c2 equivalents for csd-1
-12-17 08:10:52.196   475  6999 D CCodecConfig: no c2 equivalents for flags
-12-17 08:10:52.197   475  6999 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
-12-17 08:10:52.198   475  6999 W Codec2Client: query -- param skipped: index = 1107298332.
-12-17 08:10:52.198   475  6999 D CCodec  : encoding statistics level = 0
-12-17 08:10:52.198   475  6999 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
-12-17 08:10:52.198   475  6999 D CCodec  :   int32_t bitrate = 70000
-12-17 08:10:52.198   475  6999 D CCodec  :   int32_t channel-count = 1
-12-17 08:10:52.198   475  6999 D CCodec  :   int32_t max-input-size = 32768
-12-17 08:10:52.198   475  6999 D CCodec  :   string mime = "audio/vorbis"
-12-17 08:10:52.198   475  6999 D CCodec  :   int32_t sample-rate = 48000
-12-17 08:10:52.198   475  6999 D CCodec  : }
-12-17 08:10:52.198   475  6999 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
-12-17 08:10:52.198   475  6999 D CCodec  :   int32_t channel-count = 1
-12-17 08:10:52.198   475  6999 D CCodec  :   string mime = "audio/raw"
-12-17 08:10:52.198   475  6999 D CCodec  :   int32_t sample-rate = 48000
-12-17 08:10:52.198   475  6999 D CCodec  :   int32_t channel-mask = 1
-12-17 08:10:52.198   475  6999 D CCodec  :   int32_t android._config-pcm-encoding = 2
-12-17 08:10:52.198   475  6999 D CCodec  : }
-12-17 08:10:52.198   475  6999 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 08:10:52.214   475  6999 I MediaCodec: MediaCodec will operate in async mode
-12-17 08:10:52.215   475  6998 D MediaCodec: keep callback message for reclaim
-12-17 08:10:52.219  4383  4520 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
-12-17 08:10:52.222   475  6999 W Codec2Client: query -- param skipped: index = 1342179345.
-12-17 08:10:52.222   475  6999 W Codec2Client: query -- param skipped: index = 2415921170.
-12-17 08:10:52.223   475  6999 D CCodecBufferChannel: [c2.android.vorbis.decoder#153] Created input block pool with allocatorID 16 => poolID 21 - OK (0)
-12-17 08:10:52.223   475  6999 I CCodecBufferChannel: [c2.android.vorbis.decoder#153] Created output block pool with allocatorID 16 => poolID 30 - OK
-12-17 08:10:52.225   475  6999 D CCodecBufferChannel: [c2.android.vorbis.decoder#153] Configured output block pool ids 30 => OK
-12-17 08:10:52.252  1591  2019 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 08:10:52.252  1591  2019 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 08:10:52.257  3315  3315 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 358 seconds.
-12-17 08:10:52.291  5800  5808 I m.edjo.reminder: Background concurrent copying GC freed 34593(3839KB) AllocSpace objects, 6(2968KB) LOS objects, 49% free, 6018KB/11MB, paused 19us,15us total 127.066ms
-12-17 08:10:52.308  6018  6018 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
-12-17 08:10:52.312   826   897 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:10:52.312   826   897 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:10:52.341   336   370 I netd    : tetherGetStats() -> {[]} <0.42ms>
-12-17 08:10:52.352   336   370 I netd    : bandwidthSetGlobalAlert(2097152) <0.12ms>
-12-17 08:10:52.384  5912  6322 I PackageUpdateTaskChimer: Scheduling Phenotype config package catchup updates to be 86400 seconds from now (1797495052384) [CONTEXT service_id=51 ]
-12-17 08:10:52.397   475  6999 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 08:10:52.400  1591  2019 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 08:10:52.400  1591  2019 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 08:10:52.401  4383  4553 I BugleRcsProvisioning: BugleSystemBindingManager: onBuglePhenotypeFlagChanged
-12-17 08:10:52.401   482  6800 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 08:10:52.410   482   864 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x76cf3591ce78 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
-12-17 08:10:52.410  4383  4553 I BugleTransport: onBuglePhenotypeFlagChanged: kicking off updateActiveTransport
-12-17 08:10:52.411  4383  4530 W BugleRcsEngine: [46] bpxc.w: Unable to send diagnostic log
-12-17 08:10:52.411   475  6998 D MediaCodec: flushMediametrics
-12-17 08:10:52.412  4383  4801 W BugleAction: Null config in BugleSharedPrefs
-12-17 08:10:52.412  4383  4801 W BugleAction: Failed to get msisdn from Bugle
-12-17 08:10:52.413  4383  4801 W BugleAction: Failed to get msisdn from RcsProfileService
-12-17 08:10:52.413  4383  4541 I BugleTransport: isChatAvailable: RcsAvailability is CARRIER_SETUP_PENDING (Carrier RCS is not set up)
-12-17 08:10:52.414  4383  4801 W BugleAction: cksi: Jibe SDK Service not available. Is the Jibe SDK service running? Did you call connect() and wait for the notification before calling an API function?
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at cksa.b(PG:2)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at com.google.android.rcs.client.profile.RcsProfileService.g(PG:1)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at com.google.android.rcs.client.profile.RcsProfileService.getMsisdn(PG:3)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at awsw.aj(PG:17)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at awsw.z(PG:2)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at aule.k(PG:1)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at aulc.call(Unknown Source:2)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at cnsg.a(PG:1)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at cnpm.a(PG:3)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at ctfv.a(PG:1)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at ctet.run(PG:4)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at ctfx.run(PG:1)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at bxfd.run(PG:1)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at bxef.run(PG:2)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 08:10:52.414  4383  4801 W BugleAction: 	at bxfj.run(PG:5)
-12-17 08:10:52.415  4383  4562 I BugleRcsEngine: [59] brnl.h: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
-12-17 08:10:52.415   475  6966 D NuPlayerDriver: notifyResetComplete(0x7fd02d487390)
-12-17 08:10:52.415   475  3108 W AMessage: failed to post message as target looper for handler 0 is gone.
-12-17 08:10:52.417   482  6800 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: Bugle: SubscriptionMetadataUtils get: unexpected subId = -2, replacing with -1
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: cpwb: FULL
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at bdsy.h(PG:6)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at bdvp.a(PG:1)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at bgit.<init>(PG:1)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at bgiu.a(PG:1)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at awsw.ai(PG:3)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at awsw.aj(PG:25)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at awsw.z(PG:2)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at aule.k(PG:1)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at aulc.call(Unknown Source:2)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at cnsg.a(PG:1)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at cnpm.a(PG:3)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at ctfv.a(PG:1)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at ctet.run(PG:4)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at ctfx.run(PG:1)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at bxfd.run(PG:1)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at bxef.run(PG:2)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at bxfj.run(PG:5)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: Bugle: SubscriptionMetadataUtils get: unexpected subId = -2, replacing with -1
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: cpwb: FULL
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at bdsy.h(PG:6)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at bgit.<init>(PG:2)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at bgiu.a(PG:1)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at awsw.ai(PG:3)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at awsw.aj(PG:25)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at awsw.z(PG:2)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at aule.k(PG:1)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at aulc.call(Unknown Source:2)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at cnsg.a(PG:1)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at cnpm.a(PG:3)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at ctfv.a(PG:1)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at ctet.run(PG:4)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at ctfx.run(PG:1)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at bxfd.run(PG:1)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at bxef.run(PG:2)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 08:10:52.418  4383  4801 W SubscriptionMetadataUti: 	at bxfj.run(PG:5)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: Bugle: SubscriptionMetadataUtils get: unexpected subId = -2, replacing with -1
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: cpwb: FULL
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at bdsy.h(PG:6)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at awsw.ai(PG:18)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at awsw.aj(PG:25)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at awsw.z(PG:2)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at aule.k(PG:1)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at aulc.call(Unknown Source:2)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at cnsg.a(PG:1)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at cnpm.a(PG:3)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at ctfv.a(PG:1)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at ctet.run(PG:4)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at ctfx.run(PG:1)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at bxfd.run(PG:1)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at bxef.run(PG:2)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 08:10:52.420  4383  4801 W SubscriptionMetadataUti: 	at bxfj.run(PG:5)
-12-17 08:10:52.421  4383  4801 I Bugle   : SubscriptionUtilsAsOfLMR1: getActiveSubscriptionInfo(): empty sub info for subscription{id:-1}
-12-17 08:10:52.421  4383  4801 I Bugle   : SubscriptionUtilsAsOfLMR1: getActiveSubscriptionInfo(): empty sub info for subscription{id:-1}
-12-17 08:10:52.421  4383  4801 W Bugle   : SubscriptionUtilsAsOfLMR1: getSelfRawNumber: subInfo is null for subscription{id:-1}
-12-17 08:10:52.422  4383  4520 I BugleRcsEngine: [41] bptz.run: SystemBindingManager: SystemBinding enabled: true
-12-17 08:10:52.422  4383  4520 I BugleRcsEngine: [41] bpua.b: System Binding updated
-12-17 08:10:52.422  4383  4562 W BugleRcsEngine: [59] bpxc.w: Unable to send diagnostic log
-12-17 08:10:52.422   521   592 I MediaFocusControl: abandonAudioFocus() from uid/pid 10168/826 clientId=android.media.AudioManager@6b93cde
-12-17 08:10:52.439  4383  4801 W BugleAction: No default number, returning empty msisdn
-12-17 08:10:52.439  4383  4553 I BugleTransport: updateActiveTransport: refreshing chat transport
-12-17 08:10:52.439  4383  4553 I BugleTransport: RCS Configuration is empty. Enabled transport is Dual Reg [CONTEXT ratelimit_period="5 SECONDS" skipped=1 ]
-12-17 08:10:52.441  4383  4553 I BugleTransport: refreshChatTransport: isChatAvailable: false, enabledTransport: 1, configuration: <empty>
-12-17 08:10:52.442  4383  4801 I RcsClientLib: Connecting RcsEngineLifecycleService
-12-17 08:10:52.442  4383  4801 W RcsClientLib: No CS.apk RCS service found. Is RCS running in Bugle?
-12-17 08:10:52.444  4383  4801 I RcsClientLib: shouldUseCarrierServicesJibeService: false, CarrierServices rcs service found: false
-12-17 08:10:52.446  4383  4553 I RcsClientLib: com.google.android.rcs.client.lifecycle.RcsEngineLifecycleService connected
-12-17 08:10:52.449  4749  4866 I BugleRcsEngine: [59] RcsEngineImpl.triggerStopRcsStack: RcsEngineImpl[DUAL_REG]:[2513a963-15c3]: triggerStopRcsStack for msisdn:redacted-pii:phone_number[chars:0,last2:]
-12-17 08:10:52.479  4749  5053 I BugleRcsEngine: [78] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[2513a963-15c3]>Handler: handleMessage processing message:[STOP_RCS_STACK] with [non-null]:RcsEngineImpl reference
-12-17 08:10:52.479  4749  5053 I BugleRcsEngine: [78] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[2513a963-15c3]>Handler: RCS engine STOP RCS stack
-12-17 08:10:52.479  4749  5053 W BugleRcsEngine: [78] RcsEngineImpl.e: RcsEngineImpl[DUAL_REG]:[2513a963-15c3]: imsModule is null, shutdown not required
-12-17 08:10:52.479  4749  5053 I BugleRcsEngine: [78] RcsEngineImpl.stopRcsStackInternal: RcsEngineImpl[DUAL_REG]:[2513a963-15c3]: skipping imsModule.stop
-12-17 08:10:52.479  4749  5053 I BugleRcsEngine: [78] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[2513a963-15c3]>Handler: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference
-12-17 08:10:52.493  2010  6957 D DownloadManager: [15] Finished with status SUCCESS
-12-17 08:10:52.494  4749  5053 I BugleRcsEngine: [78] brnl.h: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
-12-17 08:10:52.497  4383  4564 I RcsClientLib: Disconnecting RcsEngineLifecycleService
-12-17 08:10:52.521  2010  2010 D DownloadManager: onStopJob id=15, reason=cancel() called by app, callingUid=10087 uid=10087 jobId=15
-12-17 08:10:52.522  2010  5950 V DownloadManager: Deleting /storage/emulated/0/Download/ملف-كبير.bin via provider delete
-12-17 08:10:52.523  1622  2067 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.providers.downloads
-12-17 08:10:52.526  1622  1668 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/ملف-كبير.bin: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/ملف-كبير.bin
-12-17 08:10:52.526  1622  1668 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
-12-17 08:10:52.542  1622  1667 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 08:10:52.544  2010  2378 W ContentResolver: Failed to get type for: content://downloads/all_downloads/15 (null)
-12-17 08:10:52.548  1622  1667 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/ملف-كبير.bin: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/ملف-كبير.bin
-12-17 08:10:52.554  1622  1667 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to scan triggered by reason: REASON_DEMAND
-12-17 08:10:52.555  1622  1667 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 8ms, 0 inserts 0 updates 1 deletes
-12-17 08:10:52.564  5912  5980 W BpBinder: Large outgoing transaction of 323896 bytes, interface descriptor , code 4
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag bindle_flags__bloblobber_blob to integer.
-12-17 08:10:52.586  3315  3438 W A       : Can't format flag bindle_flags__velour_jar to integer.
-12-17 08:10:52.595  5800  5833 I TestRunner: finished: aTwoMegabyteFileDownloadsWhole(com.edjo.reminder.DownloadFlowTest)
+12-17 08:19:43.205  5479  5501 I TestRunner: started: aTwoMegabyteFileDownloadsWhole(com.edjo.reminder.DownloadFlowTest)
+12-17 08:19:43.213  5479  5501 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 08:19:43.261   332  6417 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-17 08:19:43.262  5479  5501 D TrafficStats: tagSocket(105) with statsTag=0xffffffff, statsUid=-1
+12-17 08:19:43.263   332  6420 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
+12-17 08:19:43.285  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.285  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.285  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.285  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.285  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.285  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.285  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.285  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.285  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.285  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.286  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.286  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.286  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.286  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.286  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.286  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.286  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.286  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.286  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.302  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.302  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.342  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.377  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.378  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.378  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.378  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.378  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.378  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.379  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.379  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.379  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.379  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.379  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.379  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.379  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.379  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.380  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.380  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.380  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.380  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.380  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.380  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.390  2041  6423 D DownloadManager: [15] Starting
+12-17 08:19:43.436  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.437  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.439  2041  6423 D TrafficStats: tagSocket(81) with statsTag=0xffffff01, statsUid=10192
+12-17 08:19:43.441  5479  6419 D TrafficStats: tagSocket(113) with statsTag=0xffffffff, statsUid=-1
+12-17 08:19:43.444  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.446  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.447  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.447  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.448  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.448  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.448  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.448  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.448  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.449  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.449  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.449  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.451  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.451  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.452  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.452  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.452  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.452  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.453  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.457  5054  6172 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 153 [CONTEXT service_id=218 ]
+12-17 08:19:43.460   332  6426 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
+12-17 08:19:43.467   393   495 D AudioFlinger: mixer(0x733a8c710930) throttle end: throttle time(15)
+12-17 08:19:43.468  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.469  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.469  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.472  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.472  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.472  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.473  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.473  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.478  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.479  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.480  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.480  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.480  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.480  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.481  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.481  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.481  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.481  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.481  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.481  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.481  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.484  5054  5272 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 57 uptime_millis: 57 exec_start_elapsed_seconds: 153 [CONTEXT service_id=218 ]
+12-17 08:19:43.488  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.488  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.488  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.489  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.489  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.489  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.489  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.490  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.490  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.490  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.490  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.490  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.490  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.491  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.491  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.491  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.491  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.491  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.491  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.492  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.492  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.496  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.497  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.497  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.497  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.497  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.498  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.498  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.498  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.498  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.499  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.499  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.499  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.499  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.499  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.499  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.499  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.499  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.499  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.500  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.500  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.500  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.508  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.509  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.509  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.510  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.510  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.511  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.511  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.511  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.512  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.512  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.513  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.513  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.514  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.514  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.515  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.516  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.517  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.517  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.518  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.518  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.518  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.521  1680  2125 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 08:19:43.534  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.534  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.535  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.535  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.535  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.535  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.535  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.535  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.535  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.536  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.536  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.539  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.539  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.539  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.539  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.539  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.540  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.540  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.540  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.540  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.540  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.551  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.551  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.552  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.552  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.552  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.552  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.552  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.552  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.553  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.553  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.553  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.553  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.553  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.553  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.553  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.553  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.553  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.553  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.553  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.554  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.554  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.564  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.564  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.565  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.565  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.565  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.565  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.565  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.565  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.566  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.566  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.567  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.567  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.567  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.568  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.568  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.568  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.569  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.569  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.569  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.569  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.570  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.572  5054  5259 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.572  5054  5259 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.573  5054  5259 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.573  5054  5259 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.574  5054  5259 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.574  5054  5259 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.574  5054  5259 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.575  5054  5259 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.575  5054  5259 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.575  5054  5259 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.575  5054  5259 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.576  5054  5259 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.578  1687  2212 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 08:19:43.578  1687  2212 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 08:19:43.578  5054  5259 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.579  5054  5259 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.579  5054  5259 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.579  5054  5259 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.579  5054  5259 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.579  5054  5259 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.579  5054  5259 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.579  5054  5259 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.579  5054  5259 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.583  5479  5486 I m.edjo.reminder: Background young concurrent copying GC freed 44155(2643KB) AllocSpace objects, 16(1940KB) LOS objects, 12% free, 12MB/13MB, paused 37.115ms,10us total 119.875ms
+12-17 08:19:43.610  5054  6005 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.611  5054  6005 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.611  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.611  5054  6005 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.611  5054  6005 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.616  5054  6005 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.616  5054  6005 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.616  5054  6005 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.616  5054  6005 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.616  5054  6005 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.616  5054  6005 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.616  5054  6005 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.616  5054  6005 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.616  5054  6005 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.617  5054  6005 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.617  5054  6005 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.617  5054  6005 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.617  5054  6005 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.617  5054  6005 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.617  5054  6005 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.617  5054  6005 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.618  5054  6005 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.dtdi_logging#com.google.android.gms [CONTEXT service_id=204 ]
+12-17 08:19:43.618  5054  6005 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.dtdi_logging#com.google.android.gms
+12-17 08:19:43.618  5054  6005 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 08:19:43.618  5054  6005 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 08:19:43.618  5054  6005 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-17 08:19:43.618  5054  6005 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 08:19:43.618  5054  6005 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 08:19:43.618  5054  6005 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-17 08:19:43.618  5054  6005 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-17 08:19:43.618  5054  6005 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 08:19:43.618  5054  6005 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 08:19:43.618  5054  6005 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 08:19:43.618  5054  6005 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 08:19:43.623  5054  5259 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.623  5054  5259 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.623  5054  5259 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.623  5054  5259 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.623  5054  5259 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.624  5054  5259 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.625  5054  5259 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.625  5054  5259 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.625  5054  5259 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.625  5054  5259 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.625  5054  5259 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.625  5054  5259 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.626  5054  5259 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.626  5054  5259 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.626  5054  5259 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.626  5054  5259 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.626  5054  5259 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.626  5054  5259 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.626  5054  5259 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.626  5054  5259 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.626  5054  5259 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.627  5054  5259 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.maps#com.google.android.gms [CONTEXT service_id=204 ]
+12-17 08:19:43.627  5054  5259 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.maps#com.google.android.gms
+12-17 08:19:43.627  5054  5259 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 08:19:43.627  5054  5259 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 08:19:43.627  5054  5259 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-17 08:19:43.627  5054  5259 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 08:19:43.627  5054  5259 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 08:19:43.627  5054  5259 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-17 08:19:43.627  5054  5259 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-17 08:19:43.627  5054  5259 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 08:19:43.627  5054  5259 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 08:19:43.627  5054  5259 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 08:19:43.627  5054  5259 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 08:19:43.659  1687  2212 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 08:19:43.660  1687  2212 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 08:19:43.674   393   495 D AudioFlinger: mixer(0x733a8c710930) throttle end: throttle time(11)
+12-17 08:19:43.683  5054  5259 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.685  5054  5259 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.686  5054  5259 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.686  5054  5259 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.690  5054  5259 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.690  5054  5259 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.690  5054  5259 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.690  5054  5259 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.690  5054  5259 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.691  5054  5259 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.691  5054  5259 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.691  5054  5259 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.691  5054  5259 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.691  5054  5259 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.691  5054  5259 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.691  5054  5259 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.692  5054  5259 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.692  5054  5259 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.692  5054  5259 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.692  5054  5259 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.692  5054  5259 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.699  5054  6172 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+12-17 08:19:43.699  5054  5259 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.backup [CONTEXT service_id=204 ]
+12-17 08:19:43.699  5054  5259 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.backup
+12-17 08:19:43.699  5054  5259 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 08:19:43.699  5054  5259 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 08:19:43.699  5054  5259 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-17 08:19:43.699  5054  5259 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 08:19:43.699  5054  5259 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 08:19:43.699  5054  5259 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-17 08:19:43.699  5054  5259 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-17 08:19:43.699  5054  5259 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 08:19:43.699  5054  5259 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 08:19:43.699  5054  5259 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 08:19:43.699  5054  5259 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 08:19:43.741  5054  5273 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 91 uptime_millis: 91 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+12-17 08:19:43.749   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:19:43.757  5140  6210 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 08:19:43.757  5140  6210 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 08:19:43.765   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:19:43.769  5140  6016 V Backup  : [CustomDownloadSchedulingIO] Received Action: com.google.android.gms.phenotype.com.google.android.gms.backup.COMMITTED
+12-17 08:19:43.769  5140  6016 V Backup  : [CustomDownloadSchedulingIO] listenToSetupWizardFinishedBroadcast or customBackupDownloadEnableSuwTriggerWithGmsUpdateCheck flag on
+12-17 08:19:43.769  5140  6212 V Backup  : [G1ModuleInitIntentOperation] Flags updated
+12-17 08:19:43.769  5140  6212 V Backup  : [G1ModuleInitIntentOperation] Running restore operation is disabled by flag
+12-17 08:19:43.769  5140  5213 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-17 08:19:43.770  5140  6212 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
+12-17 08:19:43.772  5054  5259 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:43.773  5054  5259 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:43.774  5140  6048 V Backup  : [ShowPhotosNotifIO] Flag not enabled; returning.
+12-17 08:19:43.774  5140  5213 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-17 08:19:43.775  5140  5213 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-17 08:19:43.775  5140  5213 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-17 08:19:43.775  5140  5213 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_account [CONTEXT service_id=340 ]
+12-17 08:19:43.775  5140  5213 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 08:19:43.776  5140  5213 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-17 08:19:43.776  5140  5213 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-17 08:19:43.778  5140  5213 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-17 08:19:43.778  5140  5213 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-17 08:19:43.779  5140  6212 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
+12-17 08:19:43.785  5140  6212 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
+12-17 08:19:43.785  5140  6020 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 08:19:43.789  5054  5752 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_account
+12-17 08:19:43.802  5054  5259 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.802  5054  5259 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:43.805  5054  5259 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:43.805  5054  5259 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:43.805  5054  5259 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:43.805  5054  5259 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:43.805  5054  5259 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:43.805  5054  5259 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:43.805  5054  5259 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:43.805  5054  5259 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:43.805  5054  5259 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:43.806  5054  5259 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:43.806  5054  5259 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:43.806  5054  5259 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:43.806  5054  5259 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:43.806  5054  5259 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:43.806  5054  5259 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:43.806  5054  5259 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:43.806  5054  5259 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:43.806  5054  5259 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.auth_account [CONTEXT service_id=204 ]
+12-17 08:19:43.806  5054  5259 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.auth_account
+12-17 08:19:43.806  5054  5259 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 08:19:43.806  5054  5259 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 08:19:43.806  5054  5259 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-17 08:19:43.806  5054  5259 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 08:19:43.806  5054  5259 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 08:19:43.806  5054  5259 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-17 08:19:43.806  5054  5259 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-17 08:19:43.806  5054  5259 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 08:19:43.806  5054  5259 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 08:19:43.806  5054  5259 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 08:19:43.806  5054  5259 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 08:19:43.820   393   495 D AudioFlinger: mixer(0x733a8c710930) throttle end: throttle time(1)
+12-17 08:19:43.869   827   901 D EGL_emulation: app_time_stats: avg=138.75ms min=101.29ms max=228.69ms count=8
+12-17 08:19:43.876  1687  2212 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 08:19:43.876  1687  2212 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 08:19:43.892  1687  2676 I IPCThreadState: oneway function results for code 2 on binder at 0x7e3aed07c3e0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-17 08:19:43.896   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:19:43.910   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:19:43.955   393   495 D AudioFlinger: mixer(0x733a8c710930) throttle end: throttle time(14)
+12-17 08:19:43.969  5140  5140 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-17 08:19:44.002  2041  6423 D DownloadManager: [15] Finished with status SUCCESS
+12-17 08:19:44.023  5054  6230 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:44.023  5054  6230 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:44.024  5054  6230 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:44.024  5054  6230 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:44.024  5054  6230 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:44.024  5054  6230 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:44.024  5054  6230 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:44.024  5054  6230 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:44.024  5054  6230 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:44.024  5054  6230 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:44.024  5054  6230 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:44.024  5054  6230 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:44.025  5054  6230 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:44.025  5054  6230 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:44.025  5054  6230 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:44.032   393   495 D AudioFlinger: mixer(0x733a8c710930) throttle end: throttle time(1)
+12-17 08:19:44.035  5054  5273 E NanoAppLogging: Failed to begin contexthub communication
+12-17 08:19:44.040  5054  6230 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:44.041  5054  6230 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:44.041  5054  6230 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:44.041  5054  6230 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:44.041  5054  6230 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:44.041  5054  6230 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:44.044  5054  6230 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.location [CONTEXT service_id=204 ]
+12-17 08:19:44.044  5054  6230 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.location
+12-17 08:19:44.044  5054  6230 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 08:19:44.044  5054  6230 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 08:19:44.044  5054  6230 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-17 08:19:44.044  5054  6230 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 08:19:44.044  5054  6230 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 08:19:44.044  5054  6230 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-17 08:19:44.044  5054  6230 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-17 08:19:44.044  5054  6230 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 08:19:44.044  5054  6230 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 08:19:44.044  5054  6230 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 08:19:44.044  5054  6230 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 08:19:44.072  2041  5036 V DownloadManager: Deleting /storage/emulated/0/Download/ملف-كبير.bin via provider delete
+12-17 08:19:44.074  1680  2139 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.mtp
+12-17 08:19:44.078  1680  2009 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 08:19:44.090  2041  2041 D DownloadManager: onStopJob id=15, reason=cancel() called by app, callingUid=10085 uid=10085 jobId=15
+12-17 08:19:44.096  5140  6210 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 08:19:44.096  5140  6210 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-17 08:19:44.097  5140  6210 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-17 08:19:44.102  5140  6212 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 08:19:44.102  5140  6020 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 08:19:44.103  5140  6020 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-17 08:19:44.146   827   901 D EGL_emulation: app_time_stats: avg=99.02ms min=24.50ms max=240.10ms count=11
+12-17 08:19:44.162  5140  6020 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 08:19:44.162  5140  6020 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-17 08:19:44.163  5140  6020 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-17 08:19:44.163  5140  6020 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-17 08:19:44.164  5140  6020 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-17 08:19:44.176  5054  5986 I PTCommittedOperation: Receive new configuration for com.google.android.location
+12-17 08:19:44.177   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:19:44.178   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:19:44.190  1680  1709 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/ملف-كبير.bin: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/ملف-كبير.bin
+12-17 08:19:44.191  1680  1709 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 89ms, 0 inserts 0 updates 0 deletes
+12-17 08:19:44.216   393   495 D AudioFlinger: mixer(0x733a8c710930) throttle end: throttle time(28)
+12-17 08:19:44.227  5140  6210 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-17 08:19:44.227  5140  6210 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.location [CONTEXT service_id=340 ]
+12-17 08:19:44.234   468  6408 D CCodecBufferChannel: [c2.android.vorbis.decoder#905] buffers after EOS ignored (0 us)
+12-17 08:19:44.234   468  6408 D CCodecBufferChannel: [c2.android.vorbis.decoder#905] buffers after EOS ignored (0 us)
+12-17 08:19:44.243   468  6406 D AudioTrack: stop(17): called with 82980 frames delivered
+12-17 08:19:44.272  1687  2212 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 08:19:44.272  1687  2212 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 08:19:44.310   393   495 D AudioFlinger: mixer(0x733a8c710930) throttle end: throttle time(58)
+12-17 08:19:44.354  1680  2009 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/ملف-كبير.bin: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/ملف-كبير.bin
+12-17 08:19:44.373  1680  2009 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to scan triggered by reason: REASON_DEMAND
+12-17 08:19:44.373  1680  2009 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 20ms, 0 inserts 0 updates 1 deletes
+12-17 08:19:44.378  5054  5999 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:19:44.383  5054  5999 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:19:44.390  5140  6210 I NearbySharing: Runtime state initialization complete. Sharing is enabled. [CONTEXT service_id=194 ]
+12-17 08:19:44.401  5054  5999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:44.401  5054  5999 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:19:44.401  5054  5999 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:19:44.401  5054  5999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:19:44.401  5054  5999 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:19:44.401  5054  5999 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:19:44.401  5054  5999 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:19:44.401  5054  5999 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:19:44.401  5054  5999 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:19:44.401  5054  5999 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:19:44.401  5054  5999 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:19:44.401  5054  5999 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:19:44.401  5054  5999 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:19:44.402  5054  5999 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:19:44.402  5054  5999 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:19:44.402  5054  5999 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:19:44.402  5054  5999 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:19:44.402  5054  5999 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:19:44.402  5054  5999 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:19:44.402  5054  5999 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.nearby [CONTEXT service_id=204 ]
+12-17 08:19:44.402  5054  5999 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.nearby
+12-17 08:19:44.402  5054  5999 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 08:19:44.402  5054  5999 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 08:19:44.402  5054  5999 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-17 08:19:44.402  5054  5999 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 08:19:44.402  5054  5999 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 08:19:44.402  5054  5999 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-17 08:19:44.402  5054  5999 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-17 08:19:44.402  5054  5999 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 08:19:44.402  5054  5999 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 08:19:44.402  5054  5999 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 08:19:44.402  5054  5999 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 08:19:44.406  5140  6046 I NearbyFastPair: TaskSchedulerUtils cancelTask TAG_FOOTPRINTS_PERIODIC_SCHEDULE success. [CONTEXT service_id=265 ]
+12-17 08:19:44.410  5054  5054 I NearbySharing: ReceiveSurfaceService started [CONTEXT service_id=194 ]
+12-17 08:19:44.435  5054  6228 I NearbyConnections: Runtime state initialization complete. Nearby connections setting is disabled [CONTEXT service_id=54 ]
+12-17 08:19:44.446  5140  5233 I NearbySharing: onBindSlice failed since shareTargets is empty [CONTEXT service_id=194 ]
+12-17 08:19:44.458  5140  5233 I NearbySharing: Granted slice and Uri permissions to android [CONTEXT service_id=194 ]
+12-17 08:19:44.490  5479  5501 I TestRunner: finished: aTwoMegabyteFileDownloadsWhole(com.edjo.reminder.DownloadFlowTest)

@@ -17,8 +17,8 @@ Daemon will be stopped at the end of the build
 > Task :app:processDebugManifestForPackage
 > Task :app:javaPreCompileDebug
 > Task :app:preDebugAndroidTestBuild SKIPPED
-> Task :app:checkDebugAndroidTestAarMetadata
 > Task :app:generateDebugAndroidTestResValues
+> Task :app:checkDebugAndroidTestAarMetadata
 > Task :app:mapDebugAndroidTestSourceSetPaths
 > Task :app:generateDebugAndroidTestResources
 > Task :app:mergeDebugAndroidTestResources
@@ -34,12 +34,12 @@ Daemon will be stopped at the end of the build
 > Task :app:desugarDebugFileDependencies
 > Task :app:mergeDebugStartupProfile
 > Task :app:mergeDebugJniLibFolders
+> Task :app:checkDebugDuplicateClasses
 > Task :app:mergeDebugNativeLibs NO-SOURCE
 > Task :app:stripDebugDebugSymbols NO-SOURCE
-> Task :app:checkDebugDuplicateClasses
+> Task :app:mergeLibDexDebug
 > Task :app:validateSigningDebug
 > Task :app:writeDebugAppMetadata
-> Task :app:mergeLibDexDebug
 > Task :app:writeDebugSigningConfigVersions
 > Task :app:mergeDebugAndroidTestShaders
 > Task :app:compileDebugAndroidTestShaders NO-SOURCE
@@ -91,22 +91,22 @@ Starting 18 tests on emulator-5554 - 14
 
 emulator-5554 - 14 Tests 5/18 completed. (0 skipped) (0 failed)
 emulator-5554 - 14 Tests 6/18 completed. (0 skipped) (0 failed)
-emulator-5554 - 14 Tests 9/18 completed. (0 skipped) (0 failed)
-emulator-5554 - 14 Tests 13/18 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 8/18 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 11/18 completed. (0 skipped) (0 failed)
 Finished 18 tests on emulator-5554 - 14
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__reactivecircus_android-emulator-runner-1797494940562.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__reactivecircus_android-emulator-runner-1797495466625.json
 
-BUILD SUCCESSFUL in 2m 6s
+BUILD SUCCESSFUL in 2m 11s
 62 actionable tasks: 62 executed
-/sdcard/Download/: 4 files pulled, 0 skipped. 19.5 MB/s (1026763 bytes in 0.050s)
+/sdcard/Download/: 4 files pulled, 0 skipped. 126.1 MB/s (1027161 bytes in 0.008s)
 --- frames pulled
 total 1008
--rw-r--r-- 1 runner runner 235016 Dec 17 08:11 01-home.png
--rw-r--r-- 1 runner runner 326612 Dec 17 08:11 02-chat.png
--rw-r--r-- 1 runner runner 249452 Dec 17 08:11 03-voices.png
--rw-r--r-- 1 runner runner 215683 Dec 17 08:11 04-downloads.png
+-rw-r--r-- 1 runner runner 235137 Dec 17 08:19 01-home.png
+-rw-r--r-- 1 runner runner 326757 Dec 17 08:19 02-chat.png
+-rw-r--r-- 1 runner runner 249452 Dec 17 08:19 03-voices.png
+-rw-r--r-- 1 runner runner 215815 Dec 17 08:19 04-downloads.png
 total 1024
--rwxrwx--- 1 u0_a185 media_rw 235016 2026-12-17 08:10 edjo-01-home.png
--rwxrwx--- 1 u0_a185 media_rw 326612 2026-12-17 08:10 edjo-02-chat.png
--rwxrwx--- 1 u0_a185 media_rw 249452 2026-12-17 08:10 edjo-03-voices.png
--rwxrwx--- 1 u0_a185 media_rw 215683 2026-12-17 08:10 edjo-04-downloads.png
+-rwxrwx--- 1 u0_a174 media_rw 235137 2026-12-17 08:19 edjo-01-home.png
+-rwxrwx--- 1 u0_a174 media_rw 326757 2026-12-17 08:19 edjo-02-chat.png
+-rwxrwx--- 1 u0_a174 media_rw 249452 2026-12-17 08:19 edjo-03-voices.png
+-rwxrwx--- 1 u0_a174 media_rw 215815 2026-12-17 08:19 edjo-04-downloads.png
