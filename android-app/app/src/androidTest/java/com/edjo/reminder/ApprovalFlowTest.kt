@@ -5,12 +5,6 @@ import android.content.Context
 import android.content.Intent
 import android.os.Build
 import androidx.test.core.app.ActivityScenario
-import androidx.test.espresso.Espresso.onView
-import androidx.test.espresso.action.ViewActions.click
-import androidx.test.espresso.action.ViewActions.replaceText
-import androidx.test.espresso.assertion.ViewAssertions.matches
-import androidx.test.espresso.matcher.ViewMatchers.isDisplayed
-import androidx.test.espresso.matcher.ViewMatchers.withId
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import org.junit.Assert.assertEquals
@@ -121,14 +115,29 @@ class ApprovalFlowTest {
     @Test
     fun wrongPinIsRejectedAndRightPinRecordsTheApproval() {
         Prefs.setPin(ctx, "4321")
-        ActivityScenario.launch<PinGateActivity>(gateIntent("test_ci_pin_wrong")).use {
-            onView(withId(R.id.pin_input)).perform(replaceText("1111"))
-            onView(withId(R.id.pin_confirm)).perform(click())
-            onView(withId(R.id.pin_error)).check(matches(isDisplayed()))
-            assertTrue("wrong PIN must not be acknowledged", Prefs.lastAck(ctx).isEmpty())
+        ActivityScenario.launch<PinGateActivity>(gateIntent("test_ci_pin_wrong")).use { scenario ->
+            scenario.onActivity { activity ->
+                val input = activity.findViewById<android.widget.EditText>(R.id.pin_input)
+                val confirm = activity.findViewById<android.widget.Button>(R.id.pin_confirm)
+                val error = activity.findViewById<android.widget.TextView>(R.id.pin_error)
+                // Espresso needs the window to hold focus, which a locked or half-awake emulator
+                // never grants; the screen's own views can be driven directly instead.
+                input.setText("1111")
+                confirm.performClick()
+                val deadline = System.currentTimeMillis() + 5_000
+                while (System.currentTimeMillis() < deadline && error.visibility != android.view.View.VISIBLE) {
+                    Thread.sleep(20)
+                }
+                assertEquals("a wrong PIN must say so", android.view.View.VISIBLE, error.visibility)
+                assertTrue("wrong PIN must not be acknowledged", Prefs.lastAck(ctx).isEmpty())
 
-            onView(withId(R.id.pin_input)).perform(replaceText("4321"))
-            onView(withId(R.id.pin_confirm)).perform(click())
+                input.setText("4321")
+                confirm.performClick()
+            }
+            val deadline = System.currentTimeMillis() + 5_000
+            while (System.currentTimeMillis() < deadline && !Prefs.lastAck(ctx).contains("approve")) {
+                Thread.sleep(20)
+            }
         }
         val ack = Prefs.lastAck(ctx)
         assertTrue("approve was not recorded: " + ack, ack.contains("approve"))
