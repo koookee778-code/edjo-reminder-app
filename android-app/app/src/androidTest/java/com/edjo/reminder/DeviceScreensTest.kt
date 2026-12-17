@@ -70,15 +70,25 @@ class DeviceScreensTest {
         Thread.sleep(2_500)
         val bmp = instrument.uiAutomation.takeScreenshot()
         assertNotNull("the device returned no frame for $name", bmp)
-        FileOutputStream(File(outDir(), "$name.png")).use { bmp!!.compress(Bitmap.CompressFormat.PNG, 100, it) }
-        // Also put it where the CI job can simply `adb pull` it: the shell user can read the app's
-        // own folder through run-as, and /sdcard/Download is readable from outside.
-        // /data/local/tmp survives the app being uninstalled at the end of the run, and the shell
-        // user owns the redirect, so this is the copy CI can actually pull off the device.
+        val png = java.io.ByteArrayOutputStream()
+        bmp!!.compress(Bitmap.CompressFormat.PNG, 100, png)
+        val bytes = png.toByteArray()
+        FileOutputStream(File(outDir(), "$name.png")).use { it.write(bytes) }
+        // Gradle uninstalls the app when the run ends, which takes the app's own folders with it, and
+        // an app uid cannot write into /sdcard directly on API 34. MediaStore is the route that
+        // survives: the frame lands in Downloads, where the CI job pulls it after the run.
         runCatching {
-            instrument.uiAutomation
-                .executeShellCommand("run-as ${ctx.packageName} cat files/screens/$name.png > /data/local/tmp/edjo-$name.png")
-                .close()
+            val values = android.content.ContentValues().apply {
+                put(android.provider.MediaStore.Downloads.DISPLAY_NAME, "edjo-$name.png")
+                put(android.provider.MediaStore.Downloads.MIME_TYPE, "image/png")
+                put(android.provider.MediaStore.Downloads.RELATIVE_PATH, android.os.Environment.DIRECTORY_DOWNLOADS)
+            }
+            val uri = ctx.contentResolver.insert(
+                android.provider.MediaStore.Downloads.EXTERNAL_CONTENT_URI, values
+            )
+            if (uri != null) {
+                ctx.contentResolver.openOutputStream(uri)?.use { it.write(bytes) }
+            }
         }
         return bmp!!
     }

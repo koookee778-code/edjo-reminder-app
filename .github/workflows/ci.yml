@@ -193,7 +193,7 @@ jobs:
             # One line on purpose: the emulator action aborts the rest of the script as soon as a
             # command returns non-zero, and a multi-line block let a failing test kill the frame pull
             # before it ran. Everything after gradle lives on this single line and ends with `true`.
-            gradle -p android-app connectedDebugAndroidTest --no-daemon --stacktrace > /tmp/androidTest.log 2>&1; RC=$?; mkdir -p /tmp/shots; for n in 01-home 02-chat 03-voices 04-downloads; do adb exec-out run-as com.edjo.reminder cat "files/screens/$n.png" > "/tmp/shots/$n.png" 2>>/tmp/androidTest.log; done; adb pull /data/local/tmp /tmp/dl >> /tmp/androidTest.log 2>&1; for f in $(find /tmp/dl -name 'edjo-*.png' 2>/dev/null); do cp "$f" "/tmp/shots/$(basename "$f" | sed 's/^edjo-//')"; done; { echo "--- frames pulled"; ls -l /tmp/shots; adb shell ls -l /data/local/tmp; } >> /tmp/androidTest.log 2>&1; true
+            gradle -p android-app connectedDebugAndroidTest --no-daemon --stacktrace > /tmp/androidTest.log 2>&1; RC=$?; mkdir -p /tmp/shots; for n in 01-home 02-chat 03-voices 04-downloads; do adb exec-out run-as com.edjo.reminder cat "files/screens/$n.png" > "/tmp/shots/$n.png" 2>>/tmp/androidTest.log; done; adb pull /sdcard/Download /tmp/dl >> /tmp/androidTest.log 2>&1; for f in $(find /tmp/dl -name 'edjo-*.png' 2>/dev/null); do cp "$f" "/tmp/shots/$(basename "$f" | sed 's/^edjo-//')"; done; { echo "--- frames pulled"; ls -l /tmp/shots; adb shell ls -l /sdcard/Download; } >> /tmp/androidTest.log 2>&1; true
             echo "gradle rc=$RC (the JUnit XML step below is the gate: it fails the job when any test failed)"
             # The emulator action treats this script's exit code as its own result, and gradle can
             # return non-zero for reasons outside the tests (the emulator console, a build scan).
@@ -218,7 +218,7 @@ jobs:
           if [ -f /tmp/androidTest.log ]; then cp /tmp/androidTest.log ci-out/gradle.log; else echo "::error::no /tmp/androidTest.log — the emulator script never ran"; fi
           { date -u; ls -l /tmp/androidTest.log || true; adb devices || true; } > ci-out/diagnostics.txt 2>&1 || true
           cp /tmp/notif-dump.txt ci-out/notif-dump.txt 2>/dev/null || true
-          cp -r /tmp/shots ci-out/shots 2>/dev/null || true
+          cp /tmp/shots/*.png ci-out/shots/ 2>/dev/null || true
           cp -r android-app/app/build/outputs/androidTest-results/connected ci-out/results 2>/dev/null || true
           cp -r android-app/app/build/reports/androidTests ci-out/reports 2>/dev/null || true
           { echo "run ${GITHUB_RUN_NUMBER} sha ${GITHUB_SHA}"; date -u;
