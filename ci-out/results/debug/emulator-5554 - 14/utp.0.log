@@ -41,6 +41,9 @@ INFO: Execute com.edjo.reminder.DownloadFlowTest.aLinkThatIsNotHttpIsRefusedBefo
 INFO: Execute com.edjo.reminder.DownloadFlowTest.anEmptyBodyIsNotReportedAsAFinishedFile: PASSED
 INFO: Execute com.edjo.reminder.DownloadFlowTest.anMp3DownloadsAndLands: PASSED
 INFO: Execute com.edjo.reminder.SplashFramesTest.theSplashHandsOffToTheApp: PASSED
-INFO: Execute com.edjo.reminder.SplashFramesTest.theEyesShakeWithJoy: PASSED
+INFO: Execute com.edjo.reminder.SplashFramesTest.theEyesLookLeft: PASSED
+INFO: Execute com.edjo.reminder.SplashFramesTest.theEyesLookRight: PASSED
+INFO: Execute com.edjo.reminder.SplashFramesTest.theEyesHop: PASSED
 INFO: Execute com.edjo.reminder.SplashFramesTest.theEyesBlink: PASSED
 INFO: Execute com.edjo.reminder.SplashFramesTest.theEyesArriveAndSettle: PASSED
+INFO: Execute com.edjo.reminder.SplashFramesTest.theEyesGoHappy: PASSED

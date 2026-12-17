@@ -1,58 +1,402 @@
-12-17 14:22:15.947  5354  5433 I TestRunner: started: anApkDownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
-12-17 14:22:15.958  5354  5433 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 14:22:15.985   337  6532 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
-12-17 14:22:15.985  5354  5433 D TrafficStats: tagSocket(105) with statsTag=0xffffffff, statsUid=-1
-12-17 14:22:16.009   337  6535 I resolv  : GetHostByAddrHandler::run: {101 101 101 983141 10192 0}
-12-17 14:22:16.035   521  2480 D ConnectivityService: requestNetwork for uid/pid:1000/521 asUid: 10192 activeRequest: null callbackRequest: 135 [NetworkRequest [ REQUEST id=136, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
-12-17 14:22:16.036   521   766 D ConnectivityService: NetReassign [136 : null → 101] [c 0] [a 0] [i 1]
-12-17 14:22:16.036   521   759 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=136, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
-12-17 14:22:16.036   521   759 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=136, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
-12-17 14:22:16.036   521   759 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=136, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
-12-17 14:22:16.036   521   759 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=136, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
-12-17 14:22:16.055  2131  6538 D DownloadManager: [16] Starting
-12-17 14:22:16.060  2131  2486 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10086; state: ENABLED
-12-17 14:22:16.063   337  6539 I resolv  : GetAddrInfoHandler::run: {101 983141 101 983141 10086 0}
-12-17 14:22:16.063  2131  6538 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10192
-12-17 14:22:16.065  5354  6534 D TrafficStats: tagSocket(107) with statsTag=0xffffffff, statsUid=-1
-12-17 14:22:16.072   337  6542 I resolv  : GetHostByAddrHandler::run: {101 101 101 983141 10192 0}
-12-17 14:22:16.088  1711  2274 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 14:22:16.116  5659  5944 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 212 [CONTEXT service_id=218 ]
-12-17 14:22:16.119  5659  6504 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 13 uptime_millis: 13 exec_start_elapsed_seconds: 212 [CONTEXT service_id=218 ]
-12-17 14:22:16.126  2131  6538 D DownloadManager: [16] Finished with status SUCCESS
-12-17 14:22:16.149  1711  1818 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 14:22:16.151  1711  1818 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.soundpicker. Reason: owner_package_changed:/storage/emulated/0/Download/تطبيق.apk
-12-17 14:22:16.180  5659  5944 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 212 [CONTEXT service_id=218 ]
-12-17 14:22:16.184  5659  6504 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 16 uptime_millis: 16 exec_start_elapsed_seconds: 212 [CONTEXT service_id=218 ]
-12-17 14:22:16.247   521   521 D FlashNotifController: requestStartFlashNotification
-12-17 14:22:16.247   521   521 I FlashNotifController: startFlashNotification: type=1, tag=android
-12-17 14:22:16.247   521   521 D FlashNotifController: Flash notification is disabled
-12-17 14:22:16.251  1695  2128 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 14:22:16.251  1695  2128 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 14:22:16.257   473  3178 D NuPlayerDriver: NuPlayerDriver(0x74b8c8efcc50) created, clientPid(839)
-12-17 14:22:16.258   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
-12-17 14:22:16.263   473  3178 D MediaPlayerService: OMX service is not available
-12-17 14:22:16.281   839   919 D EGL_emulation: app_time_stats: avg=360.34ms min=16.50ms max=830.02ms count=4
-12-17 14:22:16.313   473  6547 D GenericSource: FileSource remote
-12-17 14:22:16.318   521  2480 I MediaFocusControl: requestAudioFocus() from uid/pid 10168/839 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@6c6181d callingPack=com.android.systemui req=3 flags=0x0 sdk=34
-12-17 14:22:16.319   521  2480 I AudioService.FadeOutManager: unfadeOutUid() uid:10168
-12-17 14:22:16.326   839   918 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 14:22:16.332   839   918 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 14:22:16.336   839   839 W TouchableRegionManager: onHeadsUpPinnedModeChanged
-12-17 14:22:16.343   839   839 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
-12-17 14:22:16.343   839   839 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
-12-17 14:22:16.344   521   521 D FlashNotifController: requestStartFlashNotification
-12-17 14:22:16.345   521   521 I FlashNotifController: startFlashNotification: type=1, tag=android
-12-17 14:22:16.346   521   521 D FlashNotifController: Flash notification is disabled
-12-17 14:22:16.347   839   839 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
-12-17 14:22:16.356  1695  2128 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 14:22:16.356  1695  2128 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 14:22:16.372  1695  2128 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 14:22:16.373  1695  2128 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 14:22:16.388  1695  2128 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 14:22:16.389  1695  2128 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 14:22:16.403  2131  2157 V DownloadManager: Deleting /storage/emulated/0/Download/تطبيق.apk via provider delete
-12-17 14:22:16.445  1711  2204 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.mtp
-12-17 14:22:16.458  1711  1818 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/تطبيق.apk: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/تطبيق.apk
-12-17 14:22:16.466  1711  1818 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 9ms, 0 inserts 0 updates 0 deletes
-12-17 14:22:16.486  5659  5679 I .gms.persistent: Background young concurrent copying GC freed 228552(13MB) AllocSpace objects, 0(0B) LOS objects, 49% free, 13MB/27MB, paused 3.479ms,23us total 150.472ms
-12-17 14:22:16.545  5354  5433 I TestRunner: finished: anApkDownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
+12-17 15:06:45.762  5235  5315 I TestRunner: started: anApkDownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
+12-17 15:06:45.765  5235  5315 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 15:06:45.767  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961239
+12-17 15:06:45.774  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961238
+12-17 15:06:45.779  4742  4872 D cevx    : Starting download: https://www.gstatic.com/messages/smarts/supersort_us_grammars/pumpkin_model_config_supersort.pb_1635875924798
+12-17 15:06:45.779  4742  4872 V cevx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/supersort_us_grammars/pumpkin_model_config_supersort.pb_1635875924798)
+12-17 15:06:45.789   334  6484 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
+12-17 15:06:45.791  5235  5315 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-17 15:06:45.795  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f600/lottie.json
+12-17 15:06:45.795  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f600/lottie.json)
+12-17 15:06:45.802   334  6488 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10130 0}
+12-17 15:06:45.802   334  6490 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 15:06:45.802   334  6490 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7bf061e3b770
+12-17 15:06:45.802   334  6490 I resolv  : doQuery: rcode=0, ancount=1, return value=63
+12-17 15:06:45.802   334  6489 I resolv  : GetHostByAddrHandler::run: {101 101 101 983141 10192 0}
+12-17 15:06:45.804   334  6491 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 15:06:45.804   334  6491 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7beff1e47550
+12-17 15:06:45.804   334  6491 I resolv  : doQuery: rcode=0, ancount=1, return value=51
+12-17 15:06:45.804  4742  5493 D TrafficStats: tagSocket(138) with statsTag=0xffffffff, statsUid=-1
+12-17 15:06:45.813  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961240
+12-17 15:06:45.814  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f603/lottie.json
+12-17 15:06:45.814  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f603/lottie.json)
+12-17 15:06:45.815  4742  5494 D TrafficStats: tagSocket(147) with statsTag=0xffffffff, statsUid=-1
+12-17 15:06:45.832   517  2440 D ConnectivityService: requestNetwork for uid/pid:1000/517 asUid: 10192 activeRequest: null callbackRequest: 154 [NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-17 15:06:45.833   517   755 D ConnectivityService: NetReassign [155 : null → 101] [c 0] [a 1] [i 0]
+12-17 15:06:45.842   517   748 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 15:06:45.842   517   748 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 15:06:45.843   517   748 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 15:06:45.843   517   748 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 15:06:45.858  5536  5865 I TapAndPay: Disabling TapAndPay HCE service [CONTEXT service_id=79 ]
+12-17 15:06:45.860  5601  6137 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-17 15:06:45.860  5601  6137 E Pay     : [Migration operation] Active tapandpay account not found! [CONTEXT service_id=198 ]
+12-17 15:06:45.861  5536  6170 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-17 15:06:45.868  1962  6492 D DownloadManager: [14] Starting
+12-17 15:06:45.870  5601  5601 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-17 15:06:45.870  5601  5601 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-17 15:06:45.880  5601  6137 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-17 15:06:45.883  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961255
+12-17 15:06:45.891  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f604/lottie.json
+12-17 15:06:45.891  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f604/lottie.json)
+12-17 15:06:45.894  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961256
+12-17 15:06:45.902  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f601/lottie.json
+12-17 15:06:45.902  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f601/lottie.json)
+12-17 15:06:45.909  1962  2661 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10087; state: ENABLED
+12-17 15:06:45.909  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961257
+12-17 15:06:45.917  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961258
+12-17 15:06:45.918  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f606/lottie.json
+12-17 15:06:45.918  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f606/lottie.json)
+12-17 15:06:45.923  5601  6137 I Pay     : Migration already completed. [CONTEXT service_id=198 ]
+12-17 15:06:45.925   334  6493 I resolv  : GetAddrInfoHandler::run: {101 983141 101 983141 10087 0}
+12-17 15:06:45.927  1962  6492 D TrafficStats: tagSocket(86) with statsTag=0xffffff01, statsUid=10192
+12-17 15:06:45.931  5235  6487 D TrafficStats: tagSocket(94) with statsTag=0xffffffff, statsUid=-1
+12-17 15:06:45.937  5601  6137 I Pay     : Migration already completed. [CONTEXT service_id=198 ]
+12-17 15:06:45.940  5601  6137 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-17 15:06:45.940  5601  6137 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-17 15:06:45.940  5601  6137 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-17 15:06:45.940  5601  6137 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-17 15:06:45.940  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961259
+12-17 15:06:45.940  5601  6137 I Pay     : [SeTosMigration] walletJpEligibility is not enabled [CONTEXT service_id=198 ]
+12-17 15:06:45.949  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f605/lottie.json
+12-17 15:06:45.949  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f605/lottie.json)
+12-17 15:06:45.953  5536  5536 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.devicesyncservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-17 15:06:45.955  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f602/lottie.json
+12-17 15:06:45.955  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f602/lottie.json)
+12-17 15:06:45.964  5601  6137 I Pay     : Wallet install state NOT_INSTALLED [CONTEXT service_id=198 ]
+12-17 15:06:45.966  5601  6137 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-17 15:06:45.971  5536  6171 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 170 uptime_millis: 170 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-17 15:06:45.972  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961261
+12-17 15:06:45.975  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f923/lottie.json
+12-17 15:06:45.975  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f923/lottie.json)
+12-17 15:06:45.981  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961260
+12-17 15:06:45.985  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62d/lottie.json
+12-17 15:06:45.985  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62d/lottie.json)
+12-17 15:06:45.991  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961262
+12-17 15:06:45.999  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f609/lottie.json
+12-17 15:06:45.999  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f609/lottie.json)
+12-17 15:06:46.003  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961263
+12-17 15:06:46.017   334  6496 I resolv  : GetHostByAddrHandler::run: {101 101 101 983141 10192 0}
+12-17 15:06:46.030  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961264
+12-17 15:06:46.033  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f617/lottie.json
+12-17 15:06:46.033  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f617/lottie.json)
+12-17 15:06:46.039  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f619/lottie.json
+12-17 15:06:46.039  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f619/lottie.json)
+12-17 15:06:46.046   517   517 D FlashNotifController: requestStartFlashNotification
+12-17 15:06:46.046   517   517 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 15:06:46.046   517   517 D FlashNotifController: Flash notification is disabled
+12-17 15:06:46.051  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961265
+12-17 15:06:46.055  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961266
+12-17 15:06:46.060  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61a/lottie.json
+12-17 15:06:46.061  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61a/lottie.json)
+12-17 15:06:46.072  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f618/lottie.json
+12-17 15:06:46.072  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f618/lottie.json)
+12-17 15:06:46.076  5536  6171 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-17 15:06:46.077  1618  2082 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 15:06:46.077  1618  2082 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 15:06:46.081  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961267
+12-17 15:06:46.083  1617  2025 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 15:06:46.088  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961268
+12-17 15:06:46.088  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f970/lottie.json
+12-17 15:06:46.088  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f970/lottie.json)
+12-17 15:06:46.093  1081  2065 D EGL_emulation: app_time_stats: avg=189.43ms min=44.89ms max=628.28ms count=7
+12-17 15:06:46.108   467  2945 D NuPlayerDriver: NuPlayerDriver(0x7c47f7ac9890) created, clientPid(824)
+12-17 15:06:46.109   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 15:06:46.109   467  2945 D MediaPlayerService: OMX service is not available
+12-17 15:06:46.113   824   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 15:06:46.120   824   903 D EGL_emulation: app_time_stats: avg=443.53ms min=53.95ms max=942.93ms count=4
+12-17 15:06:46.132  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961269
+12-17 15:06:46.150  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60d/lottie.json
+12-17 15:06:46.150  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60d/lottie.json)
+12-17 15:06:46.163   824   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 15:06:46.171   824   824 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-17 15:06:46.173  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961270
+12-17 15:06:46.179  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f929/lottie.json
+12-17 15:06:46.179  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f929/lottie.json)
+12-17 15:06:46.187   467  6501 D GenericSource: FileSource remote
+12-17 15:06:46.192  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f973/lottie.json
+12-17 15:06:46.192  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f973/lottie.json)
+12-17 15:06:46.194  5536  6171 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 176 uptime_millis: 176 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-17 15:06:46.198  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961271
+12-17 15:06:46.205   517  2507 I MediaFocusControl: requestAudioFocus() from uid/pid 10168/824 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@d9d7de8 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
+12-17 15:06:46.205  1618  2082 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 15:06:46.205  1618  2082 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 15:06:46.207   517  2507 I AudioService.FadeOutManager: unfadeOutUid() uid:10168
+12-17 15:06:46.218  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961272
+12-17 15:06:46.220  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae0/lottie.json
+12-17 15:06:46.220  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae0/lottie.json)
+12-17 15:06:46.226   824   824 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-17 15:06:46.226   824   824 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-17 15:06:46.226   824   824 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-17 15:06:46.237  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961273
+12-17 15:06:46.238  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f643/lottie.json
+12-17 15:06:46.238  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f643/lottie.json)
+12-17 15:06:46.253  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961274
+12-17 15:06:46.254  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f642/lottie.json
+12-17 15:06:46.254  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f642/lottie.json)
+12-17 15:06:46.263  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f972/lottie.json
+12-17 15:06:46.264  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f972/lottie.json)
+12-17 15:06:46.276  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961275
+12-17 15:06:46.284  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f979/lottie.json
+12-17 15:06:46.284  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f979/lottie.json)
+12-17 15:06:46.297  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961276
+12-17 15:06:46.301  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961277
+12-17 15:06:46.306  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60a/lottie.json
+12-17 15:06:46.306  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60a/lottie.json)
+12-17 15:06:46.317  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/263a_fe0f/lottie.json
+12-17 15:06:46.317  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/263a_fe0f/lottie.json)
+12-17 15:06:46.335  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961278
+12-17 15:06:46.343  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961279
+12-17 15:06:46.409  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60c/lottie.json
+12-17 15:06:46.409  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60c/lottie.json)
+12-17 15:06:46.439  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961280
+12-17 15:06:46.459  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60f/lottie.json
+12-17 15:06:46.459  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60f/lottie.json)
+12-17 15:06:46.491  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961281
+12-17 15:06:46.495  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f924/lottie.json
+12-17 15:06:46.495  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f924/lottie.json)
+12-17 15:06:46.505  1618  2082 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 15:06:46.505  1618  2082 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 15:06:46.535  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961282
+12-17 15:06:46.546  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60b/lottie.json
+12-17 15:06:46.546  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60b/lottie.json)
+12-17 15:06:46.563  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961283
+12-17 15:06:46.571  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61b/lottie.json
+12-17 15:06:46.571  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61b/lottie.json)
+12-17 15:06:46.581  5536  6172 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-17 15:06:46.588  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961284
+12-17 15:06:46.590  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61d/lottie.json
+12-17 15:06:46.590  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61d/lottie.json)
+12-17 15:06:46.605  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961285
+12-17 15:06:46.610  5601  6137 I Pay     : Device does not support HCE. [CONTEXT service_id=198 ]
+12-17 15:06:46.616  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61c/lottie.json
+12-17 15:06:46.616  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61c/lottie.json)
+12-17 15:06:46.630  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92a/lottie.json
+12-17 15:06:46.631  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92a/lottie.json)
+12-17 15:06:46.636  5536  6171 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 330 uptime_millis: 330 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-17 15:06:46.681  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961286
+12-17 15:06:46.681  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961287
+12-17 15:06:46.686  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f974/lottie.json
+12-17 15:06:46.686  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f974/lottie.json)
+12-17 15:06:46.701  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f614/lottie.json
+12-17 15:06:46.701  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f614/lottie.json)
+12-17 15:06:46.704  1962  6492 D DownloadManager: [14] Finished with status SUCCESS
+12-17 15:06:46.706  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961288
+12-17 15:06:46.730   467  6500 I GenericSource: start
+12-17 15:06:46.737  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961289
+12-17 15:06:46.750   824   824 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-17 15:06:46.750   824   824 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 15:06:46.750   824   824 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 15:06:46.750   824   824 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@302df1a
+12-17 15:06:46.750   824   824 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@4f1a4b
+12-17 15:06:46.761   824   824 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 15:06:46.764   824   824 D DLObserver: onDockEvent mDockState = 0
+12-17 15:06:46.765   824   824 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 15:06:46.766   824   824 D DLObserver: onDockEvent mDockState = 0
+12-17 15:06:46.766   824   824 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@cdfd2e6
+12-17 15:06:46.766   824   824 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@1731027
+12-17 15:06:46.767   824   824 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 15:06:46.767   824   824 D DLObserver: onDockEvent mDockState = 0
+12-17 15:06:46.767   824   824 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 15:06:46.767   824   824 D DLObserver: onDockEvent mDockState = 0
+12-17 15:06:46.767   824   824 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@213f2d4
+12-17 15:06:46.768   824   824 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@a732c7d
+12-17 15:06:46.768   824   824 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 15:06:46.768   824   824 D DLObserver: onDockEvent mDockState = 0
+12-17 15:06:46.768   824   824 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 15:06:46.768   824   824 D DLObserver: onDockEvent mDockState = 0
+12-17 15:06:46.769  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f97a/lottie.json
+12-17 15:06:46.769  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f97a/lottie.json)
+12-17 15:06:46.782  5601  5601 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-17 15:06:46.788  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62c/lottie.json
+12-17 15:06:46.788  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62c/lottie.json)
+12-17 15:06:46.797  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961290
+12-17 15:06:46.829   467  6506 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-17 15:06:46.829   467  6506 I CCodec  : setting up 'default' as default (vendor) store
+12-17 15:06:46.832   824   902 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 15:06:46.832   824   902 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 15:06:46.835  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961291
+12-17 15:06:46.836   824   902 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 15:06:46.837   824   902 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 15:06:46.837   824   902 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 15:06:46.837   824   902 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 15:06:46.844   467  6506 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-17 15:06:46.844   467  6506 D CCodecConfig: read media type: audio/vorbis
+12-17 15:06:46.848   467  6506 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-17 15:06:46.848   467  6506 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-17 15:06:46.848   467  6506 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-17 15:06:46.848   467  6506 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-17 15:06:46.848   467  6506 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-17 15:06:46.848   467  6506 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-17 15:06:46.848   467  6506 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-17 15:06:46.849   467  6506 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 15:06:46.849   467  6506 D CCodecConfig: c2 config diff is Dict {
+12-17 15:06:46.849   467  6506 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-17 15:06:46.849   467  6506 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-17 15:06:46.849   467  6506 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-17 15:06:46.849   467  6506 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-17 15:06:46.849   467  6506 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-17 15:06:46.849   467  6506 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-17 15:06:46.849   467  6506 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-17 15:06:46.849   467  6506 D CCodecConfig: }
+12-17 15:06:46.857   467  6506 D MediaCodec: flushMediametrics
+12-17 15:06:46.857   467  6506 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-17 15:06:46.857   467  6506 D CCodecConfig: no c2 equivalents for durationUs
+12-17 15:06:46.857   467  6506 D CCodecConfig: no c2 equivalents for csd-1
+12-17 15:06:46.857   467  6506 D CCodecConfig: no c2 equivalents for flags
+12-17 15:06:46.871   467  6506 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
+12-17 15:06:46.871   467  6506 W Codec2Client: query -- param skipped: index = 1107298332.
+12-17 15:06:46.871   467  6506 D CCodec  : encoding statistics level = 0
+12-17 15:06:46.871   467  6506 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-17 15:06:46.871   467  6506 D CCodec  :   int32_t bitrate = 70000
+12-17 15:06:46.871   467  6506 D CCodec  :   int32_t channel-count = 1
+12-17 15:06:46.871   467  6506 D CCodec  :   int32_t max-input-size = 32768
+12-17 15:06:46.871   467  6506 D CCodec  :   string mime = "audio/vorbis"
+12-17 15:06:46.871   467  6506 D CCodec  :   int32_t sample-rate = 48000
+12-17 15:06:46.871   467  6506 D CCodec  : }
+12-17 15:06:46.871   467  6506 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-17 15:06:46.871   467  6506 D CCodec  :   int32_t channel-count = 1
+12-17 15:06:46.871   467  6506 D CCodec  :   string mime = "audio/raw"
+12-17 15:06:46.871   467  6506 D CCodec  :   int32_t sample-rate = 48000
+12-17 15:06:46.871   467  6506 D CCodec  :   int32_t channel-mask = 1
+12-17 15:06:46.871   467  6506 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-17 15:06:46.871   467  6506 D CCodec  : }
+12-17 15:06:46.874  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f611/lottie.json
+12-17 15:06:46.874  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f611/lottie.json)
+12-17 15:06:46.892  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f610/lottie.json
+12-17 15:06:46.892  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f610/lottie.json)
+12-17 15:06:46.895   467  6506 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 15:06:46.897  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961292
+12-17 15:06:46.897   467  6506 I MediaCodec: MediaCodec will operate in async mode
+12-17 15:06:46.897   467  6505 D MediaCodec: keep callback message for reclaim
+12-17 15:06:46.897   467  6506 W Codec2Client: query -- param skipped: index = 1342179345.
+12-17 15:06:46.897   467  6506 W Codec2Client: query -- param skipped: index = 2415921170.
+12-17 15:06:46.900   472  6258 D BufferPoolAccessor2.0: bufferpool2 0x706a8c62ecb8 : 0(0 size) total buffers - 0(0 size) used buffers - 93/97 (recycle/alloc) - 4/96 (fetch/transfer)
+12-17 15:06:46.900   472  6258 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x706a8c62ecb8 cached: 0/0M, 0/0% in use; allocs: 97, 96% recycled; transfers: 96, 96% unfetched
+12-17 15:06:46.900   467  6506 D CCodecBufferChannel: [c2.android.vorbis.decoder#251] Created input block pool with allocatorID 16 => poolID 19 - OK (0)
+12-17 15:06:46.902   467  6279 D BufferPoolAccessor2.0: bufferpool2 0x7c4857ad1128 : 0(0 size) total buffers - 0(0 size) used buffers - 96/104 (recycle/alloc) - 8/198 (fetch/transfer)
+12-17 15:06:46.902   467  6279 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7c4857ad1128 cached: 0/0M, 0/0% in use; allocs: 104, 92% recycled; transfers: 198, 96% unfetched
+12-17 15:06:46.903   467  6506 I CCodecBufferChannel: [c2.android.vorbis.decoder#251] Created output block pool with allocatorID 16 => poolID 28 - OK
+12-17 15:06:46.903   467  6506 D CCodecBufferChannel: [c2.android.vorbis.decoder#251] Configured output block pool ids 28 => OK
+12-17 15:06:46.904   472  6507 D SimpleC2Component: Using output block pool with poolID 28 => got 28 - 0
+12-17 15:06:46.906  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f636/lottie.json
+12-17 15:06:46.906  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f636/lottie.json)
+12-17 15:06:46.910   395  1603 D AudioFlinger: Client defaulted notificationFrames to 12512 for frameCount 25024
+12-17 15:06:46.911   395  1603 D AF::TrackHandle: OpPlayAudio: track:57 usage:5 not muted
+12-17 15:06:46.911   824   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 15:06:46.913  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961293
+12-17 15:06:46.918   395  1603 D audioserver: FGS Logger Transaction failed
+12-17 15:06:46.918   395  1603 D audioserver: -129
+12-17 15:06:46.921  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f636_200d_1f32b_fe0f/lottie.json
+12-17 15:06:46.921  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f636_200d_1f32b_fe0f/lottie.json)
+12-17 15:06:46.922  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961294
+12-17 15:06:46.930   824   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 15:06:46.932  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae5/lottie.json
+12-17 15:06:46.932  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae5/lottie.json)
+12-17 15:06:46.941  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961295
+12-17 15:06:46.947  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961296
+12-17 15:06:46.949   467  2945 D AudioTrack: getTimestamp_l(17): device stall time corrected using current time 158662645239
+12-17 15:06:46.954  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f910/lottie.json
+12-17 15:06:46.954  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f910/lottie.json)
+12-17 15:06:46.967  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961297
+12-17 15:06:46.973  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae1/lottie.json
+12-17 15:06:46.973  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae1/lottie.json)
+12-17 15:06:46.982  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f914/lottie.json
+12-17 15:06:46.982  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f914/lottie.json)
+12-17 15:06:46.990  5536  6172 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 158 [CONTEXT service_id=218 ]
+12-17 15:06:47.005  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961298
+12-17 15:06:47.009  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961299
+12-17 15:06:47.030  5536  5542 I .gms.persistent: Background concurrent copying GC freed 589360(30MB) AllocSpace objects, 13(1728KB) LOS objects, 50% free, 16MB/33MB, paused 45us,32us total 733.862ms
+12-17 15:06:47.032  1618  2082 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 15:06:47.032  1618  2082 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 15:06:47.046   334   374 I netd    : tetherGetStats() -> {[]} <0.30ms>
+12-17 15:06:47.087  5536  6171 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 122 uptime_millis: 122 exec_start_elapsed_seconds: 158 [CONTEXT service_id=218 ]
+12-17 15:06:47.095  5536  5536 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.icing.LIGHTWEIGHT_INDEX_SERVICE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-17 15:06:47.098  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92b/lottie.json
+12-17 15:06:47.098  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92b/lottie.json)
+12-17 15:06:47.120  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961300
+12-17 15:06:47.125   824   903 D EGL_emulation: app_time_stats: avg=167.38ms min=93.55ms max=218.84ms count=6
+12-17 15:06:47.136   824   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 15:06:47.137   824   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 15:06:47.137   334   374 I netd    : bandwidthSetGlobalAlert(2097152) <0.28ms>
+12-17 15:06:47.141   334   374 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.47ms>
+12-17 15:06:47.142   334   374 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.44ms>
+12-17 15:06:47.150  1962  1962 D DownloadManager: onStopJob id=14, reason=cancel() called by app, callingUid=10087 uid=10087 jobId=14
+12-17 15:06:47.154  1962  5505 V DownloadManager: Deleting /storage/emulated/0/Download/تطبيق.apk via provider delete
+12-17 15:06:47.176  1617  1676 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 15:06:47.176  1617  3808 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 15:06:47.182  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae2/lottie.json
+12-17 15:06:47.182  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae2/lottie.json)
+12-17 15:06:47.204  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961301
+12-17 15:06:47.229  1618  2082 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 15:06:47.229  1618  2082 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 15:06:47.239  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92d/lottie.json
+12-17 15:06:47.239  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92d/lottie.json)
+12-17 15:06:47.265  4742  4850 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961302
+12-17 15:06:47.305  1617  1676 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/تطبيق.apk: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/تطبيق.apk
+12-17 15:06:47.315  1617  3808 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/تطبيق.apk: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/تطبيق.apk
+12-17 15:06:47.319  1617  3808 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 3ms, 0 inserts 0 updates 0 deletes
+12-17 15:06:47.350  1617  2531 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.mtp
+12-17 15:06:47.351  1617  1747 W MediaProvider: Failed to update quota for uri: content://media/external_primary/file/1000000023
+12-17 15:06:47.351  1617  1747 W MediaProvider: java.io.FileNotFoundException: No item at content://media/external_primary/file/1000000023
+12-17 15:06:47.351  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForSingleItem(MediaProvider.java:8574)
+12-17 15:06:47.351  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForDataFile(MediaProvider.java:8514)
+12-17 15:06:47.351  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForDataFile(MediaProvider.java:8506)
+12-17 15:06:47.351  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:844)
+12-17 15:06:47.351  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(MediaProvider.java:0)
+12-17 15:06:47.351  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.lambda$onInsert$0(MediaProvider.java:916)
+12-17 15:06:47.351  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.$r8$lambda$fpXVCCb4tNgN0rBFXazZWCUznbc(MediaProvider.java:0)
+12-17 15:06:47.351  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider$5$$ExternalSyntheticLambda1.run(R8$$SyntheticClass:0)
+12-17 15:06:47.351  1617  1747 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-17 15:06:47.351  1617  1747 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-17 15:06:47.351  1617  1747 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-17 15:06:47.351  1617  1747 W MediaProvider: 	at android.os.Looper.loop(Looper.java:294)
+12-17 15:06:47.351  1617  1747 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-17 15:06:47.378  1617  1676 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to scan triggered by reason: REASON_DEMAND
+12-17 15:06:47.405   395   502 D AudioFlinger: mixer(0x7038e2c64930) throttle end: throttle time(18)
+12-17 15:06:47.419  5601  6060 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-17 15:06:47.430  1617  1747 W MediaProvider: Failed to update quota for uri: content://media/external_primary/file/1000000023
+12-17 15:06:47.430  1617  1747 W MediaProvider: java.io.FileNotFoundException: No item at content://media/external_primary/file/1000000023
+12-17 15:06:47.430  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForSingleItem(MediaProvider.java:8574)
+12-17 15:06:47.430  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForDataFile(MediaProvider.java:8514)
+12-17 15:06:47.430  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForDataFile(MediaProvider.java:8506)
+12-17 15:06:47.430  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:844)
+12-17 15:06:47.430  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(MediaProvider.java:0)
+12-17 15:06:47.430  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.lambda$onUpdate$1(MediaProvider.java:956)
+12-17 15:06:47.430  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.$r8$lambda$d1oamlpYRGmLAqSobOWu_Cv09p8(MediaProvider.java:0)
+12-17 15:06:47.430  1617  1747 W MediaProvider: 	at com.android.providers.media.MediaProvider$5$$ExternalSyntheticLambda2.run(R8$$SyntheticClass:0)
+12-17 15:06:47.430  1617  1747 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-17 15:06:47.430  1617  1747 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-17 15:06:47.430  1617  1747 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-17 15:06:47.430  1617  1747 W MediaProvider: 	at android.os.Looper.loop(Looper.java:294)
+12-17 15:06:47.430  1617  1747 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-17 15:06:47.433  1617  1676 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 132ms, 0 inserts 0 updates 1 deletes
+12-17 15:06:47.463  4742  4844 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f971/lottie.json
+12-17 15:06:47.463  4742  4844 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f971/lottie.json)
+12-17 15:06:47.471  4742  4872 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f917/lottie.json
+12-17 15:06:47.471  4742  4872 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f917/lottie.json)
+12-17 15:06:47.482  4742  4844 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961303
+12-17 15:06:47.497  4742  4872 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1797519961304
+12-17 15:06:47.506  5601  6060 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-17 15:06:47.520   395   502 D AudioFlinger: mixer(0x7038e2c64930) throttle end: throttle time(45)
+12-17 15:06:47.545  1617  1676 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/تطبيق.apk: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/تطبيق.apk
+12-17 15:06:47.548  1617  1676 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 4ms, 0 inserts 0 updates 0 deletes
+12-17 15:06:47.562  5601  6060 I GmsDebugLogger: [73] 1801
+12-17 15:06:47.570  5601  6060 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-17 15:06:47.570  5601  6060 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-17 15:06:47.576  5601  6060 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-17 15:06:47.577  5601  6060 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-17 15:06:47.579  5601  6312 W Vision  : Request for optional module download of ocr failed. Request again.
+12-17 15:06:47.579  5601  6312 W Vision  : Would have logged:
+12-17 15:06:47.579  5601  6312 W Vision  : # dsae@37884fe7
+12-17 15:06:47.579  5601  6312 I Vision  : Schedule retrying download ocr at 159292 with backoff 20 seconds
+12-17 15:06:47.608   824   903 D EGL_emulation: app_time_stats: avg=107.89ms min=63.43ms max=237.24ms count=11
+12-17 15:06:47.638   824   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 15:06:47.648   824   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 15:06:47.649   517   517 D FlashNotifController: requestStartFlashNotification
+12-17 15:06:47.651   517   517 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 15:06:47.651   517   517 D FlashNotifController: Flash notification is disabled
+12-17 15:06:47.654  5536  6172 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
+12-17 15:06:47.666  4742  4850 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae3/lottie.json
+12-17 15:06:47.666  4742  4850 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae3/lottie.json)
+12-17 15:06:47.672   395   502 D AudioFlinger: mixer(0x7038e2c64930) throttle end: throttle time(37)
+12-17 15:06:47.708  5235  5315 I TestRunner: finished: anApkDownloadsAndLands(com.edjo.reminder.DownloadFlowTest)

@@ -1,33 +1,36 @@
-run 43 sha 0ca3281bb6befe954bbcd45401ad15abd911c952
-Thu Dec 17 14:22:51 UTC 2026
+run 44 sha d8da29ee8db6b75b4ab04fb1b9259f8b2f6d0616
+Thu Dec 17 15:07:32 UTC 2026
 android-app/app/build/outputs/androidTest-results/connected/debug/TEST-emulator-5554 - 14-_app-.xml
 <?xml version='1.0' encoding='UTF-8' ?>
-<testsuite name="com.edjo.reminder.ApprovalFlowTest" tests="22" failures="0" errors="0" skipped="0" time="73.436" timestamp="2026-12-17T14:22:47" hostname="localhost">
+<testsuite name="com.edjo.reminder.ApprovalFlowTest" tests="25" failures="0" errors="0" skipped="0" time="83.502" timestamp="2026-12-17T15:07:27" hostname="localhost">
   <properties>
     <property name="device" value="emulator-5554 - 14" />
     <property name="flavor" value="" />
     <property name="project" value=":app" />
   </properties>
-  <testcase name="silentSettingUsesTheSilentChannel" classname="com.edjo.reminder.ApprovalFlowTest" time="1.229" />
-  <testcase name="paymentNotificationHasTwoActionsAndASound" classname="com.edjo.reminder.ApprovalFlowTest" time="0.536" />
-  <testcase name="expiredPaymentHasNoButtons" classname="com.edjo.reminder.ApprovalFlowTest" time="0.725" />
-  <testcase name="approveWithoutPinRecordsTheApprovalAndSuggestsAPin" classname="com.edjo.reminder.ApprovalFlowTest" time="0.534" />
-  <testcase name="wrongPinIsRejectedAndRightPinRecordsTheApproval" classname="com.edjo.reminder.ApprovalFlowTest" time="6.553" />
-  <testcase name="theDownloadsScreenDraws" classname="com.edjo.reminder.DeviceScreensTest" time="8.324" />
-  <testcase name="theChatScreenDrawsEdjosFaceInCyan" classname="com.edjo.reminder.DeviceScreensTest" time="7.469" />
-  <testcase name="thePaymentNotificationCarriesEdjosMarkAndCyan" classname="com.edjo.reminder.DeviceScreensTest" time="0.995" />
-  <testcase name="theVoicesScreenDraws" classname="com.edjo.reminder.DeviceScreensTest" time="10.177" />
-  <testcase name="theHomeScreenDrawsOnADevice" classname="com.edjo.reminder.DeviceScreensTest" time="5.654" />
-  <testcase name="anApkDownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="0.631" />
-  <testcase name="aTwoMegabyteFileDownloadsWhole" classname="com.edjo.reminder.DownloadFlowTest" time="3.02" />
-  <testcase name="aPdfDownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="2.93" />
-  <testcase name="aMissingFileFailsAndIsRecordedAsASourceProblem" classname="com.edjo.reminder.DownloadFlowTest" time="0.815" />
-  <testcase name="anMp4DownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="0.438" />
-  <testcase name="aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued" classname="com.edjo.reminder.DownloadFlowTest" time="0.063" />
-  <testcase name="anEmptyBodyIsNotReportedAsAFinishedFile" classname="com.edjo.reminder.DownloadFlowTest" time="0.375" />
-  <testcase name="anMp3DownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="0.359" />
-  <testcase name="theSplashHandsOffToTheApp" classname="com.edjo.reminder.SplashFramesTest" time="6.798" />
-  <testcase name="theEyesShakeWithJoy" classname="com.edjo.reminder.SplashFramesTest" time="5.376" />
-  <testcase name="theEyesBlink" classname="com.edjo.reminder.SplashFramesTest" time="3.749" />
-  <testcase name="theEyesArriveAndSettle" classname="com.edjo.reminder.SplashFramesTest" time="4.037" />
+  <testcase name="silentSettingUsesTheSilentChannel" classname="com.edjo.reminder.ApprovalFlowTest" time="1.2" />
+  <testcase name="paymentNotificationHasTwoActionsAndASound" classname="com.edjo.reminder.ApprovalFlowTest" time="0.794" />
+  <testcase name="expiredPaymentHasNoButtons" classname="com.edjo.reminder.ApprovalFlowTest" time="0.823" />
+  <testcase name="approveWithoutPinRecordsTheApprovalAndSuggestsAPin" classname="com.edjo.reminder.ApprovalFlowTest" time="0.781" />
+  <testcase name="wrongPinIsRejectedAndRightPinRecordsTheApproval" classname="com.edjo.reminder.ApprovalFlowTest" time="5.183" />
+  <testcase name="theDownloadsScreenDraws" classname="com.edjo.reminder.DeviceScreensTest" time="8.942" />
+  <testcase name="theChatScreenDrawsEdjosFaceInCyan" classname="com.edjo.reminder.DeviceScreensTest" time="6.8" />
+  <testcase name="thePaymentNotificationCarriesEdjosMarkAndCyan" classname="com.edjo.reminder.DeviceScreensTest" time="1.448" />
+  <testcase name="theVoicesScreenDraws" classname="com.edjo.reminder.DeviceScreensTest" time="8.32" />
+  <testcase name="theHomeScreenDrawsOnADevice" classname="com.edjo.reminder.DeviceScreensTest" time="6.86" />
+  <testcase name="anApkDownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="1.924" />
+  <testcase name="aTwoMegabyteFileDownloadsWhole" classname="com.edjo.reminder.DownloadFlowTest" time="1.971" />
+  <testcase name="aPdfDownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="2.927" />
+  <testcase name="aMissingFileFailsAndIsRecordedAsASourceProblem" classname="com.edjo.reminder.DownloadFlowTest" time="0.534" />
+  <testcase name="anMp4DownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="0.732" />
+  <testcase name="aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued" classname="com.edjo.reminder.DownloadFlowTest" time="0.04" />
+  <testcase name="anEmptyBodyIsNotReportedAsAFinishedFile" classname="com.edjo.reminder.DownloadFlowTest" time="0.476" />
+  <testcase name="anMp3DownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="0.54" />
+  <testcase name="theSplashHandsOffToTheApp" classname="com.edjo.reminder.SplashFramesTest" time="6.739" />
+  <testcase name="theEyesLookLeft" classname="com.edjo.reminder.SplashFramesTest" time="3.989" />
+  <testcase name="theEyesLookRight" classname="com.edjo.reminder.SplashFramesTest" time="3.965" />
+  <testcase name="theEyesHop" classname="com.edjo.reminder.SplashFramesTest" time="3.872" />
+  <testcase name="theEyesBlink" classname="com.edjo.reminder.SplashFramesTest" time="3.34" />
+  <testcase name="theEyesArriveAndSettle" classname="com.edjo.reminder.SplashFramesTest" time="3.362" />
+  <testcase name="theEyesGoHappy" classname="com.edjo.reminder.SplashFramesTest" time="4.156" />
 </testsuite>
