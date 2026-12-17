@@ -91,10 +91,20 @@ jobs:
           { echo "run ${GITHUB_RUN_NUMBER} sha ${GITHUB_SHA}"; date -u;
             find android-app/app/build/test-results -name '*.xml' -print -exec head -c 8000 {} \; 2>/dev/null;
           } > ci-out/unit-summary.txt || true
+          # Keep a copy: checking out the evidence branch rewrites the worktree under us.
+          mkdir -p /tmp/ev && cp -r ci-out/. /tmp/ev/ 2>/dev/null || true
           git config user.name edjo-ci
           git config user.email ci@edjo.local
-          git fetch origin ci-evidence-ci || true
-          git checkout -B ci-evidence-ci origin/ci-evidence-ci 2>/dev/null || git checkout -B ci-evidence-ci
+          # A bare `git fetch origin <branch>` only writes FETCH_HEAD, so the old checkout silently fell
+          # back to main's history and pushed that over the evidence branch. Fetch the tracking ref.
+          git fetch origin +refs/heads/ci-evidence-ci:refs/remotes/origin/ci-evidence-ci || true
+          if git rev-parse --verify -q refs/remotes/origin/ci-evidence-ci >/dev/null; then
+            git checkout -f -B ci-evidence-ci refs/remotes/origin/ci-evidence-ci
+          else
+            git checkout --orphan ci-evidence-ci
+            git rm -rf --cached . >/dev/null 2>&1 || true
+          fi
+          mkdir -p ci-out && cp -r /tmp/ev/. ci-out/ 2>/dev/null || true
           git add -f ci-out
           git commit -m "unit evidence from run ${GITHUB_RUN_NUMBER}" || true
           # Two jobs publish in the same run, so the branch moves under us: rebase and retry instead of
@@ -222,10 +232,20 @@ jobs:
             find android-app/app/build/outputs/androidTest-results -name '*.xml' -print -exec head -c 6000 {} \; 2>/dev/null;
           } > ci-out/summary.txt || true
           head -c 4000 ci-out/summary.txt || true
+          # Keep a copy: checking out the evidence branch rewrites the worktree under us.
+          mkdir -p /tmp/ev && cp -r ci-out/. /tmp/ev/ 2>/dev/null || true
           git config user.name edjo-ci
           git config user.email ci@edjo.local
-          git fetch origin ci-evidence-ci || true
-          git checkout -B ci-evidence-ci origin/ci-evidence-ci 2>/dev/null || git checkout -B ci-evidence-ci
+          # A bare `git fetch origin <branch>` only writes FETCH_HEAD, so the old checkout silently fell
+          # back to main's history and pushed that over the evidence branch. Fetch the tracking ref.
+          git fetch origin +refs/heads/ci-evidence-ci:refs/remotes/origin/ci-evidence-ci || true
+          if git rev-parse --verify -q refs/remotes/origin/ci-evidence-ci >/dev/null; then
+            git checkout -f -B ci-evidence-ci refs/remotes/origin/ci-evidence-ci
+          else
+            git checkout --orphan ci-evidence-ci
+            git rm -rf --cached . >/dev/null 2>&1 || true
+          fi
+          mkdir -p ci-out && cp -r /tmp/ev/. ci-out/ 2>/dev/null || true
           git add -f ci-out
           git commit -m "instrumented evidence from run ${GITHUB_RUN_NUMBER}" || true
           # Two jobs publish in the same run, so the branch moves under us: rebase and retry instead of
@@ -343,10 +363,20 @@ jobs:
           mkdir -p ci-out/shots
           cp shots/*.png ci-out/shots/ 2>/dev/null || echo "::error::no frames in shots/"
           cp shots/notifications.txt ci-out/ 2>/dev/null || true
+          # Keep a copy: checking out the evidence branch rewrites the worktree under us.
+          mkdir -p /tmp/ev && cp -r ci-out/. /tmp/ev/ 2>/dev/null || true
           git config user.name edjo-ci
           git config user.email ci@edjo.local
-          git fetch origin ci-evidence-ci || true
-          git checkout -B ci-evidence-ci origin/ci-evidence-ci 2>/dev/null || git checkout -B ci-evidence-ci
+          # A bare `git fetch origin <branch>` only writes FETCH_HEAD, so the old checkout silently fell
+          # back to main's history and pushed that over the evidence branch. Fetch the tracking ref.
+          git fetch origin +refs/heads/ci-evidence-ci:refs/remotes/origin/ci-evidence-ci || true
+          if git rev-parse --verify -q refs/remotes/origin/ci-evidence-ci >/dev/null; then
+            git checkout -f -B ci-evidence-ci refs/remotes/origin/ci-evidence-ci
+          else
+            git checkout --orphan ci-evidence-ci
+            git rm -rf --cached . >/dev/null 2>&1 || true
+          fi
+          mkdir -p ci-out && cp -r /tmp/ev/. ci-out/ 2>/dev/null || true
           git add -f ci-out
           git commit -m "screenshots from run ${GITHUB_RUN_NUMBER}" || true
           # Two jobs publish in the same run, so the branch moves under us: rebase and retry instead of
