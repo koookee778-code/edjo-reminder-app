@@ -21,8 +21,8 @@ import org.junit.runner.RunWith
 import java.io.ByteArrayOutputStream
 
 /**
- * The loading screen on a real device: the eyes arriving, the blink, the happy shake, and the
- * hand-off into the app. Each moment is frozen by the app's own test hook, photographed, and the
+ * The loading screen on a real device: the eyes arriving, the blink, the look right and left, the
+ * happy squint, the hop, and the hand-off into the app. Each moment is frozen by the app's own test hook, photographed, and the
  * pixels are checked, so a splash that never draws cannot pass.
  */
 @RunWith(AndroidJUnit4::class)
@@ -46,7 +46,7 @@ class SplashFramesTest {
         Prefs.savePairing(ctx, "http://127.0.0.1:9", "test-token", "إدجو")
     }
 
-    private fun launch(freezeAtMs: Int?) {
+    private fun launch(beat: String, freezeAtMs: Int?) {
         val intent = Intent(ctx, MainActivity::class.java).apply {
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
             putExtra("test_gate_passed", true)
@@ -58,7 +58,7 @@ class SplashFramesTest {
             val shot = instrument.uiAutomation.takeScreenshot()
             assertNotNull("the device returned no frame", shot)
             val bmp: Bitmap = shot!!
-            save(bmp, if (freezeAtMs != null) "splash-$freezeAtMs" else "splash-handoff")
+            save(bmp, "splash-$beat")
             check(bmp, freezeAtMs)
         }
     }
@@ -127,18 +127,32 @@ class SplashFramesTest {
     }
 
     @Test
-    fun theEyesArriveAndSettle() = launch(EdjoSplashTiming.SETTLE_END)
+    fun theEyesArriveAndSettle() = launch("1-settle", EdjoSplashTiming.SETTLE_END)
 
     @Test
     fun theEyesBlink() = launch(
+        "2-blink",
         // the moment the eyes are actually shut, not halfway through the blink
         EdjoSplashTiming.BLINK_START +
             ((EdjoSplashTiming.BLINK_END - EdjoSplashTiming.BLINK_START) * 0.4f).toInt()
     )
 
     @Test
-    fun theEyesShakeWithJoy() = launch(EdjoSplashTiming.HAPPY_END - 30)
+    fun theEyesLookRight() = launch("3-look-right", EdjoSplashTiming.LOOK_RIGHT_END + 20)
 
     @Test
-    fun theSplashHandsOffToTheApp() = launch(null)
+    fun theEyesLookLeft() = launch("4-look-left", EdjoSplashTiming.LOOK_LEFT_END + 20)
+
+    @Test
+    fun theEyesGoHappy() = launch("5-happy", EdjoSplashTiming.HAPPY_END - 30)
+
+    @Test
+    fun theEyesHop() = launch(
+        "6-hop",
+        EdjoSplashTiming.HOP_START +
+            ((EdjoSplashTiming.HOP_END - EdjoSplashTiming.HOP_START) * 0.40f).toInt()
+    )
+
+    @Test
+    fun theSplashHandsOffToTheApp() = launch("7-handoff", null)
 }

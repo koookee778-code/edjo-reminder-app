@@ -46,10 +46,13 @@ class SplashRenderTest {
     @Test
     fun drawTheLoadingScreen() {
         shoot("splash-1-settle", EdjoSplashTiming.SETTLE_END)
-        val shut = EdjoSplashTiming.BLINK_START +
-            ((EdjoSplashTiming.BLINK_END - EdjoSplashTiming.BLINK_START) * 0.4f).toInt()
-        shoot("splash-2-blink", shut)
-        shoot("splash-3-happy", EdjoSplashTiming.HAPPY_END - 30)
-        shoot("splash-4-held", EdjoSplashTiming.TOTAL + 1_000)
+        shoot("splash-2-blink", EdjoSplashTiming.BLINK_START +
+            ((EdjoSplashTiming.BLINK_END - EdjoSplashTiming.BLINK_START) * 0.4f).toInt())
+        shoot("splash-3-look-right", EdjoSplashTiming.LOOK_RIGHT_END + 20)
+        shoot("splash-4-look-left", EdjoSplashTiming.LOOK_LEFT_END + 20)
+        shoot("splash-5-happy", EdjoSplashTiming.HAPPY_END - 30)
+        shoot("splash-6-hop", EdjoSplashTiming.HOP_START +
+            ((EdjoSplashTiming.HOP_END - EdjoSplashTiming.HOP_START) * 0.40f).toInt())
+        shoot("splash-7-held", EdjoSplashTiming.TOTAL + 1_000)
     }
 }
