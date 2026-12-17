@@ -45,7 +45,10 @@ jobs:
       - name: Assemble the debug APK
         run: gradle assembleDebug --no-daemon --stacktrace
 
+      # A warm cache saves time, but Robolectric fetches the same jar itself when the tests run, so a
+      # slow mirror must never decide whether the build passed.
       - name: Warm Robolectric's Android SDK jar
+        continue-on-error: true
         run: |
           # The unit suite runs the real Android framework through Robolectric, which fetches one
           # large jar at test time. That fetch is what made the suite fail on some runs and pass on
@@ -57,7 +60,7 @@ jobs:
           for attempt in 1 2 3 4 5; do
             if [ -s "$JAR" ]; then break; fi
             echo "fetch attempt $attempt"
-            curl -fsSL --retry 3 --retry-delay 3 --max-time 300 -o "$JAR" "$URL" || true
+            curl -fsSL --retry 3 --retry-delay 3 --max-time 600 -o "$JAR" "$URL" || true
             sleep 5
           done
           ls -l "$DIR" || true
