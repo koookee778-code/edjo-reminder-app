@@ -1,41 +1,66 @@
-12-17 04:54:31.710  5603  5622 I TestRunner: started: thePaymentNotificationCarriesEdjosMarkAndCyan(com.edjo.reminder.DeviceScreensTest)
-12-17 04:54:31.756  5977  6260 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10131; state: ENABLED
-12-17 04:54:31.765  5977  6239 I PTCommittedOperation: Receive new configuration for com.google.android.gms.droidguard
-12-17 04:54:31.770  6028  6141 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
-12-17 04:54:31.771  6028  6143 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
-12-17 04:54:31.784  6028  6133 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
-12-17 04:54:31.785  6028  6143 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
-12-17 04:54:31.786  6028  6141 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
-12-17 04:54:31.787  6028  6141 I MdiSyncModule: flag handling is skipping irrelevant intent.
-12-17 04:54:31.790  6362  6362 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-17 04:54:31.791  6028  6133 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
-12-17 04:54:31.791  6028  6242 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
-12-17 04:54:31.791  6028  6133 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.droidguard [CONTEXT service_id=340 ]
-12-17 04:54:31.792  6028  6242 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
-12-17 04:54:31.794  6362  6362 I AndroidRuntime: Using default boot image
-12-17 04:54:31.794  6362  6362 I AndroidRuntime: Leaving lock profiling enabled
-12-17 04:54:31.796  6362  6362 I app_process: Core platform API reporting enabled, enforcing=false
-12-17 04:54:31.797  6362  6362 I app_process: Using CollectorTypeCC GC.
-12-17 04:54:31.798  6028  6141 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
-12-17 04:54:31.800  6028  6141 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
-12-17 04:54:31.805  6028  6141 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
-12-17 04:54:31.851  6362  6362 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
-12-17 04:54:31.859  6362  6362 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
-12-17 04:54:31.859  6362  6362 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
-12-17 04:54:31.863  6362  6362 W app_process: Unexpected CPU variant for x86: x86_64.
-12-17 04:54:31.863  6362  6362 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-17 04:54:31.875  6362  6362 W libc    : Access denied finding property "ro.product.name_for_attestation"
-12-17 04:54:31.875  6362  6362 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-12-17 04:54:31.875  6362  6362 W libc    : Access denied finding property "ro.product.model_for_attestation"
-12-17 04:54:31.875  6362  6362 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
-12-17 04:54:31.872  6362  6362 W main    : type=1400 audit(0.0:136): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-17 04:54:31.885  6362  6362 D AndroidRuntime: Shutting down VM
-12-17 04:54:31.872  6362  6362 W main    : type=1400 audit(0.0:137): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-17 04:54:31.888  6362  6397 W app_process: Thread attaching while runtime is shutting down: binder:6362_2
-12-17 04:54:31.889  6362  6397 I AndroidRuntime: NOTE: attach of thread 'binder:6362_2' failed
-12-17 04:54:31.872  6362  6362 W main    : type=1400 audit(0.0:138): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-17 04:54:31.923  5977  6171 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.gms.clearcut_client#com.google.android.webview) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
-12-17 04:54:31.929  5977  6171 I HeterodyneSyncer: Removed 0 invalid users [CONTEXT service_id=51 ]
-12-17 04:54:32.231  5603  5622 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 04:54:32.232  5603  5622 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 04:54:32.261  5603  5622 I TestRunner: finished: thePaymentNotificationCarriesEdjosMarkAndCyan(com.edjo.reminder.DeviceScreensTest)
+12-17 05:17:32.720  5001  5135 I TestRunner: started: thePaymentNotificationCarriesEdjosMarkAndCyan(com.edjo.reminder.DeviceScreensTest)
+12-17 05:17:32.728  2308  2369 V DownloadManager: Deleting /storage/emulated/0/Android/data/com.google.android.googlequicksearchbox/files/pending_blobs/brain_en_us_201705_arm32_release_signed via provider delete
+12-17 05:17:32.736  1678  3670 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-17 05:17:32.769  3896  4029 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:32.780  1102  1102 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=174496000000, downTime=174496000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 05:17:32.782  3896  4029 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:32.788  1102  1102 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=174496000000, downTime=174496000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 05:17:32.788  1102  1102 D TaplTarget: Opening options popup on key up
+12-17 05:17:32.818  1102  1892 D EGL_emulation: app_time_stats: avg=188.36ms min=38.89ms max=769.39ms count=6
+12-17 05:17:32.819  2842  2842 I DialerStatusSmsFetcher: com.android.voicemail.impl.sms.StatusSmsFetcher.onReceive:106 Request SMS successfully sent [CONTEXT enable_persistent_logger=true ]
+12-17 05:17:32.899   838   838 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 05:17:32.907  5807  5807 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 05:17:32.914  5807  5807 I AndroidRuntime: Using default boot image
+12-17 05:17:32.914  5807  5807 I AndroidRuntime: Leaving lock profiling enabled
+12-17 05:17:32.917  5807  5807 I app_process: Core platform API reporting enabled, enforcing=false
+12-17 05:17:32.918  5807  5807 I app_process: Using CollectorTypeCC GC.
+12-17 05:17:32.949  3896  4304 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:33.029  3896  4304 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:33.069  3896  4304 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:33.252  1470  5036 E WakeLock: IntentOp:.chimera.container.InitConfigOperation ** IS FORCE-RELEASED ON TIMEOUT **
+12-17 05:17:33.272  5001  5135 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 05:17:33.366  3896  4029 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:33.369  3896  4029 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:33.370  3896  4029 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:33.372  5001  5135 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 05:17:33.390  5807  5807 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-17 05:17:33.446  5807  5807 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-17 05:17:33.446  5807  5807 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+12-17 05:17:33.455  5807  5807 W app_process: Unexpected CPU variant for x86: x86_64.
+12-17 05:17:33.455  5807  5807 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-17 05:17:33.498  1792  1792 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task ZIP_DOWNLOAD_PROCESSOR.
+12-17 05:17:33.502  5807  5807 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-17 05:17:33.502  5807  5807 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-17 05:17:33.502  5807  5807 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-17 05:17:33.508  5807  5807 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
+12-17 05:17:33.499  5807  5807 W main    : type=1400 audit(0.0:134): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 05:17:33.521  5807  5807 D AndroidRuntime: Shutting down VM
+12-17 05:17:33.522  1792  5118 I A       : Refusing EXCLUSIVE task 75, it is already pending. Try again in 658 seconds.
+12-17 05:17:33.532  5807  5855 W app_process: Thread attaching while runtime is shutting down: binder:5807_1
+12-17 05:17:33.532  5807  5855 I AndroidRuntime: NOTE: attach of thread 'binder:5807_1' failed
+12-17 05:17:33.499  5807  5807 W main    : type=1400 audit(0.0:135): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 05:17:33.499  5807  5807 W main    : type=1400 audit(0.0:136): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 05:17:33.541  1792  2386 I ModelDnldProcssHelpr: #handleDownloadComplete, downloadId=5
+12-17 05:17:33.541  3896  5804 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:33.544  3896  5804 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:33.545  1792  2384 W LanguagePackUpdateContr: Querying download manager failed for ID : 5
+12-17 05:17:33.545  1792  2386 E ModelDnldProcssHelpr: pending download info for pending_hotword_model_download_info is null
+12-17 05:17:33.547  1792  2386 E ModelDnldProcssHelpr: pending download info for pending_xgoogle_hotword_model_download_info is null
+12-17 05:17:33.547  1792  2385 E DownloadManagerWrapper: Can't find downloadId=5
+12-17 05:17:33.557  3896  5804 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:33.560  3896  3902 I .gms.persistent: Background concurrent copying GC freed 343039(11MB) AllocSpace objects, 8(2996KB) LOS objects, 50% free, 16MB/32MB, paused 38us,65us total 753.149ms
+12-17 05:17:33.564  1792  5118 W BlobLobber: Not processing download id 7, not a BlobLobber blob
+12-17 05:17:33.564  1792  5118 W BlobLobber: Notification for download id 7 which we didn't know or failed
+12-17 05:17:33.573  1792  1792 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task ZIP_DOWNLOAD_PROCESSOR.
+12-17 05:17:33.583  1792  2382 I ModelDnldProcssHelpr: #handleDownloadComplete, downloadId=7
+12-17 05:17:33.583  1792  2382 E ModelDnldProcssHelpr: pending download info for pending_hotword_model_download_info is null
+12-17 05:17:33.584  1792  2382 E ModelDnldProcssHelpr: pending download info for pending_xgoogle_hotword_model_download_info is null
+12-17 05:17:33.594  3896  4029 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:33.603  3896  4029 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:33.609  3896  4029 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:33.610  1792  2385 I ZipDownloadProcessorTsk: cacheDestination: /data/user/0/com.google.android.googlequicksearchbox/app_g3_models/en-US.zip
+12-17 05:17:33.624  3896  4304 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:33.741   522   522 D FlashNotifController: requestStartFlashNotification
+12-17 05:17:33.742   522   522 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 05:17:33.742   522   522 D FlashNotifController: Flash notification is disabled
+12-17 05:17:33.745  5001  5135 I TestRunner: finished: thePaymentNotificationCarriesEdjosMarkAndCyan(com.edjo.reminder.DeviceScreensTest)

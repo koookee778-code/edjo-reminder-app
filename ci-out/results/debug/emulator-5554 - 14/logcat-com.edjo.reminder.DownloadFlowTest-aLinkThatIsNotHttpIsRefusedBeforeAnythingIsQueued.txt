@@ -1,5 +1,8 @@
-12-17 04:54:51.206  5603  5622 I TestRunner: started: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
-12-17 04:54:51.211  5603  5622 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 04:54:51.254   336  6812 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
-12-17 04:54:51.267  5603  5622 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
-12-17 04:54:51.287  5603  5622 I TestRunner: finished: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
+12-17 05:17:59.346  5001  5135 I TestRunner: started: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
+12-17 05:17:59.350  5001  5135 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 05:17:59.397   522   531 I system_server: Background young concurrent copying GC freed 990022(22MB) AllocSpace objects, 10(200KB) LOS objects, 40% free, 30MB/50MB, paused 82us,67us total 461.186ms
+12-17 05:17:59.410  1648  2021 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 05:17:59.410  1648  2021 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 05:17:59.411   336  6217 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-17 05:17:59.412  5001  5135 D TrafficStats: tagSocket(92) with statsTag=0xffffffff, statsUid=-1
+12-17 05:17:59.420  5001  5135 I TestRunner: finished: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)

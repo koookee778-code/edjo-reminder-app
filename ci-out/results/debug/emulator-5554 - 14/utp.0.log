@@ -28,7 +28,16 @@ INFO: Execute com.edjo.reminder.ApprovalFlowTest.expiredPaymentHasNoButtons: PAS
 INFO: Execute com.edjo.reminder.ApprovalFlowTest.approveWithoutPinRecordsTheApprovalAndSuggestsAPin: PASSED
 INFO: Execute com.edjo.reminder.ApprovalFlowTest.wrongPinIsRejectedAndRightPinRecordsTheApproval: PASSED
 INFO: Execute com.edjo.reminder.DeviceScreensTest.theDownloadsScreenDraws: PASSED
-INFO: Execute com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan: PASSED
+SEVERE: Execute com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan: FAILED
+java.lang.AssertionError: java.lang.AssertionError: no cyan eye pixels in the face area: the face did not draw. band 12%-55%: lit=117746 cyan-ish=3106 sample=null brightestSum=738 size=1080x2340
+at org.junit.Assert.fail(Assert.java:89)
+at org.junit.Assert.assertTrue(Assert.java:42)
+at com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan(DeviceScreensTest.kt:179)
+
+java.lang.AssertionError: no cyan eye pixels in the face area: the face did not draw. band 12%-55%: lit=117746 cyan-ish=3106 sample=null brightestSum=738 size=1080x2340
+at org.junit.Assert.fail(Assert.java:89)
+at org.junit.Assert.assertTrue(Assert.java:42)
+at com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan(DeviceScreensTest.kt:179)
 INFO: Execute com.edjo.reminder.DeviceScreensTest.thePaymentNotificationCarriesEdjosMarkAndCyan: PASSED
 INFO: Execute com.edjo.reminder.DeviceScreensTest.theVoicesScreenDraws: PASSED
 INFO: Execute com.edjo.reminder.DeviceScreensTest.theHomeScreenDrawsOnADevice: PASSED

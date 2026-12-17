@@ -1,48 +1,60 @@
-12-17 04:54:09.035  5603  5622 I TestRunner: started: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)
-12-17 04:54:09.207   516   611 I RoleService: Granting default roles...
-12-17 04:54:09.208   830  4556 I PermissionControllerServiceImpl: Updating user sensitive for uid 10192
-12-17 04:54:09.211   516   622 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
-12-17 04:54:09.213   830  1008 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-17 04:54:09.214   830  1008 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
-12-17 04:54:09.214   830  1008 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-17 04:54:09.214   830  1008 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
-12-17 04:54:09.216   828   910 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
-12-17 04:54:09.220  1041  1041 D CarrierSvcBindHelper: onPackageModified: com.edjo.reminder
-12-17 04:54:09.220  1041  1041 D CarrierSvcBindHelper: No carrier app for: 0
-12-17 04:54:09.226  1017  1017 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
-12-17 04:54:09.227  1017  1017 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
-12-17 04:54:09.231   828   828 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
-12-17 04:54:09.231   828   910 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
-12-17 04:54:09.231   828   910 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
-12-17 04:54:09.232   828   910 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
-12-17 04:54:09.233   828   910 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
-12-17 04:54:09.234   828   910 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
-12-17 04:54:09.235   828   910 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
-12-17 04:54:09.235   828   910 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
-12-17 04:54:09.236   828   910 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
-12-17 04:54:09.237   828   910 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
-12-17 04:54:09.240  1623  1954 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:54:09.241  1623  1954 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:54:09.247   828   910 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
-12-17 04:54:09.248  1041  1334 D ImsResolver: maybeAddedImsService, packageName: com.edjo.reminder
-12-17 04:54:09.276   828   910 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:54:09.280   828   910 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:54:09.286   828   910 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:54:09.297   828   828 W TouchableRegionManager: onHeadsUpPinnedModeChanged
-12-17 04:54:09.311  1071  1818 D EGL_emulation: app_time_stats: avg=1445.33ms min=83.44ms max=2807.22ms count=2
-12-17 04:54:09.317   828   911 D EGL_emulation: app_time_stats: avg=7563.98ms min=7563.98ms max=7563.98ms count=1
-12-17 04:54:09.321   828   828 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
-12-17 04:54:09.321   828   828 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
-12-17 04:54:09.322   828   828 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
-12-17 04:54:09.341  1623  1623 I AiAiEcho: AppFetcherImpl onPackageChanged com.edjo.reminder.
-12-17 04:54:09.342  1623  3351 I AiAiEcho: AppIndexer Package:[com.edjo.reminder] UserProfile:[0] Enabled:[true].
-12-17 04:54:09.342  1623  3351 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.edjo.reminder], userId:[0], reason:[package is updated.].
-12-17 04:54:09.353   828   828 I ImeTracker: com.android.systemui:6a76bb78: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-12-17 04:54:09.353   828   828 I ImeTracker: com.android.systemui:6a76bb78: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-17 04:54:09.354   828   828 I ImeTracker: com.android.systemui:a4baf95: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-12-17 04:54:09.354   828   828 I ImeTracker: com.android.systemui:a4baf95: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-17 04:54:09.548  5603  5622 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 04:54:09.597   828   848 I ndroid.systemui: Background concurrent copying GC freed 208066(10MB) AllocSpace objects, 5(100KB) LOS objects, 50% free, 19MB/38MB, paused 21us,23us total 170.858ms
-12-17 04:54:09.726  1405  5494 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-17 04:54:09.728  1405  5496 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-17 04:54:09.780  5603  5622 I TestRunner: finished: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)
+12-17 05:17:01.338  5001  5135 I TestRunner: started: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)
+12-17 05:17:01.344  1648  1648 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.googlequicksearchbox.
+12-17 05:17:01.346  1648  2880 I AiAiEcho: AppIndexer Package:[com.google.android.googlequicksearchbox] UserProfile:[0] Enabled:[true].
+12-17 05:17:01.346  1648  2880 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.googlequicksearchbox], userId:[0], reason:[package is updated.].
+12-17 05:17:01.389  1669  5098 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-17 05:17:01.390  2308  5103 D DownloadManager: [6] Finished with status SUCCESS
+12-17 05:17:01.407  4112  4240 I RcsClientLib: Disconnecting RcsEngineLifecycleService
+12-17 05:17:01.424  4346  4682 I BugleRcsEngine: [80] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[6d7438dd-3f2b]>Handler: handleMessage processing message:[STOP_RCS_STACK] with [non-null]:RcsEngineImpl reference
+12-17 05:17:01.424  4346  4682 I BugleRcsEngine: [80] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[6d7438dd-3f2b]>Handler: RCS engine STOP RCS stack
+12-17 05:17:01.424  4346  4682 W BugleRcsEngine: [80] RcsEngineImpl.e: RcsEngineImpl[DUAL_REG]:[6d7438dd-3f2b]: imsModule is null, shutdown not required
+12-17 05:17:01.424  4346  4682 I BugleRcsEngine: [80] RcsEngineImpl.stopRcsStackInternal: RcsEngineImpl[DUAL_REG]:[6d7438dd-3f2b]: skipping imsModule.stop
+12-17 05:17:01.424  4346  4682 I BugleRcsEngine: [80] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[6d7438dd-3f2b]>Handler: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference
+12-17 05:17:01.431  1102  1102 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=143136000000, downTime=143136000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 05:17:01.443  1102  1102 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=143136000000, downTime=143136000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 05:17:01.444  1102  1102 D TaplTarget: Opening options popup on key up
+12-17 05:17:01.449   522   613 I RoleService: Granting default roles...
+12-17 05:17:01.456   522  2293 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-17 05:17:01.477  1102  1892 D EGL_emulation: app_time_stats: avg=262.60ms min=26.00ms max=677.10ms count=4
+12-17 05:17:01.488  4346  4682 I BugleRcsEngine: [80] brnl.h: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-17 05:17:01.495   522   522 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-17 05:17:01.510   522  2294 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-17 05:17:01.512   838   838 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 05:17:01.515   522  2293 I RemoteProvisionSysSvc: Fetching key 10131 for client 264907297
+12-17 05:17:01.515   522  2293 I RegistrationProxy: getKeyAsync operation started with callback 141569606
+12-17 05:17:01.515  3710  3817 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 66170754
+12-17 05:17:01.521  3710  3817 I RkpdRegistrationBinder: Key successfully assigned to client
+12-17 05:17:01.548  1792  5120 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-17 05:17:01.554   522   522 I RemoteProvisionSysSvc: Successfully fetched key for client 264907297
+12-17 05:17:01.577  1648  2021 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 05:17:01.577  1648  2021 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 05:17:01.698   522   531 I system_server: Background young concurrent copying GC freed 728454(25MB) AllocSpace objects, 36(820KB) LOS objects, 44% free, 29MB/53MB, paused 92us,68us total 423.247ms
+12-17 05:17:01.737  2842  3935 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-17 05:17:01.742  2842  2842 I DialerRetryPolicy: com.android.voicemail.impl.scheduling.RetryPolicy.onCompleted:118 discarding deferred status [CONTEXT enable_persistent_logger=true ]
+12-17 05:17:01.775  2842  2842 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.prepareStop:371 no more tasks, stopping service if no task are added in 5000 millis [CONTEXT enable_persistent_logger=true ]
+12-17 05:17:01.777  2842  2842 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: VVM_AUTO_RETRY_ACTIVATION
+12-17 05:17:01.787  3896  4368 W .gms.persistent: Long monitor contention with owner highpool[7] (4304) at void acea.execute(java.lang.Runnable)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0) waiters=0 in void acea.execute(java.lang.Runnable) for 235ms
+12-17 05:17:01.796  3896  4029 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:01.835  1792  5131 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-17 05:17:01.854  3896  4029 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 05:17:01.891  3896  4923 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 05:17:01.894  3896  4923 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 05:17:01.894  3896  4923 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 05:17:01.900  1792  1792 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 358 seconds.
+12-17 05:17:01.901  5001  5135 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 05:17:01.920  1792  1792 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 358 seconds.
+12-17 05:17:01.923  1792  1792 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 358 seconds.
+12-17 05:17:01.936  3896  4923 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 05:17:01.939  3896  4923 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-17 05:17:01.940  3896  4923 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 05:17:01.940  3896  4923 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 05:17:01.942  3896  4923 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 05:17:01.982   838   906 D EGL_emulation: app_time_stats: avg=890.59ms min=290.81ms max=1934.06ms count=3
+12-17 05:17:02.132   840  1023 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-17 05:17:02.138   840  1023 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-17 05:17:02.138   840  1023 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-17 05:17:02.141   840  1023 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-17 05:17:02.236   522   522 D FlashNotifController: requestStartFlashNotification
+12-17 05:17:02.265   522   522 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 05:17:02.265   522   522 D FlashNotifController: Flash notification is disabled
+12-17 05:17:02.280  5001  5135 I TestRunner: finished: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)
