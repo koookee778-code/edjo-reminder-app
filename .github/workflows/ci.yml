@@ -145,8 +145,13 @@ jobs:
           profile: pixel_5
           disable-animations: true
           emulator-options: -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none
+          emulator-boot-timeout: 900
           script: |
             set +e
+            # Write a marker first: if the emulator never boots, this is the only evidence left
+            # behind, and it says so instead of leaving an older run's log in place.
+            echo "instrumented script started $(date -u) run ${GITHUB_RUN_NUMBER}" > /tmp/androidTest.log
+            adb devices
             adb shell svc power stayon true || true
             adb shell input keyevent KEYCODE_WAKEUP || true
             adb shell wm dismiss-keyguard || true
