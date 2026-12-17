@@ -1,8 +1,32 @@
-12-17 13:37:43.503  5432  5513 I TestRunner: started: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
-12-17 13:37:43.509  5432  5513 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 13:37:43.531   835   835 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
-12-17 13:37:43.535   835   907 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 13:37:43.538   835   907 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 13:37:43.543   336  6726 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
-12-17 13:37:43.543  5432  5513 D TrafficStats: tagSocket(112) with statsTag=0xffffffff, statsUid=-1
-12-17 13:37:43.549  5432  5513 I TestRunner: finished: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
+12-17 14:22:23.804  5354  5433 I TestRunner: started: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
+12-17 14:22:23.814  5354  5433 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 14:22:23.815   473  6628 I GenericSource: start
+12-17 14:22:23.822   473   883 D NuPlayerDriver: stop(0x74b8c8efd890)
+12-17 14:22:23.823   839  6625 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-17 14:22:23.825   839  6625 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-17 14:22:23.826   473   883 D NuPlayerDriver: reset(0x74b8c8efd890) at state 8
+12-17 14:22:23.827  5354  5433 D TrafficStats: tagSocket(94) with statsTag=0xffffffff, statsUid=-1
+12-17 14:22:23.828   473  6647 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-17 14:22:23.836   839   839 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 14:22:23.836   473  6647 I CCodec  : setting up 'default' as default (vendor) store
+12-17 14:22:23.839   473  6647 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-17 14:22:23.840   473  6647 D CCodecConfig: read media type: audio/vorbis
+12-17 14:22:23.841   473  6647 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-17 14:22:23.841   839   839 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 14:22:23.841   473  6647 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-17 14:22:23.841   473  6647 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-17 14:22:23.841   473  6647 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-17 14:22:23.841   473  6647 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-17 14:22:23.841   473  6647 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-17 14:22:23.842   473  6647 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-17 14:22:23.844   473  6647 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 14:22:23.844   473  6647 D CCodecConfig: c2 config diff is Dict {
+12-17 14:22:23.844   473  6647 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-17 14:22:23.844   473  6647 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-17 14:22:23.844   473  6647 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-17 14:22:23.844   473  6647 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-17 14:22:23.844   473  6647 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-17 14:22:23.844   473  6647 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-17 14:22:23.844   473  6647 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-17 14:22:23.844   473  6647 D CCodecConfig: }
+12-17 14:22:23.845  5354  5433 I TestRunner: finished: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)

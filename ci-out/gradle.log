@@ -10,34 +10,34 @@ Daemon will be stopped at the end of the build
 > Task :app:packageDebugResources
 > Task :app:createDebugCompatibleScreenManifests
 > Task :app:extractDeepLinksDebug
-> Task :app:mergeDebugResources
 > Task :app:parseDebugLocalResources
 > Task :app:processDebugMainManifest
+> Task :app:mergeDebugResources
 > Task :app:processDebugManifest
-> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:processDebugManifestForPackage
 > Task :app:javaPreCompileDebug
+> Task :app:preDebugAndroidTestBuild SKIPPED
 > Task :app:checkDebugAndroidTestAarMetadata
 > Task :app:generateDebugAndroidTestResValues
 > Task :app:mapDebugAndroidTestSourceSetPaths
 > Task :app:generateDebugAndroidTestResources
 > Task :app:mergeDebugAndroidTestResources
 > Task :app:processDebugAndroidTestManifest
-> Task :app:processDebugManifestForPackage
 > Task :app:javaPreCompileDebugAndroidTest
 > Task :app:mergeDebugShaders
-> Task :app:processDebugAndroidTestResources
 > Task :app:compileDebugShaders NO-SOURCE
 > Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:processDebugAndroidTestResources
+> Task :app:processDebugResources
 > Task :app:mergeDebugAssets
 > Task :app:desugarDebugFileDependencies
+> Task :app:compressDebugAssets
 > Task :app:mergeDebugStartupProfile
 > Task :app:mergeDebugJniLibFolders
-> Task :app:checkDebugDuplicateClasses
-> Task :app:compressDebugAssets
 > Task :app:mergeDebugNativeLibs NO-SOURCE
-> Task :app:processDebugResources
-> Task :app:mergeLibDexDebug
+> Task :app:checkDebugDuplicateClasses
 > Task :app:stripDebugDebugSymbols NO-SOURCE
+> Task :app:mergeLibDexDebug
 > Task :app:validateSigningDebug
 > Task :app:writeDebugAppMetadata
 > Task :app:writeDebugSigningConfigVersions
@@ -80,44 +80,44 @@ w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/
 > Task :app:processDebugAndroidTestJavaRes
 > Task :app:mergeProjectDexDebugAndroidTest
 > Task :app:mergeDebugAndroidTestJavaResource
-> Task :app:packageDebug
-> Task :app:createDebugApkListingFileRedirect
 > Task :app:packageDebugAndroidTest
 > Task :app:createDebugAndroidTestApkListingFileRedirect
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
 [EmulatorConsole]: Failed to start Emulator console for 5554
 
 > Task :app:connectedDebugAndroidTest
 Starting 22 tests on emulator-5554 - 14
 
-emulator-5554 - 14 Tests 4/22 completed. (0 skipped) (0 failed)
 emulator-5554 - 14 Tests 5/22 completed. (0 skipped) (0 failed)
-emulator-5554 - 14 Tests 7/22 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 6/22 completed. (0 skipped) (0 failed)
 emulator-5554 - 14 Tests 8/22 completed. (0 skipped) (0 failed)
-emulator-5554 - 14 Tests 11/22 completed. (0 skipped) (0 failed)
-emulator-5554 - 14 Tests 18/22 completed. (0 skipped) (0 failed)
-emulator-5554 - 14 Tests 20/22 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 9/22 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 14/22 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 19/22 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 21/22 completed. (0 skipped) (0 failed)
 Finished 22 tests on emulator-5554 - 14
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__reactivecircus_android-emulator-runner-1797514491005.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__reactivecircus_android-emulator-runner-1797517180086.json
 
-BUILD SUCCESSFUL in 3m 22s
+BUILD SUCCESSFUL in 3m 15s
 62 actionable tasks: 62 executed
-/sdcard/Download/: 8 files pulled, 0 skipped. 18.3 MB/s (1328795 bytes in 0.069s)
+/sdcard/Download/: 8 files pulled, 0 skipped. 18.3 MB/s (1357062 bytes in 0.071s)
 --- frames pulled
-total 1312
--rw-r--r-- 1 runner runner 234627 Dec 17 13:38 01-home.png
--rw-r--r-- 1 runner runner 326733 Dec 17 13:38 02-chat.png
--rw-r--r-- 1 runner runner 249452 Dec 17 13:38 03-voices.png
--rw-r--r-- 1 runner runner 215289 Dec 17 13:38 04-downloads.png
--rw-r--r-- 1 runner runner  24828 Dec 17 13:38 splash-1150.png
--rw-r--r-- 1 runner runner  24015 Dec 17 13:38 splash-320.png
--rw-r--r-- 1 runner runner  19204 Dec 17 13:38 splash-540.png
--rw-r--r-- 1 runner runner 234647 Dec 17 13:38 splash-handoff.png
 total 1344
--rwxrwx--- 1 u0_a189 media_rw 234627 2026-12-17 13:37 edjo-01-home.png
--rwxrwx--- 1 u0_a189 media_rw 326733 2026-12-17 13:37 edjo-02-chat.png
--rwxrwx--- 1 u0_a189 media_rw 249452 2026-12-17 13:37 edjo-03-voices.png
--rwxrwx--- 1 u0_a189 media_rw 215289 2026-12-17 13:37 edjo-04-downloads.png
--rwxrwx--- 1 u0_a189 media_rw  24828 2026-12-17 13:37 edjo-splash-1150.png
--rwxrwx--- 1 u0_a189 media_rw  24015 2026-12-17 13:38 edjo-splash-320.png
--rwxrwx--- 1 u0_a189 media_rw  19204 2026-12-17 13:37 edjo-splash-540.png
--rwxrwx--- 1 u0_a189 media_rw 234647 2026-12-17 13:37 edjo-splash-handoff.png
+-rw-r--r-- 1 runner runner 233846 Dec 17 14:22 01-home.png
+-rw-r--r-- 1 runner runner 326046 Dec 17 14:22 02-chat.png
+-rw-r--r-- 1 runner runner 287150 Dec 17 14:22 03-voices.png
+-rw-r--r-- 1 runner runner 214611 Dec 17 14:22 04-downloads.png
+-rw-r--r-- 1 runner runner  24202 Dec 17 14:22 splash-1150.png
+-rw-r--r-- 1 runner runner  22929 Dec 17 14:22 splash-320.png
+-rw-r--r-- 1 runner runner  14395 Dec 17 14:22 splash-526.png
+-rw-r--r-- 1 runner runner 233883 Dec 17 14:22 splash-handoff.png
+total 1376
+-rwxrwx--- 1 u0_a176 media_rw 233846 2026-12-17 14:22 edjo-01-home.png
+-rwxrwx--- 1 u0_a176 media_rw 326046 2026-12-17 14:21 edjo-02-chat.png
+-rwxrwx--- 1 u0_a176 media_rw 287150 2026-12-17 14:22 edjo-03-voices.png
+-rwxrwx--- 1 u0_a176 media_rw 214611 2026-12-17 14:21 edjo-04-downloads.png
+-rwxrwx--- 1 u0_a176 media_rw  24202 2026-12-17 14:22 edjo-splash-1150.png
+-rwxrwx--- 1 u0_a176 media_rw  22929 2026-12-17 14:22 edjo-splash-320.png
+-rwxrwx--- 1 u0_a176 media_rw  14395 2026-12-17 14:22 edjo-splash-526.png
+-rwxrwx--- 1 u0_a176 media_rw 233883 2026-12-17 14:22 edjo-splash-handoff.png
