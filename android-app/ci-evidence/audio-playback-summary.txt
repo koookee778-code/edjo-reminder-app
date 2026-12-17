@@ -1,0 +1,174 @@
+/tmp/audio-playback-1.txt:276:  - Package: com.edjo.reminder
+/tmp/audio-playback-1.txt:288:  - Package: com.edjo.reminder
+/tmp/audio-playback-1.txt:354:(not logged)  AudioPlaybackConfiguration piid:79 deviceId:0 type:android.media.SoundPool u/pid:1000/523 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+/tmp/audio-playback-1.txt:355:  AudioPlaybackConfiguration piid:87 deviceId:0 type:android.media.SoundPool u/pid:10168/837 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+/tmp/audio-playback-1.txt:356:  AudioPlaybackConfiguration piid:103 deviceId:0 type:android.media.MediaPlayer u/pid:10128/2980 state:idle attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:97 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+/tmp/audio-playback-1.txt:357:  AudioPlaybackConfiguration piid:135 deviceId:2 type:android.media.MediaPlayer u/pid:10168/837 state:stopped attr:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:153 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+/tmp/audio-playback-1.txt:358:  AudioPlaybackConfiguration piid:159 deviceId:2 type:android.media.MediaPlayer u/pid:10192/5025 state:started attr:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SPEECH flags=0x800 tags= bundle=null sessionId:177 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=16000}
+/tmp/audio-playback-1.txt:364:  muted player piids due to call/ring:
+/tmp/audio-playback-1.txt:378:12-17 15:01:23:555 new player piid:79 uid/pid:1000/523 type:android.media.SoundPool attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null session:0
+/tmp/audio-playback-1.txt:379:12-17 15:01:24:943 new player piid:87 uid/pid:10168/837 type:android.media.SoundPool attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null session:0
+/tmp/audio-playback-1.txt:380:12-17 15:01:36:787 new player piid:95 uid/pid:10168/837 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:81
+/tmp/audio-playback-1.txt:381:12-17 15:01:36:788 player piid:95 new AudioAttributes:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null
+/tmp/audio-playback-1.txt:382:12-17 15:01:37:158 releasing player piid:95
+/tmp/audio-playback-1.txt:383:12-17 15:01:40:312 new player piid:103 uid/pid:10128/2980 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:97
+/tmp/audio-playback-1.txt:384:12-17 15:01:59:901 new player piid:111 uid/pid:10192/3561 type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null session:121
+/tmp/audio-playback-1.txt:385:12-17 15:01:59:907 port updated portId:15 mapped to player piid:111
+/tmp/audio-playback-1.txt:386:12-17 15:01:59:923 player piid:111 event:started
+/tmp/audio-playback-1.txt:387:12-17 15:01:59:938 player piid:111 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=22050}
+/tmp/audio-playback-1.txt:388:12-17 15:02:00:042 player piid:111 event:device updated deviceId:2
+/tmp/audio-playback-1.txt:389:12-17 15:02:00:715 player piid:111 event:stopped
+/tmp/audio-playback-1.txt:390:12-17 15:02:00:715 player piid:111 event:stopped
+/tmp/audio-playback-1.txt:391:12-17 15:02:00:715 releasing player piid:111
+/tmp/audio-playback-1.txt:392:12-17 15:02:30:195 new player piid:119 uid/pid:10192/5025 type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null session:137
+/tmp/audio-playback-1.txt:393:12-17 15:02:30:198 port updated portId:17 mapped to player piid:119
+/tmp/audio-playback-1.txt:394:12-17 15:02:30:205 player piid:119 event:started
+/tmp/audio-playback-1.txt:395:12-17 15:02:30:447 player piid:119 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=22050}
+/tmp/audio-playback-1.txt:396:12-17 15:02:30:596 player piid:119 event:device updated deviceId:2
+/tmp/audio-playback-1.txt:397:12-17 15:02:31:208 player piid:119 event:stopped
+/tmp/audio-playback-1.txt:398:12-17 15:02:31:210 player piid:119 event:stopped
+/tmp/audio-playback-1.txt:399:12-17 15:02:31:210 releasing player piid:119
+/tmp/audio-playback-1.txt:400:12-17 15:02:34:662 new player piid:135 uid/pid:10168/837 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:153
+/tmp/audio-playback-1.txt:401:12-17 15:02:35:394 player piid:135 new AudioAttributes:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null
+/tmp/audio-playback-1.txt:402:12-17 15:02:35:626 player piid:135 event:started
+/tmp/audio-playback-1.txt:403:12-17 15:02:36:152 port updated portId:21 mapped to player piid:135
+/tmp/audio-playback-1.txt:404:12-17 15:02:36:627 player piid:135 event:device updated deviceId:2
+/tmp/audio-playback-1.txt:405:12-17 15:02:36:677 player piid:135 event:stopped
+/tmp/audio-playback-1.txt:406:12-17 15:03:00:090 new player piid:151 uid/pid:10192/5025 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:169
+/tmp/audio-playback-1.txt:407:12-17 15:03:00:091 player piid:151 new AudioAttributes:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SPEECH flags=0x800 tags= bundle=null
+/tmp/audio-playback-1.txt:408:12-17 15:03:00:390 player piid:151 event:started
+/tmp/audio-playback-1.txt:409:12-17 15:03:00:581 port updated portId:25 mapped to player piid:151
+/tmp/audio-playback-1.txt:410:12-17 15:03:00:672 player piid:151 event:device updated deviceId:2
+/tmp/audio-playback-1.txt:411:12-17 15:03:02:693 player piid:151 event:stopped
+/tmp/audio-playback-1.txt:412:12-17 15:03:02:816 player piid:151 event:stopped
+/tmp/audio-playback-1.txt:413:12-17 15:03:02:816 releasing player piid:151
+/tmp/audio-playback-1.txt:414:12-17 15:03:02:877 new player piid:159 uid/pid:10192/5025 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:177
+/tmp/audio-playback-1.txt:415:12-17 15:03:02:887 player piid:159 new AudioAttributes:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SPEECH flags=0x800 tags= bundle=null
+/tmp/audio-playback-1.txt:416:12-17 15:03:03:003 player piid:159 event:started
+/tmp/audio-playback-1.txt:417:12-17 15:03:03:249 port updated portId:26 mapped to player piid:159
+/tmp/audio-playback-1.txt:418:12-17 15:03:03:254 player piid:159 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=16000}
+/tmp/audio-playback-1.txt:419:12-17 15:03:03:735 player piid:159 event:device updated deviceId:2
+/tmp/audio-playback-1.txt:427:12-17 15:02:31:025 rec start riid:127 uid:10192 session:145 src:VOICE_COMMUNICATION not silenced pack:com.edjo.reminder
+/tmp/audio-playback-1.txt:428:12-17 15:02:41:894 rec stop riid:127 uid:10192 session:145 src:VOICE_COMMUNICATION not silenced pack:com.edjo.reminder
+/tmp/audio-playback-1.txt:429:12-17 15:02:48:606 rec update riid:143 uid:10192 session:161 src:MIC not silenced pack:com.edjo.reminder
+/tmp/audio-playback-1.txt:430:12-17 15:02:58:141 rec stop riid:143 uid:10192 session:161 src:MIC not silenced pack:com.edjo.reminder
+/tmp/audio-playback-1.txt:503:12-17 15:02:30:001 setMode(MODE_IN_COMMUNICATION) from package=com.edjo.reminder pid=5025 selected mode=MODE_IN_COMMUNICATION by pid=5025
+/tmp/audio-playback-1.txt:505:12-17 15:03:00:186 setMode(MODE_IN_COMMUNICATION) from package=com.edjo.reminder pid=5025 selected mode=MODE_IN_COMMUNICATION by pid=5025
+/tmp/audio-playback-1.txt:607:	AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null forVolume: true stream: STREAM_VOICE_CALL(0)
+/tmp/audio-playback-1.txt:609:	AudioAttributes: usage=USAGE_VOICE_COMMUNICATION_SIGNALLING content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null forVolume: true stream: STREAM_DTMF(8)
+/tmp/audio-playback-2.txt:277:  - Package: com.edjo.reminder
+/tmp/audio-playback-2.txt:343:(not logged)  AudioPlaybackConfiguration piid:79 deviceId:0 type:android.media.SoundPool u/pid:1000/523 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+/tmp/audio-playback-2.txt:344:  AudioPlaybackConfiguration piid:87 deviceId:0 type:android.media.SoundPool u/pid:10168/837 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+/tmp/audio-playback-2.txt:345:  AudioPlaybackConfiguration piid:103 deviceId:0 type:android.media.MediaPlayer u/pid:10128/2980 state:idle attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:97 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+/tmp/audio-playback-2.txt:346:  AudioPlaybackConfiguration piid:135 deviceId:2 type:android.media.MediaPlayer u/pid:10168/837 state:stopped attr:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:153 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+/tmp/audio-playback-2.txt:347:  AudioPlaybackConfiguration piid:159 deviceId:2 type:android.media.MediaPlayer u/pid:10192/5025 state:stopped attr:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SPEECH flags=0x800 tags= bundle=null sessionId:177 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=16000}
+/tmp/audio-playback-2.txt:353:  muted player piids due to call/ring:
+/tmp/audio-playback-2.txt:367:12-17 15:01:23:555 new player piid:79 uid/pid:1000/523 type:android.media.SoundPool attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null session:0
+/tmp/audio-playback-2.txt:368:12-17 15:01:24:943 new player piid:87 uid/pid:10168/837 type:android.media.SoundPool attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null session:0
+/tmp/audio-playback-2.txt:369:12-17 15:01:36:787 new player piid:95 uid/pid:10168/837 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:81
+/tmp/audio-playback-2.txt:370:12-17 15:01:36:788 player piid:95 new AudioAttributes:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null
+/tmp/audio-playback-2.txt:371:12-17 15:01:37:158 releasing player piid:95
+/tmp/audio-playback-2.txt:372:12-17 15:01:40:312 new player piid:103 uid/pid:10128/2980 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:97
+/tmp/audio-playback-2.txt:373:12-17 15:01:59:901 new player piid:111 uid/pid:10192/3561 type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null session:121
+/tmp/audio-playback-2.txt:374:12-17 15:01:59:907 port updated portId:15 mapped to player piid:111
+/tmp/audio-playback-2.txt:375:12-17 15:01:59:923 player piid:111 event:started
+/tmp/audio-playback-2.txt:376:12-17 15:01:59:938 player piid:111 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=22050}
+/tmp/audio-playback-2.txt:377:12-17 15:02:00:042 player piid:111 event:device updated deviceId:2
+/tmp/audio-playback-2.txt:378:12-17 15:02:00:715 player piid:111 event:stopped
+/tmp/audio-playback-2.txt:379:12-17 15:02:00:715 player piid:111 event:stopped
+/tmp/audio-playback-2.txt:380:12-17 15:02:00:715 releasing player piid:111
+/tmp/audio-playback-2.txt:381:12-17 15:02:30:195 new player piid:119 uid/pid:10192/5025 type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null session:137
+/tmp/audio-playback-2.txt:382:12-17 15:02:30:198 port updated portId:17 mapped to player piid:119
+/tmp/audio-playback-2.txt:383:12-17 15:02:30:205 player piid:119 event:started
+/tmp/audio-playback-2.txt:384:12-17 15:02:30:447 player piid:119 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=22050}
+/tmp/audio-playback-2.txt:385:12-17 15:02:30:596 player piid:119 event:device updated deviceId:2
+/tmp/audio-playback-2.txt:386:12-17 15:02:31:208 player piid:119 event:stopped
+/tmp/audio-playback-2.txt:387:12-17 15:02:31:210 player piid:119 event:stopped
+/tmp/audio-playback-2.txt:388:12-17 15:02:31:210 releasing player piid:119
+/tmp/audio-playback-2.txt:389:12-17 15:02:34:662 new player piid:135 uid/pid:10168/837 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:153
+/tmp/audio-playback-2.txt:390:12-17 15:02:35:394 player piid:135 new AudioAttributes:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null
+/tmp/audio-playback-2.txt:391:12-17 15:02:35:626 player piid:135 event:started
+/tmp/audio-playback-2.txt:392:12-17 15:02:36:152 port updated portId:21 mapped to player piid:135
+/tmp/audio-playback-2.txt:393:12-17 15:02:36:627 player piid:135 event:device updated deviceId:2
+/tmp/audio-playback-2.txt:394:12-17 15:02:36:677 player piid:135 event:stopped
+/tmp/audio-playback-2.txt:395:12-17 15:03:00:090 new player piid:151 uid/pid:10192/5025 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:169
+/tmp/audio-playback-2.txt:396:12-17 15:03:00:091 player piid:151 new AudioAttributes:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SPEECH flags=0x800 tags= bundle=null
+/tmp/audio-playback-2.txt:397:12-17 15:03:00:390 player piid:151 event:started
+/tmp/audio-playback-2.txt:398:12-17 15:03:00:581 port updated portId:25 mapped to player piid:151
+/tmp/audio-playback-2.txt:399:12-17 15:03:00:672 player piid:151 event:device updated deviceId:2
+/tmp/audio-playback-2.txt:400:12-17 15:03:02:693 player piid:151 event:stopped
+/tmp/audio-playback-2.txt:401:12-17 15:03:02:816 player piid:151 event:stopped
+/tmp/audio-playback-2.txt:402:12-17 15:03:02:816 releasing player piid:151
+/tmp/audio-playback-2.txt:403:12-17 15:03:02:877 new player piid:159 uid/pid:10192/5025 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:177
+/tmp/audio-playback-2.txt:404:12-17 15:03:02:887 player piid:159 new AudioAttributes:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SPEECH flags=0x800 tags= bundle=null
+/tmp/audio-playback-2.txt:405:12-17 15:03:03:003 player piid:159 event:started
+/tmp/audio-playback-2.txt:406:12-17 15:03:03:249 port updated portId:26 mapped to player piid:159
+/tmp/audio-playback-2.txt:407:12-17 15:03:03:254 player piid:159 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=16000}
+/tmp/audio-playback-2.txt:408:12-17 15:03:03:735 player piid:159 event:device updated deviceId:2
+/tmp/audio-playback-2.txt:409:12-17 15:03:05:783 player piid:159 event:stopped
+/tmp/audio-playback-2.txt:417:12-17 15:02:31:025 rec start riid:127 uid:10192 session:145 src:VOICE_COMMUNICATION not silenced pack:com.edjo.reminder
+/tmp/audio-playback-2.txt:418:12-17 15:02:41:894 rec stop riid:127 uid:10192 session:145 src:VOICE_COMMUNICATION not silenced pack:com.edjo.reminder
+/tmp/audio-playback-2.txt:419:12-17 15:02:48:606 rec update riid:143 uid:10192 session:161 src:MIC not silenced pack:com.edjo.reminder
+/tmp/audio-playback-2.txt:420:12-17 15:02:58:141 rec stop riid:143 uid:10192 session:161 src:MIC not silenced pack:com.edjo.reminder
+/tmp/audio-playback-2.txt:493:12-17 15:02:30:001 setMode(MODE_IN_COMMUNICATION) from package=com.edjo.reminder pid=5025 selected mode=MODE_IN_COMMUNICATION by pid=5025
+/tmp/audio-playback-2.txt:495:12-17 15:03:00:186 setMode(MODE_IN_COMMUNICATION) from package=com.edjo.reminder pid=5025 selected mode=MODE_IN_COMMUNICATION by pid=5025
+/tmp/audio-playback-2.txt:602:	AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null forVolume: true stream: STREAM_VOICE_CALL(0)
+/tmp/audio-playback-2.txt:604:	AudioAttributes: usage=USAGE_VOICE_COMMUNICATION_SIGNALLING content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null forVolume: true stream: STREAM_DTMF(8)
+/tmp/audio-playback-3.txt:277:  - Package: com.edjo.reminder
+/tmp/audio-playback-3.txt:343:(not logged)  AudioPlaybackConfiguration piid:79 deviceId:0 type:android.media.SoundPool u/pid:1000/523 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+/tmp/audio-playback-3.txt:344:  AudioPlaybackConfiguration piid:87 deviceId:0 type:android.media.SoundPool u/pid:10168/837 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+/tmp/audio-playback-3.txt:345:  AudioPlaybackConfiguration piid:103 deviceId:0 type:android.media.MediaPlayer u/pid:10128/2980 state:idle attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:97 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+/tmp/audio-playback-3.txt:346:  AudioPlaybackConfiguration piid:135 deviceId:2 type:android.media.MediaPlayer u/pid:10168/837 state:stopped attr:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:153 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+/tmp/audio-playback-3.txt:347:  AudioPlaybackConfiguration piid:159 deviceId:2 type:android.media.MediaPlayer u/pid:10192/5025 state:stopped attr:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SPEECH flags=0x800 tags= bundle=null sessionId:177 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=16000}
+/tmp/audio-playback-3.txt:353:  muted player piids due to call/ring:
+/tmp/audio-playback-3.txt:367:12-17 15:01:23:555 new player piid:79 uid/pid:1000/523 type:android.media.SoundPool attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null session:0
+/tmp/audio-playback-3.txt:368:12-17 15:01:24:943 new player piid:87 uid/pid:10168/837 type:android.media.SoundPool attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null session:0
+/tmp/audio-playback-3.txt:369:12-17 15:01:36:787 new player piid:95 uid/pid:10168/837 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:81
+/tmp/audio-playback-3.txt:370:12-17 15:01:36:788 player piid:95 new AudioAttributes:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null
+/tmp/audio-playback-3.txt:371:12-17 15:01:37:158 releasing player piid:95
+/tmp/audio-playback-3.txt:372:12-17 15:01:40:312 new player piid:103 uid/pid:10128/2980 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:97
+/tmp/audio-playback-3.txt:373:12-17 15:01:59:901 new player piid:111 uid/pid:10192/3561 type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null session:121
+/tmp/audio-playback-3.txt:374:12-17 15:01:59:907 port updated portId:15 mapped to player piid:111
+/tmp/audio-playback-3.txt:375:12-17 15:01:59:923 player piid:111 event:started
+/tmp/audio-playback-3.txt:376:12-17 15:01:59:938 player piid:111 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=22050}
+/tmp/audio-playback-3.txt:377:12-17 15:02:00:042 player piid:111 event:device updated deviceId:2
+/tmp/audio-playback-3.txt:378:12-17 15:02:00:715 player piid:111 event:stopped
+/tmp/audio-playback-3.txt:379:12-17 15:02:00:715 player piid:111 event:stopped
+/tmp/audio-playback-3.txt:380:12-17 15:02:00:715 releasing player piid:111
+/tmp/audio-playback-3.txt:381:12-17 15:02:30:195 new player piid:119 uid/pid:10192/5025 type:android.media.AudioTrack attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null session:137
+/tmp/audio-playback-3.txt:382:12-17 15:02:30:198 port updated portId:17 mapped to player piid:119
+/tmp/audio-playback-3.txt:383:12-17 15:02:30:205 player piid:119 event:started
+/tmp/audio-playback-3.txt:384:12-17 15:02:30:447 player piid:119 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=22050}
+/tmp/audio-playback-3.txt:385:12-17 15:02:30:596 player piid:119 event:device updated deviceId:2
+/tmp/audio-playback-3.txt:386:12-17 15:02:31:208 player piid:119 event:stopped
+/tmp/audio-playback-3.txt:387:12-17 15:02:31:210 player piid:119 event:stopped
+/tmp/audio-playback-3.txt:388:12-17 15:02:31:210 releasing player piid:119
+/tmp/audio-playback-3.txt:389:12-17 15:02:34:662 new player piid:135 uid/pid:10168/837 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:153
+/tmp/audio-playback-3.txt:390:12-17 15:02:35:394 player piid:135 new AudioAttributes:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null
+/tmp/audio-playback-3.txt:391:12-17 15:02:35:626 player piid:135 event:started
+/tmp/audio-playback-3.txt:392:12-17 15:02:36:152 port updated portId:21 mapped to player piid:135
+/tmp/audio-playback-3.txt:393:12-17 15:02:36:627 player piid:135 event:device updated deviceId:2
+/tmp/audio-playback-3.txt:394:12-17 15:02:36:677 player piid:135 event:stopped
+/tmp/audio-playback-3.txt:395:12-17 15:03:00:090 new player piid:151 uid/pid:10192/5025 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:169
+/tmp/audio-playback-3.txt:396:12-17 15:03:00:091 player piid:151 new AudioAttributes:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SPEECH flags=0x800 tags= bundle=null
+/tmp/audio-playback-3.txt:397:12-17 15:03:00:390 player piid:151 event:started
+/tmp/audio-playback-3.txt:398:12-17 15:03:00:581 port updated portId:25 mapped to player piid:151
+/tmp/audio-playback-3.txt:399:12-17 15:03:00:672 player piid:151 event:device updated deviceId:2
+/tmp/audio-playback-3.txt:400:12-17 15:03:02:693 player piid:151 event:stopped
+/tmp/audio-playback-3.txt:401:12-17 15:03:02:816 player piid:151 event:stopped
+/tmp/audio-playback-3.txt:402:12-17 15:03:02:816 releasing player piid:151
+/tmp/audio-playback-3.txt:403:12-17 15:03:02:877 new player piid:159 uid/pid:10192/5025 type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null session:177
+/tmp/audio-playback-3.txt:404:12-17 15:03:02:887 player piid:159 new AudioAttributes:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SPEECH flags=0x800 tags= bundle=null
+/tmp/audio-playback-3.txt:405:12-17 15:03:03:003 player piid:159 event:started
+/tmp/audio-playback-3.txt:406:12-17 15:03:03:249 port updated portId:26 mapped to player piid:159
+/tmp/audio-playback-3.txt:407:12-17 15:03:03:254 player piid:159 format update:FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=16000}
+/tmp/audio-playback-3.txt:408:12-17 15:03:03:735 player piid:159 event:device updated deviceId:2
+/tmp/audio-playback-3.txt:409:12-17 15:03:05:783 player piid:159 event:stopped
+/tmp/audio-playback-3.txt:417:12-17 15:02:31:025 rec start riid:127 uid:10192 session:145 src:VOICE_COMMUNICATION not silenced pack:com.edjo.reminder
+/tmp/audio-playback-3.txt:418:12-17 15:02:41:894 rec stop riid:127 uid:10192 session:145 src:VOICE_COMMUNICATION not silenced pack:com.edjo.reminder
+/tmp/audio-playback-3.txt:419:12-17 15:02:48:606 rec update riid:143 uid:10192 session:161 src:MIC not silenced pack:com.edjo.reminder
+/tmp/audio-playback-3.txt:420:12-17 15:02:58:141 rec stop riid:143 uid:10192 session:161 src:MIC not silenced pack:com.edjo.reminder
+/tmp/audio-playback-3.txt:493:12-17 15:02:30:001 setMode(MODE_IN_COMMUNICATION) from package=com.edjo.reminder pid=5025 selected mode=MODE_IN_COMMUNICATION by pid=5025
+/tmp/audio-playback-3.txt:495:12-17 15:03:00:186 setMode(MODE_IN_COMMUNICATION) from package=com.edjo.reminder pid=5025 selected mode=MODE_IN_COMMUNICATION by pid=5025
+/tmp/audio-playback-3.txt:602:	AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null forVolume: true stream: STREAM_VOICE_CALL(0)
+/tmp/audio-playback-3.txt:604:	AudioAttributes: usage=USAGE_VOICE_COMMUNICATION_SIGNALLING content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null forVolume: true stream: STREAM_DTMF(8)

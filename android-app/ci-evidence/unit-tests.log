@@ -1,0 +1,55 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugResValues
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:mergeDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:parseDebugLocalResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:javaPreCompileDebug
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:processDebugResources
+> Task :app:packageDebugUnitTestForUnitTest
+> Task :app:generateDebugUnitTestConfig
+
+> Task :app:compileDebugKotlin
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/CallActivity.kt:166:25 'var isSpeakerphoneOn: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/GentleAudio.kt:115:17 'var isSpeakerphoneOn: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt:597:68 '@property:Deprecated(...) val Icons.Rounded.Chat: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.Chat.
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt:1745:39 '@property:Deprecated(...) val Icons.Rounded.Send: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.Send.
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt:1837:62 '@property:Deprecated(...) val Icons.Rounded.VolumeUp: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.VolumeUp.
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt:1838:39 '@property:Deprecated(...) val Icons.Rounded.InsertDriveFile: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.InsertDriveFile.
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/OverlayReminderService.kt:418:59 '@Deprecated(...) static field SOFT_INPUT_ADJUST_RESIZE: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/RingingService.kt:151:23 '@Deprecated(...) fun stopForeground(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:processDebugJavaRes
+> Task :app:bundleDebugClassesToCompileJar
+
+> Task :app:compileDebugUnitTestKotlin
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/test/java/com/edjo/reminder/AlarmRingingTest.kt:79:38 'val nextScheduledAlarm: ShadowAlarmManager.ScheduledAlarm!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/test/java/com/edjo/reminder/RenderScreensTest.kt:108:29 '@Deprecated(...) field contentView: RemoteViews!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/test/java/com/edjo/reminder/RenderScreensTest.kt:108:51 '@Deprecated(...) field bigContentView: RemoteViews!' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes
+> Task :app:testDebugUnitTest
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/unit-1797519381770.json
+
+BUILD SUCCESSFUL in 3m 21s
+26 actionable tasks: 26 executed
