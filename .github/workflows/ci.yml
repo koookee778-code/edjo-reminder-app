@@ -191,6 +191,7 @@ jobs:
             echo "instrumented script started $(date -u) run ${GITHUB_RUN_NUMBER}" > /tmp/androidTest.log
             adb devices
             adb shell svc power stayon true || true
+            adb shell settings put global hide_error_dialogs 1 || true
             adb shell input keyevent KEYCODE_WAKEUP || true
             adb shell wm dismiss-keyguard || true
             # One line on purpose: the emulator action aborts the rest of the script as soon as a
@@ -319,6 +320,7 @@ jobs:
           script: |
             set -x
             adb shell svc power stayon true || true
+            adb shell settings put global hide_error_dialogs 1 || true
             adb shell input keyevent KEYCODE_WAKEUP || true
             adb shell wm dismiss-keyguard || true
             mkdir -p shots

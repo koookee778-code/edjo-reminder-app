@@ -38,6 +38,9 @@ class DeviceScreensTest {
     fun prepare() {
         // The emulator boots locked; a locked device never gives an activity window focus.
         instrument.uiAutomation.executeShellCommand("svc power stayon true").close()
+        // The emulator's launcher sometimes ANRs and its dialog lands on top of the app, dimming it and
+        // putting its own blue icons in the frame. Error dialogs are suppressed for the whole run.
+        instrument.uiAutomation.executeShellCommand("settings put global hide_error_dialogs 1").close()
         instrument.uiAutomation.executeShellCommand("input keyevent KEYCODE_WAKEUP").close()
         instrument.uiAutomation.executeShellCommand("wm dismiss-keyguard").close()
         instrument.uiAutomation.executeShellCommand("input keyevent 82").close()
@@ -135,6 +138,26 @@ class DeviceScreensTest {
         return false
     }
 
+    /** How many cyan pixels the band holds, in the app's own rendering. */
+    private fun countCyan(bmp: Bitmap, fromFraction: Double, toFraction: Double): Int {
+        var n = 0
+        var y = (bmp.height * fromFraction).toInt()
+        val end = (bmp.height * toFraction).toInt()
+        while (y < end) {
+            var x = 0
+            while (x < bmp.width) {
+                val c = bmp.getPixel(x, y)
+                val r = Color.red(c)
+                val g = Color.green(c)
+                val b = Color.blue(c)
+                if (g >= 120 && b >= 120 && g - r >= 40 && b - r >= 40) n++
+                x += 2
+            }
+            y += 2
+        }
+        return n
+    }
+
     /** What the face band actually contains, so a red run says something useful. */
     private fun describeFaceArea(bmp: Bitmap, fromFraction: Double, toFraction: Double): String {
         var brightest = 0
@@ -183,14 +206,35 @@ class DeviceScreensTest {
 
     @Test
     fun theChatScreenDrawsEdjosFaceInCyan() {
-        val bmp = openTab("chat", "02-chat")
-        assertTrue("the chat screen came up blank", nonBlackRatio(bmp) > 0.02)
-        // the eyes are the one cyan in the design system: 32 / 250 / 253
-        // the eyes sit in the upper half, where nothing else on this screen is cyan
-        assertTrue(
-            "no cyan eye pixels in the face area: the face did not draw. " + describeFaceArea(bmp, 0.12, 0.55),
-            hasCyan(bmp, 0.12, 0.55),
-        )
+        val intent = Intent(ctx, MainActivity::class.java).apply {
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            putExtra("test_gate_passed", true)
+            putExtra("tab", "chat")
+        }
+        ActivityScenario.launch<MainActivity>(intent).use { scenario ->
+            assertEquals("chat did not reach RESUMED", Lifecycle.State.RESUMED, scenario.state)
+            // the frame the device shows, kept as evidence
+            capture("02-chat")
+            // and the app's own pixels: a system dialog on top of the app cannot make this pass
+            var app: Bitmap? = null
+            scenario.onActivity { act ->
+                val v = act.window.decorView
+                if (v.width > 0 && v.height > 0) {
+                    val b = Bitmap.createBitmap(v.width, v.height, Bitmap.Config.ARGB_8888)
+                    v.draw(android.graphics.Canvas(b))
+                    app = b
+                }
+            }
+            val bmp = app
+            assertNotNull("the app drew no view to inspect", bmp)
+            assertTrue("the chat screen came up blank", nonBlackRatio(bmp!!) > 0.02)
+            val cyan = countCyan(bmp, 0.10, 0.60)
+            assertTrue(
+                "the face did not draw: only $cyan cyan pixels in the face area. " +
+                    describeFaceArea(bmp, 0.10, 0.60),
+                cyan >= 300,
+            )
+        }
     }
 
     @Test
