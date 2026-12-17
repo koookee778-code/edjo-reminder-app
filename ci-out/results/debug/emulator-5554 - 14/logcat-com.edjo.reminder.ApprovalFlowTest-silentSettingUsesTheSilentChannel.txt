@@ -1,177 +1,85 @@
-12-17 03:16:59.806  5067  5104 I TestRunner: started: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)
-12-17 03:16:59.811  5067  5104 I UiAutomation: Initialized for user 0 on display 0
-12-17 03:16:59.818  1698  2948 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
-12-17 03:16:59.819  5067  5121 V UiAutomation: Init UiAutomation@ba96b23[id=1, displayId=0, flags=0]
-12-17 03:16:59.850  1698  1998 I AiAiEcho: Predicting[0]:
-12-17 03:16:59.850  1698  1998 I AiAiEcho: EchoTargets:
-12-17 03:16:59.850  1698  1998 I AiAiEcho: Filtered by AiAi flag check:
-12-17 03:16:59.850  1698  1998 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
-12-17 03:16:59.850  1698  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
-12-17 03:16:59.860  1698  1998 I AiAiEcho: Predicting[0]:
-12-17 03:16:59.860  1698  1998 I AiAiEcho: EchoTargets:
-12-17 03:16:59.860  1698  1998 I AiAiEcho: Filtered by AiAi flag check:
-12-17 03:16:59.860  1698  1998 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
-12-17 03:16:59.866  1784  2319 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
-12-17 03:16:59.866  1784  2319 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
-12-17 03:16:59.897  1688  1722 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
-12-17 03:16:59.900  1688  2122 I A       : Unsubscribed to apa or classic variant change.
-12-17 03:16:59.948  1784  1784 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
-12-17 03:16:59.978  1688  1722 I A       : [Memory] eligibility: StashEligibility{4}
-12-17 03:16:59.984  1698  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
-12-17 03:16:59.985   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
-12-17 03:16:59.997  1436  1529 W BpBinder: Large outgoing transaction of 323636 bytes, interface descriptor , code 4
-12-17 03:17:00.018  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
-12-17 03:17:00.018  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
-12-17 03:17:00.018  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
-12-17 03:17:00.030  1436  3222 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 03:17:00.030  1436  3222 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 03:17:00.031  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 03:17:00.031  1436  3222 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 03:17:00.031  1436  3222 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-17 03:17:00.031  1436  3222 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 03:17:00.031  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 03:17:00.031  1436  3222 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 03:17:00.033  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
-12-17 03:17:00.033  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
-12-17 03:17:00.033  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
-12-17 03:17:00.033  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
-12-17 03:17:00.033  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
-12-17 03:17:00.033  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
-12-17 03:17:00.033  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
-12-17 03:17:00.033  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
-12-17 03:17:00.033  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
-12-17 03:17:00.034  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
-12-17 03:17:00.034  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
-12-17 03:17:00.034  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
-12-17 03:17:00.034  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
-12-17 03:17:00.034  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
-12-17 03:17:00.034  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
-12-17 03:17:00.034  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
-12-17 03:17:00.034  1784  2341 W A       : Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
-12-17 03:17:00.034  1784  2341 W A       : Can't format flag bindle_flags__bloblobber_blob to integer.
-12-17 03:17:00.034  1784  2341 W A       : Can't format flag bindle_flags__velour_jar to integer.
-12-17 03:17:00.040  1784  2930 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-17 03:17:00.040  1091  1091 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=115281000000, downTime=115281000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 03:17:00.051  1784  1784 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
-12-17 03:17:00.051  1091  1091 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=115281000000, downTime=115281000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 03:17:00.051  1091  1091 D TaplTarget: Opening options popup on key up
-12-17 03:17:00.065  1784  2319 I A       : Refusing EXCLUSIVE task 24, it is already pending. Try again in 309 seconds.
-12-17 03:17:00.070  1784  2343 I FedAssExpListener: Fed-ass not supported for signed out users.
-12-17 03:17:00.071  1784  2329 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
-12-17 03:17:00.073  1784  2343 I FedAssExpListener: Successfully processed experiments changed.
-12-17 03:17:00.074  1436  3222 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 03:17:00.075  1436  3222 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 03:17:00.075  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 03:17:00.076  1436  3222 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 03:17:00.076  1436  3222 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-17 03:17:00.077  1436  3222 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 03:17:00.077  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 03:17:00.077  1436  3222 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 03:17:00.078  1784  2319 I OpaEligibilityChecker: send OpaEligibilityChange broadcast to CommonBroadcastReceiver
-12-17 03:17:00.079  2303  5101 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-17 03:17:00.105   521   622 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: Invalid input from icing corpus JSON flag.
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at android.util.JsonReader.checkLenient(JsonReader.java:840)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at android.util.JsonReader.nextInArray(JsonReader.java:615)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at android.util.JsonReader.peek(JsonReader.java:345)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at android.util.JsonReader.hasNext(JsonReader.java:321)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.k.c(PG:7)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.j.a(Unknown Source:2)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at com.google.android.apps.gsa.search.core.i.r.run(PG:5)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at com.google.android.libraries.gsa.k.a.h.run(PG:2)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at com.google.android.libraries.i.ae.run(PG:1)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at com.google.android.libraries.i.k.run(PG:2)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at com.google.android.libraries.i.p.run(PG:4)
-12-17 03:17:00.114  1784  2319 W CorpusConfigHelper: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 03:17:00.116   832   901 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
-12-17 03:17:00.123  1784  2305 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
-12-17 03:17:00.125  1484  1585 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
-12-17 03:17:00.126  1436  3222 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 03:17:00.128  1484  3593 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
-12-17 03:17:00.128  1436  3222 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 03:17:00.129  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 03:17:00.129  1436  3222 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 03:17:00.129  1436  3222 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-17 03:17:00.129  1436  3222 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 03:17:00.130  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 03:17:00.130  1436  3222 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 03:17:00.133   832   901 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
-12-17 03:17:00.136   521   611 I RoleService: Granting default roles...
-12-17 03:17:00.137   833  4482 I PermissionControllerServiceImpl: Updating user sensitive for uid 10124
-12-17 03:17:00.141   832   901 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
-12-17 03:17:00.142   832   901 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
-12-17 03:17:00.155  2303  2303 I PhenotypeBackgroundRecv: Skipping com.google.android.dialer which doesn't use ProcessStable flags.
-12-17 03:17:00.156   832   901 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
-12-17 03:17:00.157   832   901 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
-12-17 03:17:00.162  1091  1878 D EGL_emulation: app_time_stats: avg=246.63ms min=12.11ms max=1583.50ms count=8
-12-17 03:17:00.169  1436  3222 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 03:17:00.170  1436  3222 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 03:17:00.171   832   901 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
-12-17 03:17:00.171  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 03:17:00.187  1436  3222 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 03:17:00.187  1436  3222 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-17 03:17:00.190  1436  3222 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 03:17:00.199   833  1005 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-17 03:17:00.200   833  1005 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
-12-17 03:17:00.200   833  1005 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-17 03:17:00.201  1436  3222 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 03:17:00.201   833  1005 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
-12-17 03:17:00.202  1436  3222 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 03:17:00.210  1484  1620 W Icing   : No valid account for uploading user actions
-12-17 03:17:00.223   832   901 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
-12-17 03:17:00.231  1784  1812 I earchbox:search: Background concurrent copying GC freed 288451(10MB) AllocSpace objects, 18(1888KB) LOS objects, 49% free, 16MB/33MB, paused 50us,20us total 218.399ms
-12-17 03:17:00.250  1484  1620 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
-12-17 03:17:00.258  1698  1998 I AiAiEcho: Predicting[0]:
-12-17 03:17:00.258  1698  1998 I AiAiEcho: EchoTargets:
-12-17 03:17:00.258  1698  1998 I AiAiEcho: Filtered by AiAi flag check:
-12-17 03:17:00.258  1698  1998 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
-12-17 03:17:00.258  1698  1998 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
-12-17 03:17:00.223   832   901 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
-12-17 03:17:00.263   832   832 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 03:17:00.265   832   832 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
-12-17 03:17:00.267   832   901 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
-12-17 03:17:00.267   832   901 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
-12-17 03:17:00.360   832   905 D EGL_emulation: app_time_stats: avg=6609.43ms min=6609.43ms max=6609.43ms count=1
-12-17 03:17:00.384  1484  1620 W Icing   : No valid account for uploading user actions
-12-17 03:17:00.433  1484  1620 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
-12-17 03:17:00.437  5067  5104 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 03:17:00.627  1436  1442 I .gms.persistent: Background young concurrent copying GC freed 46487(1964KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 30MB/30MB, paused 93us,18us total 642.416ms
-12-17 03:17:00.635  1436  4807 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.checkin.CheckinService started execution. cause:4 exec_start_elapsed_seconds: 115 [CONTEXT service_id=218 ]
-12-17 03:17:00.642  1436  4810 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.checkin.CheckinService finished executing. cause:4 result: 3 elapsed_millis: 186 uptime_millis: 186 exec_start_elapsed_seconds: 115 [CONTEXT service_id=218 ]
-12-17 03:17:00.652  1784  2901 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-17 03:17:00.657  1784  1784 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
-12-17 03:17:00.663  1038  1038 D CarrierSvcBindHelper: onPackageModified: com.google.android.as
-12-17 03:17:00.663  1038  1038 D CarrierSvcBindHelper: No carrier app for: 0
-12-17 03:17:00.672   833   862 I PermissionControllerServiceImpl: Updating user sensitive for uid 10192
-12-17 03:17:00.685  1555  1555 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.icing.mdd#com.google.android.inputmethod.latin which doesn't use ProcessStable flags.
-12-17 03:17:00.685  1555  1555 I PhenotypeModule: PhenotypeModule.receiveBroadcast():373 onReceive() urgent = false
-12-17 03:17:00.685  1555  1555 I PhenotypeModule: PhenotypeModule.maybeFetchAndUpdate():166 maybeFetchAndUpdate: start new task to fetch
-12-17 03:17:00.686  1555  1555 I PhenotypeBackgroundRecv: Skipping com.google.android.inputmethod.latin#com.google.android.inputmethod.latin which doesn't use ProcessStable flags.
-12-17 03:17:00.687  1555  1555 I PhenotypeModule: PhenotypeModule.receiveBroadcast():373 onReceive() urgent = false
-12-17 03:17:00.691  1038  1038 D CarrierSvcBindHelper: onPackageModified: com.edjo.reminder
-12-17 03:17:00.708  1038  1378 D ImsResolver: maybeAddedImsService, packageName: com.google.android.as
-12-17 03:17:00.722   521   622 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
-12-17 03:17:00.758  1038  1038 D CarrierSvcBindHelper: No carrier app for: 0
-12-17 03:17:00.760   832   901 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
-12-17 03:17:00.761  1698  1698 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.as.
-12-17 03:17:00.761  1698  3242 I AiAiEcho: AppIndexer Package:[com.google.android.as] UserProfile:[0] Enabled:[true].
-12-17 03:17:00.764  1698  3242 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.as], userId:[0], reason:[package is updated.].
-12-17 03:17:00.774   832   901 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
-12-17 03:17:00.777  1038  1378 D ImsResolver: maybeAddedImsService, packageName: com.edjo.reminder
-12-17 03:17:00.779   832   901 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
-12-17 03:17:00.789   832   901 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
-12-17 03:17:00.793   832   901 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
-12-17 03:17:00.793   832   901 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
-12-17 03:17:00.794   832   901 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
-12-17 03:17:00.795   832   901 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
-12-17 03:17:00.798  2303  2989 W TimedProcessReaper: Scheduling killing of process to refresh configuration
-12-17 03:17:00.808  2303  2303 I PhenotypeBackgroundRecv: Skipping com.google.android.dialershared.directboot#com.google.android.dialer which doesn't use ProcessStable flags.
-12-17 03:17:00.814  1698  2092 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 03:17:00.814  1698  2092 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 03:17:00.816  5067  5104 I TestRunner: finished: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)
+12-17 03:40:21.111  5305  5337 I TestRunner: started: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)
+12-17 03:40:21.113  5305  5337 I UiAutomation: Initialized for user 0 on display 0
+12-17 03:40:21.160  1839  2319 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-17 03:40:21.160  1839  2319 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+12-17 03:40:21.167  1696  4836 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+12-17 03:40:21.169  5305  5342 V UiAutomation: Init UiAutomation@1ec0034[id=1, displayId=0, flags=0]
+12-17 03:40:21.170  1661  3403 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 03:40:21.172  1661  1995 I AiAiEcho: Predicting[0]:
+12-17 03:40:21.172  1661  1995 I AiAiEcho: EchoTargets:
+12-17 03:40:21.172  1661  1995 I AiAiEcho: Filtered by AiAi flag check:
+12-17 03:40:21.177  1661  1995 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-17 03:40:21.177  1661  1995 I AiAiEcho: Predicting[0]:
+12-17 03:40:21.177  1661  1995 I AiAiEcho: EchoTargets:
+12-17 03:40:21.177  1661  1995 I AiAiEcho: Filtered by AiAi flag check:
+12-17 03:40:21.177  1661  1995 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-17 03:40:21.178  1661  1995 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 03:40:21.189  1661  1995 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 03:40:21.189  1696  4836 I A       : [Memory] eligibility: StashEligibility{4}
+12-17 03:40:21.190  1696  2276 I A       : Unsubscribed to apa or classic variant change.
+12-17 03:40:21.203   830   830 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 03:40:21.316  1082  1082 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=126968000000, downTime=126968000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 03:40:21.319  1082  1082 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=126968000000, downTime=126968000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 03:40:21.322  1082  1082 D TaplTarget: Opening options popup on key up
+12-17 03:40:21.329   830   830 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 03:40:21.377   831  4407 I PermissionControllerServiceImpl: Updating user sensitive for uid 10192
+12-17 03:40:21.377  1082  1793 D EGL_emulation: app_time_stats: avg=1556.95ms min=113.14ms max=3000.76ms count=2
+12-17 03:40:21.390  1041  1041 D CarrierSvcBindHelper: onPackageModified: com.edjo.reminder
+12-17 03:40:21.390  1041  1041 D CarrierSvcBindHelper: No carrier app for: 0
+12-17 03:40:21.395   520   610 I RoleService: Granting default roles...
+12-17 03:40:21.398   520   620 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-17 03:40:21.412   831  4888 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-17 03:40:21.414  1016  1016 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 03:40:21.415  1016  1016 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 03:40:21.415   831  4888 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-17 03:40:21.419   830   896 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-17 03:40:21.420   830   896 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-17 03:40:21.420   830   896 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-17 03:40:21.421   831  4888 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-17 03:40:21.422   831  4888 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-17 03:40:21.430   830   830 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 03:40:21.441   831  4407 I PermissionControllerServiceImpl: Updating user sensitive for uid 10131
+12-17 03:40:21.444  1041  1340 D ImsResolver: maybeAddedImsService, packageName: com.edjo.reminder
+12-17 03:40:21.445   830   896 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-17 03:40:21.448   520   620 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-17 03:40:21.457  1041  1041 D CarrierSvcBindHelper: onPackageModified: com.google.android.gms
+12-17 03:40:21.458  1041  1041 D CarrierSvcBindHelper: No carrier app for: 0
+12-17 03:40:21.498  1405  1411 I .gms.persistent: Background young concurrent copying GC freed 145058(8976KB) AllocSpace objects, 0(0B) LOS objects, 31% free, 19MB/28MB, paused 20us,26us total 159.768ms
+12-17 03:40:21.502  1016  1016 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 03:40:21.508  1661  1661 I AiAiEcho: AppFetcherImpl onPackageChanged com.edjo.reminder.
+12-17 03:40:21.509  1661  3351 I AiAiEcho: AppIndexer Package:[com.edjo.reminder] UserProfile:[0] Enabled:[true].
+12-17 03:40:21.509  1661  3351 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.edjo.reminder], userId:[0], reason:[package is updated.].
+12-17 03:40:21.512  1016  1016 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 03:40:21.524   830   830 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 03:40:21.546   830   896 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-17 03:40:21.564  1456  5064 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+12-17 03:40:21.585   830   896 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-17 03:40:21.590  1041  1340 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gms
+12-17 03:40:21.591   830   896 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-17 03:40:21.602   830   896 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-17 03:40:21.607   830   896 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-17 03:40:21.610   830   896 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-17 03:40:21.614   830   896 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-17 03:40:21.619   830   896 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-17 03:40:21.619   830   896 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-17 03:40:21.619   830   896 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-17 03:40:21.620   830   896 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-17 03:40:21.630  1661  1661 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-17 03:40:21.630  1661  3350 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-17 03:40:21.631  1661  3350 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-17 03:40:21.637   520   529 I system_server: Background young concurrent copying GC freed 1048761(34MB) AllocSpace objects, 33(644KB) LOS objects, 43% free, 30MB/54MB, paused 42us,38us total 204.968ms
+12-17 03:40:21.699  5305  5337 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 03:40:21.706  1456  1463 I gle.android.gms: Compiler allocated 4837KB to compile java.util.ArrayList hje.c(java.util.List, boolean)
+12-17 03:40:21.794  1456  5239 I ChimeraCfgMgr: Updating module config: container:2318189190800 -> container:2318189190800
+12-17 03:40:21.795  1456  5239 E DowngradeHelper: isModuleDowngradeRequired false
+12-17 03:40:21.806  4206  4304 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-17 03:40:21.807  4206  4306 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-17 03:40:21.808  4206  4374 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
+12-17 03:40:21.809  4206  4328 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
+12-17 03:40:21.810  4206  4374 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
+12-17 03:40:21.811  4206  4328 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
+12-17 03:40:21.812  4206  4374 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
+12-17 03:40:21.813  4206  4374 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
+12-17 03:40:21.814  4206  4328 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
+12-17 03:40:21.815  4206  4374 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@2b1f5b0
+12-17 03:40:21.820  5305  5337 I TestRunner: finished: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)

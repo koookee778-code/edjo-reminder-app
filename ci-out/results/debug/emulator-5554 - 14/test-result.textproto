@@ -1,4 +1,4 @@
-# 2026-12-17T03:17:48.717786760Z:
+# 2026-12-17T03:41:07.338049368Z:
 test_suite_meta_data {
   scheduled_test_case_count: 18
 }
@@ -9,12 +9,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "silentSettingUsesTheSilentChannel"
     start_time {
-      seconds: 1797477420
-      nanos: 91000000
+      seconds: 1797478821
+      nanos: 402000000
     }
     end_time {
-      seconds: 1797477421
-      nanos: 104000000
+      seconds: 1797478822
+      nanos: 107000000
     }
   }
   test_status: PASSED
@@ -61,12 +61,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "paymentNotificationHasTwoActionsAndASound"
     start_time {
-      seconds: 1797477421
-      nanos: 121000000
+      seconds: 1797478822
+      nanos: 123000000
     }
     end_time {
-      seconds: 1797477421
-      nanos: 907000000
+      seconds: 1797478822
+      nanos: 678000000
     }
   }
   test_status: PASSED
@@ -113,12 +113,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "expiredPaymentHasNoButtons"
     start_time {
-      seconds: 1797477421
-      nanos: 934000000
+      seconds: 1797478822
+      nanos: 680000000
     }
     end_time {
-      seconds: 1797477423
-      nanos: 179000000
+      seconds: 1797478823
+      nanos: 521000000
     }
   }
   test_status: PASSED
@@ -165,12 +165,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "approveWithoutPinRecordsTheApprovalAndSuggestsAPin"
     start_time {
-      seconds: 1797477423
-      nanos: 181000000
+      seconds: 1797478823
+      nanos: 523000000
     }
     end_time {
-      seconds: 1797477424
-      nanos: 32000000
+      seconds: 1797478824
+      nanos: 133000000
     }
   }
   test_status: PASSED
@@ -217,12 +217,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "wrongPinIsRejectedAndRightPinRecordsTheApproval"
     start_time {
-      seconds: 1797477424
-      nanos: 34000000
+      seconds: 1797478824
+      nanos: 163000000
     }
     end_time {
-      seconds: 1797477428
-      nanos: 820000000
+      seconds: 1797478829
+      nanos: 365000000
     }
   }
   test_status: PASSED
@@ -269,12 +269,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "theDownloadsScreenDraws"
     start_time {
-      seconds: 1797477428
-      nanos: 853000000
+      seconds: 1797478829
+      nanos: 392000000
     }
     end_time {
-      seconds: 1797477436
-      nanos: 860000000
+      seconds: 1797478836
+      nanos: 784000000
     }
   }
   test_status: PASSED
@@ -321,19 +321,19 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "theChatScreenDrawsEdjosFaceInCyan"
     start_time {
-      seconds: 1797477436
-      nanos: 862000000
+      seconds: 1797478836
+      nanos: 787000000
     }
     end_time {
-      seconds: 1797477444
-      nanos: 201000000
+      seconds: 1797478843
+      nanos: 586000000
     }
   }
   test_status: FAILED
   error {
-    error_message: "java.lang.AssertionError: no cyan eye pixels in the face area: the face did not draw. band 12%-55%: lit=117746 cyan-ish=3106 sample=null brightestSum=738 size=1080x2340\nat org.junit.Assert.fail(Assert.java:89)\nat org.junit.Assert.assertTrue(Assert.java:42)\nat com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan(DeviceScreensTest.kt:170)\n"
+    error_message: "java.lang.AssertionError: no cyan eye pixels in the face area: the face did not draw. band 12%-55%: lit=117746 cyan-ish=3106 sample=null brightestSum=738 size=1080x2340\nat org.junit.Assert.fail(Assert.java:89)\nat org.junit.Assert.assertTrue(Assert.java:42)\nat com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan(DeviceScreensTest.kt:177)\n"
     error_type: "java.lang.AssertionError"
-    stack_trace: "java.lang.AssertionError: no cyan eye pixels in the face area: the face did not draw. band 12%-55%: lit=117746 cyan-ish=3106 sample=null brightestSum=738 size=1080x2340\nat org.junit.Assert.fail(Assert.java:89)\nat org.junit.Assert.assertTrue(Assert.java:42)\nat com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan(DeviceScreensTest.kt:170)\n"
+    stack_trace: "java.lang.AssertionError: no cyan eye pixels in the face area: the face did not draw. band 12%-55%: lit=117746 cyan-ish=3106 sample=null brightestSum=738 size=1080x2340\nat org.junit.Assert.fail(Assert.java:89)\nat org.junit.Assert.assertTrue(Assert.java:42)\nat com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan(DeviceScreensTest.kt:177)\n"
   }
   output_artifact {
     label {
@@ -378,12 +378,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "thePaymentNotificationCarriesEdjosMarkAndCyan"
     start_time {
-      seconds: 1797477444
-      nanos: 206000000
+      seconds: 1797478843
+      nanos: 590000000
     }
     end_time {
-      seconds: 1797477445
-      nanos: 18000000
+      seconds: 1797478844
+      nanos: 144000000
     }
   }
   test_status: PASSED
@@ -430,12 +430,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "theVoicesScreenDraws"
     start_time {
-      seconds: 1797477445
-      nanos: 26000000
+      seconds: 1797478844
+      nanos: 148000000
     }
     end_time {
-      seconds: 1797477454
-      nanos: 39000000
+      seconds: 1797478852
+      nanos: 325000000
     }
   }
   test_status: PASSED
@@ -482,12 +482,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "theHomeScreenDrawsOnADevice"
     start_time {
-      seconds: 1797477454
-      nanos: 41000000
+      seconds: 1797478852
+      nanos: 329000000
     }
     end_time {
-      seconds: 1797477460
-      nanos: 242000000
+      seconds: 1797478858
+      nanos: 633000000
     }
   }
   test_status: PASSED
@@ -534,12 +534,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "anApkDownloadsAndLands"
     start_time {
-      seconds: 1797477460
-      nanos: 244000000
+      seconds: 1797478858
+      nanos: 637000000
     }
     end_time {
-      seconds: 1797477460
-      nanos: 748000000
+      seconds: 1797478859
+      nanos: 352000000
     }
   }
   test_status: PASSED
@@ -586,12 +586,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "aTwoMegabyteFileDownloadsWhole"
     start_time {
-      seconds: 1797477460
-      nanos: 778000000
+      seconds: 1797478859
+      nanos: 407000000
     }
     end_time {
-      seconds: 1797477461
-      nanos: 518000000
+      seconds: 1797478860
+      nanos: 672000000
     }
   }
   test_status: PASSED
@@ -638,12 +638,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "aPdfDownloadsAndLands"
     start_time {
-      seconds: 1797477461
-      nanos: 522000000
+      seconds: 1797478860
+      nanos: 699000000
     }
     end_time {
-      seconds: 1797477462
-      nanos: 187000000
+      seconds: 1797478861
+      nanos: 384000000
     }
   }
   test_status: PASSED
@@ -690,12 +690,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "aMissingFileFailsAndIsRecordedAsASourceProblem"
     start_time {
-      seconds: 1797477462
-      nanos: 216000000
+      seconds: 1797478861
+      nanos: 411000000
     }
     end_time {
-      seconds: 1797477463
-      nanos: 647000000
+      seconds: 1797478863
+      nanos: 22000000
     }
   }
   test_status: PASSED
@@ -742,12 +742,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "anMp4DownloadsAndLands"
     start_time {
-      seconds: 1797477463
-      nanos: 674000000
+      seconds: 1797478863
+      nanos: 23000000
     }
     end_time {
-      seconds: 1797477465
-      nanos: 918000000
+      seconds: 1797478865
+      nanos: 427000000
     }
   }
   test_status: PASSED
@@ -794,12 +794,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued"
     start_time {
-      seconds: 1797477466
-      nanos: 46000000
+      seconds: 1797478865
+      nanos: 434000000
     }
     end_time {
-      seconds: 1797477466
-      nanos: 75000000
+      seconds: 1797478865
+      nanos: 462000000
     }
   }
   test_status: PASSED
@@ -846,12 +846,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "anEmptyBodyIsNotReportedAsAFinishedFile"
     start_time {
-      seconds: 1797477466
-      nanos: 85000000
+      seconds: 1797478865
+      nanos: 474000000
     }
     end_time {
-      seconds: 1797477467
-      nanos: 349000000
+      seconds: 1797478865
+      nanos: 854000000
     }
   }
   test_status: PASSED
@@ -898,12 +898,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "anMp3DownloadsAndLands"
     start_time {
-      seconds: 1797477467
-      nanos: 351000000
+      seconds: 1797478865
+      nanos: 856000000
     }
     end_time {
-      seconds: 1797477467
-      nanos: 761000000
+      seconds: 1797478866
+      nanos: 237000000
     }
   }
   test_status: PASSED
