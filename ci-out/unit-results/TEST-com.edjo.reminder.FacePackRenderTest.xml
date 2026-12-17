@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.FacePackRenderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T04:01:45" hostname="runnervm5g69j" time="0.792">
+<testsuite name="com.edjo.reminder.FacePackRenderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T04:22:47" hostname="runnervm5g69j" time="0.43">
   <properties/>
-  <testcase name="drawPackStates" classname="com.edjo.reminder.FacePackRenderTest" time="0.792"/>
+  <testcase name="drawPackStates" classname="com.edjo.reminder.FacePackRenderTest" time="0.43"/>
   <system-out><![CDATA[wrote 16 state frames to /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face
 ]]></system-out>
   <system-err><![CDATA[]]></system-err>
