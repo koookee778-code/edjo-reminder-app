@@ -1,229 +1,104 @@
-12-17 06:36:46.516  5802  5826 I TestRunner: started: anMp3DownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
-12-17 06:36:46.524  5802  5826 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 06:36:46.542  5802  5826 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
-12-17 06:36:46.615  2077  7033 D DownloadManager: [20] Starting
-12-17 06:36:46.633   470  4356 D NuPlayerDriver: NuPlayerDriver(0x775a4b020950) created, clientPid(837)
-12-17 06:36:46.634   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
-12-17 06:36:46.635  1747  2179 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_SMART_ACTION_MODELS
-12-17 06:36:46.635   470  4356 D MediaPlayerService: OMX service is not available
-12-17 06:36:46.637   837   837 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
-12-17 06:36:46.691  2077  7033 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10192
-12-17 06:36:46.712  1747  2179 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_SMART_ACTION_MODELS
-12-17 06:36:46.749  6144  6871 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
-12-17 06:36:46.754   470  7037 D GenericSource: FileSource remote
-12-17 06:36:46.780  5802  7029 D TrafficStats: tagSocket(100) with statsTag=0xffffffff, statsUid=-1
-12-17 06:36:46.790  6144  6339 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 199 uptime_millis: 199 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
-12-17 06:36:46.791  1747  2220 W A       : onTaskDone() callback not found; batchId=1
-12-17 06:36:46.798   837   903 D EGL_emulation: app_time_stats: avg=170.60ms min=60.68ms max=389.78ms count=6
-12-17 06:36:46.804  1747  2179 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task MDD_CELLULAR_CHARGING_TASK.
-12-17 06:36:46.810  1747  2192 I A       : Scheduling a pending sync for corpus: GDD_APA_BISTO
-12-17 06:36:46.810  1747  2220 I A       : Starting batch sync for corpora: [1004]
-12-17 06:36:46.811  1747  2192 W A       : Corpus: GDD_APA_LIGHTWEIGHT_TOKENS is disabled
-12-17 06:36:46.817  1747  2187 I A       : Scheduling a pending sync for corpus: GDD_APA_HEAD_SUGGEST
-12-17 06:36:46.818  1747  2187 I A       : Scheduling a pending sync for corpus: GDD_APA_SMART_ACTION_MODELS
-12-17 06:36:46.828  1747  2220 I A       : Starting batch sync for corpora: [1014]
-12-17 06:36:46.829  1747  2221 I A       : Starting batch sync for corpora: [1015]
-12-17 06:36:46.833   521  2265 I MediaFocusControl: requestAudioFocus() from uid/pid 10168/837 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@be9e0f0 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
-12-17 06:36:46.835   521  2265 I AudioService.FadeOutManager: unfadeOutUid() uid:10168
-12-17 06:36:46.840   336  7041 I resolv  : GetHostByAddrHandler::run: {101 101 101 983141 10192 0}
-12-17 06:36:46.869  1747  5275 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
-12-17 06:36:46.894   837   837 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
-12-17 06:36:46.920  1689  2130 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 06:36:46.920  1689  2130 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 06:36:46.930  1747  5268 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
-12-17 06:36:46.947  1689  2130 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 06:36:46.947  1689  2130 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 06:36:46.975  1747  5268 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_HEAD_SUGGEST to true.
-12-17 06:36:46.975  1747  2221 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_HEAD_SUGGEST.
-12-17 06:36:46.976  1747  2221 I A       : There are 0 elements to delete from the server for corpus GDD_APA_HEAD_SUGGEST.
-12-17 06:36:46.976  1747  2179 I A       : The syncToken for corpus GDD_APA_HEAD_SUGGEST is EgkIpKeB7OnZmAM=.
-12-17 06:36:46.977  1747  5268 D TrafficStats: tagSocket(192) with statsTag=0x0, statsUid=-1
-12-17 06:36:46.981  1747  2179 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_BISTO to true.
-12-17 06:36:46.982  1747  2221 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_BISTO.
-12-17 06:36:46.986   837   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 06:36:46.987   837   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 06:36:46.991  1747  2221 I A       : There are 0 elements to delete from the server for corpus GDD_APA_BISTO.
-12-17 06:36:46.991  1747  2179 I A       : The syncToken for corpus GDD_APA_BISTO is Ei4IjP6Y7OnZmAPiPiIKIDI1MDA0YjAwM2ZiYWUwMWQzZDQ4YjcyMDBjMzJiYjhk.
-12-17 06:36:46.994  1747  2179 D TrafficStats: tagSocket(195) with statsTag=0x0, statsUid=-1
-12-17 06:36:46.996  1698  2069 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 06:36:46.997  1747  5275 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
-12-17 06:36:47.000  1747  5275 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_SMART_ACTION_MODELS to true.
-12-17 06:36:47.000  1747  2220 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_SMART_ACTION_MODELS.
-12-17 06:36:47.000  1747  2220 I A       : There are 0 elements to delete from the server for corpus GDD_APA_SMART_ACTION_MODELS.
-12-17 06:36:47.001  1747  5292 I A       : The syncToken for corpus GDD_APA_SMART_ACTION_MODELS is EgkIoq6g7OnZmAM=.
-12-17 06:36:47.005  1747  5292 D TrafficStats: tagSocket(196) with statsTag=0x0, statsUid=-1
-12-17 06:36:47.042   837   837 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@b513094
-12-17 06:36:47.049   837   837 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@4d6f73d
-12-17 06:36:47.050   837   837 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@50a0b32
-12-17 06:36:47.053   837   837 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@f5c3083
-12-17 06:36:47.053   837   837 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@95ac200
-12-17 06:36:47.054   837   837 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@ec0ca39
-12-17 06:36:47.105   837   902 D ControlsListingControllerImpl: Unsubscribing callback
-12-17 06:36:47.106   837   902 D ControlsListingControllerImpl: Unsubscribing callback
-12-17 06:36:47.108   837   902 D ControlsListingControllerImpl: Unsubscribing callback
-12-17 06:36:47.144  1747  5288 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_HEAD_SUGGEST
-12-17 06:36:47.147  1747  5288 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_HEAD_SUGGEST
-12-17 06:36:47.203   837   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 06:36:47.218  1747  5288 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_BISTO
-12-17 06:36:47.218  1747  5288 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_BISTO
-12-17 06:36:47.221  1747  5288 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_SMART_ACTION_MODELS
-12-17 06:36:47.221  1747  5288 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_SMART_ACTION_MODELS
-12-17 06:36:47.225  1747  2221 I A       : Batch succeeded; batchId=2 taskId=-1000008
-12-17 06:36:47.228  1747  5284 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task MDD_CELLULAR_CHARGING_TASK.
-12-17 06:36:47.232   837   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 06:36:47.235  1747  2190 I A       : Scheduling a pending sync for corpus: GDD_APA_BISTO
-12-17 06:36:47.237  1747  2187 W A       : Corpus: GDD_APA_LIGHTWEIGHT_TOKENS is disabled
-12-17 06:36:47.238  1747  2192 I A       : Scheduling a pending sync for corpus: GDD_APA_HEAD_SUGGEST
-12-17 06:36:47.238  1747  2221 I A       : Starting batch sync for corpora: [1014]
-12-17 06:36:47.239  1747  2220 I A       : Starting batch sync for corpora: [1004]
-12-17 06:36:47.242  1747  2191 I A       : Scheduling a pending sync for corpus: GDD_APA_SMART_ACTION_MODELS
-12-17 06:36:47.243  1747  2221 I A       : Starting batch sync for corpora: [1015]
-12-17 06:36:47.265  6144  6871 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 189 [CONTEXT service_id=218 ]
-12-17 06:36:47.303  6144  6871 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 58 uptime_millis: 58 exec_start_elapsed_seconds: 189 [CONTEXT service_id=218 ]
-12-17 06:36:47.310  1747  5275 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
-12-17 06:36:47.315  1747  5275 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_HEAD_SUGGEST to true.
-12-17 06:36:47.325  1747  2220 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_HEAD_SUGGEST.
-12-17 06:36:47.327  1747  2220 I A       : There are 0 elements to delete from the server for corpus GDD_APA_HEAD_SUGGEST.
-12-17 06:36:47.327  1747  5292 I A       : The syncToken for corpus GDD_APA_HEAD_SUGGEST is EgkI+e7s7OnZmAM=.
-12-17 06:36:47.329  1747  5268 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/ed62ea940f5a5958c55577276e8511a01a19ea87
-12-17 06:36:47.329  1747  5268 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/ed62ea940f5a5958c55577276e8511a01a19ea87)
-12-17 06:36:47.329  1747  5255 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/9ddd15509ef1423e75c283efb4659f475c74ee60
-12-17 06:36:47.329  1747  5255 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/9ddd15509ef1423e75c283efb4659f475c74ee60)
-12-17 06:36:47.330   336  7042 I resolv  : GetAddrInfoHandler::run: {101 262245 101 983141 10132 0}
-12-17 06:36:47.330   336  7043 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
-12-17 06:36:47.330   336  7043 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70f4bf5ebdd0
-12-17 06:36:47.330   336  7043 I resolv  : doQuery: rcode=0, ancount=8, return value=266
-12-17 06:36:47.337   470  7035 I GenericSource: start
-12-17 06:36:47.340   336  7044 I resolv  : res_nmkquery: (QUERY, IN, A)
-12-17 06:36:47.340   336  7044 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70f60f5e88d0
-12-17 06:36:47.340   336  7044 I resolv  : doQuery: rcode=0, ancount=8, return value=170
-12-17 06:36:47.342  1747  5275 D TrafficStats: tagSocket(192) with statsTag=0x0, statsUid=-1
-12-17 06:36:47.343   837  7024 W RingtonePlayer: Notification sound delayed by 1014msecs
-12-17 06:36:47.355  1747  5255 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797489321638
-12-17 06:36:47.356  1747  5268 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797489321637
-12-17 06:36:47.360  1747  5284 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-head-suggest/13542/4a4841d2932d2e54913c9bdb2c19268dda35e6ed
-12-17 06:36:47.360   470  4356 D NuPlayerDriver: stop(0x775a4b020950)
-12-17 06:36:47.361  1747  5284 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-head-suggest/13542/4a4841d2932d2e54913c9bdb2c19268dda35e6ed)
-12-17 06:36:47.366  1747  5288 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
-12-17 06:36:47.369  1747  5288 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_SMART_ACTION_MODELS to true.
-12-17 06:36:47.371  1747  2221 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_SMART_ACTION_MODELS.
-12-17 06:36:47.372  1747  2221 I A       : There are 0 elements to delete from the server for corpus GDD_APA_SMART_ACTION_MODELS.
-12-17 06:36:47.372  1747  5292 I A       : The syncToken for corpus GDD_APA_SMART_ACTION_MODELS is EgkIu8H07OnZmAM=.
-12-17 06:36:47.373   837  7024 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-12-17 06:36:47.375  1747  5292 D TrafficStats: tagSocket(193) with statsTag=0x0, statsUid=-1
-12-17 06:36:47.375   837  7024 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-12-17 06:36:47.375   470  4356 D NuPlayerDriver: reset(0x775a4b020950) at state 8
-12-17 06:36:47.376   837  7025 W MediaPlayer: mediaplayer went away with unhandled events
-12-17 06:36:47.380   470  7047 D CCodec  : allocate(c2.android.vorbis.decoder)
-12-17 06:36:47.417  1747  5284 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797489321636
-12-17 06:36:47.422  1747  2179 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
-12-17 06:36:47.423   837   837 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 06:36:47.423   837   837 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 06:36:47.423   470  7047 I CCodec  : setting up 'default' as default (vendor) store
-12-17 06:36:47.430  1747  2179 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_BISTO to true.
-12-17 06:36:47.436   837   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 06:36:47.437   837   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 06:36:47.441  1747  2220 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_BISTO.
-12-17 06:36:47.446  1747  2220 I A       : There are 0 elements to delete from the server for corpus GDD_APA_BISTO.
-12-17 06:36:47.447  1747  5288 I A       : The syncToken for corpus GDD_APA_BISTO is Ei4Imdvz7OnZmAPiPiIKIDliN2FlM2NhNzU1MTk2YzBiZmYzZGIyMTA5YTI2MmM5.
-12-17 06:36:47.453  1747  5288 D TrafficStats: tagSocket(222) with statsTag=0x0, statsUid=-1
-12-17 06:36:47.468  1689  2130 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 06:36:47.468  1689  2130 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 06:36:47.470   470  7047 I CCodec  : Created component [c2.android.vorbis.decoder]
-12-17 06:36:47.474   470  7047 D CCodecConfig: read media type: audio/vorbis
-12-17 06:36:47.477   470  7047 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
-12-17 06:36:47.478   470  7047 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
-12-17 06:36:47.479   470  7047 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
-12-17 06:36:47.480   470  7047 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
-12-17 06:36:47.481   470  7047 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
-12-17 06:36:47.482   470  7047 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
-12-17 06:36:47.482   470  7047 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
-12-17 06:36:47.488   470  7047 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 06:36:47.489   470  7047 D CCodecConfig: c2 config diff is Dict {
-12-17 06:36:47.489   470  7047 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
-12-17 06:36:47.489   470  7047 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
-12-17 06:36:47.489   470  7047 D CCodecConfig:   c2::u32 input.delay.value = 0
-12-17 06:36:47.489   470  7047 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
-12-17 06:36:47.489   470  7047 D CCodecConfig:   string output.media-type.value = "audio/raw"
-12-17 06:36:47.489   470  7047 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
-12-17 06:36:47.489   470  7047 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
-12-17 06:36:47.489   470  7047 D CCodecConfig: }
-12-17 06:36:47.490   470  7047 D MediaCodec: flushMediametrics
-12-17 06:36:47.490   470  7047 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
-12-17 06:36:47.490   470  7047 D CCodecConfig: no c2 equivalents for durationUs
-12-17 06:36:47.490   470  7047 D CCodecConfig: no c2 equivalents for csd-1
-12-17 06:36:47.490   470  7047 D CCodecConfig: no c2 equivalents for flags
-12-17 06:36:47.493   470  7047 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
-12-17 06:36:47.494   470  7047 W Codec2Client: query -- param skipped: index = 1107298332.
-12-17 06:36:47.494   470  7047 D CCodec  : encoding statistics level = 0
-12-17 06:36:47.494   470  7047 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
-12-17 06:36:47.494   470  7047 D CCodec  :   int32_t bitrate = 70000
-12-17 06:36:47.494   470  7047 D CCodec  :   int32_t channel-count = 1
-12-17 06:36:47.494   470  7047 D CCodec  :   int32_t max-input-size = 32768
-12-17 06:36:47.494   470  7047 D CCodec  :   string mime = "audio/vorbis"
-12-17 06:36:47.494   470  7047 D CCodec  :   int32_t sample-rate = 48000
-12-17 06:36:47.494   470  7047 D CCodec  : }
-12-17 06:36:47.494   470  7047 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
-12-17 06:36:47.494   470  7047 D CCodec  :   int32_t channel-count = 1
-12-17 06:36:47.494   470  7047 D CCodec  :   string mime = "audio/raw"
-12-17 06:36:47.494   470  7047 D CCodec  :   int32_t sample-rate = 48000
-12-17 06:36:47.494   470  7047 D CCodec  :   int32_t channel-mask = 1
-12-17 06:36:47.494   470  7047 D CCodec  :   int32_t android._config-pcm-encoding = 2
-12-17 06:36:47.494   470  7047 D CCodec  : }
-12-17 06:36:47.494   470  7047 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 06:36:47.494   470  7047 I MediaCodec: MediaCodec will operate in async mode
-12-17 06:36:47.495   470  7046 D MediaCodec: keep callback message for reclaim
-12-17 06:36:47.512   470  7047 W Codec2Client: query -- param skipped: index = 1342179345.
-12-17 06:36:47.512   470  7047 W Codec2Client: query -- param skipped: index = 2415921170.
-12-17 06:36:47.529  1747  5288 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_HEAD_SUGGEST
-12-17 06:36:47.533   470  7047 D CCodecBufferChannel: [c2.android.vorbis.decoder#559] Created input block pool with allocatorID 16 => poolID 22 - OK (0)
-12-17 06:36:47.534  2077  7033 D DownloadManager: [20] Finished with status SUCCESS
-12-17 06:36:47.541  1747  5288 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_HEAD_SUGGEST
-12-17 06:36:47.544   470  7047 I CCodecBufferChannel: [c2.android.vorbis.decoder#559] Created output block pool with allocatorID 16 => poolID 31 - OK
-12-17 06:36:47.555   470  7047 D CCodecBufferChannel: [c2.android.vorbis.decoder#559] Configured output block pool ids 31 => OK
-12-17 06:36:47.556   477  7048 D SimpleC2Component: Using output block pool with poolID 31 => got 31 - 0
-12-17 06:36:47.563   477   477 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x75da4bd49158 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
-12-17 06:36:47.570   470  7046 D MediaCodec: flushMediametrics
-12-17 06:36:47.575   470  6754 E Codec2-types: Failed to receive buffer from bufferpool -- resultStatus = 3.
-12-17 06:36:47.575   470  6754 E Codec2-types: Invalid WorkBundle::baseBlocks[0].
-12-17 06:36:47.575   470  6754 E Codec2-types: Failed to receive buffer from bufferpool -- resultStatus = 3.
-12-17 06:36:47.575   470  6754 E Codec2-types: Invalid WorkBundle::baseBlocks[0].
-12-17 06:36:47.578   470  7035 D NuPlayerDriver: notifyResetComplete(0x775a4b020950)
-12-17 06:36:47.578   837   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 06:36:47.579   837   902 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 06:36:47.579   470  4356 W AMessage: failed to post message as target looper for handler 0 is gone.
-12-17 06:36:47.586   521  2405 I MediaFocusControl: abandonAudioFocus() from uid/pid 10168/837 clientId=android.media.AudioManager@be9e0f0
-12-17 06:36:47.593   477   477 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 06:36:47.594   470  7049 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 06:36:47.615  1747  5255 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_BISTO
-12-17 06:36:47.616  1747  5255 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_BISTO
-12-17 06:36:47.617  1747  5255 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_SMART_ACTION_MODELS
-12-17 06:36:47.617  1698  1750 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 06:36:47.618  1698  1750 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.soundpicker. Reason: owner_package_changed:/storage/emulated/0/Download/أغنية.mp3
-12-17 06:36:47.620  1747  5255 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_SMART_ACTION_MODELS
-12-17 06:36:47.621  1747  2220 I A       : Batch succeeded; batchId=3 taskId=-1000009
-12-17 06:36:47.633   470  4356 W Parcel  : Expecting binder but got null!
-12-17 06:36:47.633  1698  1750 W ModernMediaScanner: Trouble scanning /storage/emulated/0/Download/أغنية.mp3: java.lang.RuntimeException: setDataSource failed: status = 0x80000000
-12-17 06:36:47.641  1747  5255 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/093578cccafa7554c592b1756ecd6d0176942a9f
-12-17 06:36:47.641  1698  1817 W MediaProvider: Ignoring mutation of  _data from com.android.providers.media
-12-17 06:36:47.641  1747  5255 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/093578cccafa7554c592b1756ecd6d0176942a9f)
-12-17 06:36:47.664  1698  1817 W MediaProvider: Ownership transfer from com.edjo.reminder to com.edjo.reminder blocked
-12-17 06:36:47.664  1698  1817 W MediaProvider: Ignoring mutation of volume_name from com.android.providers.media
-12-17 06:36:47.664  1698  1817 W MediaProvider: Ignoring mutation of date_expires from com.android.providers.media
-12-17 06:36:47.664  1698  1817 W MediaProvider: Ignoring mutation of _size from com.android.providers.media
-12-17 06:36:47.667  1747  5288 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/7c880c786013ae8631e40f5d800ff15a868d2929
-12-17 06:36:47.667  1747  5288 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/7c880c786013ae8631e40f5d800ff15a868d2929)
-12-17 06:36:47.668  1698  1817 D MediaProvider: Identical paths /storage/emulated/0/Download/أغنية.mp3; not moving
-12-17 06:36:47.670  1747  5255 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797489321639
-12-17 06:36:47.692  1747  2220 I A       : NGA Sync: MDD Task: MDD.CELLULAR.CHARGING.PERIODIC.TASK done.
-12-17 06:36:47.692  1747  2220 I A       : NGA Sync: isNgaSyncEnabled: false; enableFileGroupPopulator: false; requiresMddAssets: false
-12-17 06:36:47.692   470  4356 W Parcel  : Expecting binder but got null!
-12-17 06:36:47.693  1698  1817 W ModernMediaScanner: Trouble scanning /storage/emulated/0/Download/أغنية.mp3: java.lang.RuntimeException: setDataSource failed: status = 0x80000000
-12-17 06:36:47.697  1747  2191 I A       : Refresh account policy.
-12-17 06:36:47.715  1747  5288 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797489321640
-12-17 06:36:47.781  2077  2077 D DownloadManager: onStopJob id=20, reason=cancel() called by app, callingUid=10087 uid=10087 jobId=20
-12-17 06:36:47.783  2077  5662 V DownloadManager: Deleting /storage/emulated/0/Download/أغنية.mp3 via provider delete
-12-17 06:36:47.791  1698  2074 I MediaProvider: Deleted 0 0 1 0 0 0 0 items on external_primary due to com.android.soundpicker
-12-17 06:36:47.795  1698  1817 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/أغنية.mp3: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/أغنية.mp3
-12-17 06:36:47.797  1698  1817 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 2ms, 0 inserts 0 updates 0 deletes
-12-17 06:36:47.815  5802  5826 I TestRunner: finished: anMp3DownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
+12-17 07:23:01.336  5350  5376 I TestRunner: started: anMp3DownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
+12-17 07:23:01.339  5350  5376 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 07:23:01.360  5350  5376 D TrafficStats: tagSocket(92) with statsTag=0xffffffff, statsUid=-1
+12-17 07:23:01.372  5780  6348 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 173 [CONTEXT service_id=218 ]
+12-17 07:23:01.374  5780  5807 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 33 uptime_millis: 33 exec_start_elapsed_seconds: 173 [CONTEXT service_id=218 ]
+12-17 07:23:01.405   467  6511 I GenericSource: start
+12-17 07:23:01.407   467  4737 D NuPlayerDriver: stop(0x79c7a9f45010)
+12-17 07:23:01.408   828  6508 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-17 07:23:01.408   828  6508 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-17 07:23:01.408   467  4737 D NuPlayerDriver: reset(0x79c7a9f45010) at state 8
+12-17 07:23:01.410   467  6545 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-17 07:23:01.413   828   828 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 07:23:01.413   828   828 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 07:23:01.414   467  6545 I CCodec  : setting up 'default' as default (vendor) store
+12-17 07:23:01.415   828   879 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 07:23:01.416   467  6545 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-17 07:23:01.416   467  6545 D CCodecConfig: read media type: audio/vorbis
+12-17 07:23:01.417  2356  6543 D DownloadManager: [20] Starting
+12-17 07:23:01.418   467  6545 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-17 07:23:01.418   467  6545 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-17 07:23:01.419   467  6545 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-17 07:23:01.419   467  6545 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-17 07:23:01.419   828   879 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 07:23:01.420   467  6545 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-17 07:23:01.420   467  6545 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-17 07:23:01.420   467  6545 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-17 07:23:01.440  2356  6543 D TrafficStats: tagSocket(80) with statsTag=0xffffff01, statsUid=10192
+12-17 07:23:01.443   467  6545 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 07:23:01.443   467  6545 D CCodecConfig: c2 config diff is Dict {
+12-17 07:23:01.443   467  6545 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-17 07:23:01.443   467  6545 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-17 07:23:01.443   467  6545 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-17 07:23:01.443   467  6545 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-17 07:23:01.443   467  6545 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-17 07:23:01.443   467  6545 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-17 07:23:01.443   467  6545 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-17 07:23:01.443   467  6545 D CCodecConfig: }
+12-17 07:23:01.447   467  6545 D MediaCodec: flushMediametrics
+12-17 07:23:01.447   467  6545 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-17 07:23:01.447   467  6545 D CCodecConfig: no c2 equivalents for durationUs
+12-17 07:23:01.447   467  6545 D CCodecConfig: no c2 equivalents for csd-1
+12-17 07:23:01.447   467  6545 D CCodecConfig: no c2 equivalents for flags
+12-17 07:23:01.450  5350  6539 D TrafficStats: tagSocket(99) with statsTag=0xffffffff, statsUid=-1
+12-17 07:23:01.451   467  6545 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
+12-17 07:23:01.451   467  6545 W Codec2Client: query -- param skipped: index = 1107298332.
+12-17 07:23:01.451   467  6545 D CCodec  : encoding statistics level = 0
+12-17 07:23:01.451   467  6545 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-17 07:23:01.451   467  6545 D CCodec  :   int32_t bitrate = 70000
+12-17 07:23:01.451   467  6545 D CCodec  :   int32_t channel-count = 1
+12-17 07:23:01.451   467  6545 D CCodec  :   int32_t max-input-size = 32768
+12-17 07:23:01.451   467  6545 D CCodec  :   string mime = "audio/vorbis"
+12-17 07:23:01.451   467  6545 D CCodec  :   int32_t sample-rate = 48000
+12-17 07:23:01.451   467  6545 D CCodec  : }
+12-17 07:23:01.451   467  6545 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-17 07:23:01.451   467  6545 D CCodec  :   int32_t channel-count = 1
+12-17 07:23:01.451   467  6545 D CCodec  :   string mime = "audio/raw"
+12-17 07:23:01.451   467  6545 D CCodec  :   int32_t sample-rate = 48000
+12-17 07:23:01.451   467  6545 D CCodec  :   int32_t channel-mask = 1
+12-17 07:23:01.451   467  6545 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-17 07:23:01.451   467  6545 D CCodec  : }
+12-17 07:23:01.452   467  6545 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 07:23:01.455   467  6545 I MediaCodec: MediaCodec will operate in async mode
+12-17 07:23:01.455   467  6544 D MediaCodec: keep callback message for reclaim
+12-17 07:23:01.456   467  6545 W Codec2Client: query -- param skipped: index = 1342179345.
+12-17 07:23:01.456   467  6545 W Codec2Client: query -- param skipped: index = 2415921170.
+12-17 07:23:01.456   467  6545 D CCodecBufferChannel: [c2.android.vorbis.decoder#973] Created input block pool with allocatorID 16 => poolID 23 - OK (0)
+12-17 07:23:01.458   467  6545 I CCodecBufferChannel: [c2.android.vorbis.decoder#973] Created output block pool with allocatorID 16 => poolID 32 - OK
+12-17 07:23:01.458   467  6545 D CCodecBufferChannel: [c2.android.vorbis.decoder#973] Configured output block pool ids 32 => OK
+12-17 07:23:01.458   334  6549 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
+12-17 07:23:01.459   480  6546 D SimpleC2Component: Using output block pool with poolID 32 => got 32 - 0
+12-17 07:23:01.461  1719  3979 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 07:23:01.462   480  6546 D SimpleC2Component: work form old generation: was 1 now 0
+12-17 07:23:01.464   467  6545 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 07:23:01.464   480   894 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 07:23:01.465   467  6544 D MediaCodec: flushMediametrics
+12-17 07:23:01.466   467  6511 D NuPlayerDriver: notifyResetComplete(0x79c7a9f45010)
+12-17 07:23:01.466   467  4737 W AMessage: failed to post message as target looper for handler 0 is gone.
+12-17 07:23:01.467   518   589 I MediaFocusControl: abandonAudioFocus() from uid/pid 10168/828 clientId=android.media.AudioManager@613fb53
+12-17 07:23:01.467   480   894 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7c57133a12b8 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+12-17 07:23:01.490  5780  5924 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 173 [CONTEXT service_id=218 ]
+12-17 07:23:01.498  5780  6348 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 22 uptime_millis: 22 exec_start_elapsed_seconds: 173 [CONTEXT service_id=218 ]
+12-17 07:23:01.509  2356  6543 D DownloadManager: [20] Finished with status SUCCESS
+12-17 07:23:01.516  1719  3384 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 07:23:01.518  1719  3384 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.providers.media. Reason: owner_package_changed:/storage/emulated/0/Download/أغنية.mp3
+12-17 07:23:01.529   467  4737 W Parcel  : Expecting binder but got null!
+12-17 07:23:01.529  1719  3384 W ModernMediaScanner: Trouble scanning /storage/emulated/0/Download/أغنية.mp3: java.lang.RuntimeException: setDataSource failed: status = 0x80000000
+12-17 07:23:01.532  5780  5924 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 173 [CONTEXT service_id=218 ]
+12-17 07:23:01.536  5780  5925 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 173 [CONTEXT service_id=218 ]
+12-17 07:23:01.598  1672  2140 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 07:23:01.599  1672  2140 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 07:23:01.609   828   880 D EGL_emulation: app_time_stats: avg=78.53ms min=11.69ms max=272.70ms count=14
+12-17 07:23:01.714  2356  3012 V DownloadManager: Deleting /storage/emulated/0/Download/أغنية.mp3 via provider delete
+12-17 07:23:01.715   518   518 D FlashNotifController: requestStartFlashNotification
+12-17 07:23:01.716   518   518 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 07:23:01.717   518   518 D FlashNotifController: Flash notification is disabled
+12-17 07:23:01.717  1719  5506 I MediaProvider: Deleted 0 0 1 0 0 0 0 items on external_primary due to com.android.providers.media
+12-17 07:23:01.720  1672  2140 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 07:23:01.720  1672  2140 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 07:23:01.720  1719  3384 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/أغنية.mp3: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/أغنية.mp3
+12-17 07:23:01.722  1719  3384 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 3ms, 0 inserts 0 updates 0 deletes
+12-17 07:23:01.723   467  4737 D NuPlayerDriver: NuPlayerDriver(0x79c7a9f48f10) created, clientPid(828)
+12-17 07:23:01.724   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 07:23:01.724   467  4737 D MediaPlayerService: OMX service is not available
+12-17 07:23:01.733  5350  5376 I TestRunner: finished: anMp3DownloadsAndLands(com.edjo.reminder.DownloadFlowTest)

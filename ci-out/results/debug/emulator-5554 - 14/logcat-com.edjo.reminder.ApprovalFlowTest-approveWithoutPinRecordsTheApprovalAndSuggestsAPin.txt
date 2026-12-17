@@ -1,50 +1,22 @@
-12-17 07:00:42.702  5306  5358 I TestRunner: started: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
-12-17 07:00:42.711  1027  1639 D BtGatt.GattService: start scan with filters
-12-17 07:00:42.718   474  3270 D NuPlayerDriver: NuPlayerDriver(0x712593b97890) created, clientPid(835)
-12-17 07:00:42.726   136   136 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
-12-17 07:00:42.726   474  3270 D MediaPlayerService: OMX service is not available
-12-17 07:00:42.730   521  2571 D WifiNl80211Manager: Scan result ready event
-12-17 07:00:42.731   521  2571 D WifiNative: Scan result ready event
-12-17 07:00:42.736  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=132936000000, downTime=132936000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 07:00:42.744  1027  1639 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=0000fe2c-0000-1000-8000-00805f9b34fb, mServiceData=[-4, 18, -114], mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
-12-17 07:00:42.746  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=132936000000, downTime=132936000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 07:00:42.746  1078  1078 D TaplTarget: Opening options popup on key up
-12-17 07:00:42.750  1078  1918 D EGL_emulation: app_time_stats: avg=139.21ms min=21.14ms max=277.61ms count=8
-12-17 07:00:42.796  5608  5608 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
-12-17 07:00:42.797  5608  5608 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
-12-17 07:00:42.797  5608  5608 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
-12-17 07:00:42.800  5608  5608 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 295 native methods...
-12-17 07:00:42.812  5608  5608 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
-12-17 07:00:42.864  5608  5655 I GMS_MM_Logger: Start time: 118569
-12-17 07:00:42.864  5608  5655 I GMS_MM_Logger: Started.
-12-17 07:00:42.867  5608  5608 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10132; state: ENABLED
-12-17 07:00:42.867  5608  5608 I GmsApplication: [gms_startup_benchmark] Static start time (ms): 132860, Startup latency (ms): 215, Is system user: true
-12-17 07:00:42.867  5608  5608 I cuir    : Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
-12-17 07:00:42.882   835   835 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 07:00:42.906  1027  1639 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10132]]
-12-17 07:00:42.906  1027  1639 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
-12-17 07:00:42.906  1027  1639 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
-12-17 07:00:42.906  1027  1265 D BtGatt.ScanManager: handling starting scan
-12-17 07:00:42.924  1617  2172 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 07:00:42.926  1617  2172 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 07:00:42.927  5342  5386 I NearbySharing: Started scanning for FastInitiation with mode: SCAN_MODE_OPPORTUNISTIC [CONTEXT service_id=194 ]
-12-17 07:00:42.968  5342  5386 I NearbySharing: Fast Initiation Scanning has started [CONTEXT service_id=194 ]
-12-17 07:00:42.969  5342  5342 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.contextmanager.service.ContextManagerService.START pkg=com.google.android.gms }
-12-17 07:00:42.969  5342  5386 I NearbySharing: Dismissing HUN as there's no device nearby. [CONTEXT service_id=194 ]
-12-17 07:00:42.969  5342  5386 I NearbySharing: Cancelling in use notification [CONTEXT service_id=194 ]
-12-17 07:00:43.007   835   835 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 07:00:43.012   835   835 D vol.VolumeDialogImpl: dismissH: skipping dismiss because isAnimatingDismiss is true and showingStateInconsistent is false
-12-17 07:00:43.052   835   888 D EGL_emulation: app_time_stats: avg=406.20ms min=155.76ms max=858.23ms count=3
-12-17 07:00:43.119  5385  5385 I NearbySharing: SharingTileService created. [CONTEXT service_id=194 ]
-12-17 07:00:43.163  5385  5497 I ChimeraCfgMgr: Updating module config: container:2318189190800 -> container:2318189190800
-12-17 07:00:43.163  5385  5497 E DowngradeHelper: isModuleDowngradeRequired false
-12-17 07:00:43.178   835   835 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@9e3c425
-12-17 07:00:43.181   474  5665 D GenericSource: FileSource remote
-12-17 07:00:43.208   835   835 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 07:00:43.220   835   835 D DLObserver: onDockEvent mDockState = 0
-12-17 07:00:43.221   835   835 W FrameTracker: Missed App frame:UNKNOWN: 88, 6412, 0, CUJ=J<NOTIFICATION_HEADS_UP_APPEAR>
-12-17 07:00:43.224   835   835 W FrameTracker: Missed SF frame:UNKNOWN: 88, 6412, 0, CUJ=J<NOTIFICATION_HEADS_UP_APPEAR>
-12-17 07:00:43.224   835   835 W FrameTracker: Missing HWUI jank callback for vsyncId: 6412, CUJ=J<NOTIFICATION_HEADS_UP_APPEAR>
-12-17 07:00:43.225   835   835 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@474a276
-12-17 07:00:43.227  5306  5358 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 07:00:43.242  5306  5358 I TestRunner: finished: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
+12-17 07:22:17.639  5350  5376 I TestRunner: started: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
+12-17 07:22:17.652  1409  4870 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 129 [CONTEXT service_id=218 ]
+12-17 07:22:17.694   467  5456 D GenericSource: FileSource remote
+12-17 07:22:17.737  1094  1094 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=130114000000, downTime=130114000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 07:22:17.741  1409  2752 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 375 uptime_millis: 375 exec_start_elapsed_seconds: 129 [CONTEXT service_id=218 ]
+12-17 07:22:17.756  3203  3714 D TrafficStats: tagSocket(120) with statsTag=0x1803, statsUid=10131
+12-17 07:22:17.775  1094  1094 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=130114000000, downTime=130114000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 07:22:17.775  1094  1094 D TaplTarget: Opening options popup on key up
+12-17 07:22:17.874  1409  1419 I .gms.persistent: Background young concurrent copying GC freed 223732(13MB) AllocSpace objects, 0(0B) LOS objects, 35% free, 23MB/35MB, paused 30us,26us total 615.780ms
+12-17 07:22:17.944   518   593 I MediaFocusControl: requestAudioFocus() from uid/pid 10168/828 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@fc31f0b callingPack=com.android.systemui req=3 flags=0x0 sdk=34
+12-17 07:22:17.971   518   593 I AudioService.FadeOutManager: unfadeOutUid() uid:10168
+12-17 07:22:18.156   518   593 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-17 07:22:18.172   518   518 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-17 07:22:18.183   518   593 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-17 07:22:18.184  5350  5376 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 07:22:18.187   518   593 I RemoteProvisionSysSvc: Fetching key 10131 for client 266604986
+12-17 07:22:18.187   518   593 I RegistrationProxy: getKeyAsync operation started with callback 22964331
+12-17 07:22:18.188  3949  3993 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 225416080
+12-17 07:22:18.198  3949  3993 I RkpdRegistrationBinder: Key successfully assigned to client
+12-17 07:22:18.213   828  1520 I OpenGLRenderer: Davey! duration=1552ms; Flags=0, FrameTimelineVsyncId=4872, IntendedVsync=128969542170, Vsync=129169542162, InputEventId=0, HandleInputStart=129189011259, AnimationStart=129189060623, PerformTraversalsStart=129189510118, DrawStart=129189854338, FrameDeadline=129186208828, FrameInterval=129180141168, FrameStartTime=16666666, SyncQueued=129190151798, SyncStart=129227416304, IssueDrawCommandsStart=129326061106, SwapBuffers=130425583547, FrameCompleted=130559300659, DequeueBufferDuration=5158, QueueBufferDuration=13232540, GpuCompleted=130558988968, SwapBuffersCompleted=130559300659, DisplayPresentTime=0, CommandSubmissionCompleted=130425583547,
+12-17 07:22:18.213   518   518 I RemoteProvisionSysSvc: Successfully fetched key for client 266604986
+12-17 07:22:18.229  5350  5376 I TestRunner: finished: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)

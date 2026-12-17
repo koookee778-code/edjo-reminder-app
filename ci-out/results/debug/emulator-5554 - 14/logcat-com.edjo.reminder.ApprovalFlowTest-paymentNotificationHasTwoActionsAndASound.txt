@@ -1,130 +1,29 @@
-12-17 07:00:41.492  5306  5358 I TestRunner: started: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)
-12-17 07:00:41.496  5342  5342 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.phenotype.service.START pkg=com.google.android.gms }
-12-17 07:00:41.496   835   887 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
-12-17 07:00:41.497  5342  5342 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.phenotype.service.START pkg=com.google.android.gms }
-12-17 07:00:41.504  5342  5400 D TrafficStats: tagSocket(149) with statsTag=0x30000407, statsUid=-1
-12-17 07:00:41.506  5342  5375 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-17 07:00:41.506  5342  5375 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.trustlet_onbody(change count changed - expected 1  but was 0), resolution=null}]
-12-17 07:00:41.506  5342  5375 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:00:41.506  5342  5375 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:00:41.506  5342  5375 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:00:41.506  5342  5375 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:00:41.506  5342  5375 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:00:41.506  5342  5375 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:00:41.506  5342  5375 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
-12-17 07:00:41.506  5342  5375 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:00:41.506  5342  5375 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:00:41.506  5342  5375 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:00:41.506  5342  5375 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:00:41.507  5385  5483 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.trustlet_onbody, triggering flag update. Experiments may be delayed til next app start.
-12-17 07:00:41.508   835   887 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
-12-17 07:00:41.509   835   887 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
-12-17 07:00:41.520  5342  5378 I SQLiteCastStore: 0 CastNetworkInfo instances loaded, 0 CastDeviceInfo instances loaded, 0 paired guest mode devices loaded.
-12-17 07:00:41.530  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=131738000000, downTime=131738000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 07:00:41.539  1617  1617 I AiAiEcho: AppFetcherImpl onPackageChanged com.edjo.reminder.
-12-17 07:00:41.540  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=131738000000, downTime=131738000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 07:00:41.540  1078  1078 D TaplTarget: Opening options popup on key up
-12-17 07:00:41.542  1617  3404 I AiAiEcho: AppIndexer Package:[com.edjo.reminder] UserProfile:[0] Enabled:[true].
-12-17 07:00:41.542  1617  3404 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.edjo.reminder], userId:[0], reason:[package is updated.].
-12-17 07:00:41.548  5385  5486 I Vision  : Supported ABIS: [x86_64, arm64-v8a]
-12-17 07:00:41.561  1078  1918 D EGL_emulation: app_time_stats: avg=437.59ms min=22.58ms max=676.40ms count=3
-12-17 07:00:41.583  5385  5483 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=ContactsIndexer serviceId=33
-12-17 07:00:41.583   835   835 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 07:00:41.589  5385  5385 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-17 07:00:41.590  5385  5385 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-17 07:00:41.591  5385  5506 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.games [CONTEXT service_id=231 ]
-12-17 07:00:41.592  5385  5506 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.maps#com.google.android.gms [CONTEXT service_id=231 ]
-12-17 07:00:41.605  5342  5342 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.pseudonymous.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 07:00:41.606  5342  5342 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.pseudonymous.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 07:00:41.609  5342  5342 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
-12-17 07:00:41.609  5342  5342 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.clearcut.bootcount.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
-12-17 07:00:41.619  5342  5342 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.clearcut.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
-12-17 07:00:41.620  5342  5342 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.clearcut.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
-12-17 07:00:41.624  5385  5506 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.cast [CONTEXT service_id=231 ]
-12-17 07:00:41.634  5385  5385 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-17 07:00:41.634  5385  5506 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.mobile_data_plan [CONTEXT service_id=231 ]
-12-17 07:00:41.636  5385  5460 W Icing   : Failed to get Lockbox signed-in status: java.util.concurrent.TimeoutException: Timed out waiting for Task
-12-17 07:00:41.636  5385  5460 W Icing   : getSignedInAccountName: Falling back to default value
-12-17 07:00:41.642  5385  5507 I EnterpriseLoader: [ConditionsChecker] ZT config not present. [CONTEXT service_id=225 ]
-12-17 07:00:41.643  5385  5507 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.gms.esim#com.google.android.gms, using defaults.
-12-17 07:00:41.643  5385  5507 I EsimModuleInit: onHandleIntent action: com.google.android.gms.chimera.container.CONTAINER_UPDATED [CONTEXT service_id=333 ]
-12-17 07:00:41.646  5342  5342 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.nearby.sharing.START_SERVICE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
-12-17 07:00:41.646  5342  5342 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.nearby.sharing.START_SERVICE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
-12-17 07:00:41.647  5385  5506 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.udc [CONTEXT service_id=231 ]
-12-17 07:00:41.648  5342  5342 I NearbySharing: NearbySharingService onCreate [CONTEXT service_id=194 ]
-12-17 07:00:41.666  5385  5497 I GmsDebugLogger: [73] 1801
-12-17 07:00:41.669  5385  5497 W ZappDownloader: No successful module downloads for requested features [maps_core, mlkit.barcode.ui, tflite_dynamite, vision.ocr, mlkit.ocr.common].
-12-17 07:00:41.669  5385  5497 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[MapsCoreDynamite.integ:264320701100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MlkitBarcodeUi.optional:231818100000]
-12-17 07:00:41.674  5385  5487 I MlBenchmarkInstaller: Intent: com.google.android.gms.chimera.container.CONTAINER_UPDATED [CONTEXT service_id=340 ]
-12-17 07:00:41.682  5385  5497 I ChimeraConfigService: Scheduling checkin for one-off execution between [3300,43201] seconds from now (1797490841682) [CONTEXT service_id=264 ]
-12-17 07:00:41.688  5342  5342 I NearbySharing: NearbySharingService created [CONTEXT service_id=194 ]
-12-17 07:00:41.705  1617  2172 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 07:00:41.705  1617  2172 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 07:00:41.710  5342  5342 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 07:00:41.710  5342  5342 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 07:00:41.738  5385  5497 I ChimeraConfigurator: Update complete: success
-12-17 07:00:41.767  5385  5487 I NearbySharing: Runtime state initialization complete. Sharing is enabled. [CONTEXT service_id=194 ]
-12-17 07:00:41.768  5385  5503 W libc    : Access denied finding property "ro.hardware.chipname"
-12-17 07:00:41.769  5385  5503 W ChipsetHelper: Unknown chipset! [CONTEXT service_id=301 ]
-12-17 07:00:41.776  5385  5503 I NnApiDriverManager: Registering application with chipset 'unknown' [CONTEXT service_id=301 ]
-12-17 07:00:41.779  5385  5482 D CompatibilityChangeReporter: Compat change id reported: 3400644; UID 10132; state: DISABLED
-12-17 07:00:41.826  5385  5482 I NearbySharing: onBindSlice failed since shareTargets is empty [CONTEXT service_id=194 ]
-12-17 07:00:41.833   835   888 D EGL_emulation: app_time_stats: avg=13815.59ms min=13815.59ms max=13815.59ms count=1
-12-17 07:00:41.837  5385  5503 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
-12-17 07:00:41.842  5385  5482 I NearbySharing: Granted slice and Uri permissions to android [CONTEXT service_id=194 ]
-12-17 07:00:41.843  5385  5497 I GmsModuleFndr: Beginning GMS chimera module scan
-12-17 07:00:41.852  5342  5386 I NearbySharing: Removed active account [CONTEXT service_id=194 ]
-12-17 07:00:41.856  5342  5386 I NearbySharing: Broadcasting NearbySharing state change. [CONTEXT service_id=194 ]
-12-17 07:00:41.864  5385  5497 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
-12-17 07:00:41.884  5342  5342 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
-12-17 07:00:41.884  5342  5342 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
-12-17 07:00:41.892  5342  5459 W SystemServiceRegistry: No service published for: wifirtt
-12-17 07:00:41.896   835   887 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 07:00:41.902  5385  5503 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
-12-17 07:00:41.909  5342  5342 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.account.workaccount.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 07:00:41.909  5342  5342 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.account.workaccount.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 07:00:41.911  5385  5503 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
-12-17 07:00:41.915   835   887 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 07:00:41.915  5342  5342 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.tapandpay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 07:00:41.915  5342  5342 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.tapandpay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 07:00:41.917  5342  5342 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.icing.LIGHTWEIGHT_INDEX_SERVICE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 07:00:41.919   835   887 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 07:00:41.921  5342  5342 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.icing.LIGHTWEIGHT_INDEX_SERVICE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 07:00:41.928  4229  4329 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@1287f78
-12-17 07:00:41.933   835   835 W TouchableRegionManager: onHeadsUpPinnedModeChanged
-12-17 07:00:41.942   835   835 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
-12-17 07:00:41.942   835   835 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
-12-17 07:00:41.942   835   835 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
-12-17 07:00:41.950   835   835 I ImeTracker: com.android.systemui:364a7fde: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-12-17 07:00:41.951   835   835 I ImeTracker: com.android.systemui:364a7fde: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-17 07:00:41.952   835   835 I ImeTracker: com.android.systemui:5c2d0a8a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-12-17 07:00:41.952   835   835 I ImeTracker: com.android.systemui:5c2d0a8a: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-17 07:00:41.962  5385  5497 I ModuleSetMgr: Pending container module APKs: []
-12-17 07:00:41.968  5385  5497 I ModuleSetMgr: Pending non-container module APKs: []
-12-17 07:00:41.971  5342  5386 W Nearby  : Failed to open content://com.android.contacts/profile because the Cursor was empty [CONTEXT service_id=49 ]
-12-17 07:00:41.973  5342  5386 W NearbySharing: Cannot set visibility on DisabledNearbySharingProvider. [CONTEXT service_id=194 ]
-12-17 07:00:41.976  5342  5375 I GoogleLocationManager: loading FLP PI cache [CONTEXT service_id=6 ]
-12-17 07:00:41.982  5342  5342 I Wear_Controller: Wearable module requires a companion app to be installed.
-12-17 07:00:41.993  5342  5342 I WearableService: onCreate: Wearable Services not starting. Wear is not available on this device.
-12-17 07:00:42.001  5342  5342 D CompatibilityChangeReporter: Compat change id reported: 148180766; UID 10132; state: ENABLED
-12-17 07:00:42.007  5342  5386 I NearbySharing: Broadcasting NearbySharing state change. [CONTEXT service_id=194 ]
-12-17 07:00:42.007  5342  5386 I NearbySharing: Screen is unlocked [CONTEXT service_id=194 ]
-12-17 07:00:42.008  5342  5386 I NearbySharing: Stopping scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
-12-17 07:00:42.008  5342  5386 I NearbySharing: Failed to stop scanning because we're not scanning. [CONTEXT service_id=194 ]
-12-17 07:00:42.008  5342  5386 I NearbySharing: Can't stop advertising FastInitiation. Not advertising. [CONTEXT service_id=194 ]
-12-17 07:00:42.008  5342  5386 I NearbySharing: Stopping Fast Init advertisement because Bluetooth is off. [CONTEXT service_id=194 ]
-12-17 07:00:42.008  5342  5386 I NearbySharing: Stopping advertising because Bluetooth is disabled. [CONTEXT service_id=194 ]
-12-17 07:00:42.009  5342  5386 I NearbySharing: Can't stop scanning for FastInitiation. Not scanning. [CONTEXT service_id=194 ]
-12-17 07:00:42.009  5342  5386 I NearbySharing: Cancelling in use notification [CONTEXT service_id=194 ]
-12-17 07:00:42.009  5342  5386 I NearbySharing: Fast Initiation Scanning has stopped [CONTEXT service_id=194 ]
-12-17 07:00:42.009  5342  5386 I NearbySharing: Stopping FastInitiation scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
-12-17 07:00:42.009  5342  5386 I NearbySharing: Dismissing HUN as there's no device nearby. [CONTEXT service_id=194 ]
-12-17 07:00:42.009  5342  5386 I NearbySharing: Cancelling in use notification [CONTEXT service_id=194 ]
-12-17 07:00:42.048  5306  5358 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 07:00:42.068  5342  5386 I NearbySharing: Location is enabled [CONTEXT service_id=194 ]
-12-17 07:00:42.068  5342  5386 I NearbySharing: Stopping scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
-12-17 07:00:42.069  5342  5386 I NearbySharing: Failed to stop scanning because we're not scanning. [CONTEXT service_id=194 ]
-12-17 07:00:42.070  5342  5386 I NearbySharing: Can't stop advertising FastInitiation. Not advertising. [CONTEXT service_id=194 ]
-12-17 07:00:42.070  5342  5386 I NearbySharing: Stopping Fast Init advertisement because Bluetooth is off. [CONTEXT service_id=194 ]
-12-17 07:00:42.070  5342  5386 I NearbySharing: Stopping advertising because Bluetooth is disabled. [CONTEXT service_id=194 ]
-12-17 07:00:42.106  5306  5358 I TestRunner: finished: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)
+12-17 07:22:15.965  5350  5376 I TestRunner: started: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)
+12-17 07:22:15.972  1672  2140 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 07:22:15.972  1672  2140 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 07:22:16.005  1094  1094 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=128401000000, downTime=128401000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 07:22:16.005  1094  1094 I Choreographer: Skipped 44 frames!  The application may be doing too much work on its main thread.
+12-17 07:22:16.039  1094  3292 I OpenGLRenderer: Davey! duration=757ms; Flags=0, FrameTimelineVsyncId=4683, IntendedVsync=127636208890, Vsync=127636208890, InputEventId=0, HandleInputStart=127636479170, AnimationStart=127636479530, PerformTraversalsStart=127636591376, DrawStart=127636629342, FrameDeadline=127669542222, FrameInterval=127636475514, FrameStartTime=16666666, SyncQueued=127636746886, SyncStart=127645844124, IssueDrawCommandsStart=127645978784, SwapBuffers=128278447100, FrameCompleted=128403282474, DequeueBufferDuration=3846, QueueBufferDuration=430468, GpuCompleted=128403221424, SwapBuffersCompleted=128403282474, DisplayPresentTime=72904454232276993, CommandSubmissionCompleted=128278447100,
+12-17 07:22:16.039  1094  1094 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=128401000000, downTime=128401000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 07:22:16.039  1094  1094 D TaplTarget: Opening options popup on key up
+12-17 07:22:16.082   828   880 D EGL_emulation: app_time_stats: avg=3346.87ms min=3346.87ms max=3346.87ms count=1
+12-17 07:22:16.084   828   828 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 07:22:16.085  1094  1899 D EGL_emulation: app_time_stats: avg=258.28ms min=26.69ms max=774.07ms count=4
+12-17 07:22:16.117  1094  1115 I OpenGLRenderer: Davey! duration=781ms; Flags=0, FrameTimelineVsyncId=4697, IntendedVsync=127669542222, Vsync=128402875526, InputEventId=-380224562, HandleInputStart=128403793160, AnimationStart=128403793371, PerformTraversalsStart=128404649889, DrawStart=128404688906, FrameDeadline=128452875524, FrameInterval=128403717839, FrameStartTime=16666666, SyncQueued=128404805940, SyncStart=128437949234, IssueDrawCommandsStart=128438676571, SwapBuffers=128461516984, FrameCompleted=128483887491, DequeueBufferDuration=2193, QueueBufferDuration=3466182, GpuCompleted=128483808063, SwapBuffersCompleted=128483887491, DisplayPresentTime=0, CommandSubmissionCompleted=128461516984,
+12-17 07:22:16.201   828   879 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 07:22:16.215   828   879 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 07:22:16.226   828   879 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 07:22:16.261   828   828 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-17 07:22:16.269   828   828 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-17 07:22:16.269   828   828 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-17 07:22:16.269   828   828 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-17 07:22:16.284   828   828 I ImeTracker: com.android.systemui:d4129b50: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-17 07:22:16.284   828   828 I ImeTracker: com.android.systemui:d4129b50: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-17 07:22:16.285   828   828 I ImeTracker: com.android.systemui:c99279ab: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-17 07:22:16.285   828   828 I ImeTracker: com.android.systemui:c99279ab: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-17 07:22:16.430  1454  2190 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-17 07:22:16.478  1454  2190 I Icing   : Indexing done com.google.android.gms-apps
+12-17 07:22:16.482  1454  2190 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-17 07:22:16.485  1454  2190 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-17 07:22:16.488  5350  5376 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 07:22:16.642  5350  5376 I TestRunner: finished: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)

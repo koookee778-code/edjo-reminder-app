@@ -1,276 +1,62 @@
-12-17 07:01:00.927  5306  5358 I TestRunner: started: thePaymentNotificationCarriesEdjosMarkAndCyan(com.edjo.reminder.DeviceScreensTest)
-12-17 07:01:00.975  5342  5342 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.icing.LIGHTWEIGHT_INDEX_SERVICE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 07:01:01.008   835   888 D EGL_emulation: app_time_stats: avg=176.37ms min=11.89ms max=555.42ms count=6
-12-17 07:01:01.071  6146  6146 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-17 07:01:01.076  6146  6146 I AndroidRuntime: Using default boot image
-12-17 07:01:01.076  6146  6146 I AndroidRuntime: Leaving lock profiling enabled
-12-17 07:01:01.083  6146  6146 I app_process: Core platform API reporting enabled, enforcing=false
-12-17 07:01:01.084  6146  6146 I app_process: Using CollectorTypeCC GC.
-12-17 07:01:01.180  6146  6146 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
-12-17 07:01:01.195  6146  6146 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
-12-17 07:01:01.196  6146  6146 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
-12-17 07:01:01.210  6146  6146 W app_process: Unexpected CPU variant for x86: x86_64.
-12-17 07:01:01.210  6146  6146 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-17 07:01:01.212   521  2678 I ImeTracker: com.google.android.apps.nexuslauncher:fc621134: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-12-17 07:01:01.212   521  2678 I ImeTracker: com.google.android.apps.nexuslauncher:fc621134: onCancelled at PHASE_SERVER_SHOULD_HIDE
-12-17 07:01:01.266  5810  5810 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@b141c67
-12-17 07:01:01.273  1527  1527 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
-12-17 07:01:01.273   521  2125 W InputManager-JNI: Input channel object '3acd3f9 com.edjo.reminder.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
-12-17 07:01:01.273  1527  1527 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
-12-17 07:01:01.276  1527  1527 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
-12-17 07:01:01.276  1527  1527 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
-12-17 07:01:01.280  1527  1527 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
-12-17 07:01:01.280  6146  6146 W libc    : Access denied finding property "ro.product.name_for_attestation"
-12-17 07:01:01.281  6146  6146 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-12-17 07:01:01.281  6146  6146 W libc    : Access denied finding property "ro.product.model_for_attestation"
-12-17 07:01:01.283  6146  6146 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
-12-17 07:01:01.273  6146  6146 W main    : type=1400 audit(0.0:138): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-17 07:01:01.277  6146  6146 W main    : type=1400 audit(0.0:139): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-17 07:01:01.281  6146  6146 W main    : type=1400 audit(0.0:140): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-17 07:01:01.309  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=151302000000, downTime=151302000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 07:01:01.313  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=151302000000, downTime=151302000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 07:01:01.314  1078  1078 D TaplTarget: Opening options popup on key up
-12-17 07:01:01.315  6146  6146 D AndroidRuntime: Shutting down VM
-12-17 07:01:01.336   835   876 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@57f896d
-12-17 07:01:01.338   521  1742 W InputManager-JNI: Input channel object 'e77966 Splash Screen com.edjo.reminder.test (client)' was disposed without first being removed with the input manager!
-12-17 07:01:01.339   835   835 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 07:01:01.451   835   888 D EGL_emulation: app_time_stats: avg=1094.68ms min=1094.68ms max=1094.68ms count=1
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil:  query= size=15
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=chevrolet chevelle,group_id=web136200,response_id=82aa7714-7a0b-4a36-809c-94dc8ec5fcba,support_query_builder=false,} searchAction=chevrolet chevelle searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 5e9b8e8c-3964-4f31-b5dc-cc938ce029e3
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=wyatt hoffman padres retirement,group_id=web136200,response_id=82aa7714-7a0b-4a36-809c-94dc8ec5fcba,support_query_builder=false,} searchAction=wyatt hoffman padres retirement searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 5b7a7255-3c52-46d2-97f8-e2838e26c507
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nissan skyline gtr,group_id=web136200,response_id=82aa7714-7a0b-4a36-809c-94dc8ec5fcba,support_query_builder=false,} searchAction=nissan skyline gtr searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 326c6a39-12b1-47ad-87a8-c98c4365c6a5
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=aidan kearney turtleboy,group_id=web136200,response_id=82aa7714-7a0b-4a36-809c-94dc8ec5fcba,support_query_builder=false,} searchAction=aidan kearney turtleboy searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 27cdd511-de88-4097-a2f4-3a0648498db0
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=gta6 dlc,group_id=web136200,response_id=82aa7714-7a0b-4a36-809c-94dc8ec5fcba,support_query_builder=false,} searchAction=gta6 dlc searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 68e6f200-2e25-43c8-800c-aa5d4ab3803f
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=cricket ipl auction,group_id=web136200,response_id=82aa7714-7a0b-4a36-809c-94dc8ec5fcba,support_query_builder=false,} searchAction=cricket ipl auction searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 69039202-1426-45eb-8f85-e8cebc4415e2
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=anthony ha chef,group_id=web136200,response_id=82aa7714-7a0b-4a36-809c-94dc8ec5fcba,support_query_builder=false,} searchAction=anthony ha chef searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 449fe625-64f6-49c7-833f-6e693d30caad
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=apple iphone settlement claim,group_id=web136200,response_id=82aa7714-7a0b-4a36-809c-94dc8ec5fcba,support_query_builder=false,} searchAction=apple iphone settlement claim searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 6a4b99c3-5f2e-4218-becd-2bc8e40d2c3e
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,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
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nyt strands hints,group_id=web136200,response_id=82aa7714-7a0b-4a36-809c-94dc8ec5fcba,support_query_builder=false,} searchAction=nyt strands hints searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 95c4cfcf-cb82-4dbc-ace5-7eabec8c81f6
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=denver nuggets trade aaron gordon,group_id=web136200,response_id=82aa7714-7a0b-4a36-809c-94dc8ec5fcba,support_query_builder=false,} searchAction=denver nuggets trade aaron gordon searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 2ecac796-9fc9-4b06-8cc8-3729c50d3f3f
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=mike nesmith arrangement copied,group_id=web136200,response_id=82aa7714-7a0b-4a36-809c-94dc8ec5fcba,support_query_builder=false,} searchAction=mike nesmith arrangement copied searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 495ba6ad-11fe-42ee-baa3-508b4b750bab
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=costco upcoming warehouse locations,group_id=web136200,response_id=82aa7714-7a0b-4a36-809c-94dc8ec5fcba,support_query_builder=false,} searchAction=costco upcoming warehouse locations searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: dd2a4ce6-8096-4310-a88d-7c66abcf8ae4
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=permanent daylight savings,group_id=web136200,response_id=82aa7714-7a0b-4a36-809c-94dc8ec5fcba,support_query_builder=false,} searchAction=permanent daylight savings searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: c1caec2c-7b7c-4cbc-bf8c-9fa4e306e6c6
-12-17 07:01:01.481  1078  1078 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=weather forecast snow storm,group_id=web136200,response_id=82aa7714-7a0b-4a36-809c-94dc8ec5fcba,support_query_builder=false,} searchAction=weather forecast snow storm searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 2bf421c7-11b6-4a5d-b568-3c8d25060e04
-12-17 07:01:01.578  5306  5358 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 07:01:01.612  5306  5358 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 07:01:01.689  5342  5349 I .gms.persistent: Compiler allocated 5018KB to compile void bwhy.C(java.util.Set, long, dmuh, dmui, java.util.List, java.util.LinkedHashMap, dzew, bwhx, boolean)
-12-17 07:01:01.787  5342  5404 E bwfc    : Phenotype API error. Event # edax@9e0afd26, EventCode: 5 [CONTEXT service_id=51 ]
-12-17 07:01:01.787  5342  5404 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.dtdi#com.google.android.gms(change count changed - expected 3  but was 1)
-12-17 07:01:01.787  5342  5404 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-17 07:01:01.787  5342  5404 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.787  5342  5404 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 07:01:01.787  5342  5404 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.787  5342  5404 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:01:01.787  5342  5404 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:01:01.787  5342  5404 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.787  5342  5404 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.787  5342  5404 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:01:01.787  5342  5404 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:01:01.787  5342  5404 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:01:01.787  5342  5404 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.787  5342  5404 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:01:01.788  5342  5404 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-17 07:01:01.788  5342  5404 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.dtdi#com.google.android.gms(change count changed - expected 3  but was 1), resolution=null}]
-12-17 07:01:01.788  5342  5404 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.788  5342  5404 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.788  5342  5404 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:01:01.788  5342  5404 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:01:01.788  5342  5404 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.788  5342  5404 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.788  5342  5404 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:01:01.788  5342  5404 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:01:01.788  5342  5404 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:01:01.788  5342  5404 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.788  5342  5404 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:01:01.789  5342  5386 E bwfc    : Phenotype API error. Event # edax@3b43278f, EventCode: 5 [CONTEXT service_id=51 ]
-12-17 07:01:01.789  5342  5386 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0)
-12-17 07:01:01.789  5342  5386 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-17 07:01:01.789  5342  5386 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.789  5342  5386 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 07:01:01.789  5342  5386 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.789  5342  5386 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:01:01.789  5342  5386 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:01:01.789  5342  5386 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.789  5342  5386 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.789  5342  5386 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:01:01.789  5342  5386 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:01:01.789  5342  5386 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:01:01.789  5342  5386 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.789  5342  5386 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:01:01.789  5342  5386 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-17 07:01:01.789  5342  5386 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0), resolution=null}]
-12-17 07:01:01.789  5342  5386 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.789  5342  5386 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.789  5342  5386 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:01:01.789  5342  5386 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:01:01.789  5342  5386 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.789  5342  5386 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.789  5342  5386 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:01:01.789  5342  5386 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:01:01.789  5342  5386 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:01:01.789  5342  5386 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.789  5342  5386 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:01:01.790  5342  5386 E bwfc    : Phenotype API error. Event # edax@49df1324, EventCode: 5 [CONTEXT service_id=51 ]
-12-17 07:01:01.790  5342  5386 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.maps#com.google.android.gms(change count changed - expected 5  but was 1)
-12-17 07:01:01.790  5342  5386 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-17 07:01:01.790  5342  5386 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.790  5342  5386 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 07:01:01.790  5342  5386 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.790  5342  5386 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:01:01.790  5342  5386 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:01:01.790  5342  5386 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.790  5342  5386 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.790  5342  5386 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:01:01.790  5342  5386 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:01:01.790  5342  5386 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:01:01.790  5342  5386 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.790  5342  5386 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:01:01.790  5385  5483 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.magictether, triggering flag update. Experiments may be delayed til next app start.
-12-17 07:01:01.791  5342  5386 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-17 07:01:01.791  5342  5386 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.maps#com.google.android.gms(change count changed - expected 5  but was 1), resolution=null}]
-12-17 07:01:01.791  5342  5386 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.791  5342  5386 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.791  5342  5386 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:01:01.791  5342  5386 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:01:01.791  5342  5386 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.791  5342  5386 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.791  5342  5386 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:01:01.791  5342  5386 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:01:01.791  5342  5386 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:01:01.791  5342  5386 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.791  5342  5386 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:01:01.791  5385  5483 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.dtdi#com.google.android.gms, triggering flag update. Experiments may be delayed til next app start.
-12-17 07:01:01.791  5385  5483 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.maps#com.google.android.gms, triggering flag update. Experiments may be delayed til next app start.
-12-17 07:01:01.792  5342  5386 E bwfc    : Phenotype API error. Event # edax@5f9e907e, EventCode: 5 [CONTEXT service_id=51 ]
-12-17 07:01:01.792  5342  5386 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0)
-12-17 07:01:01.792  5342  5386 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-17 07:01:01.792  5342  5386 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.792  5342  5386 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 07:01:01.792  5342  5386 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.792  5342  5386 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:01:01.792  5342  5386 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:01:01.792  5342  5386 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.792  5342  5386 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.792  5342  5386 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:01:01.792  5342  5386 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:01:01.792  5342  5386 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:01:01.792  5342  5386 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.792  5342  5386 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:01:01.793  5342  5386 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-17 07:01:01.793  5342  5386 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0), resolution=null}]
-12-17 07:01:01.793  5342  5386 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.793  5342  5386 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.793  5342  5386 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:01:01.793  5342  5386 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:01:01.793  5342  5386 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.793  5342  5386 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.793  5342  5386 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:01:01.793  5342  5386 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:01:01.793  5342  5386 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:01:01.793  5342  5386 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.793  5342  5386 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:01:01.794  5342  5758 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.magictether, triggering flag update. Experiments may be delayed til next app start.
-12-17 07:01:01.809  5342  5386 E bwfc    : Phenotype API error. Event # edax@487a8da0, EventCode: 5 [CONTEXT service_id=51 ]
-12-17 07:01:01.809  5342  5386 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.personalsafety(change count changed - expected 1  but was 0)
-12-17 07:01:01.809  5342  5386 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-17 07:01:01.809  5342  5386 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.809  5342  5386 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 07:01:01.809  5342  5386 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.809  5342  5386 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:01:01.809  5342  5386 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:01:01.809  5342  5386 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.809  5342  5386 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.809  5342  5386 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:01:01.809  5342  5386 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:01:01.809  5342  5386 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:01:01.809  5342  5386 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.809  5342  5386 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:01:01.811  5342  5386 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-17 07:01:01.811  5342  5386 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.personalsafety(change count changed - expected 1  but was 0), resolution=null}]
-12-17 07:01:01.811  5342  5386 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.811  5342  5386 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.811  5342  5386 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:01:01.811  5342  5386 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:01:01.811  5342  5386 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.811  5342  5386 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.811  5342  5386 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:01:01.811  5342  5386 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:01:01.811  5342  5386 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:01:01.811  5342  5386 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.811  5342  5386 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:01:01.811  5342  5404 E bwfc    : Phenotype API error. Event # edax@a17657c4, EventCode: 5 [CONTEXT service_id=51 ]
-12-17 07:01:01.811  5342  5404 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.phonesky_recovery(change count changed - expected 1  but was 0)
-12-17 07:01:01.811  5342  5404 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-17 07:01:01.811  5342  5404 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.811  5342  5404 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 07:01:01.811  5342  5404 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.811  5342  5404 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:01:01.811  5342  5404 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:01:01.811  5342  5404 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.811  5342  5404 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.811  5342  5404 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:01:01.811  5342  5404 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:01:01.811  5342  5404 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:01:01.811  5342  5404 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.811  5342  5404 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:01:01.812  5385  5505 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
-12-17 07:01:01.812  5385  5505 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
-12-17 07:01:01.812  5385  5483 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.personalsafety, triggering flag update. Experiments may be delayed til next app start.
-12-17 07:01:01.813  5342  5404 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-17 07:01:01.813  5342  5404 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.phonesky_recovery(change count changed - expected 1  but was 0), resolution=null}]
-12-17 07:01:01.813  5342  5404 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.813  5342  5404 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.813  5342  5404 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:01:01.813  5342  5404 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:01:01.813  5342  5404 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.813  5342  5404 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.813  5342  5404 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:01:01.813  5342  5404 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:01:01.813  5342  5404 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:01:01.813  5342  5404 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.813  5342  5404 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:01:01.814  5385  5483 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.phonesky_recovery, triggering flag update. Experiments may be delayed til next app start.
-12-17 07:01:01.815  5342  5404 E bwfc    : Phenotype API error. Event # edax@8f72f8de, EventCode: 5 [CONTEXT service_id=51 ]
-12-17 07:01:01.815  5342  5404 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.vision(change count changed - expected 1  but was 0)
-12-17 07:01:01.815  5342  5404 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-17 07:01:01.815  5342  5404 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.815  5342  5404 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 07:01:01.815  5342  5404 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.815  5342  5404 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:01:01.815  5342  5404 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:01:01.815  5342  5404 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.815  5342  5404 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.815  5342  5404 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:01:01.815  5342  5404 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:01:01.815  5342  5404 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:01:01.815  5342  5404 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.815  5342  5404 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:01:01.816  5385  5505 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
-12-17 07:01:01.817  5342  5404 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-17 07:01:01.817  5342  5404 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.vision(change count changed - expected 1  but was 0), resolution=null}]
-12-17 07:01:01.817  5342  5404 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.817  5342  5404 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.817  5342  5404 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:01:01.817  5342  5404 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:01:01.817  5342  5404 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:01:01.817  5342  5404 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:01:01.817  5342  5404 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:01:01.817  5342  5404 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:01:01.817  5342  5404 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:01:01.817  5342  5404 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:01:01.817  5342  5404 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:01:01.817  5385  5505 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
-12-17 07:01:01.818  5385  5483 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.vision, triggering flag update. Experiments may be delayed til next app start.
-12-17 07:01:01.819  5385  5922 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
-12-17 07:01:01.820  5385  6207 I MdiSyncModule: flag handling is skipping irrelevant intent.
-12-17 07:01:01.821  5385  6207 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
-12-17 07:01:01.821  5385  6207 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.platformconfigurator [CONTEXT service_id=340 ]
-12-17 07:01:01.823  5385  6210 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
-12-17 07:01:01.825  5385  5922 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
-12-17 07:01:01.826  5385  5922 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
-12-17 07:01:01.826  5385  5922 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
-12-17 07:01:01.827  5342  5750 W CCTFlatFileLogStore: Excessive logging: 32 events, 128792 bytes from log source PHENOTYPE last 17s
-12-17 07:01:01.862   521   521 D FlashNotifController: requestStartFlashNotification
-12-17 07:01:01.862   521   521 I FlashNotifController: startFlashNotification: type=1, tag=android
-12-17 07:01:01.862   521   521 D FlashNotifController: Flash notification is disabled
-12-17 07:01:01.864  5306  5358 I TestRunner: finished: thePaymentNotificationCarriesEdjosMarkAndCyan(com.edjo.reminder.DeviceScreensTest)
+12-17 07:22:36.806  5350  5376 I TestRunner: started: thePaymentNotificationCarriesEdjosMarkAndCyan(com.edjo.reminder.DeviceScreensTest)
+12-17 07:22:36.806   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-17 07:22:36.835  1014  1328 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-17 07:22:36.835  1014  1328 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 2
+12-17 07:22:36.835  1014  1328 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 2
+12-17 07:22:36.864   518  1735 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-17 07:22:36.865  1094  2187 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=17, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@a08b257
+12-17 07:22:36.979   518   617 W InputDispatcher: Waiting because no window has focus but ActivityRecord{d23b99a u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} may eventually add a window when it finishes starting up. Will wait for 5000ms
+12-17 07:22:36.985  1867  1867 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-17 07:22:37.020  1867  2451 I A       : group apa_head_suggest not present without account in *
+12-17 07:22:37.021  1867  2452 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.039S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT1M58.08S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT47.581S (THIRTY_SECONDS_TO_ONE_MINUTE))
+12-17 07:22:37.022  1867  2452 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
+12-17 07:22:37.084  1672  2005 I AiAiEcho: Predicting[0]:
+12-17 07:22:37.085  1672  2005 I AiAiEcho: EchoTargets:
+12-17 07:22:37.085  1672  2005 I AiAiEcho: Filtered by AiAi flag check:
+12-17 07:22:37.087  6089  6089 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 07:22:37.088  1672  2005 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-17 07:22:37.092  1672  2005 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 07:22:37.097  5780  5780 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.usagereporting.service.START pkg=com.google.android.gms }
+12-17 07:22:37.102  6089  6089 I AndroidRuntime: Using default boot image
+12-17 07:22:37.102  6089  6089 I AndroidRuntime: Leaving lock profiling enabled
+12-17 07:22:37.104  6089  6089 I app_process: Core platform API reporting enabled, enforcing=false
+12-17 07:22:37.104  6089  6089 I app_process: Using CollectorTypeCC GC.
+12-17 07:22:37.111  5780  5780 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START pkg=com.google.android.gms }
+12-17 07:22:37.116  5780  5780 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.account.data.service.START pkg=com.google.android.gms }
+12-17 07:22:37.138  5863  5863 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.constellation.service.START pkg=com.google.android.gms }
+12-17 07:22:37.185  5780  5780 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.cast.service.BIND_CAST_DEVICE_CONTROLLER_SERVICE pkg=com.google.android.gms }
+12-17 07:22:37.186  5780  5780 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.semanticlocation.service.START_ODLH pkg=com.google.android.gms }
+12-17 07:22:37.231  6089  6089 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-17 07:22:37.250  6089  6089 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-17 07:22:37.250  6089  6089 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+12-17 07:22:37.252  5863  5863 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mobstore.service.START pkg=com.google.android.gms }
+12-17 07:22:37.252  5863  5863 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.languageprofile.service.START pkg=com.google.android.gms }
+12-17 07:22:37.253  5863  5863 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-17 07:22:37.253  5863  5863 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.wallet.service.BIND pkg=com.google.android.gms }
+12-17 07:22:37.262  6089  6089 W app_process: Unexpected CPU variant for x86: x86_64.
+12-17 07:22:37.262  6089  6089 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-17 07:22:37.289  1867  2609 I A       : Using proto config with mendel
+12-17 07:22:37.290  1867  2609 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-17 07:22:37.303  6089  6089 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-17 07:22:37.303  6089  6089 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-17 07:22:37.303  6089  6089 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-17 07:22:37.305  6089  6089 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
+12-17 07:22:37.307  6089  6089 D AndroidRuntime: Shutting down VM
+12-17 07:22:37.295  6089  6089 W main    : type=1400 audit(0.0:134): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 07:22:37.311  6089  6130 W app_process: Thread attaching while runtime is shutting down: binder:6089_1
+12-17 07:22:37.316  6089  6130 I AndroidRuntime: NOTE: attach of thread 'binder:6089_1' failed
+12-17 07:22:37.303  6089  6089 W main    : type=1400 audit(0.0:135): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 07:22:37.303  6089  6089 W main    : type=1400 audit(0.0:136): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 07:22:37.353   828   880 D EGL_emulation: app_time_stats: avg=347.99ms min=28.82ms max=830.09ms count=5
+12-17 07:22:37.354   518   538 W system_server: Long monitor contention with owner android.anim (539) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=1 in void com.android.server.wm.WindowManagerService$H.handleMessage(android.os.Message) for 300ms
+12-17 07:22:37.356   518   896 W system_server: Long monitor contention with owner android.anim (539) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=2 in void com.android.server.wm.ActivityClientController.activityResumed(android.os.IBinder, boolean) for 435ms
+12-17 07:22:37.357   518   589 W system_server: Long monitor contention with owner android.anim (539) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=3 in void com.android.server.wm.WindowManagerService.reportSystemGestureExclusionChanged(com.android.server.wm.Session, android.view.IWindow, java.util.List) for 246ms
+12-17 07:22:37.359   518   931 W system_server: Long monitor contention with owner android.anim (539) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=4 in int com.android.server.wm.WindowManagerService$LocalService.getDisplayIdForWindow(android.os.IBinder) for 248ms
+12-17 07:22:37.395  4313  4400 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-17 07:22:37.444  5780  5780 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START pkg=com.google.android.gms }
+12-17 07:22:37.462  1867  2609 I A       : Using proto config with mendel
+12-17 07:22:37.473  5350  5376 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 07:22:37.535  5350  5376 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 07:22:37.566   828   869 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@f4501d0
+12-17 07:22:37.577   518   589 W InputManager-JNI: Input channel object 'cf3d581 Splash Screen com.edjo.reminder.test (client)' was disposed without first being removed with the input manager!
+12-17 07:22:37.645  5350  5376 I TestRunner: finished: thePaymentNotificationCarriesEdjosMarkAndCyan(com.edjo.reminder.DeviceScreensTest)

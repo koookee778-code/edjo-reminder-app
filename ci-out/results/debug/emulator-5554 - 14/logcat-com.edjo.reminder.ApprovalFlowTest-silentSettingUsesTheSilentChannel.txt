@@ -1,238 +1,39 @@
-12-17 07:00:40.673  5306  5358 I TestRunner: started: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)
-12-17 07:00:40.676  5306  5358 I UiAutomation: Initialized for user 0 on display 0
-12-17 07:00:40.679  5385  5385 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
-12-17 07:00:40.689  1617  3529 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
-12-17 07:00:40.695  1617  2063 I AiAiEcho: Predicting[0]:
-12-17 07:00:40.695  1617  2063 I AiAiEcho: EchoTargets:
-12-17 07:00:40.695  1617  2063 I AiAiEcho: Filtered by AiAi flag check:
-12-17 07:00:40.696  1617  2063 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
-12-17 07:00:40.697  5306  5424 V UiAutomation: Init UiAutomation@e6c7fe4[id=1, displayId=0, flags=0]
-12-17 07:00:40.698  1747  2120 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
-12-17 07:00:40.698  1747  2120 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
-12-17 07:00:40.701  1620  1704 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
-12-17 07:00:40.705  1617  2063 I AiAiEcho: Predicting[0]:
-12-17 07:00:40.706  1620  1704 I A       : [Memory] eligibility: StashEligibility{4}
-12-17 07:00:40.706  1620  2066 I A       : Unsubscribed to apa or classic variant change.
-12-17 07:00:40.707  1617  2063 I AiAiEcho: EchoTargets:
-12-17 07:00:40.707  1617  2063 I AiAiEcho: Filtered by AiAi flag check:
-12-17 07:00:40.707  1617  2063 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
-12-17 07:00:40.711  1617  2063 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
-12-17 07:00:40.712  1617  2063 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
-12-17 07:00:40.716   835   835 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
-12-17 07:00:40.720  5385  5406 I PeopleGalProvider: Gal directories started.
-12-17 07:00:40.720  5385  5385 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10132; state: ENABLED
-12-17 07:00:40.721  5385  5385 I GmsApplication: [gms_startup_benchmark] Static start time (ms): 130849, Startup latency (ms): 80, Is system user: true
-12-17 07:00:40.721  5385  5385 I cuir    : Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
-12-17 07:00:40.722  5342  5423 D CompatibilityChangeReporter: Compat change id reported: 263076149; UID 10132; state: DISABLED
-12-17 07:00:40.723  5385  5436 I Watchcat: Started
-12-17 07:00:40.723  5385  5436 I GMS_MM_Logger: Start time: 73391
-12-17 07:00:40.723  5385  5436 I GMS_MM_Logger: Started.
-12-17 07:00:40.729  5385  5406 I PeopleGalProvider: Method 1 completed.
-12-17 07:00:40.729  5385  5406 I PeopleGalProvider: Method 1 finished successfully.
-12-17 07:00:40.793  5342  5342 I AlarmManager: set [name: SystemMemoryCache type: 2 triggerAtMillis: 315360131002 windowMillis: -1 intervalMillis: 0]
-12-17 07:00:40.820   521   538 I ServiceWatcher: [HardwareActivityRecognitionProxy] connected to {com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService}
-12-17 07:00:40.831  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=131030000000, downTime=131030000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 07:00:40.832  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=131030000000, downTime=131030000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 07:00:40.832  1078  1078 D TaplTarget: Opening options popup on key up
-12-17 07:00:40.843   835   835 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 07:00:40.862  5342  5342 I AlarmManager: set [name: SystemMemoryCache type: 2 triggerAtMillis: 315360131071 windowMillis: -1 intervalMillis: 0]
-12-17 07:00:40.864  5342  5342 I AlarmManager: set [name: SystemMemoryCache type: 2 triggerAtMillis: 315360131072 windowMillis: -1 intervalMillis: 0]
-12-17 07:00:40.864  5342  5342 I AlarmManager: set [name: SystemMemoryCache type: 2 triggerAtMillis: 315360131073 windowMillis: -1 intervalMillis: 0]
-12-17 07:00:40.885  5342  5404 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-17 07:00:40.894  5385  5385 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
-12-17 07:00:40.894  5385  5385 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
-12-17 07:00:40.904  5385  5460 I Icing   : Storage manager: low false usage 1.58MB avail 4.81GB capacity 5.80GB
-12-17 07:00:40.920  5342  5404 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-17 07:00:40.921  5342  5404 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-17 07:00:40.926  5342  5342 W SystemServiceRegistry: No service published for: contexthub
-12-17 07:00:40.936   521   538 I ServiceWatcher: [network] connected to {com.google.android.gms/com.google.android.location.network.NetworkLocationService}
-12-17 07:00:40.938  5385  5385 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.languageprofile.service.START pkg=com.google.android.gms }
-12-17 07:00:40.938  5385  5385 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.languageprofile.service.START pkg=com.google.android.gms }
-12-17 07:00:40.940   521   910 I LocationManagerService: network provider loaded extra attribution tags: [activity_recognition_provider, awareness_provider, current_semantic_location, fused_location_provider, geofencer_provider, network_location_calibration, network_location_provider, wearable_flp_shim]
-12-17 07:00:40.944  5342  5342 W SystemServiceRegistry: No service published for: persistent_data_block
-12-17 07:00:40.956  5385  5385 D BoundBrokerSvc: onBind: Intent { act=com.google.android.mobstore.service.START pkg=com.google.android.gms }
-12-17 07:00:40.957  5385  5385 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.mobstore.service.START pkg=com.google.android.gms }
-12-17 07:00:40.966  5385  5385 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.wallet.service.BIND pkg=com.google.android.gms }
-12-17 07:00:40.966  5385  5385 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.wallet.service.BIND pkg=com.google.android.gms }
-12-17 07:00:40.983  5342  5355 E AuthPII : [GoogleAccountDataServiceImpl] getToken() -> BAD_AUTHENTICATION. App: com.google.android.gms, Service: oauth2:https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/account.capabilities https://www.googleapis.com/auth/account.service_flags
-12-17 07:00:40.983  5342  5355 E AuthPII : abcp: Long live credential not available.
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at mbt.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at mca.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at lzx.m(:com.google.android.gms@231818047@23.18.18 (190800-535401451):48)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at lyz.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at lze.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at mcs.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at mcs.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at lye.hasFeatures(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at android.accounts.AbstractAccountAuthenticator$Transport.hasFeatures(AbstractAccountAuthenticator.java:324)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:299)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at android.os.Binder.transact(Binder.java:1183)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at aumo.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at android.os.Binder.transact(Binder.java:1183)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at aoey.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at android.os.Binder.execTransactInternal(Binder.java:1344)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at android.os.Binder.execTransact(Binder.java:1275)
-12-17 07:00:40.983  5342  5355 E AuthPII : Message is Long live credential not available.
-12-17 07:00:40.983  5342  5355 E AuthPII : abcp: Long live credential not available.
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at mbt.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at mca.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at lzx.m(:com.google.android.gms@231818047@23.18.18 (190800-535401451):48)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at lyz.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at lze.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at mcs.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at mcs.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at lye.hasFeatures(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at android.accounts.AbstractAccountAuthenticator$Transport.hasFeatures(AbstractAccountAuthenticator.java:324)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:299)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at android.os.Binder.transact(Binder.java:1183)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at aumo.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at android.os.Binder.transact(Binder.java:1183)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at aoey.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at android.os.Binder.execTransactInternal(Binder.java:1344)
-12-17 07:00:40.983  5342  5355 E AuthPII : 	at android.os.Binder.execTransact(Binder.java:1275)
-12-17 07:00:40.987  5342  5355 W Auth    : [AccountStateSyncher] Unable to look up account state from server: couldn't fetch accessToken [CONTEXT service_id=153 ]
-12-17 07:00:40.987  5342  5355 W Auth    : [GaiaServicesFlagManager] Services not available! [CONTEXT service_id=153 ]
-12-17 07:00:40.995  5385  5460 I native  : I0000 00:00:1797490840.995180    5460 permission-checker.cc:82] Creating PermissionChecker based on ACL with config_version 1 having 12 permissions defined.
-12-17 07:00:40.996  5385  5460 W native  : W0000 00:00:1797490840.996190    5460 words-map.cc:36] INVALID_ARGUMENT: Empty URI
-12-17 07:00:40.996  5385  5460 W native  : W0000 00:00:1797490840.996266    5460 words-map.cc:40] WordsMap was not properly initialized
-12-17 07:00:41.013  5342  5342 I AlarmManager: set [name: SystemMemoryCache type: 2 triggerAtMillis: 315360131221 windowMillis: -1 intervalMillis: 0]
-12-17 07:00:41.017  5385  5385 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.checkin.START pkg=com.google.android.gms }
-12-17 07:00:41.017  5385  5385 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.checkin.START pkg=com.google.android.gms }
-12-17 07:00:41.017  5342  5342 W SystemServiceRegistry: No service published for: contexthub
-12-17 07:00:41.026  5385  5460 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
-12-17 07:00:41.055   521   609 I RoleService: Granting default roles...
-12-17 07:00:41.059   848  4839 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-17 07:00:41.060   848  4839 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
-12-17 07:00:41.060   848  4839 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-17 07:00:41.061   848  4839 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
-12-17 07:00:41.081  5385  5482 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=AppsCorpus serviceId=36
-12-17 07:00:41.081  5385  5483 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=AppsCorpus serviceId=32
-12-17 07:00:41.088  5342  5459 D CompatibilityChangeReporter: Compat change id reported: 150935354; UID 10132; state: ENABLED
-12-17 07:00:41.090  5342  5459 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
-12-17 07:00:41.092  5342  5459 W SystemServiceRegistry: No service published for: wifirtt
-12-17 07:00:41.098  5342  5459 D CompatibilityChangeReporter: Compat change id reported: 289878283; UID 10132; state: DISABLED
-12-17 07:00:41.099  5385  5477 I Icing   : Using regular flags by method 2
-12-17 07:00:41.101  5385  5460 I Icing   : Internal init done: storage state 0
-12-17 07:00:41.103  5342  5459 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
-12-17 07:00:41.105  5342  5459 W SystemServiceRegistry: No service published for: wifirtt
-12-17 07:00:41.117  5385  5460 I Icing   : Post-init done
-12-17 07:00:41.119  5342  5342 I AlarmManager: set [name: SystemMemoryCache type: 2 triggerAtMillis: 315360131327 windowMillis: -1 intervalMillis: 0]
-12-17 07:00:41.122  5342  5342 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
-12-17 07:00:41.124   521   538 I ServiceWatcher: [GeofenceProxy] connected to {com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService}
-12-17 07:00:41.127   521   538 I ServiceWatcher: [fused] connected to {com.google.android.gms/com.google.android.location.fused.FusedLocationService}
-12-17 07:00:41.128   521   535 I LocationManagerService: fused provider loaded extra attribution tags: [activity_recognition_provider, awareness_provider, current_semantic_location, fused_location_provider, geofencer_provider, network_location_calibration, network_location_provider, wearable_flp_shim]
-12-17 07:00:41.148   335  5510 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10132 0}
-12-17 07:00:41.148   335  5511 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
-12-17 07:00:41.149   335  5511 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x799edc204310
-12-17 07:00:41.149   335  5511 I resolv  : doQuery: rcode=0, ancount=8, return value=260
-12-17 07:00:41.151   335  5512 I resolv  : res_nmkquery: (QUERY, IN, A)
-12-17 07:00:41.151   335  5512 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x799f9c201010
-12-17 07:00:41.151   335  5512 I resolv  : doQuery: rcode=0, ancount=8, return value=164
-12-17 07:00:41.160  5342  5342 W ctxmgr  : [ContextManagerPersistentService]Received null intent [CONTEXT service_id=47 ]
-12-17 07:00:41.162  5385  5496 D TrafficStats: tagSocket(119) with statsTag=0x30001803, statsUid=-1
-12-17 07:00:41.162   335   369 E BpfHandler: Unsupported protocol: 1
-12-17 07:00:41.163  5385  5496 I TrafficStats: tagSocketFd(119, 805312515, -1) failed with errno-93
-12-17 07:00:41.188  5342  5400 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10132; state: DISABLED
-12-17 07:00:41.188  4244  4244 I ChimeraModuleLdr: Module config changed, forcing restart due to module com.google.android.gms.core_download
-12-17 07:00:41.188  4244  4244 I Process : Sending signal. PID: 4244 SIG: 9
-12-17 07:00:41.201  5342  5400 I AlarmManager: set [name: SystemMemoryCache type: 2 triggerAtMillis: 315360131410 windowMillis: -1 intervalMillis: 0]
-12-17 07:00:41.214  5342  5342 W .gms.persistent: Accessing hidden method Landroid/net/ConnectivityManager;->isNetworkTypeMobile(I)Z (max-target-p, reflection, denied)
-12-17 07:00:41.215  5342  5342 W .gms.persistent: Accessing hidden method Landroid/os/PowerManager;->isLightDeviceIdleMode()Z (max-target-s, reflection, denied)
-12-17 07:00:41.218  5385  5519 I Icing   : Query from package: com.google.android.gms, component: AppsCorpus, restrict package: com.google.android.gms, start: 0, num: 100
-12-17 07:00:41.240   336   336 I Zygote  : Process 4244 exited due to signal 9 (Killed)
-12-17 07:00:41.242   521   550 I libprocessgroup: Successfully killed process cgroup uid 10132 pid 4244 in 0ms
-12-17 07:00:41.242   521   761 D ConnectivityService: NetReassign [no changes] [c 1] [a 0] [i 1]
-12-17 07:00:41.254  5385  5508 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): com.google.android.gms.chimera.container.CONTAINER_UPDATED
-12-17 07:00:41.259  5385  5508 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
-12-17 07:00:41.260  5385  5508 I BlockstoreModuleInit: Container update. Module updated: true [CONTEXT service_id=258 ]
-12-17 07:00:41.268  5385  5478 I BlockstoreModuleInit: scheduleOneOffTaskIfAlreadyScheduled finished [CONTEXT service_id=258 ]
-12-17 07:00:41.269  5385  5507 V Backup  : [CustomDownloadSchedulingIO] Received Action: com.google.android.gms.chimera.container.CONTAINER_UPDATED
-12-17 07:00:41.269  5385  5507 V Backup  : [CustomDownloadSchedulingIO] listenToSetupWizardFinishedBroadcast or customBackupDownloadEnableSuwTriggerWithGmsUpdateCheck flag on
-12-17 07:00:41.270  5385  5507 V Backup  : [CustomDownloadSchedulingIO] Flag to run custom backup downloads is off.
-12-17 07:00:41.271  5385  5509 V Backup  : [ShowPhotosNotifIO] Flag not enabled; returning.
-12-17 07:00:41.272  5306  5358 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 07:00:41.274  5385  5509 V Backup  : [GsfHelper] backup_enabled:com.android.calllogbackup : fetched from GSF: 0
-12-17 07:00:41.274  5385  5509 V Backup  : [GsfHelper] user_full_data_backup_aware : fetched from GSF: 0
-12-17 07:00:41.274  5385  5509 I Backup  : [CallLogFlagSetter] Whitelisted for call log backup, but not enabling because user_full_data_backup_aware not set.
-12-17 07:00:41.276  5385  5497 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: maps_core:-1, mlkit.barcode.ui:0, tflite_dynamite:-1, vision.ocr:-1, mlkit.ocr.common:1
-12-17 07:00:41.277  5385  5508 V Backup  : [G1ModuleInitIntentOperation] Running restore operation is disabled by flag
-12-17 07:00:41.311  5385  5526 I BlockstoreModuleInit: cloudRestoreSourceId cleared [CONTEXT service_id=258 ]
-12-17 07:00:41.318  5385  5507 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.chimera.container.CONTAINER_UPDATED pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService }. [CONTEXT service_id=80 ]
-12-17 07:00:41.325  5385  5508 I AppDoctorManager: Updating appdoctor Uri Permissions. [CONTEXT service_id=256 ]
-12-17 07:00:41.327  5385  5497 W ConfigFileUtils: Failed to read asset ChimeraModuleSetList.pb: java.io.FileNotFoundException: ChimeraModuleSetList.pb
-12-17 07:00:41.330  5342  5400 I NetworkScheduler: Using standalone scheduling engine [CONTEXT service_id=218 ]
-12-17 07:00:41.334   335  5545 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10132 0}
-12-17 07:00:41.338   335  5546 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
-12-17 07:00:41.338   335  5547 I resolv  : res_nmkquery: (QUERY, IN, A)
-12-17 07:00:41.351  5342  5342 I Thunderbird: starting outgoing sms listener [CONTEXT service_id=226 ]
-12-17 07:00:41.356   335  5547 I resolv  : res_nsend: used send_dg 175 terrno: 0
-12-17 07:00:41.356   335  5547 I resolv  : doQuery: rcode=0, ancount=8, return value=175
-12-17 07:00:41.358  5385  5385 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-17 07:00:41.358  5385  5385 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-17 07:00:41.360   335  5546 I resolv  : res_nsend: used send_dg 271 terrno: 0
-12-17 07:00:41.360   335  5546 I resolv  : doQuery: rcode=0, ancount=8, return value=271
-12-17 07:00:41.366  5385  5519 D TrafficStats: tagSocket(133) with statsTag=0x107, statsUid=-1
-12-17 07:00:41.368   335  5548 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10132 0}
-12-17 07:00:41.371   335  5553 I resolv  : res_nmkquery: (QUERY, IN, A)
-12-17 07:00:41.371   335  5553 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x799eec1ffdd0
-12-17 07:00:41.371   335  5553 I resolv  : doQuery: rcode=0, ancount=2, return value=79
-12-17 07:00:41.372  5342  5342 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.phenotype.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 07:00:41.372  5342  5342 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.phenotype.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 07:00:41.375   335  5552 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
-12-17 07:00:41.375   335  5552 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x799eec1ffc10
-12-17 07:00:41.375   335  5552 I resolv  : doQuery: rcode=0, ancount=2, return value=91
-12-17 07:00:41.382  5342  5342 D BoundBrokerSvc: onBind: Intent { act=com.google.android.contextmanager.service.ContextManagerService.START pkg=com.google.android.gms }
-12-17 07:00:41.384  5385  5385 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-17 07:00:41.387  5385  5385 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-17 07:00:41.387  5385  5385 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-17 07:00:41.389  5385  5385 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
-12-17 07:00:41.393  5342  5342 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.contextmanager.service.ContextManagerService.START pkg=com.google.android.gms }
-12-17 07:00:41.394  5342  5400 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
-12-17 07:00:41.397  5342  5400 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
-12-17 07:00:41.403  5342  5400 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
-12-17 07:00:41.404  5342  5342 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.cast.service.BIND_CAST_DEVICE_CONTROLLER_SERVICE pkg=com.google.android.gms }
-12-17 07:00:41.404  5342  5342 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.cast.service.BIND_CAST_DEVICE_CONTROLLER_SERVICE pkg=com.google.android.gms }
-12-17 07:00:41.412   521   761 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
-12-17 07:00:41.416  5342  5378 I CastDatabase: Opening the database
-12-17 07:00:41.424  5385  5497 I ChimeraConfigurator: Detected pending changes for urgent request: [maps_core, mlkit.barcode.ui, tflite_dynamite, vision.ocr, mlkit.ocr.common]. Pending module sets: container:2318189190800+mlkit.barcode.ui+mlkit.ocr.common+vision.barcode,maps_core:2643207015100800+maps_core,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
-12-17 07:00:41.433   521   538 I ServiceWatcher: [GeocoderProxy] chose new implementation 10132/com.google.android.gms/.location.geocode.GeocodeService@2
-12-17 07:00:41.433   521   538 I ServiceWatcher: [RealLocationTimeZoneProviderProxy] chose new implementation 10132/com.google.android.gms/.geotimezone.GeoTimeZoneService@1
-12-17 07:00:41.434   521   620 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
-12-17 07:00:41.436  1027  1027 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
-12-17 07:00:41.436  1027  1027 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
-12-17 07:00:41.433  1051  1051 D CarrierSvcBindHelper: onPackageModified: com.edjo.reminder
-12-17 07:00:41.437  1051  1051 D CarrierSvcBindHelper: No carrier app for: 0
-12-17 07:00:41.438   848   869 I PermissionControllerServiceImpl: Updating user sensitive for uid 10192
-12-17 07:00:41.440   835   887 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
-12-17 07:00:41.442   835   835 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
-12-17 07:00:41.446   835   887 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
-12-17 07:00:41.448  1051  1325 D ImsResolver: maybeAddedImsService, packageName: com.edjo.reminder
-12-17 07:00:41.449   835   887 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
-12-17 07:00:41.449   835   887 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
-12-17 07:00:41.450   835   887 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
-12-17 07:00:41.451   835   887 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
-12-17 07:00:41.451   835   887 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
-12-17 07:00:41.462  5385  5497 I DynamiteModule: Considering local module com.google.android.gms.cronet_dynamite:0 and remote module com.google.android.gms.cronet_dynamite:2411
-12-17 07:00:41.462  5385  5497 I DynamiteModule: Selected remote version of com.google.android.gms.cronet_dynamite, version >= 2411
-12-17 07:00:41.464  5342  5375 E bwfc    : Phenotype API error. Event # edax@db37cfe9, EventCode: 5 [CONTEXT service_id=51 ]
-12-17 07:00:41.464  5342  5375 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.trustlet_onbody(change count changed - expected 1  but was 0)
-12-17 07:00:41.464  5342  5375 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-17 07:00:41.464  5342  5375 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:00:41.464  5342  5375 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 07:00:41.464  5342  5375 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:00:41.464  5342  5375 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 07:00:41.464  5342  5375 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-17 07:00:41.464  5342  5375 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 07:00:41.464  5342  5375 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 07:00:41.464  5342  5375 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
-12-17 07:00:41.464  5342  5375 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 07:00:41.464  5342  5375 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 07:00:41.464  5342  5375 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 07:00:41.464  5342  5375 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-17 07:00:41.470  5385  5506 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.gms.phenotype, using defaults.
-12-17 07:00:41.475   835   887 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
-12-17 07:00:41.478  5342  5342 I CastSocket: Adding new CastClientAuthKeyManager. [CONTEXT service_id=161 ]
-12-17 07:00:41.483  5385  5497 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.dm': No such file or directory
-12-17 07:00:41.483  5342  5400 D TrafficStats: tagSocket(-1) with statsTag=0x30000407, statsUid=-1
-12-17 07:00:41.483  5342  5400 I TrafficStats: tagSocketFd(-1, 805307399, -1) failed with errno-9
-12-17 07:00:41.491  5306  5358 I TestRunner: finished: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)
+12-17 07:22:15.029  5350  5376 I TestRunner: started: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)
+12-17 07:22:15.033  5350  5376 I UiAutomation: Initialized for user 0 on display 0
+12-17 07:22:15.041  1094  1899 D EGL_emulation: app_time_stats: avg=455.61ms min=14.43ms max=1596.72ms count=4
+12-17 07:22:15.078   518   544 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-17 07:22:15.086   518   544 E system_server: No package ID 7f found for resource ID 0x7f150560.
+12-17 07:22:15.093   518   527 I system_server: Background young concurrent copying GC freed 1154588(24MB) AllocSpace objects, 12(240KB) LOS objects, 45% free, 28MB/52MB, paused 63us,42us total 101.527ms
+12-17 07:22:15.099  1672  1734 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 07:22:15.101  1672  2005 I AiAiEcho: Predicting[0]:
+12-17 07:22:15.101  1672  2005 I AiAiEcho: EchoTargets:
+12-17 07:22:15.101  1672  2005 I AiAiEcho: Filtered by AiAi flag check:
+12-17 07:22:15.102  1672  2005 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-17 07:22:15.102  1672  2005 I AiAiEcho: Predicting[0]:
+12-17 07:22:15.105  1672  2005 I AiAiEcho: EchoTargets:
+12-17 07:22:15.105  1672  2005 I AiAiEcho: Filtered by AiAi flag check:
+12-17 07:22:15.105  1672  2005 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-17 07:22:15.105  5350  5379 V UiAutomation: Init UiAutomation@8821fe9[id=1, displayId=0, flags=0]
+12-17 07:22:15.106  1672  2005 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 07:22:15.107  1672  2005 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 07:22:15.109  1867  2438 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-17 07:22:15.109  1867  2438 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+12-17 07:22:15.113  1685  2857 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+12-17 07:22:15.113  1685  2857 I A       : [Memory] eligibility: StashEligibility{4}
+12-17 07:22:15.115  1685  2172 I A       : Unsubscribed to apa or classic variant change.
+12-17 07:22:15.121   828   828 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 07:22:15.153  1672  1672 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.contacts.
+12-17 07:22:15.170  1672  2577 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
+12-17 07:22:15.171  1672  2577 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.contacts], userId:[0], reason:[package is updated.].
+12-17 07:22:15.206  1094  1094 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=127569000000, downTime=127569000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 07:22:15.207  1094  1094 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=127569000000, downTime=127569000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 07:22:15.208  1094  1094 D TaplTarget: Opening options popup on key up
+12-17 07:22:15.216   828   828 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 07:22:15.284   828   828 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-17 07:22:15.399  4313  4448 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@21c650d
+12-17 07:22:15.437  1409  5242 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 07:22:15.465  1409  5216 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 07:22:15.467  1409  5216 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 07:22:15.474  1409  5227 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 07:22:15.637  5350  5376 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 07:22:15.963  5350  5376 I TestRunner: finished: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)

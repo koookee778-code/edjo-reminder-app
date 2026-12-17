@@ -1,28 +1,7 @@
-12-17 06:36:45.333  5802  5826 I TestRunner: started: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
-12-17 06:36:45.348  5802  5826 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 06:36:45.367   470  2960 W Parcel  : Expecting binder but got null!
-12-17 06:36:45.380  1698  1750 W ModernMediaScanner: Trouble scanning /storage/emulated/0/Download/فيديو.mp4: java.io.FileNotFoundException: /storage/emulated/0/Download/فيديو.mp4: open failed: ENOENT (No such file or directory)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: Failed to apply ContentProviderOperation(type=update uri=content://media/external_primary/file/1000000025 values={instance_id=null, compilation=null, disc_number=null, duration=null, album_artist=null, _video_codec_type=null, resolution=null, orientation=null, artist=<unknown>, color_transfer=null, author=null, color_standard=null, height=null, is_drm=0, date_modified=1797489404, writer=null, composer=null, _modifier=3, datetaken=null, mime_type=video/mp4, bitrate=null, cd_track_number=null, year=null, _data=/storage/emulated/0/Download/فيديو.mp4, _size=240000, album=Download, genre=null, title=فيديو, width=null, document_id=null, capture_framerate=null, color_range=null, num_tracks=null, original_document_id=null, media_type=3} expectedCount=1 exceptionAllowed)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: android.content.OperationApplicationException: Expected 1 rows but actual 0
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at android.content.ContentProviderOperation.applyInternal(ContentProviderOperation.java:428)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at android.content.ContentProviderOperation.apply(ContentProviderOperation.java:347)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2653)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.applyBatch(MediaProvider.java:5339)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2644)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at android.content.ContentResolver.applyBatch(ContentResolver.java:2246)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.applyPending(ModernMediaScanner.java:938)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.walkFileTree(ModernMediaScanner.java:436)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.runInternal(ModernMediaScanner.java:398)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.run(ModernMediaScanner.java:387)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner.scanFile(ModernMediaScanner.java:261)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.scanFile(MediaProvider.java:1943)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.callInternal(MediaProvider.java:6438)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.call(MediaProvider.java:6377)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
-12-17 06:36:45.382  1698  1750 W ModernMediaScanner: 	at android.os.Binder.execTransact(Binder.java:1275)
-12-17 06:36:45.389   336  7006 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
-12-17 06:36:45.389  5802  5826 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
-12-17 06:36:45.393  5802  5826 I TestRunner: finished: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
+12-17 07:23:00.798  5350  5376 I TestRunner: started: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
+12-17 07:23:00.800  5350  5376 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 07:23:00.816  5780  5924 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 173 [CONTEXT service_id=218 ]
+12-17 07:23:00.816  5350  5376 D TrafficStats: tagSocket(92) with statsTag=0xffffffff, statsUid=-1
+12-17 07:23:00.831  5780  5807 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 38 uptime_millis: 38 exec_start_elapsed_seconds: 173 [CONTEXT service_id=218 ]
+12-17 07:23:00.863   467  6512 D GenericSource: FileSource remote
+12-17 07:23:00.873  5350  5376 I TestRunner: finished: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
