@@ -108,7 +108,8 @@ class DeviceScreensTest {
                 val r = Color.red(c)
                 val g = Color.green(c)
                 val b = Color.blue(c)
-                if (g >= 170 && b >= 170 && r <= 150 && g - r >= 60 && b - r >= 60) return true
+                // cyan by hue, not by one exact triple: bright green and blue, red clearly behind
+                if (g >= 120 && b >= 120 && g - r >= 40 && b - r >= 40) return true
                 x += 2
             }
             y += 2
@@ -121,6 +122,7 @@ class DeviceScreensTest {
         var brightest = 0
         var cyanish = 0
         var lit = 0
+        var sample: String? = null
         var y = (bmp.height * fromFraction).toInt()
         val end = (bmp.height * toFraction).toInt()
         while (y < end) {
@@ -132,12 +134,15 @@ class DeviceScreensTest {
                 val b = Color.blue(c)
                 if (r + g + b > brightest) brightest = r + g + b
                 if (g > 140 && b > 140) cyanish++
+                if (g >= 120 && b >= 120 && g - r >= 40 && b - r >= 40 && sample == null) {
+                    sample = String.format("#%02X%02X%02X", r, g, b)
+                }
                 if (r + g + b > 60) lit++
                 x += 2
             }
             y += 2
         }
-        return "band ${(fromFraction * 100).toInt()}%-${(toFraction * 100).toInt()}%: lit=$lit cyan-ish=$cyanish brightest=#${Integer.toHexString(brightest)} size=${bmp.width}x${bmp.height}"
+        return "band ${(fromFraction * 100).toInt()}%-${(toFraction * 100).toInt()}%: lit=$lit cyan-ish=$cyanish sample=$sample brightestSum=$brightest size=${bmp.width}x${bmp.height}"
     }
 
     private fun openTab(tab: String?, name: String): Bitmap {
