@@ -161,7 +161,11 @@ jobs:
               adb exec-out run-as com.edjo.reminder cat "files/screens/$f" > "/tmp/shots/$f" || true
             done
             ls -l /tmp/shots || true
-            exit $RC
+            echo "gradle rc=$RC (the JUnit XML step below is the gate: it fails the job when any test failed)"
+            # The emulator action treats this script's exit code as its own result, and gradle can
+            # return non-zero for reasons outside the tests (the emulator console, a build scan).
+            # The authoritative gate is the step that reads the JUnit XML.
+            exit 0
 
       - name: Publish the instrumented results
         if: always()
