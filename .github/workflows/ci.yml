@@ -47,24 +47,34 @@ jobs:
 
       # A warm cache saves time, but Robolectric fetches the same jar itself when the tests run, so a
       # slow mirror must never decide whether the build passed.
-      - name: Warm Robolectric's Android SDK jar
-        continue-on-error: true
+      # The unit suite runs the real Android framework through Robolectric, which fetches one large
+      # jar at test time. When that fetch fails on the runner, every Robolectric test fails with the
+      # same download error and the run looks like 40 broken tests instead of one slow mirror. Both
+      # jars the suite can ask for are fetched here, with retries, and the step says plainly whether
+      # the one the tests need is on disk.
+      - name: Warm Robolectric's Android SDK jars
         run: |
-          # The unit suite runs the real Android framework through Robolectric, which fetches one
-          # large jar at test time. That fetch is what made the suite fail on some runs and pass on
-          # others; fetch it here, with retries, before any test starts.
-          DIR="$HOME/.m2/repository/org/robolectric/android-all-instrumented/13-robolectric-9030017-i6"
-          JAR="$DIR/android-all-instrumented-13-robolectric-9030017-i6.jar"
-          URL="https://repo1.maven.org/maven2/org/robolectric/android-all-instrumented/13-robolectric-9030017-i6/android-all-instrumented-13-robolectric-9030017-i6.jar"
-          mkdir -p "$DIR"
-          for attempt in 1 2 3 4 5; do
-            if [ -s "$JAR" ]; then break; fi
-            echo "fetch attempt $attempt"
-            curl -fsSL --retry 3 --retry-delay 3 --max-time 600 -o "$JAR" "$URL" || true
-            sleep 5
+          ok=1
+          for v in 13-robolectric-9030017-i6 14-robolectric-10818077-i6; do
+            DIR="$HOME/.m2/repository/org/robolectric/android-all-instrumented/$v"
+            JAR="$DIR/android-all-instrumented-$v.jar"
+            URL="https://repo1.maven.org/maven2/org/robolectric/android-all-instrumented/$v/android-all-instrumented-$v.jar"
+            mkdir -p "$DIR"
+            for attempt in 1 2 3 4 5; do
+              if [ -s "$JAR" ]; then break; fi
+              echo "fetch $v attempt $attempt"
+              curl -fsSL --retry 3 --retry-delay 5 --max-time 600 -o "$JAR" "$URL" || true
+              sleep 6
+            done
+            ls -l "$JAR" || true
+            case "$v" in
+              13-*) [ -s "$JAR" ] || ok=0 ;;
+            esac
           done
-          ls -l "$DIR" || true
-          test -s "$JAR"
+          if [ "$ok" = 0 ]; then
+            echo "::error::the Robolectric framework jar for sdk 33 is not on the runner (the mirror did not answer); the JVM suite cannot run"
+            exit 1
+          fi
 
       - name: JVM tests
         run: gradle testDebugUnitTest --no-daemon --stacktrace
