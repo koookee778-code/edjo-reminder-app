@@ -1,31 +1,121 @@
-12-17 04:06:31.933  5142  5197 I TestRunner: started: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)
-12-17 04:06:31.997  1103  1103 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=118836000000, downTime=118836000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 04:06:31.999  1103  1103 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=118836000000, downTime=118836000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 04:06:31.999  1614  1614 I AiAiEcho: AppFetcherImpl onPackageChanged com.edjo.reminder.
-12-17 04:06:32.000  1103  1103 D TaplTarget: Opening options popup on key up
-12-17 04:06:32.001  1614  2894 I AiAiEcho: AppIndexer Package:[com.edjo.reminder] UserProfile:[0] Enabled:[true].
-12-17 04:06:32.001  1614  2894 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.edjo.reminder], userId:[0], reason:[package is updated.].
-12-17 04:06:32.040   835   835 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 04:06:32.077  1453  4984 I ChimeraCfgMgr: Updating module config: container:2318189190800 -> container:2318189190800
-12-17 04:06:32.078  1453  4777 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
-12-17 04:06:32.056  1622  1669 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/08202014-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/08202014-metadata.txt
-12-17 04:06:32.080  1453  4984 E DowngradeHelper: isModuleDowngradeRequired false
-12-17 04:06:32.120  1622  1669 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 179ms, 0 inserts 0 updates 0 deletes
-12-17 04:06:32.146  1614  2011 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:06:32.146  1614  2011 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:06:32.164  1103  1814 D EGL_emulation: app_time_stats: avg=175.21ms min=46.10ms max=574.22ms count=6
-12-17 04:06:32.199  1422  1430 I .gms.persistent: Background young concurrent copying GC freed 355636(15MB) AllocSpace objects, 4(104KB) LOS objects, 36% free, 19MB/30MB, paused 65us,229us total 588.900ms
-12-17 04:06:32.218  2004  4456 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/08202014-pins.txt via provider delete
-12-17 04:06:32.226  1453  4984 I GmsDebugLogger: [46] container:2318189190800
-12-17 04:06:32.227  1622  1669 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/08202014-pins.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/08202014-pins.txt
-12-17 04:06:32.229  1622  1669 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 2ms, 0 inserts 0 updates 0 deletes
-12-17 04:06:32.294  2004  5257 D DownloadManager: [11] Finished with status SUCCESS
-12-17 04:06:32.298  1453  4984 I ChimeraModuleLdr: Module config changed, forcing restart due to module com.google.android.gms.rcs
-12-17 04:06:32.298  1453  4984 I Process : Sending signal. PID: 1453 SIG: 9
-12-17 04:06:32.317   835   880 D EGL_emulation: app_time_stats: avg=1278.31ms min=1278.31ms max=1278.31ms count=1
-12-17 04:06:32.357   521   553 I libprocessgroup: Successfully killed process cgroup uid 10131 pid 1453 in 0ms
-12-17 04:06:32.358  1422  1422 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.nearby.exposurenotification.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
-12-17 04:06:32.404   336   336 I Zygote  : Process 1453 exited due to signal 9 (Killed)
-12-17 04:06:32.450   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:06:32.461  5142  5197 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 04:06:32.567  5142  5197 I TestRunner: finished: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)
+12-17 04:27:24.907  5303  5356 I TestRunner: started: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)
+12-17 04:27:24.964  1087  1087 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=155786000000, downTime=155786000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 04:27:24.965  1087  1087 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=155786000000, downTime=155786000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 04:27:24.966  1087  1087 D TaplTarget: Opening options popup on key up
+12-17 04:27:24.994   838   883 D EGL_emulation: app_time_stats: avg=15121.21ms min=15121.21ms max=15121.21ms count=1
+12-17 04:27:25.048  3091  3631 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.surveys#com.google.android.dialer
+12-17 04:27:25.048   838   838 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 04:27:25.067  3091  3091 I DialerTaskReceiver: com.android.voicemail.impl.scheduling.TaskReceiver.onReceive:68 task received [CONTEXT enable_persistent_logger=true ]
+12-17 04:27:25.067  3091  3091 I DialerTaskReceiver: com.android.voicemail.impl.scheduling.TaskReceiver.onReceive:88 scheduling new job [CONTEXT enable_persistent_logger=true ]
+12-17 04:27:25.068  3091  3091 I DialerTaskSchedulerJobService: com.android.voicemail.impl.scheduling.TaskSchedulerJobService.scheduleJob:139 scheduling job with 1 tasks [CONTEXT enable_persistent_logger=true ]
+12-17 04:27:25.084  3091  3091 I DialerTaskSchedulerJobService: com.android.voicemail.impl.scheduling.TaskSchedulerJobService.scheduleJob:182 running job instantly. [CONTEXT enable_persistent_logger=true ]
+12-17 04:27:25.086  3091  3091 I DialerTaskSchedulerJobService: com.android.voicemail.impl.scheduling.TaskSchedulerJobService.scheduleJob:185 job 1 scheduled [CONTEXT enable_persistent_logger=true ]
+12-17 04:27:25.091  3091  3091 I DialerTaskSchedulerJobService: com.android.voicemail.impl.scheduling.TaskSchedulerJobService.onStartJob:99 starting 1 [CONTEXT enable_persistent_logger=true ]
+12-17 04:27:25.100  3091  3091 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.onStartJob:400 onStartJob [CONTEXT enable_persistent_logger=true ]
+12-17 04:27:25.101  3091  3091 I DialerTasks: com.android.voicemail.impl.scheduling.Tasks.createTask:59 Task.createTask create task:com.android.voicemail.impl.ActivationTask [CONTEXT enable_persistent_logger=true ]
+12-17 04:27:25.101  3091  3091 I DialerRetryPolicy: com.android.voicemail.impl.scheduling.RetryPolicy.onCreate:81 retry #1 for com.android.voicemail.impl.ActivationTask@1f6294c queued, executing in 5000 [CONTEXT enable_persistent_logger=true ]
+12-17 04:27:25.129  3091  3091 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.runNextTask:345 minimal wait time:4972 [CONTEXT enable_persistent_logger=true ]
+12-17 04:27:25.130  3091  3091 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.sleep:355 sleep for 4972 millis [CONTEXT enable_persistent_logger=true ]
+12-17 04:27:25.154  1544  1544 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.learning#com.google.android.inputmethod.latin which doesn't use ProcessStable flags.
+12-17 04:27:25.156  1773  1773 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 359 seconds.
+12-17 04:27:25.158  1544  1544 I PhenotypeModule: PhenotypeModule.receiveBroadcast():373 onReceive() urgent = false
+12-17 04:27:25.158  1544  1544 I PhenotypeModule: PhenotypeModule.maybeFetchAndUpdate():166 maybeFetchAndUpdate: start new task to fetch
+12-17 04:27:25.161  1544  1544 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.icing.mdd#com.google.android.inputmethod.latin which doesn't use ProcessStable flags.
+12-17 04:27:25.170  1642  2013 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 04:27:25.170  1642  2013 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 04:27:25.192  1544  1544 I PhenotypeModule: PhenotypeModule.receiveBroadcast():373 onReceive() urgent = false
+12-17 04:27:25.206  1544  1544 I PhenotypeBackgroundRecv: Skipping com.google.android.inputmethod.latin#com.google.android.inputmethod.latin which doesn't use ProcessStable flags.
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.237  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+12-17 04:27:25.251  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+12-17 04:27:25.251  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.251  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.251  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.256  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.256  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+12-17 04:27:25.262  1463  4066 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.droidguard.DroidGuardModuleInitIntentOperation for action android.intent.action.BOOT_COMPLETED (3504) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 60.012s
+12-17 04:27:25.266   334  5406 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-17 04:27:25.267   334  5407 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 04:27:25.267   334  5407 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7e4515835110
+12-17 04:27:25.267   334  5407 I resolv  : doQuery: rcode=0, ancount=8, return value=260
+12-17 04:27:25.297   334  5408 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 04:27:25.298   334  5408 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7e458583cf50
+12-17 04:27:25.298   334  5408 I resolv  : doQuery: rcode=0, ancount=8, return value=164
+12-17 04:27:25.299  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+12-17 04:27:25.299  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.299  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.299  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.299  1019  1019 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 04:27:25.316  1463  4066 D TrafficStats: tagSocket(68) with statsTag=0x30001803, statsUid=-1
+12-17 04:27:25.316   334   366 E BpfHandler: Unsupported protocol: 1
+12-17 04:27:25.316  1463  4066 I TrafficStats: tagSocketFd(68, 805312515, -1) failed with errno-93
+12-17 04:27:25.385  1427  5073 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 04:27:25.400  1427  5073 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 04:27:25.401  1427  5073 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 04:27:25.416   838   838 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 04:27:25.427   838   838 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 04:27:25.437  5303  5356 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 04:27:25.463  1773  2300 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-17 04:27:25.541  1773  1773 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 358 seconds.
+12-17 04:27:25.550  4432  4570 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@4bba2fa
+12-17 04:27:25.558  1773  1773 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 358 seconds.
+12-17 04:27:25.572  1427  4938 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 04:27:25.574  1427  5073 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 04:27:25.578   838   838 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 04:27:25.579   838   838 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 04:27:25.597  1427  5073 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 04:27:25.611  1427  5073 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 04:27:25.611  1427  5073 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 04:27:25.613  1427  5073 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 04:27:25.613  1427  5073 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 04:27:25.616  1427  5073 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 04:27:25.616  1427  5073 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 04:27:25.617  1427  5073 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 04:27:25.618  1427  5073 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 04:27:25.618  1427  5073 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 04:27:25.618  1427  5073 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 04:27:25.619  1427  5073 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 04:27:25.619  1427  5073 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 04:27:25.619  1427  5073 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 04:27:25.619  1427  5073 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 04:27:25.620  1427  5073 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 04:27:25.620  1427  5073 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 04:27:25.620  1427  5073 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.auth.proximity [CONTEXT service_id=204 ]
+12-17 04:27:25.620  1427  5073 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.auth.proximity
+12-17 04:27:25.620  1427  5073 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 04:27:25.620  1427  5073 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 04:27:25.620  1427  5073 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-17 04:27:25.620  1427  5073 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 04:27:25.620  1427  5073 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 04:27:25.620  1427  5073 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-17 04:27:25.620  1427  5073 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-17 04:27:25.620  1427  5073 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 04:27:25.620  1427  5073 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 04:27:25.620  1427  5073 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 04:27:25.620  1427  5073 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 04:27:25.627   838   838 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 04:27:25.641   838   838 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 04:27:25.641   838   838 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 04:27:25.641   838   838 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 04:27:25.643  4432  4562 I BugleRcsProvisioning: RcsProvisioningTrigger: Schedule provisioning on system binding.
+12-17 04:27:25.651  4432  4562 I BugleRcsProvisioning: scheduleProvisioning using legacy code path
+12-17 04:27:25.659  4432  4562 W BugleRcsEngine: [58] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-17 04:27:25.661  4432  4562 I BugleRcsProvisioning: RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-17 04:27:25.682  1427  1930 W .gms.persistent: Long monitor contention with owner highpool[15] (5187) at boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long)(MessageQueue.java:600) waiters=0 in android.os.Message android.os.MessageQueue.next() for 246ms
+12-17 04:27:25.688  1087  1893 D EGL_emulation: app_time_stats: avg=111.10ms min=39.11ms max=350.20ms count=10
+12-17 04:27:25.717  5303  5356 I TestRunner: finished: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)

@@ -1,101 +1,21 @@
-12-17 04:06:33.225  5142  5197 I TestRunner: started: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
-12-17 04:06:33.256  1017  1017 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
-12-17 04:06:33.259  1017  1017 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
-12-17 04:06:33.264   336   336 D Zygote  : Forked child process 5332
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: Could not register for notifications with InnerTube:
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: abqx: zvm: Precondition check failed.
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at abqn.apply(Unknown Source:4)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at yyi.r(PG:5)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at yyi.b(PG:2)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at abqp.d(PG:4)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at agsb.c(PG:63)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at agsb.j(PG:38)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at agsb.d(PG:3)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at agrz.run(Unknown Source:2)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at smg.run(PG:2)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at snu.run(PG:5)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: Caused by: zvm: Precondition check failed.
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at abpb.e(PG:5)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at zhp.f(PG:1)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at zhp.e(PG:1)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at zgl.run(PG:19)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at aosb.run(PG:3)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at yxr.run(PG:11)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: Caused by: efc
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	at zgl.run(PG:13)
-12-17 04:06:33.264  1752  2547 W YouTubeMusic: 	... 5 more
-12-17 04:06:33.265  1764  1764 I A       : Refusing EXCLUSIVE task 21, it is already pending. Try again in 356 seconds.
-12-17 04:06:33.269  1764  5176 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
-12-17 04:06:33.283  1103  1814 D EGL_emulation: app_time_stats: avg=65.06ms min=16.84ms max=127.62ms count=17
-12-17 04:06:33.302  3556  4765 I ConfigUpdater: Update downloaded, starting installation
-12-17 04:06:33.309  3556  4765 I ConfigUpdater: doneInstall
-12-17 04:06:33.309  2004  4456 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/model.smfb.metadata via provider delete
-12-17 04:06:33.318  1622  1669 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/model.smfb.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/model.smfb.metadata
-12-17 04:06:33.318  1622  1669 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
-12-17 04:06:33.322  5332  5332 I .gms.persistent: Using CollectorTypeCC GC.
-12-17 04:06:33.323  5332  5332 W .gms.persistent: Unexpected CPU variant for x86: x86_64.
-12-17 04:06:33.323  5332  5332 W .gms.persistent: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-17 04:06:33.326   521  2317 I MediaFocusControl: requestAudioFocus() from uid/pid 10166/835 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@d7fd8cc callingPack=com.android.systemui req=3 flags=0x0 sdk=34
-12-17 04:06:33.337   521  2317 I AudioService.FadeOutManager: unfadeOutUid() uid:10166
-12-17 04:06:33.338  2004  4456 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/model.smfb via provider delete
-12-17 04:06:33.348  1622  1669 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/model.smfb: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/model.smfb
-12-17 04:06:33.348  1622  1669 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
-12-17 04:06:33.355  1103  1103 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=120117000000, downTime=120117000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 04:06:33.374  5332  5332 E .gms.persistent: Not starting debugger since process cannot load the jdwp agent.
-12-17 04:06:33.431  1103  1103 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=120117000000, downTime=120117000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 04:06:33.431  1103  1103 D TaplTarget: Opening options popup on key up
-12-17 04:06:33.455  1614  2011 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:06:33.455  1614  2011 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:06:33.535  5332  5332 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10131; state: ENABLED
-12-17 04:06:33.535  5332  5332 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10131; state: DISABLED
-12-17 04:06:33.561   835   880 D EGL_emulation: app_time_stats: avg=310.79ms min=233.10ms max=377.35ms count=4
-12-17 04:06:33.582   336   336 D Zygote  : Forked child process 5349
-12-17 04:06:33.593   835   835 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 04:06:33.595   835   835 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
-12-17 04:06:33.596  4260  4379 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@125ebb6
-12-17 04:06:33.604  5332  5332 D nativeloader: Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
-12-17 04:06:33.606   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:06:33.626  5332  5332 D nativeloader: Configuring clns-7 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
-12-17 04:06:33.627  5332  5332 D nativeloader: Configuring clns-8 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
-12-17 04:06:33.628  5332  5332 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
-12-17 04:06:33.628  5332  5332 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
-12-17 04:06:33.637   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:06:33.658  5349  5349 I gle.android.gms: Using CollectorTypeCC GC.
-12-17 04:06:33.665  5332  5332 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
-12-17 04:06:33.665  5332  5332 D nativeloader: Configuring product-clns-9 for unbundled product apk /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk. target_sdk_version=33, uses_libraries=, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms:/product/lib64:/system/product/lib64
-12-17 04:06:33.667  5332  5332 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:android.hardware.graphics.common@1.0.so:android.hardware.graphics.common@1.1.so:android.hardware.graphics.common@1.2.so:android.hardware.graphics.composer3-V1-ndk.so:android.hardware.graphics.mapper@2.0.so:android.hardware.graphics.mapper@2.1.so:android.hardware.graphics.mapper@3.0.so:android.hardware.graphics.mapper@4.0.so:android.hardware.renderscript@1.0.so:android.hidl.memory.token@1.0.so:android.hidl.memory@1.0-impl.so:android.hidl.memory@1.0.so:android.hidl.safe_union@1.0.so:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
-12-17 04:06:33.671  5349  5349 W gle.android.gms: Unexpected CPU variant for x86: x86_64.
-12-17 04:06:33.671  5349  5349 W gle.android.gms: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-17 04:06:33.675  5332  5332 V GraphicsEnvironment: Currently set values for:
-12-17 04:06:33.675  5332  5332 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
-12-17 04:06:33.675  5332  5332 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
-12-17 04:06:33.676  5332  5332 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.gms: false
-12-17 04:06:33.676  5332  5332 V GraphicsEnvironment: com.google.android.gms is not listed in per-application setting
-12-17 04:06:33.676  5332  5332 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
-12-17 04:06:33.678  2792  3951 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
-12-17 04:06:33.679   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:06:33.682  2792  2792 I DialerRetryPolicy: com.android.voicemail.impl.scheduling.RetryPolicy.onCompleted:118 discarding deferred status [CONTEXT enable_persistent_logger=true ]
-12-17 04:06:33.683   835   835 W TouchableRegionManager: onHeadsUpPinnedModeChanged
-12-17 04:06:33.687  2792  2792 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.prepareStop:371 no more tasks, stopping service if no task are added in 5000 millis [CONTEXT enable_persistent_logger=true ]
-12-17 04:06:33.693  2792  2792 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: VVM_AUTO_RETRY_ACTIVATION
-12-17 04:06:33.694   835   835 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
-12-17 04:06:33.694   835   835 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
-12-17 04:06:33.694   835   835 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
-12-17 04:06:33.696  5349  5349 E gle.android.gms: Not starting debugger since process cannot load the jdwp agent.
-12-17 04:06:33.788  5142  5197 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 04:06:33.791  5349  5349 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10131; state: ENABLED
-12-17 04:06:33.791  5349  5349 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10131; state: DISABLED
-12-17 04:06:33.808  5349  5349 D nativeloader: Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
-12-17 04:06:33.811  5349  5349 D nativeloader: Configuring clns-7 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
-12-17 04:06:33.812  5349  5349 D nativeloader: Configuring clns-8 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
-12-17 04:06:33.812  5349  5349 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
-12-17 04:06:33.812  5349  5349 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
-12-17 04:06:33.853  5142  5197 I TestRunner: finished: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
+12-17 04:27:26.473  5303  5356 I TestRunner: started: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
+12-17 04:27:26.487   334   368 I netd    : bandwidthSetGlobalAlert(2097152) <0.11ms>
+12-17 04:27:26.532   334   368 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.46ms>
+12-17 04:27:26.533   334   368 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.33ms>
+12-17 04:27:26.558  1087  1087 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=157376000000, downTime=157376000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 04:27:26.604  1427  4938 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 04:27:26.650  1087  1087 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=157376000000, downTime=157376000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 04:27:26.651  1087  1087 D TaplTarget: Opening options popup on key up
+12-17 04:27:26.700  1642  2013 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 04:27:26.700  1642  2013 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 04:27:26.740  1087  1893 D EGL_emulation: app_time_stats: avg=64.84ms min=14.72ms max=132.16ms count=16
+12-17 04:27:26.756  1427  4938 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 04:27:26.788  1427  4938 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 04:27:26.829   838   838 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 04:27:26.935  1427  4938 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 04:27:26.946   473   890 D NuPlayerDriver: NuPlayerDriver(0x7b4364d22110) created, clientPid(838)
+12-17 04:27:26.991   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 04:27:27.010   473   890 D MediaPlayerService: OMX service is not available
+12-17 04:27:27.054  5303  5356 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 04:27:27.079  1463  1463 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-17 04:27:27.136  5303  5356 I TestRunner: finished: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)

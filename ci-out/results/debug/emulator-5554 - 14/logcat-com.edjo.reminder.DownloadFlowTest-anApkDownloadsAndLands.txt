@@ -1,334 +1,68 @@
-12-17 04:07:09.990  5142  5197 I TestRunner: started: anApkDownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
-12-17 04:07:10.019  5142  5197 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 04:07:10.019   850  6226 I PermissionControllerServiceImpl: Updating user sensitive for uid 10155
-12-17 04:07:10.029   521   624 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
-12-17 04:07:10.043  1764  2076 W SQLiteLog: (28) double-quoted string literal: "MAIN_FEED"
-12-17 04:07:10.049  1764  2076 W SQLiteLog: (28) double-quoted string literal: "Session::Current"
-12-17 04:07:10.049  1042  1042 D CarrierSvcBindHelper: onPackageModified: com.google.android.contacts
-12-17 04:07:10.056  1017  1017 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
-12-17 04:07:10.056  1017  1017 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
-12-17 04:07:10.057  1042  1042 D CarrierSvcBindHelper: No carrier app for: 0
-12-17 04:07:10.058   835   878 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
-12-17 04:07:10.059  1764  2076 W SQLiteLog: (28) double-quoted string literal: "MAIN_FEED"
-12-17 04:07:10.060  1764  2076 W SQLiteLog: (28) double-quoted string literal: "Session::Current"
-12-17 04:07:10.065   335  6242 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
-12-17 04:07:10.066  5142  5197 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
-12-17 04:07:10.068   335  6246 I resolv  : GetHostByAddrHandler::run: {101 101 101 983141 10192 0}
-12-17 04:07:10.078  1042  1303 D ImsResolver: maybeAddedImsService, packageName: com.google.android.contacts
-12-17 04:07:10.080   835   835 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
-12-17 04:07:10.090  1764  2076 W A       : Didn't find the session (MAIN_FEED, true)
-12-17 04:07:10.091  1764  2076 W A       : Didn't find the session (MAIN_FEED, false)
-12-17 04:07:10.093   835   878 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
-12-17 04:07:10.095   521   614 I RoleService: Granting default roles...
-12-17 04:07:10.098  1764  2120 W A       : RenderableStreamDataSource#loadData - failed precheck
-12-17 04:07:10.098  1764  2120 W A       : DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@4f621d2)
-12-17 04:07:10.098  1764  2120 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.d(PG:16)
-12-17 04:07:10.098  1764  2120 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ap.invokeSuspend(PG:5)
-12-17 04:07:10.098  1764  2120 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ap.invoke(PG:1)
-12-17 04:07:10.098  1764  2120 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
-12-17 04:07:10.098  1764  2120 W A       : 	at kotlinx.coroutines.m.a(PG:11)
-12-17 04:07:10.098  1764  2120 W A       : 	at com.google.android.apps.search.googleapp.discover.v.bb.f(PG:2)
-12-17 04:07:10.098  1764  2120 W A       : 	at com.google.android.apps.search.googleapp.discover.v.bb.d(PG:15)
-12-17 04:07:10.098  1764  2120 W A       : 	at com.google.android.apps.search.googleapp.discover.v.an.invokeSuspend(PG:1)
-12-17 04:07:10.098  1764  2120 W A       : 	at i.c.b.a.a.resumeWith(PG:4)
-12-17 04:07:10.098  1764  2120 W A       : 	at kotlinx.coroutines.ea.mn(PG:6)
-12-17 04:07:10.098  1764  2120 W A       : 	at kotlinx.coroutines.a.resumeWith(PG:3)
-12-17 04:07:10.098  1764  2120 W A       : 	at i.c.b.a.a.resumeWith(PG:9)
-12-17 04:07:10.098  1764  2120 W A       : 	at kotlinx.coroutines.bk.run(PG:14)
-12-17 04:07:10.098  1764  2120 W A       : 	at com.google.apps.tiktok.coroutines.f.run(PG:1)
-12-17 04:07:10.098  1764  2120 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
-12-17 04:07:10.098  1764  2120 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 04:07:10.098  1764  2120 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 04:07:10.098  1764  2120 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
-12-17 04:07:10.098  1764  2120 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
-12-17 04:07:10.098  1764  2120 W A       : 	at java.lang.Thread.run(Thread.java:1012)
-12-17 04:07:10.102  5332  5580 I FontLog : Received query Google Sans, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
-12-17 04:07:10.102   835   878 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
-12-17 04:07:10.107   835   878 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
-12-17 04:07:10.108   835   878 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
-12-17 04:07:10.109   521  2265 D ConnectivityService: requestNetwork for uid/pid:1000/521 asUid: 10192 activeRequest: null callbackRequest: 142 [NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
-12-17 04:07:10.115   521   763 D ConnectivityService: NetReassign [143 : null → 101] [c 5] [a 1] [i 0]
-12-17 04:07:10.116  5332  5580 I FontLog : Query [Google Sans] resolved to {Google Sans, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
-12-17 04:07:10.117  5332  5347 I FontLog : Received query Google Sans:500, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
-12-17 04:07:10.117  5332  5347 I FontLog : Query [Google Sans:500] resolved to {Google Sans, wdth 100.0, wght 500, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
-12-17 04:07:10.125  5332  5347 I FontLog : Font PFD returned from cache for {Google Sans, wdth 100.0, wght 500, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
-12-17 04:07:10.125  5332  5347 I FontLog : Fetch {Google Sans, wdth 100.0, wght 500, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
-12-17 04:07:10.137  5349  5349 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.constellation.service.START pkg=com.google.android.gms }
-12-17 04:07:10.138  5551  5551 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@93c6e0
-12-17 04:07:10.145   521   756 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
-12-17 04:07:10.145   521   756 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
-12-17 04:07:10.145   521   756 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
-12-17 04:07:10.145   521   756 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
-12-17 04:07:10.146   835   878 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
-12-17 04:07:10.147   835   878 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
-12-17 04:07:10.147   835   878 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
-12-17 04:07:10.149   521  2353 W InputManager-JNI: Input channel object '3074a44 com.edjo.reminder.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
-12-17 04:07:10.150  1764  2153 I A       : Using proto config with mendel
-12-17 04:07:10.156  5332  5580 I FontLog : Font PFD returned from cache for {Google Sans, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
-12-17 04:07:10.157  1764  2153 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
-12-17 04:07:10.159  5332  5580 I FontLog : Fetch {Google Sans, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
-12-17 04:07:10.170  1103  1103 D SearchTargetUtil:  query= size=15
-12-17 04:07:10.170  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=google pixel 11 pro,group_id=web153173,response_id=c4e15309-6274-449c-8c61-2622d39f4ee0,support_query_builder=false,} searchAction=google pixel 11 pro searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 9df29b81-d42c-4e8d-bcc0-1a68a2724629
-12-17 04:07:10.172  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=he chose my sister short drama,group_id=web153173,response_id=c4e15309-6274-449c-8c61-2622d39f4ee0,support_query_builder=false,} searchAction=he chose my sister short drama searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: ed061ec8-27b4-4ef6-b3c8-7ba1013f99e4
-12-17 04:07:10.172  1103  1103 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAIYAhgMBIgACEQEDEQH/xAAcAAAABwEBAAAAAAAAAAAAAAAAAgMEBQYHAQj/xAA5EAACAQMCAgcGBAYCAwAAAAABAgMABBEFIRIxBhMiQVFhcQcUMoGRoUKxwfAVI1Jy0eFi8SUzVP/EABoBAAIDAQEAAAAAAAAAAAAAAAIDAAEEBQb/xAAlEQACAgICAgEEAwAAAAAAAAAAAQIRAyESMQQiBRNRwfEyYYH/2gAMAwEAAhEDEQA/AMeu8i9C7422rXPZjpWh6lb3c91bvDccBs3kebKSca/hB5Nisv1OK2WG2mjYm4d2EgzyA5bU8ZLq0up7WcvHJC4ITi+Bscx58q2qPK0ZW6pkjqcVlBqc8GnLcLBExTNwQXJBwc4G1I8FJLLJPK0s7F5XPEznmTTkcquapgxegnBtSbJTjFFZaAIaNsaTflTlkyaI8e1SirGZoKMmlilcCYNSirAEocFKV3FUEJhaHCKPXCaqixJhikmpWRqQLUSBYMChQFCoWT1jY2FvqegXE6w3cV4knXxzZURcDEZzU9071DSLx7W60eG1kW7LLPdgZk40wAu/IYwfOqBqc00r28ROY4IyVHgC2T96PbjtwN4mjjH2sqT9USECsQzBTwg4JxsKcZ5VomjaLoV37PNQuhFcW8zqZXVZA7M0XegP4cnes8xkA+NW3yYFUg60bGaKlLKNqFoJMblcUUqKcEUmeAHBYA+Gaog3aLNJsmKds0a4DMoz4mismatNEoaYNdApUpRSNqqiWJ0RqMaI1SiWJNuaTK+VLcNALvvUoqxILgUKVK0KlEssF5badZ6ZoF/HLFNLOLmOQSxcIVxggHffBOPnVbteKdIDzkaTHqSaS1cyyLBGXJjiDFVPJckZx9qsns71CGx1i1F6lo1nJKTMbmMMECgniB5g5HdRxtOQUlcUIStfabfzQSyyRT27tFgN8I7wPI712PeIeW1WT2l6vYapqlrPpUdr7vcRdaZkj4ZXkyQQ/ftttVdtkJi3BAJ2JHOju42xfTo6opYDbNcVN6Y6zc9UghQ4LDLb91Km+KsKC5Ohtfai7uYrQ4Xvk8fSoxlPES2S3iTk11Zx1nCvzbFOZYSsgZlkWPuwck1jcnLs2KKj0ISKSUXB6xjgbUrDcXVneNazg8SHBU8jRZIY5IzIgbiz45NP9dh4l02+UEGaEK5xuSNs/TFVdFtWO1Kyxh05H7URkzSWmyDhQMdm2znY09aPBIrTjny0+zNkhx2hiUohQ0+MdJsndTRYyK0AtODHvXCmKNIW+xArQpYiuVKJZLdJ9OtbLofo95b3ENxLdSSxuyKdhscHIyGHKoaz0u5fRl1NVJgjuxCwAOQSuQfTupPVbu8fS7eBZG92tZTIqD8LN31oeidP7eHQodMmuJTevbMGvhGOGKTHZ2xvjvNBbTdDnTiigSqR1JZSGDYIIrQdWjsbrodot/ZwdRIGeOSJX4guSTnffcgkVn91LI9v1kjM0pbJZjkknvzUzpenX6WgueomWyACtIRhSe71ps0KiHbhjRnc4VRk1TtQumuJ3Y95qydIp+ps+rHNvyqnF8ufDO1Ys0rdGvDGlYYc85xUnpb3l5Mbe3t5rl2GyRKWP25VK9D+iy6zJ198zrbA4CJsXPr3CtX0W30jTIxa2fu1sveqsMn17z86yymlpGmONvbKTofs+1W5KPdj3SLHwSMGb6CrXqXQCC80qC2hn4ZIAeBiO/8AxVxhK8Iw4I7iKO80NuvFNNHGD3u2KBybGqCo8767bXei3psLuLqmXcPjn5ipazkW6tkkxhsYYef7BrROnFrpGvaVcQtPBJcxIzQsjjiDAZ2/xWV9FpWkDxk57vnj/RpuKbtMTlhpok2jpFk3p+yUi8e1dA57GTKKSZadvHSLLRoWxvw0KVIoVCFh6Z6bZaF0K0i6tXS7mvIzbvPEP5ZHabO4zxb4+VUvSLfruHJ5A0+vbq81Sxh0+Sd/drWLKxDl2cnOPHtHek9B+PHlWPPknidJnb+N8XH5D91pGq9BtC0p9FhvfdY5LniYO8naIIPcDy7qsfSq1E3Rm5VRuihx8jmqx7NLzJvrAnniVB9j+lXq5QT2E0TDstGwP0qoZHNJsV5eBYM0oJaPOHSRmmu+pjO+VQep/wC6i10uaNkMgwrHGafagvXXEpJO7tv+/WrFovU6xp/VSshvoQWG/wAYxz+u3r60ic3dlY4KqJ3TbdpLdbe0QbJgJxlA3qR3USx0jWhdiK8xBFk9mygQY8DlgTT3QVWMgscEEYq5HUIba24+EySHZQO81nUmjU4J7Iro0l5bXHu2oOH2O42pp0wsdVlcvaTSJD+Hq0DYPnnO1L22qRfxNVup1jkLbrwED5E86m5r5UkYWpFwq4Z1AOceR5fKpbWy6vRV9KsdVJl96n6/TWiC9VMBxBjzxgAVnPR+MW2pX0QHZjuMDyAJrdmuba5tA0ZHa7qw+wHDe6nIObXj49OM0UG22KyRSSJ5o98UkyU+K5JPjvSMi114O4pnJmqbQwaPJpGSMCnrim8tMQsYSLvQpV9zQqyFo6QdHbDSLPQ5opRJc31sIGaEgwuQu7A95OR9KoukKYbl42+JMg+op/FrV3qJ0i1uZ26i1eFIYR8ORkZ9cGj67a/w3pFdLjsP/MXHg3+81zPITvZ6X4ek6+5OdBb33XX7dy2Fd+rb0bb88VsLDELg/wBJFYFo0zKGlBwwfKnwIrdre6S702O4UgrNCGGPMUOB9oP5jHuOT/Dzq0YwCd8kn71DwTzW8/FBK0UoPYdDgqanLocFvkfhBA/fyqAKlmJ8TQnLo1rQmjubOCXOQ8SsfpUvq0d1a2cU9hGkwIHEHY9nz2G9Zb0a6TPprxwTKXgJ7JH4fEHyrTrPUba9gie3n5jhK5+nzpMlTNEJpoTtIZb1D/5TRpQRkpPE6eG3Pz+1SjTXtkYba0m0u6Z24ertw44R48WT+VO7GytpUJaFS52JAxn1xT+SKC2TjwECj4vKrbVdGhzjX6GLxwQWpuJwImCl5N9l8ayDS5BP1sgGBJIXxjxOamunvTKLUZG0TR344nbFzODsR/QPHzNQ+lr1ap3b/kM1eOLS2ZMk+TpFnj3RD4qD9qTlWjWrhoIlHMRjP5fpRpFzzrq4N40czN/NkfIKayin8qU2kTNPEMYMKFKumDQoqA5EXaoqX2mhf/oTP2q3+0OzJhtr+MfD/Kf0O4quXtk9j0jt7KXZorxV9RnY/StE160/iOnzWSDLmPiHkRuK48U5Rdnrcs44fIg49fgznSQOoI5771rHQ68Fz0WCZy1uzRE+A5j7GsdhvYrBWWdwDjPCNzmpLS+nr6NpN9a2FuTPcY6uSUAqh/ESM77cqHEmpXQ/5TLhlh4clyRH6uGhE8TrwvFKQy+HMVBQAMGBGcEH7UWO9lbrVuJGkeQli7nJY5znPrSSyFX2O3fUa2cRPQppzImoRdYOwTg53q4CxkRPeNPmPAG4XAPwn999Udsl2dNgG2NaL0PmQ21vFnKv2Xzvk57/AKmgya2FDeia0m812Dq4riaMhhnLruB9abe0K+uzociyXLkEYwvZH0q7vbwMEIiUEbct6pPtCj6y0EKjc7nFKUrYyS0Zno6dXdw8Q5tv96s9uyhyn9K/f9mq3pxAvbdG/DJwk/b9am7Ylrmb+7iHp+81pZnRYbNuH3eU
-12-17 04:07:10.172  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=the hunt for gollum teaser trailer,group_id=web153173,response_id=c4e15309-6274-449c-8c61-2622d39f4ee0,support_query_builder=false,} searchAction=the hunt for gollum teaser trailer searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 22dae1ed-b51c-4480-b13e-01e7211cf628
-12-17 04:07:10.172  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=apple ios 27.3,group_id=web153173,response_id=c4e15309-6274-449c-8c61-2622d39f4ee0,support_query_builder=false,} searchAction=apple ios 27.3 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 33f8d20a-e3e3-43ca-b516-d973357df837
-12-17 04:07:10.172  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nvidia stocks,group_id=web153173,response_id=c4e15309-6274-449c-8c61-2622d39f4ee0,support_query_builder=false,} searchAction=nvidia stocks searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 3b523413-19db-44d6-b92f-1e35cfbb8f92
-12-17 04:07:10.172  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=decline of tenured professors,group_id=web153173,response_id=c4e15309-6274-449c-8c61-2622d39f4ee0,support_query_builder=false,} searchAction=decline of tenured professors searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 9677ad1c-2039-457a-8633-dce81ff51677
-12-17 04:07:10.172  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=liverpool bournemouth highlights,group_id=web153173,response_id=c4e15309-6274-449c-8c61-2622d39f4ee0,support_query_builder=false,} searchAction=liverpool bournemouth highlights searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: aa1803e7-d597-4e05-9842-995584ca6927
-12-17 04:07:10.172  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=anthropic ai workers ratio,group_id=web153173,response_id=c4e15309-6274-449c-8c61-2622d39f4ee0,support_query_builder=false,} searchAction=anthropic ai workers ratio searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 4bf41a8f-8e1a-462b-b191-cfc8f04aa4fe
-12-17 04:07:10.173  1103  1103 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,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
-12-17 04:07:10.173  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=path of exile 2 martyr,group_id=web153173,response_id=c4e15309-6274-449c-8c61-2622d39f4ee0,support_query_builder=false,} searchAction=path of exile 2 martyr searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 41635eb6-eddd-4fcd-90e1-f2fa1c909a71
-12-17 04:07:10.174  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=new land mammal colorado,group_id=web153173,response_id=c4e15309-6274-449c-8c61-2622d39f4ee0,support_query_builder=false,} searchAction=new land mammal colorado searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 9c103e7f-47cb-49bb-b0a9-dc97a4bb6ccf
-12-17 04:07:10.174  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=brad marchand injury,group_id=web153173,response_id=c4e15309-6274-449c-8c61-2622d39f4ee0,support_query_builder=false,} searchAction=brad marchand injury searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: d3531c36-66ba-4027-9d3f-d26ef7ac738c
-12-17 04:07:10.174  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=asus x870e 9800x3d bundle newegg,group_id=web153173,response_id=c4e15309-6274-449c-8c61-2622d39f4ee0,support_query_builder=false,} searchAction=asus x870e 9800x3d bundle newegg searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 98ec6db8-911c-4dbb-940b-521e6dbe33f1
-12-17 04:07:10.174  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nyt connections hints,group_id=web153173,response_id=c4e15309-6274-449c-8c61-2622d39f4ee0,support_query_builder=false,} searchAction=nyt connections hints searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 8f0e47f1-7957-42b2-8425-166b0b396799
-12-17 04:07:10.205  1764  2153 I A       : Using proto config with mendel
-12-17 04:07:10.216  1764  1823 I earchbox:search: Background young concurrent copying GC freed 358684(12MB) AllocSpace objects, 32(1436KB) LOS objects, 40% free, 20MB/33MB, paused 176us,22us total 332.967ms
-12-17 04:07:10.222   835   878 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
-12-17 04:07:10.225   835   878 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
-12-17 04:07:10.226  5349  5478 W Icing   : No valid account for uploading user actions
-12-17 04:07:10.227   835   878 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
-12-17 04:07:10.230  5332  5577 I FontLog : Pulling font file for id = 2, cache size = 3 [CONTEXT service_id=132 ]
-12-17 04:07:10.233  1764  2120 I A       : group apa_head_suggest not present without account in *
-12-17 04:07:10.233  1764  2120 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.008S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT2M5.968S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT1M29.787S (ONE_TO_FIVE_MINUTES))
-12-17 04:07:10.234  5332  5440 I FontLog : Pulling font file for id = 3, cache size = 3 [CONTEXT service_id=132 ]
-12-17 04:07:10.236  1764  2120 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
-12-17 04:07:10.241  1764  1764 I A       : StreamFragmentPeer#onPending
-12-17 04:07:10.242  1764  1764 I A       : #fetchAndStoreData() on surface MinusOne.
-12-17 04:07:10.245  1764  2120 W A       : Fetch failed. Renderable stream failure reason: USER_SIGNED_OUT
-12-17 04:07:10.245  1764  2120 W A       : DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@4f621d2)
-12-17 04:07:10.245  1764  2120 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.d(PG:16)
-12-17 04:07:10.245  1764  2120 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invokeSuspend(PG:5)
-12-17 04:07:10.245  1764  2120 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invoke(PG:1)
-12-17 04:07:10.245  1764  2120 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
-12-17 04:07:10.245  1764  2120 W A       : 	at kotlinx.coroutines.m.a(PG:11)
-12-17 04:07:10.245  1764  2120 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.c(PG:2)
-12-17 04:07:10.245  1764  2120 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invokeSuspend(PG:5)
-12-17 04:07:10.245  1764  2120 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invoke(PG:1)
-12-17 04:07:10.245  1764  2120 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
-12-17 04:07:10.245  1764  2120 W A       : 	at kotlinx.coroutines.m.a(PG:11)
-12-17 04:07:10.245  1764  2120 W A       : 	at com.google.android.apps.search.googleapp.discover.v.al.invokeSuspend(PG:4)
-12-17 04:07:10.245  1764  2120 W A       : 	at i.c.b.a.a.resumeWith(PG:4)
-12-17 04:07:10.245  1764  2120 W A       : 	at kotlinx.coroutines.bk.run(PG:14)
-12-17 04:07:10.245  1764  2120 W A       : 	at com.google.apps.tiktok.coroutines.f.run(PG:1)
-12-17 04:07:10.245  1764  2120 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
-12-17 04:07:10.245  1764  2120 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 04:07:10.245  1764  2120 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 04:07:10.245  1764  2120 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
-12-17 04:07:10.245  1764  2120 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
-12-17 04:07:10.245  1764  2120 W A       : 	at java.lang.Thread.run(Thread.java:1012)
-12-17 04:07:10.270  1764  1764 W A       : Failed RenderableStream callback; SubscriptionCallbacks#onError(Throwable) called.
-12-17 04:07:10.270  1764  1764 W A       : com.google.android.apps.search.googleapp.discover.v.i: DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@4f621d2)
-12-17 04:07:10.270  1764  1764 W A       : 	at com.google.android.apps.search.googleapp.discover.v.ak.a(PG:1)
-12-17 04:07:10.270  1764  1764 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invokeSuspend(PG:17)
-12-17 04:07:10.270  1764  1764 W A       : 	at i.c.b.a.a.resumeWith(PG:4)
-12-17 04:07:10.270  1764  1764 W A       : 	at kotlinx.coroutines.bk.run(PG:14)
-12-17 04:07:10.270  1764  1764 W A       : 	at com.google.apps.tiktok.coroutines.f.run(PG:1)
-12-17 04:07:10.270  1764  1764 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
-12-17 04:07:10.270  1764  1764 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 04:07:10.270  1764  1764 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 04:07:10.270  1764  1764 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
-12-17 04:07:10.270  1764  1764 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
-12-17 04:07:10.270  1764  1764 W A       : 	at java.lang.Thread.run(Thread.java:1012)
-12-17 04:07:10.270  1764  1764 W A       : Caused by: DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@4f621d2)
-12-17 04:07:10.270  1764  1764 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.d(PG:16)
-12-17 04:07:10.270  1764  1764 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invokeSuspend(PG:5)
-12-17 04:07:10.270  1764  1764 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invoke(PG:1)
-12-17 04:07:10.270  1764  1764 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
-12-17 04:07:10.270  1764  1764 W A       : 	at kotlinx.coroutines.m.a(PG:11)
-12-17 04:07:10.270  1764  1764 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.c(PG:2)
-12-17 04:07:10.270  1764  1764 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invokeSuspend(PG:5)
-12-17 04:07:10.270  1764  1764 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invoke(PG:1)
-12-17 04:07:10.270  1764  1764 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
-12-17 04:07:10.270  1764  1764 W A       : 	at kotlinx.coroutines.m.a(PG:11)
-12-17 04:07:10.270  1764  1764 W A       : 	at com.google.android.apps.search.googleapp.discover.v.al.invokeSuspend(PG:4)
-12-17 04:07:10.270  1764  1764 W A       : 	... 9 more
-12-17 04:07:10.298  1764  1764 W View    : requestLayout() improperly called by android.widget.FrameLayout{5228fc1 V.E...... ......ID 0,0-1080,550 #7f0b0fee app:id/googleapp_discover_header_container} during layout: running second layout pass
-12-17 04:07:10.299  5332  5686 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-17 04:07:10.301  2004  6247 D DownloadManager: [14] Starting
-12-17 04:07:10.304   835   835 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
-12-17 04:07:10.309  1764  1764 I A       : Successfully updated last shown time for signed out error.
-12-17 04:07:10.319  1614  1614 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
-12-17 04:07:10.320  1614  3497 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
-12-17 04:07:10.320  1614  3497 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
-12-17 04:07:10.326  5332  5332 W SystemServiceRegistry: No service published for: persistent_data_block
-12-17 04:07:10.330  5349  5349 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.checkin.START pkg=com.google.android.gms }
-12-17 04:07:10.330  5349  5349 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.checkin.START pkg=com.google.android.gms }
-12-17 04:07:10.337  1764  2121 I A       : GMSCore Auth returned 0 accounts.
-12-17 04:07:10.337  1764  2121 I A       : GoogleOwnersProvider returned 0 accounts.
-12-17 04:07:10.339   521   550 E system_server: No package ID 7f found for resource ID 0x7f080107.
-12-17 04:07:10.339   521   550 E system_server: No package ID 7f found for resource ID 0x7f150560.
-12-17 04:07:10.346  1614  1614 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.contacts.
-12-17 04:07:10.347  5349  5478 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
-12-17 04:07:10.348  1614  3498 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
-12-17 04:07:10.348  1614  3498 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.contacts], userId:[0], reason:[package is updated.].
-12-17 04:07:10.355  2004  2488 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10087; state: ENABLED
-12-17 04:07:10.364   335  6251 I resolv  : GetAddrInfoHandler::run: {101 983141 101 983141 10087 0}
-12-17 04:07:10.365  2004  6247 D TrafficStats: tagSocket(81) with statsTag=0xffffff01, statsUid=10192
-12-17 04:07:10.367  5142  6245 D TrafficStats: tagSocket(94) with statsTag=0xffffffff, statsUid=-1
-12-17 04:07:10.378   335  6254 I resolv  : GetHostByAddrHandler::run: {101 101 101 983141 10192 0}
-12-17 04:07:10.397   850  6228 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-17 04:07:10.398   850  6228 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
-12-17 04:07:10.399   850  6228 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-17 04:07:10.399   850  6228 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
-12-17 04:07:10.423   521   521 D FlashNotifController: requestStartFlashNotification
-12-17 04:07:10.424   521   521 I FlashNotifController: startFlashNotification: type=1, tag=android
-12-17 04:07:10.424   521   521 D FlashNotifController: Flash notification is disabled
-12-17 04:07:10.426  1614  2011 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:07:10.428  1614  2011 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:07:10.448  1103  1814 D EGL_emulation: app_time_stats: avg=125.02ms min=35.84ms max=512.07ms count=12
-12-17 04:07:10.454  1622  2027 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 04:07:10.490   835   880 D EGL_emulation: app_time_stats: avg=511.25ms min=21.85ms max=1264.44ms count=4
-12-17 04:07:10.498  4260  4365 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@125ebb6
-12-17 04:07:10.547   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:07:10.548   473   473 D NuPlayerDriver: NuPlayerDriver(0x7d80a6ee8950) created, clientPid(835)
-12-17 04:07:10.549   136   136 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
-12-17 04:07:10.550   473   473 D MediaPlayerService: OMX service is not available
-12-17 04:07:10.554  5332  6032 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-17 04:07:10.561  5332  6039 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-17 04:07:10.572  1614  2011 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:07:10.573  1614  2011 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:07:10.587   473  6260 D GenericSource: FileSource remote
-12-17 04:07:10.615   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:07:10.616   521  2353 I MediaFocusControl: requestAudioFocus() from uid/pid 10166/835 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@58214b7 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
-12-17 04:07:10.625   521  2353 I AudioService.FadeOutManager: unfadeOutUid() uid:10166
-12-17 04:07:10.647   835   835 W TouchableRegionManager: onHeadsUpPinnedModeChanged
-12-17 04:07:10.651   835   835 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
-12-17 04:07:10.651   835   835 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
-12-17 04:07:10.652   835   835 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
-12-17 04:07:10.661  5332  6097 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
-12-17 04:07:10.674   835   844 I ndroid.systemui: Background young concurrent copying GC freed 162876(9647KB) AllocSpace objects, 2(40KB) LOS objects, 26% free, 21MB/29MB, paused 27us,34us total 242.549ms
-12-17 04:07:10.692  5332  5449 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 41 uptime_millis: 41 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
-12-17 04:07:10.729  2004  6247 D DownloadManager: [14] Finished with status SUCCESS
-12-17 04:07:10.761  5551  5560 W o.reminder.test: Cleared Reference was only reachable from finalizer (only reported once)
-12-17 04:07:10.799   835   835 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@4f409e0
-12-17 04:07:10.799   835   835 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@a2aa499
-12-17 04:07:10.800   835   835 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 04:07:10.804  1614  2765 I IPCThreadState: oneway function results for code 2 on binder at 0x71e49f96a0b0 will be dropped but finished with status UNKNOWN_TRANSACTION
-12-17 04:07:10.807   835   835 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 04:07:10.812   835   835 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@9a4e35e
-12-17 04:07:10.816   835   835 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@12fa33f
-12-17 04:07:10.822  1614  2011 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:07:10.822  1614  2011 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:07:10.833   835   835 D DLObserver: onDockEvent mDockState = 0
-12-17 04:07:10.833   835   835 D DLObserver: onDockEvent mDockState = 0
-12-17 04:07:10.834   835   835 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 04:07:10.834   835   835 D DLObserver: onDockEvent mDockState = 0
-12-17 04:07:10.834   835   835 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 04:07:10.834   835   835 D DLObserver: onDockEvent mDockState = 0
-12-17 04:07:10.834   835   835 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@6bfe40c
-12-17 04:07:10.834   835   835 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@477f155
-12-17 04:07:10.837   835   835 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 04:07:10.837   835   835 D DLObserver: onDockEvent mDockState = 0
-12-17 04:07:10.837   835   835 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 04:07:10.837   835   835 D DLObserver: onDockEvent mDockState = 0
-12-17 04:07:10.858  1614  2011 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:07:10.858  1614  2011 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:07:10.864   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:07:10.871   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:07:10.888   835   878 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
-12-17 04:07:10.889   835   878 D ControlsListingControllerImpl: Subscribing callback, service count: 0
-12-17 04:07:10.892   835   878 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
-12-17 04:07:10.894   835   878 D ControlsListingControllerImpl: Subscribing callback, service count: 0
-12-17 04:07:10.903   835   878 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
-12-17 04:07:10.903   835   878 D ControlsListingControllerImpl: Subscribing callback, service count: 0
-12-17 04:07:10.908  2004  2004 D DownloadManager: onStopJob id=14, reason=cancel() called by app, callingUid=10087 uid=10087 jobId=14
-12-17 04:07:10.929  2004  2245 V DownloadManager: Deleting /storage/emulated/0/Download/تطبيق.apk via provider delete
-12-17 04:07:10.980   835   835 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
-12-17 04:07:10.985  1622  1669 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 04:07:11.116   521   521 D FlashNotifController: requestStartFlashNotification
-12-17 04:07:11.117   521   521 I FlashNotifController: startFlashNotification: type=1, tag=android
-12-17 04:07:11.117   521   521 D FlashNotifController: Flash notification is disabled
-12-17 04:07:11.120  1614  2011 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:07:11.121  1614  2011 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:07:11.133   473  6259 I GenericSource: start
-12-17 04:07:11.148   473   473 D NuPlayerDriver: NuPlayerDriver(0x7d80a6ee77d0) created, clientPid(835)
-12-17 04:07:11.149   473  6268 D CCodec  : allocate(c2.android.vorbis.decoder)
-12-17 04:07:11.154   136   136 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
-12-17 04:07:11.156   473   473 D MediaPlayerService: OMX service is not available
-12-17 04:07:11.204   835   835 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 04:07:11.205   835   835 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 04:07:11.211  1622  1669 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/تطبيق.apk: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/تطبيق.apk
-12-17 04:07:11.221   473  6268 I CCodec  : setting up 'default' as default (vendor) store
-12-17 04:07:11.222   473  6268 I CCodec  : Created component [c2.android.vorbis.decoder]
-12-17 04:07:11.223   473  6268 D CCodecConfig: read media type: audio/vorbis
-12-17 04:07:11.234   473  6268 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
-12-17 04:07:11.234   473  6268 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
-12-17 04:07:11.234   473  6268 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
-12-17 04:07:11.235   473  6268 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
-12-17 04:07:11.235   473  6268 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
-12-17 04:07:11.235   473  6268 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
-12-17 04:07:11.235   473  6268 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
-12-17 04:07:11.235   473  6268 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 04:07:11.235   473  6268 D CCodecConfig: c2 config diff is Dict {
-12-17 04:07:11.235   473  6268 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
-12-17 04:07:11.235   473  6268 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
-12-17 04:07:11.235   473  6268 D CCodecConfig:   c2::u32 input.delay.value = 0
-12-17 04:07:11.235   473  6268 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
-12-17 04:07:11.235   473  6268 D CCodecConfig:   string output.media-type.value = "audio/raw"
-12-17 04:07:11.235   473  6268 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
-12-17 04:07:11.235   473  6268 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
-12-17 04:07:11.235   473  6268 D CCodecConfig: }
-12-17 04:07:11.237  1622  5109 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.providers.media
-12-17 04:07:11.239  1622  1669 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to scan triggered by reason: REASON_DEMAND
-12-17 04:07:11.239  1622  1669 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 29ms, 0 inserts 0 updates 1 deletes
-12-17 04:07:11.240  1622  1906 W MediaProvider: Failed to update quota for uri: content://media/external_primary/file/1000000019
-12-17 04:07:11.240  1622  1906 W MediaProvider: java.io.FileNotFoundException: No item at content://media/external_primary/file/1000000019
-12-17 04:07:11.240  1622  1906 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForSingleItem(MediaProvider.java:8574)
-12-17 04:07:11.240  1622  1906 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForDataFile(MediaProvider.java:8514)
-12-17 04:07:11.240  1622  1906 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForDataFile(MediaProvider.java:8506)
-12-17 04:07:11.240  1622  1906 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:844)
-12-17 04:07:11.240  1622  1906 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(MediaProvider.java:0)
-12-17 04:07:11.240  1622  1906 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.lambda$onInsert$0(MediaProvider.java:916)
-12-17 04:07:11.240  1622  1906 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.$r8$lambda$fpXVCCb4tNgN0rBFXazZWCUznbc(MediaProvider.java:0)
-12-17 04:07:11.240  1622  1906 W MediaProvider: 	at com.android.providers.media.MediaProvider$5$$ExternalSyntheticLambda1.run(R8$$SyntheticClass:0)
-12-17 04:07:11.240  1622  1906 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:958)
-12-17 04:07:11.240  1622  1906 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
-12-17 04:07:11.240  1622  1906 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:205)
-12-17 04:07:11.240  1622  1906 W MediaProvider: 	at android.os.Looper.loop(Looper.java:294)
-12-17 04:07:11.240  1622  1906 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
-12-17 04:07:11.287   473  6268 D MediaCodec: flushMediametrics
-12-17 04:07:11.287   473  6268 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
-12-17 04:07:11.287   473  6268 D CCodecConfig: no c2 equivalents for durationUs
-12-17 04:07:11.288   473  6268 D CCodecConfig: no c2 equivalents for csd-1
-12-17 04:07:11.288   473  6268 D CCodecConfig: no c2 equivalents for flags
-12-17 04:07:11.288   473  6268 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
-12-17 04:07:11.288   473  6268 W Codec2Client: query -- param skipped: index = 1107298332.
-12-17 04:07:11.288   473  6268 D CCodec  : encoding statistics level = 0
-12-17 04:07:11.288   473  6268 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
-12-17 04:07:11.288   473  6268 D CCodec  :   int32_t bitrate = 70000
-12-17 04:07:11.288   473  6268 D CCodec  :   int32_t channel-count = 1
-12-17 04:07:11.288   473  6268 D CCodec  :   int32_t max-input-size = 32768
-12-17 04:07:11.288   473  6268 D CCodec  :   string mime = "audio/vorbis"
-12-17 04:07:11.288   473  6268 D CCodec  :   int32_t sample-rate = 48000
-12-17 04:07:11.288   473  6268 D CCodec  : }
-12-17 04:07:11.288   473  6268 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
-12-17 04:07:11.288   473  6268 D CCodec  :   int32_t channel-count = 1
-12-17 04:07:11.288   473  6268 D CCodec  :   string mime = "audio/raw"
-12-17 04:07:11.288   473  6268 D CCodec  :   int32_t sample-rate = 48000
-12-17 04:07:11.288   473  6268 D CCodec  :   int32_t channel-mask = 1
-12-17 04:07:11.288   473  6268 D CCodec  :   int32_t android._config-pcm-encoding = 2
-12-17 04:07:11.288   473  6268 D CCodec  : }
-12-17 04:07:11.288   473  6268 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 04:07:11.288   473  6268 I MediaCodec: MediaCodec will operate in async mode
-12-17 04:07:11.288   473  6267 D MediaCodec: keep callback message for reclaim
-12-17 04:07:11.288   473  6268 W Codec2Client: query -- param skipped: index = 1342179345.
-12-17 04:07:11.288   473  6268 W Codec2Client: query -- param skipped: index = 2415921170.
-12-17 04:07:11.289   473  6268 D CCodecBufferChannel: [c2.android.vorbis.decoder#200] Created input block pool with allocatorID 16 => poolID 19 - OK (0)
-12-17 04:07:11.290   479   479 D BufferPoolAccessor2.0: bufferpool2 0x7bb6d90fa818 : 0(0 size) total buffers - 0(0 size) used buffers - 93/97 (recycle/alloc) - 4/96 (fetch/transfer)
-12-17 04:07:11.290   479   479 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7bb6d90fa818 cached: 0/0M, 0/0% in use; allocs: 97, 96% recycled; transfers: 96, 96% unfetched
-12-17 04:07:11.291   473  5311 D BufferPoolAccessor2.0: bufferpool2 0x7d7fa6ede978 : 0(0 size) total buffers - 0(0 size) used buffers - 96/104 (recycle/alloc) - 8/198 (fetch/transfer)
-12-17 04:07:11.291   473  5311 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7d7fa6ede978 cached: 0/0M, 0/0% in use; allocs: 104, 92% recycled; transfers: 198, 96% unfetched
-12-17 04:07:11.292   473  6268 I CCodecBufferChannel: [c2.android.vorbis.decoder#200] Created output block pool with allocatorID 16 => poolID 28 - OK
-12-17 04:07:11.292   473  6268 D CCodecBufferChannel: [c2.android.vorbis.decoder#200] Configured output block pool ids 28 => OK
-12-17 04:07:11.294   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:07:11.297   479  6272 D SimpleC2Component: Using output block pool with poolID 28 => got 28 - 0
-12-17 04:07:11.300  1622  1669 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/تطبيق.apk: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/تطبيق.apk
-12-17 04:07:11.301  1622  1669 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
-12-17 04:07:11.308   397   411 D AudioFlinger: Client defaulted notificationFrames to 12512 for frameCount 25024
-12-17 04:07:11.310   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:07:11.310  5142  5513 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10192; state: ENABLED
-12-17 04:07:11.317  5332  6097 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 158 [CONTEXT service_id=218 ]
-12-17 04:07:11.324   397   411 D AF::TrackHandle: OpPlayAudio: track:57 usage:5 not muted
-12-17 04:07:11.328  5142  5197 I TestRunner: finished: anApkDownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
+12-17 04:28:07.025  5303  5356 I TestRunner: started: anApkDownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
+12-17 04:28:07.033  5303  5356 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 04:28:07.062   334  6415 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-17 04:28:07.069  5303  5356 D TrafficStats: tagSocket(106) with statsTag=0xffffffff, statsUid=-1
+12-17 04:28:07.082   334  6419 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
+12-17 04:28:07.101  5604  5610 I .gms.persistent: Compiler allocated 5018KB to compile void bwhy.C(java.util.Set, long, dmuh, dmui, java.util.List, java.util.LinkedHashMap, dzew, bwhx, boolean)
+12-17 04:28:07.141   517  2085 D ConnectivityService: requestNetwork for uid/pid:1000/517 asUid: 10192 activeRequest: null callbackRequest: 145 [NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-17 04:28:07.143   517   766 D ConnectivityService: NetReassign [146 : null → 100] [c 0] [a 0] [i 1]
+12-17 04:28:07.152   517   759 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 04:28:07.153   517   759 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 04:28:07.154   517   759 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 04:28:07.154   517   759 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-17 04:28:07.178  2153  6421 D DownloadManager: [14] Starting
+12-17 04:28:07.190  2153  2658 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10087; state: ENABLED
+12-17 04:28:07.197   334  6422 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10087 0}
+12-17 04:28:07.198  2153  6421 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10192
+12-17 04:28:07.199  5303  6418 D TrafficStats: tagSocket(109) with statsTag=0xffffffff, statsUid=-1
+12-17 04:28:07.209   334  6425 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
+12-17 04:28:07.232  1650  2316 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 04:28:07.254  5604  5661 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 198 [CONTEXT service_id=218 ]
+12-17 04:28:07.260  5604  5709 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 14 uptime_millis: 14 exec_start_elapsed_seconds: 198 [CONTEXT service_id=218 ]
+12-17 04:28:07.283  2153  6421 D DownloadManager: [14] Finished with status SUCCESS
+12-17 04:28:07.295  1650  1684 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 04:28:07.298  1650  1684 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.mtp. Reason: owner_package_changed:/storage/emulated/0/Download/تطبيق.apk
+12-17 04:28:07.317  5604  6397 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 198 [CONTEXT service_id=218 ]
+12-17 04:28:07.328  5604  6397 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 17 uptime_millis: 17 exec_start_elapsed_seconds: 198 [CONTEXT service_id=218 ]
+12-17 04:28:07.352   517   517 D FlashNotifController: requestStartFlashNotification
+12-17 04:28:07.352   517   517 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 04:28:07.352   517   517 D FlashNotifController: Flash notification is disabled
+12-17 04:28:07.358  1642  2013 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 04:28:07.359  1642  2013 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 04:28:07.360   838   838 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-17 04:28:07.370   838   883 D EGL_emulation: app_time_stats: avg=395.11ms min=60.33ms max=1009.92ms count=3
+12-17 04:28:07.372   473  3533 D NuPlayerDriver: NuPlayerDriver(0x7b4364d23450) created, clientPid(838)
+12-17 04:28:07.373   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 04:28:07.373   473  3533 D MediaPlayerService: OMX service is not available
+12-17 04:28:07.395  1087  1087 W FrameTracker: Missed App frame:UNKNOWN: 74, 13131, 353271976, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-17 04:28:07.395  1087  1087 W FrameTracker: Missed SF frame:UNKNOWN: 74, 13131, 353271976, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-17 04:28:07.395  1087  1087 W FrameTracker: Missed App frame:UNKNOWN: 74, 13152, 391922786, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-17 04:28:07.395  1087  1087 W FrameTracker: Missed SF frame:UNKNOWN: 74, 13152, 391922786, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-17 04:28:07.395  1087  1087 W FrameTracker: Missed App frame:UNKNOWN: 74, 13223, 327514359, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-17 04:28:07.395  1087  1087 W FrameTracker: Missed SF frame:UNKNOWN: 74, 13223, 327514359, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-17 04:28:07.395  1087  2380 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-9 - not enough time since last trigger
+12-17 04:28:07.413   838   882 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 04:28:07.414   473  6430 D GenericSource: FileSource remote
+12-17 04:28:07.421   517  2477 I MediaFocusControl: requestAudioFocus() from uid/pid 10168/838 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@2623be3 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
+12-17 04:28:07.421   517  2477 I AudioService.FadeOutManager: unfadeOutUid() uid:10168
+12-17 04:28:07.427   838   882 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 04:28:07.430   838   838 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-17 04:28:07.437   838   838 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-17 04:28:07.437   838   838 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-17 04:28:07.437   838   838 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-17 04:28:07.439  5782  5782 I NearbySharing: SharingTileService destroyed [CONTEXT service_id=194 ]
+12-17 04:28:07.494   517   517 D FlashNotifController: requestStartFlashNotification
+12-17 04:28:07.494   517   517 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 04:28:07.494   517   517 D FlashNotifController: Flash notification is disabled
+12-17 04:28:07.541  2153  6019 V DownloadManager: Deleting /storage/emulated/0/Download/تطبيق.apk via provider delete
+12-17 04:28:07.549  1650  6420 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.providers.media
+12-17 04:28:07.550  1650  1684 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/تطبيق.apk: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/تطبيق.apk
+12-17 04:28:07.551  1650  1684 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-17 04:28:07.561  5604  6299 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 04:28:07.567  5604  6299 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 04:28:07.567  5604  6299 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 04:28:07.568  5604  6299 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 04:28:07.569  5604  6299 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 04:28:07.570  5604  6299 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 04:28:07.575  5604  6299 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 04:28:07.576  5303  5356 I TestRunner: finished: anApkDownloadsAndLands(com.edjo.reminder.DownloadFlowTest)

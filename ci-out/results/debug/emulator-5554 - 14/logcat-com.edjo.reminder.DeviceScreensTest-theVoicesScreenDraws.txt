@@ -1,421 +1,602 @@
-12-17 04:06:55.234  5142  5197 I TestRunner: started: theVoicesScreenDraws(com.edjo.reminder.DeviceScreensTest)
-12-17 04:06:55.301  1103  1103 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=142154000000, downTime=142154000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 04:06:55.302  1103  1103 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=142154000000, downTime=142154000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 04:06:55.303  1103  1103 D TaplTarget: Opening options popup on key up
-12-17 04:06:55.315   521   532 I system_server: Background concurrent copying GC freed 1167310(26MB) AllocSpace objects, 9(168KB) LOS objects, 48% free, 25MB/49MB, paused 77us,32us total 343.142ms
-12-17 04:06:55.317   521   533 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
-12-17 04:06:55.317   521   533 I BpBinder: onLastStrongRef automatically unlinking death recipients:
-12-17 04:06:55.326  5935  5935 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-17 04:06:55.339  5935  5935 I AndroidRuntime: Using default boot image
-12-17 04:06:55.339  5935  5935 I AndroidRuntime: Leaving lock profiling enabled
-12-17 04:06:55.340   835   835 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 04:06:55.342  5935  5935 I app_process: Core platform API reporting enabled, enforcing=false
-12-17 04:06:55.342  5935  5935 I app_process: Using CollectorTypeCC GC.
-12-17 04:06:55.449  5935  5935 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
-12-17 04:06:55.470  5935  5935 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
-12-17 04:06:55.470  5935  5935 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
-12-17 04:06:55.479  5935  5935 W app_process: Unexpected CPU variant for x86: x86_64.
-12-17 04:06:55.479  5935  5935 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-17 04:06:55.491   521   521 D FlashNotifController: requestStartFlashNotification
-12-17 04:06:55.494   521   521 I FlashNotifController: startFlashNotification: type=1, tag=android
-12-17 04:06:55.495   521   521 D FlashNotifController: Flash notification is disabled
-12-17 04:06:55.502  5935  5935 W libc    : Access denied finding property "ro.product.name_for_attestation"
-12-17 04:06:55.502  5935  5935 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-12-17 04:06:55.502  5935  5935 W libc    : Access denied finding property "ro.product.model_for_attestation"
-12-17 04:06:55.504  5935  5935 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
-12-17 04:06:55.492  5935  5935 W main    : type=1400 audit(0.0:141): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-17 04:06:55.533  5935  5935 D AndroidRuntime: Shutting down VM
-12-17 04:06:55.536  1614  2011 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:06:55.536  1614  2011 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:06:55.549  5935  5968 W app_process: Thread attaching while runtime is shutting down: binder:5935_1
-12-17 04:06:55.549  5935  5968 I AndroidRuntime: NOTE: attach of thread 'binder:5935_1' failed
-12-17 04:06:55.500  5935  5935 W main    : type=1400 audit(0.0:142): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-17 04:06:55.500  5935  5935 W main    : type=1400 audit(0.0:143): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-17 04:06:55.597   473   473 D NuPlayerDriver: NuPlayerDriver(0x7d80a6ee3010) created, clientPid(835)
-12-17 04:06:55.597   136   136 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
-12-17 04:06:55.598   473   473 D MediaPlayerService: OMX service is not available
-12-17 04:06:55.600   835   880 D EGL_emulation: app_time_stats: avg=671.23ms min=31.86ms max=1987.36ms count=4
-12-17 04:06:55.648   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:06:55.656   473  5972 D GenericSource: FileSource remote
-12-17 04:06:55.668  1103  1814 D EGL_emulation: app_time_stats: avg=53.13ms min=24.85ms max=154.10ms count=18
-12-17 04:06:55.673   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:06:55.701   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:06:55.761   521  1840 I MediaFocusControl: requestAudioFocus() from uid/pid 10166/835 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@bf0dc30 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
-12-17 04:06:55.776   521  1840 I AudioService.FadeOutManager: unfadeOutUid() uid:10166
-12-17 04:06:55.786  5142  5197 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 04:06:55.798  1614  2011 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:06:55.798  1614  2011 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:06:55.843  5142  5197 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 04:06:55.868  5142  5197 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
-12-17 04:06:55.875   835   835 W TouchableRegionManager: onHeadsUpPinnedModeChanged
-12-17 04:06:55.891   835   835 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
-12-17 04:06:55.891   835   835 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
-12-17 04:06:55.891   835   835 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
-12-17 04:06:55.906   835   872 D SplashScreenView: Build android.window.SplashScreenView{f1181bb V.E...... ......ID 0,0-0,0}
-12-17 04:06:55.906   835   872 D SplashScreenView: Icon: view: null drawable: null size: 0
-12-17 04:06:55.906   835   872 D SplashScreenView: Branding: view: android.view.View{19d66d8 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
-12-17 04:06:55.964   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
-12-17 04:06:55.974   835   835 I ImeTracker: com.android.systemui:19232373: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-12-17 04:06:55.975   835   835 I ImeTracker: com.android.systemui:19232373: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-17 04:06:55.983  5142  5142 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@134e211 in: PRE_ON_CREATE
-12-17 04:06:55.983  5142  5142 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
-12-17 04:06:55.985   835   835 I ImeTracker: com.android.systemui:e73bf81a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-12-17 04:06:55.985   835   835 I ImeTracker: com.android.systemui:e73bf81a: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-17 04:06:56.003  5142  5142 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@134e211 in: CREATED
-12-17 04:06:56.004  5142  5142 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.edjo.reminder.MainActivity@134e211
-12-17 04:06:56.005  5142  5142 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@134e211 in: STARTED
-12-17 04:06:56.005  5142  5142 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.edjo.reminder.MainActivity@134e211
-12-17 04:06:56.007  5142  5142 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@134e211 in: RESUMED
-12-17 04:06:56.008  5142  5142 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.edjo.reminder.MainActivity@134e211
-12-17 04:06:56.298  5142  5142 D AutofillManager: Fill dialog is enabled:false, hints=[]
-12-17 04:06:56.310   473  5971 I GenericSource: start
-12-17 04:06:56.424  5142  5142 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
-12-17 04:06:56.424  5142  5142 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
-12-17 04:06:56.504  1614  2011 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:06:56.504  1614  2011 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:06:56.525   473  5998 D CCodec  : allocate(c2.android.vorbis.decoder)
-12-17 04:06:56.526   473  5998 I CCodec  : setting up 'default' as default (vendor) store
-12-17 04:06:56.528   473  5998 I CCodec  : Created component [c2.android.vorbis.decoder]
-12-17 04:06:56.528   473  5998 D CCodecConfig: read media type: audio/vorbis
-12-17 04:06:56.535   473  5998 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
-12-17 04:06:56.535   473  5998 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
-12-17 04:06:56.535   473  5998 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
-12-17 04:06:56.535   473  5998 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
-12-17 04:06:56.535   473  5998 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
-12-17 04:06:56.535   473  5998 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
-12-17 04:06:56.535   473  5998 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
-12-17 04:06:56.536   473  5998 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 04:06:56.536   473  5998 D CCodecConfig: c2 config diff is Dict {
-12-17 04:06:56.536   473  5998 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
-12-17 04:06:56.536   473  5998 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
-12-17 04:06:56.536   473  5998 D CCodecConfig:   c2::u32 input.delay.value = 0
-12-17 04:06:56.536   473  5998 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
-12-17 04:06:56.536   473  5998 D CCodecConfig:   string output.media-type.value = "audio/raw"
-12-17 04:06:56.536   473  5998 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
-12-17 04:06:56.536   473  5998 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
-12-17 04:06:56.536   473  5998 D CCodecConfig: }
-12-17 04:06:56.536   473  5998 D MediaCodec: flushMediametrics
-12-17 04:06:56.536   473  5998 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
-12-17 04:06:56.536   473  5998 D CCodecConfig: no c2 equivalents for durationUs
-12-17 04:06:56.536   473  5998 D CCodecConfig: no c2 equivalents for csd-1
-12-17 04:06:56.536   473  5998 D CCodecConfig: no c2 equivalents for flags
-12-17 04:06:56.537   473  5998 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
-12-17 04:06:56.537   473  5998 W Codec2Client: query -- param skipped: index = 1107298332.
-12-17 04:06:56.537   473  5998 D CCodec  : encoding statistics level = 0
-12-17 04:06:56.537   473  5998 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
-12-17 04:06:56.537   473  5998 D CCodec  :   int32_t bitrate = 70000
-12-17 04:06:56.537   473  5998 D CCodec  :   int32_t channel-count = 1
-12-17 04:06:56.537   473  5998 D CCodec  :   int32_t max-input-size = 32768
-12-17 04:06:56.537   473  5998 D CCodec  :   string mime = "audio/vorbis"
-12-17 04:06:56.537   473  5998 D CCodec  :   int32_t sample-rate = 48000
-12-17 04:06:56.537   473  5998 D CCodec  : }
-12-17 04:06:56.537   473  5998 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
-12-17 04:06:56.537   473  5998 D CCodec  :   int32_t channel-count = 1
-12-17 04:06:56.537   473  5998 D CCodec  :   string mime = "audio/raw"
-12-17 04:06:56.537   473  5998 D CCodec  :   int32_t sample-rate = 48000
-12-17 04:06:56.537   473  5998 D CCodec  :   int32_t channel-mask = 1
-12-17 04:06:56.537   473  5998 D CCodec  :   int32_t android._config-pcm-encoding = 2
-12-17 04:06:56.537   473  5998 D CCodec  : }
-12-17 04:06:56.537   473  5998 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 04:06:56.537   473  5998 I MediaCodec: MediaCodec will operate in async mode
-12-17 04:06:56.537   473  5997 D MediaCodec: keep callback message for reclaim
-12-17 04:06:56.539   473  5998 W Codec2Client: query -- param skipped: index = 1342179345.
-12-17 04:06:56.539   473  5998 W Codec2Client: query -- param skipped: index = 2415921170.
-12-17 04:06:56.539   473  5998 D CCodecBufferChannel: [c2.android.vorbis.decoder#602] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
-12-17 04:06:56.540   473  5312 D BufferPoolAccessor2.0: bufferpool2 0x7d7fa6ee53d8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 2/4 (fetch/transfer)
-12-17 04:06:56.540   473  5312 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7d7fa6ee53d8 cached: 0/0M, 0/0% in use; allocs: 5, 0% recycled; transfers: 4, 50% unfetched
-12-17 04:06:56.541   473  5998 I CCodecBufferChannel: [c2.android.vorbis.decoder#602] Created output block pool with allocatorID 16 => poolID 27 - OK
-12-17 04:06:56.541   473  5998 D CCodecBufferChannel: [c2.android.vorbis.decoder#602] Configured output block pool ids 27 => OK
-12-17 04:06:56.543   479  6000 D SimpleC2Component: Using output block pool with poolID 27 => got 27 - 0
-12-17 04:06:56.556  5332  5332 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.pseudonymous.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 04:06:56.566   397  3442 D AudioFlinger: Client defaulted notificationFrames to 12512 for frameCount 25024
-12-17 04:06:56.567   397  3442 D AF::TrackHandle: OpPlayAudio: track:56 usage:5 not muted
-12-17 04:06:56.569   397   411 D audioserver: FGS Logger Transaction failed
-12-17 04:06:56.569   397   411 D audioserver: -129
-12-17 04:06:56.575   473  5996 D AudioTrack: getTimestamp_l(16): device stall time corrected using current time 143428250725
-12-17 04:06:56.600  5142  5142 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10192; state: ENABLED
-12-17 04:06:56.612   835   835 I Choreographer: Skipped 34 frames!  The application may be doing too much work on its main thread.
-12-17 04:06:56.622   835   880 D EGL_emulation: app_time_stats: avg=510.22ms min=470.36ms max=550.07ms count=2
-12-17 04:06:56.632   835   835 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 04:06:56.632   835   835 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 04:06:56.640   835   835 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@bbb668c
-12-17 04:06:56.640   835   835 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@45181d5
-12-17 04:06:56.642   835   835 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@c015dea
-12-17 04:06:56.642   835   835 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@42e78db
-12-17 04:06:56.642   835   835 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@4fe5f78
-12-17 04:06:56.643   835   835 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@356651
-12-17 04:06:56.643   835   835 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 04:06:56.644   835   835 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 04:06:56.645   835   835 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 04:06:56.646   835   835 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 04:06:56.646   835   835 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 04:06:56.647   835   835 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 04:06:56.684   835   878 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
-12-17 04:06:56.706   835   878 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
-12-17 04:06:56.720   835   878 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
-12-17 04:06:56.720   835   878 D ControlsListingControllerImpl: Subscribing callback, service count: 0
-12-17 04:06:56.725  1103  1132 I s.nexuslauncher: NativeAlloc concurrent copying GC freed 36270(2888KB) AllocSpace objects, 2(32KB) LOS objects, 49% free, 5682KB/11MB, paused 36us,11us total 124.519ms
-12-17 04:06:56.740   397   507 D AudioFlinger: mixer(0x730ea3424930) throttle end: throttle time(65)
-12-17 04:06:56.744   835   835 D DLObserver: onDockEvent mDockState = 0
-12-17 04:06:56.745   835   835 D DLObserver: onDockEvent mDockState = 0
-12-17 04:06:56.745   835   835 D DLObserver: onDockEvent mDockState = 0
-12-17 04:06:56.746   835   835 D DLObserver: onDockEvent mDockState = 0
-12-17 04:06:56.746   835   835 D DLObserver: onDockEvent mDockState = 0
-12-17 04:06:56.746   835   835 D DLObserver: onDockEvent mDockState = 0
-12-17 04:06:56.748   835   878 D ControlsListingControllerImpl: Subscribing callback, service count: 0
-12-17 04:06:56.755  1103  1134 W System  : A resource failed to call release.
-12-17 04:06:56.756  1103  1134 W System  : A resource failed to call release.
-12-17 04:06:56.756  1103  1134 W System  : A resource failed to call release.
-12-17 04:06:56.758  1103  1134 W System  : A resource failed to call release.
-12-17 04:06:56.758  1103  1134 W System  : A resource failed to call release.
-12-17 04:06:56.759  1103  1134 W System  : A resource failed to call release.
-12-17 04:06:56.759  1103  1134 W System  : A resource failed to call release.
-12-17 04:06:56.759  1103  1134 W System  : A resource failed to call release.
-12-17 04:06:56.759  1103  1134 W System  : A resource failed to call release.
-12-17 04:06:56.760   835   878 D ControlsListingControllerImpl: Subscribing callback, service count: 0
-12-17 04:06:56.879   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:06:56.903   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:06:56.905  5332  5332 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
-12-17 04:06:56.907  5349  5349 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
-12-17 04:06:57.103   397   507 D AudioFlinger: mixer(0x730ea3424930) throttle end: throttle time(8)
-12-17 04:06:57.237  5142  5142 I Choreographer: Skipped 56 frames!  The application may be doing too much work on its main thread.
-12-17 04:06:57.237  5142  5681 D TrafficStats: tagSocket(111) with statsTag=0xffffffff, statsUid=-1
-12-17 04:06:57.251  5142  5513 I OpenGLRenderer: Davey! duration=1233ms; Flags=1, FrameTimelineVsyncId=10102, IntendedVsync=142863406198, Vsync=143130072854, InputEventId=0, HandleInputStart=143140113368, AnimationStart=143140118343, PerformTraversalsStart=143140120714, DrawStart=143884078146, FrameDeadline=142880072864, FrameInterval=143139310161, FrameStartTime=16666666, SyncQueued=143939600468, SyncStart=143939891087, IssueDrawCommandsStart=143940001272, SwapBuffers=144011079929, FrameCompleted=144096903800, DequeueBufferDuration=3709, QueueBufferDuration=160489, GpuCompleted=144096903800, SwapBuffersCompleted=144082694951, DisplayPresentTime=0, CommandSubmissionCompleted=144011079929,
-12-17 04:06:57.273   835   871 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@a8f0923
-12-17 04:06:57.274   521  1713 W InputManager-JNI: Input channel object '3e47234 Splash Screen com.edjo.reminder (client)' was disposed without first being removed with the input manager!
-12-17 04:06:57.463   521   540 W ziparchive: Unable to open '/data/app/~~HLu51KH4Yv9qvIuqJFFl6g==/com.edjo.reminder-_c_7pgrfV_ztkJVITkb1Pw==/base.dm': No such file or directory
-12-17 04:06:57.465   521   540 I ActivityTaskManager: Displayed com.edjo.reminder/.MainActivity for user 0: +1s566ms
-12-17 04:06:57.469  1103  1989 D OneSearchSuggestProvider: Shut down the binder channel
-12-17 04:06:57.469  1103  1144 I IPCThreadState: oneway function results for code 2 on binder at 0x71e49f94ed80 will be dropped but finished with status UNKNOWN_TRANSACTION
-12-17 04:06:57.473  1103  1156 I ImeTracker: com.google.android.apps.nexuslauncher:615f76b4: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
-12-17 04:06:57.474  1017  1310 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
-12-17 04:06:57.474  1017  1310 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
-12-17 04:06:57.475   521  1840 I ImeTracker: com.google.android.apps.nexuslauncher:615f76b4: onCancelled at PHASE_SERVER_SHOULD_HIDE
-12-17 04:06:57.491  5142  5513 I OpenGLRenderer: Davey! duration=1182ms; Flags=1, FrameTimelineVsyncId=10215, IntendedVsync=143146739520, Vsync=144080072816, InputEventId=0, HandleInputStart=144091488534, AnimationStart=144091491633, PerformTraversalsStart=144091493539, DrawStart=144277847253, FrameDeadline=143163406186, FrameInterval=144090491230, FrameStartTime=16666666, SyncQueued=144302527766, SyncStart=144304551108, IssueDrawCommandsStart=144304943642, SwapBuffers=144305715300, FrameCompleted=144330937031, DequeueBufferDuration=3111, QueueBufferDuration=204175, GpuCompleted=144330937031, SwapBuffersCompleted=144315634567, DisplayPresentTime=0, CommandSubmissionCompleted=144305715300,
-12-17 04:06:57.491   397   507 D AudioFlinger: mixer(0x730ea3424930) throttle end: throttle time(33)
-12-17 04:06:57.493  5142  5681 D TrafficStats: tagSocket(134) with statsTag=0xffffffff, statsUid=-1
-12-17 04:06:57.525  1764  3046 I PBSessionCacheImpl: Deleted sessionId[7759951525894557] from persistence.
-12-17 04:06:57.527  5349  5349 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.checkin.START pkg=com.google.android.gms }
-12-17 04:06:57.529  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:57.529  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:57.529  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:57.529  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:57.529  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:57.529  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:57.529  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:57.529  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:57.529  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:57.529  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:57.529  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:57.601  5349  5349 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdh.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
-12-17 04:06:57.603  5349  5349 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdh.service.listener.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
-12-17 04:06:57.748   397   507 D AudioFlinger: mixer(0x730ea3424930) throttle end: throttle time(6)
-12-17 04:06:57.748   473  5996 D AudioTrack: getTimestamp_l(16): device stall time corrected using current time 144601192242
-12-17 04:06:57.762  5349  5349 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
-12-17 04:06:57.771  5349  5349 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdd.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
-12-17 04:06:57.801   521  1840 I ImeTracker: com.edjo.reminder:4190591e: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-12-17 04:06:57.801   521  1840 I ImeTracker: com.edjo.reminder:4190591e: onCancelled at PHASE_SERVER_SHOULD_HIDE
-12-17 04:06:57.802  1505  1505 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
-12-17 04:06:57.803  1505  1505 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
-12-17 04:06:57.803  1505  1505 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.edjo.reminder fieldId=0 fieldName=null extras=null}, false)
-12-17 04:06:57.803  1505  1505 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
-12-17 04:06:57.805   397   507 D AudioFlinger: mixer(0x730ea3424930) throttle end: throttle time(21)
-12-17 04:06:57.820  1505  1505 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
-12-17 04:06:57.979   397   507 D AudioFlinger: mixer(0x730ea3424930) throttle end: throttle time(58)
-12-17 04:06:58.099   473  5998 D CCodecBufferChannel: [c2.android.vorbis.decoder#602] buffers after EOS ignored (0 us)
-12-17 04:06:58.118   397   507 D AudioFlinger: mixer(0x730ea3424930) throttle end: throttle time(11)
-12-17 04:06:58.118   473  5998 D CCodecBufferChannel: [c2.android.vorbis.decoder#602] buffers after EOS ignored (0 us)
-12-17 04:06:58.118   473  5998 D CCodecBufferChannel: [c2.android.vorbis.decoder#602] buffers after EOS ignored (0 us)
-12-17 04:06:58.118   473  5996 D AudioTrack: stop(16): called with 82980 frames delivered
-12-17 04:06:58.150   835   880 D EGL_emulation: app_time_stats: avg=259.86ms min=42.09ms max=1146.02ms count=6
-12-17 04:06:58.173   397   507 D AudioFlinger: mixer(0x730ea3424930) throttle end: throttle time(7)
-12-17 04:06:58.226   397   507 D AudioFlinger: mixer(0x730ea3424930) throttle end: throttle time(3)
-12-17 04:06:58.327   397   507 D AudioFlinger: mixer(0x730ea3424930) throttle end: throttle time(16)
-12-17 04:06:58.355   835   835 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
-12-17 04:06:58.359   397   507 D AudioFlinger: mixer(0x730ea3424930) throttle end: throttle time(5)
-12-17 04:06:58.465   521  2345 I MediaFocusControl: abandonAudioFocus() from uid/pid 10166/835 clientId=android.media.AudioManager@bf0dc30
-12-17 04:06:58.469   835  5969 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-12-17 04:06:58.469   835  5969 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-12-17 04:06:58.472   473   473 D NuPlayerDriver: reset(0x7d80a6ee3010) at state 6
-12-17 04:06:58.484   473  5997 D MediaCodec: flushMediametrics
-12-17 04:06:58.487   473  5971 D NuPlayerDriver: notifyResetComplete(0x7d80a6ee3010)
-12-17 04:06:58.487   473   473 W AMessage: failed to post message as target looper for handler 0 is gone.
-12-17 04:06:58.490   479   877 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 04:06:58.490   479   877 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 04:06:58.494   473  6019 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 04:06:58.518   397   507 D audioserver: FGS Logger Transaction failed
-12-17 04:06:58.518   397   507 D audioserver: -129
-12-17 04:06:58.556   397   507 D audioserver: FGS Logger Transaction failed
-12-17 04:06:58.557   397   507 D audioserver: -129
-12-17 04:06:58.871  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:58.871  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:58.871  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:58.871  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:58.872  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:58.872  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:58.872  1764  2153 W SearchServiceCore: Abort, client detached.
-12-17 04:06:59.177   835   880 D EGL_emulation: app_time_stats: avg=51.55ms min=15.56ms max=79.17ms count=18
-12-17 04:07:00.140  1614  2001 I AiAiEcho: Predicting[0]:
-12-17 04:07:00.143  1614  2001 I AiAiEcho: EchoTargets:
-12-17 04:07:00.143  1614  2001 I AiAiEcho: Filtered by AiAi flag check:
-12-17 04:07:00.143  1614  2001 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
-12-17 04:07:00.144  1614  2001 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
-12-17 04:07:00.202   835   880 D EGL_emulation: app_time_stats: avg=56.84ms min=32.52ms max=81.31ms count=17
-12-17 04:07:00.245   835   835 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
-12-17 04:07:00.379  5332  5338 I .gms.persistent: Compiler allocated 5020KB to compile void bwhy.C(java.util.Set, long, dmuh, dmui, java.util.List, java.util.LinkedHashMap, dzew, bwhx, boolean)
-12-17 04:07:00.954  2792  2792 W JobService: onNetworkChanged() not implemented in com.android.voicemail.impl.scheduling.TaskSchedulerJobService. Must override in a subclass.
-12-17 04:07:00.954  1764  1764 W JobService: onNetworkChanged() not implemented in com.google.android.apps.gsa.tasks.BackgroundTasksJobService. Must override in a subclass.
-12-17 04:07:00.994   835   835 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
-12-17 04:07:01.074   835   872 D SplashScreenView: Build android.window.SplashScreenView{c67894e V.E...... ......ID 0,0-0,0}
-12-17 04:07:01.074   835   872 D SplashScreenView: Icon: view: null drawable: null size: 0
-12-17 04:07:01.074   835   872 D SplashScreenView: Branding: view: android.view.View{43f6a6f G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
-12-17 04:07:01.077  5142  5142 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@134e211 in: PAUSED
-12-17 04:07:01.077  5142  5142 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.edjo.reminder.MainActivity@134e211
-12-17 04:07:01.177   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
-12-17 04:07:01.334   835   880 D EGL_emulation: app_time_stats: avg=58.47ms min=29.54ms max=107.38ms count=17
-12-17 04:07:01.397   341  1570 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 504832
-12-17 04:07:01.443  5551  5587 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
-12-17 04:07:01.561   473  5391 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
-12-17 04:07:01.743   835   835 W TouchableRegionManager: onHeadsUpPinnedModeChanged
-12-17 04:07:01.751  1017  1310 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
-12-17 04:07:01.751  1017  1310 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
-12-17 04:07:01.844   835   835 I ImeTracker: com.android.systemui:fd4ea62b: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-12-17 04:07:01.844   835   835 I ImeTracker: com.android.systemui:fd4ea62b: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-17 04:07:01.863   835   835 I ImeTracker: com.android.systemui:a7d79797: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-12-17 04:07:01.864   521  1658 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
-12-17 04:07:01.893  1103  1989 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=21, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@8643e8e
-12-17 04:07:01.897  1614  2001 I AiAiEcho: Predicting[0]:
-12-17 04:07:01.897  1614  2001 I AiAiEcho: EchoTargets:
-12-17 04:07:01.897  1614  2001 I AiAiEcho: Filtered by AiAi flag check:
-12-17 04:07:01.897  1614  2001 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
-12-17 04:07:01.902  1614  2001 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
-12-17 04:07:01.920   835   835 I ImeTracker: com.android.systemui:a7d79797: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-17 04:07:02.050  1764  2153 I A       : Using proto config with mendel
-12-17 04:07:02.055  1764  1764 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
-12-17 04:07:02.128  1764  2120 I A       : group apa_head_suggest not present without account in *
-12-17 04:07:02.130  1764  2121 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.003S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT1M57.869S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT1M21.688S (ONE_TO_FIVE_MINUTES))
-12-17 04:07:02.136  1764  2066 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
-12-17 04:07:02.260  1764  2120 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
-12-17 04:07:02.342   835   880 D EGL_emulation: app_time_stats: avg=1429.94ms min=108.81ms max=5320.63ms count=4
-12-17 04:07:02.439   835   880 D EGL_emulation: app_time_stats: avg=199.78ms min=124.91ms max=269.43ms count=5
-12-17 04:07:02.441  1764  2153 I A       : Using proto config with mendel
-12-17 04:07:02.499   835   849 I OpenGLRenderer: Davey! duration=1123ms; Flags=1, FrameTimelineVsyncId=11239, IntendedVsync=148196739318, Vsync=148463405974, InputEventId=0, HandleInputStart=148464742727, AnimationStart=148464743177, PerformTraversalsStart=148464787210, DrawStart=149281161163, FrameDeadline=148213405984, FrameInterval=148464645069, FrameStartTime=16666666, SyncQueued=149281242561, SyncStart=149293851449, IssueDrawCommandsStart=149294787622, SwapBuffers=149294945950, FrameCompleted=149332360747, DequeueBufferDuration=519792, QueueBufferDuration=1781664, GpuCompleted=149331801570, SwapBuffersCompleted=149332360747, DisplayPresentTime=288234774265332736, CommandSubmissionCompleted=149294945950,
-12-17 04:07:02.502   835   871 I Choreographer: Skipped 52 frames!  The application may be doing too much work on its main thread.
-12-17 04:07:02.505  5332  5710 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 04:07:02.505  5332  5710 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 04:07:02.506  5332  5710 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:07:02.506  5332  5710 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 04:07:02.506  5332  5710 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-17 04:07:02.506  5332  5710 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 04:07:02.507  5332  5710 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:07:02.507  5332  5710 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 04:07:02.508  5332  5710 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 04:07:02.508  5332  5710 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 04:07:02.508  5332  5710 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:07:02.509  5332  5710 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 04:07:02.509  5332  5710 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-17 04:07:02.509  5332  5710 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 04:07:02.509  5332  5710 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:07:02.510  5332  5710 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 04:07:02.520   835   871 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@5023e8b
-12-17 04:07:02.528   835   849 I OpenGLRenderer: Davey! duration=722ms; Flags=0, FrameTimelineVsyncId=11400, IntendedVsync=148596739302, Vsync=149080072616, InputEventId=0, HandleInputStart=149094192201, AnimationStart=149094192713, PerformTraversalsStart=149094653282, DrawStart=149288135583, FrameDeadline=149246739276, FrameInterval=149094123322, FrameStartTime=16666666, SyncQueued=149288160855, SyncStart=149332823996, IssueDrawCommandsStart=149343525401, SwapBuffers=149352463561, FrameCompleted=149363545952, DequeueBufferDuration=300150, QueueBufferDuration=154523, GpuCompleted=149363545952, SwapBuffersCompleted=149355073580, DisplayPresentTime=0, CommandSubmissionCompleted=149352463561,
-12-17 04:07:02.550  5332  6032 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 04:07:02.559  5332  6032 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 04:07:02.560  5332  6032 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:07:02.561  5332  6032 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 04:07:02.561  5332  6032 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-17 04:07:02.564  5332  6032 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 04:07:02.569  5332  6032 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:07:02.569  5332  6032 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 04:07:02.570  5332  6032 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 04:07:02.570  5332  6032 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 04:07:02.571  5332  6032 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:07:02.571  5332  6032 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 04:07:02.573  5332  6032 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-17 04:07:02.573  5332  6032 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 04:07:02.573  5332  6032 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:07:02.573  5332  6032 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 04:07:02.577   835   835 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
-12-17 04:07:02.594   521  1713 W InputManager-JNI: Input channel object 'de8e0ec Splash Screen com.edjo.reminder.test (client)' was disposed without first being removed with the input manager!
-12-17 04:07:02.683   835   835 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@bbb668c
-12-17 04:07:02.684   835   835 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@45181d5
-12-17 04:07:02.685   835   835 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@c015dea
-12-17 04:07:02.686   835   835 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@42e78db
-12-17 04:07:02.687   835   835 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@4fe5f78
-12-17 04:07:02.687   835   835 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@356651
-12-17 04:07:02.807   391   391 I android.hardware.power-service.example: Power isModeSupported: 6
-12-17 04:07:02.812  1103  1103 I Choreographer: Skipped 34 frames!  The application may be doing too much work on its main thread.
-12-17 04:07:02.840  5551  5551 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@990657
-12-17 04:07:02.885  5142  5142 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@134e211 in: STOPPED
-12-17 04:07:02.885  5142  5142 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.edjo.reminder.MainActivity@134e211
-12-17 04:07:02.889   521   928 W InputManager-JNI: Input channel object '3cc6184 com.edjo.reminder.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
-12-17 04:07:02.910   835   878 D ControlsListingControllerImpl: Unsubscribing callback
-12-17 04:07:02.910   835   878 D ControlsListingControllerImpl: Unsubscribing callback
-12-17 04:07:02.910   835   878 D ControlsListingControllerImpl: Unsubscribing callback
-12-17 04:07:02.919   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:07:02.950  5332  6032 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 04:07:02.950  5332  6032 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 04:07:02.950  5332  6032 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:07:02.950  5332  6032 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 04:07:02.950  5332  6032 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-17 04:07:02.950  5332  6032 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 04:07:02.950  5332  6032 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:07:02.950  5332  6032 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 04:07:02.951  5332  6032 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 04:07:02.951  5332  6032 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 04:07:02.951  5332  6032 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:07:02.962  5332  6032 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 04:07:02.962  5332  6032 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
-12-17 04:07:02.962  5332  6032 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 04:07:02.962  5332  6032 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:07:02.962  5332  6032 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 04:07:02.995  5142  5142 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@8764509
-12-17 04:07:03.031   521  1713 W InputManager-JNI: Input channel object '2d567e8 com.edjo.reminder/com.edjo.reminder.MainActivity (client)' was disposed without first being removed with the input manager!
-12-17 04:07:03.037  1103  1103 D SearchTargetUtil:  query= size=15
-12-17 04:07:03.037  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=google pixel 11 pro,group_id=web35939,response_id=9a72dd9b-932d-464f-be18-ac49bae1aa15,support_query_builder=false,} searchAction=google pixel 11 pro searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 6e6f8067-62dc-4b8f-ac3a-acf062ebfac0
-12-17 04:07:03.037  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=he chose my sister short drama,group_id=web35939,response_id=9a72dd9b-932d-464f-be18-ac49bae1aa15,support_query_builder=false,} searchAction=he chose my sister short drama searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: a97ef9b0-4b5b-4dc4-9754-1ff011aa9790
-12-17 04:07:03.037  1103  1103 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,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
-12-17 04:07:03.037  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=the hunt for gollum teaser trailer,group_id=web35939,response_id=9a72dd9b-932d-464f-be18-ac49bae1aa15,support_query_builder=false,} searchAction=the hunt for gollum teaser trailer searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: c541ddef-b4f4-49a1-9186-67d6dbe61c8c
-12-17 04:07:03.038  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=apple ios 27.3,group_id=web35939,response_id=9a72dd9b-932d-464f-be18-ac49bae1aa15,support_query_builder=false,} searchAction=apple ios 27.3 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: f3e7f91f-06ac-4bd2-9058-9f00e17d5c06
-12-17 04:07:03.038  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nvidia stocks,group_id=web35939,response_id=9a72dd9b-932d-464f-be18-ac49bae1aa15,support_query_builder=false,} searchAction=nvidia stocks searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: af6c5983-e59f-40cc-bede-6262db0d7b23
-12-17 04:07:03.038  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=decline of tenured professors,group_id=web35939,response_id=9a72dd9b-932d-464f-be18-ac49bae1aa15,support_query_builder=false,} searchAction=decline of tenured professors searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: d0c56c8a-f065-45dd-b4d9-54eb3357f994
-12-17 04:07:03.038  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=liverpool bournemouth highlights,group_id=web35939,response_id=9a72dd9b-932d-464f-be18-ac49bae1aa15,support_query_builder=false,} searchAction=liverpool bournemouth highlights searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: b993a6bc-d10e-4da9-9951-eb2ca579879f
-12-17 04:07:03.038  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=anthropic ai workers ratio,group_id=web35939,response_id=9a72dd9b-932d-464f-be18-ac49bae1aa15,support_query_builder=false,} searchAction=anthropic ai workers ratio searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: db065d57-dda5-4be1-9343-ae9e3c16e414
-12-17 04:07:03.038  1103  1103 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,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
-12-17 04:07:03.038  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=path of exile 2 martyr,group_id=web35939,response_id=9a72dd9b-932d-464f-be18-ac49bae1aa15,support_query_builder=false,} searchAction=path of exile 2 martyr searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: befacf49-7ef6-4d44-aeb3-fcd0e5b33916
-12-17 04:07:03.038   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:07:03.038  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=new land mammal colorado,group_id=web35939,response_id=9a72dd9b-932d-464f-be18-ac49bae1aa15,support_query_builder=false,} searchAction=new land mammal colorado searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 334ea91d-bb8a-482e-8000-0d7669979309
-12-17 04:07:03.038  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=brad marchand injury,group_id=web35939,response_id=9a72dd9b-932d-464f-be18-ac49bae1aa15,support_query_builder=false,} searchAction=brad marchand injury searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: c3142f7b-fc41-4d24-8940-ccff48b7020a
-12-17 04:07:03.038  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=asus x870e 9800x3d bundle newegg,group_id=web35939,response_id=9a72dd9b-932d-464f-be18-ac49bae1aa15,support_query_builder=false,} searchAction=asus x870e 9800x3d bundle newegg searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 01a73502-4bf6-43de-bc17-f5701f9b9253
-12-17 04:07:03.038  1103  1103 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nyt connections hints,group_id=web35939,response_id=9a72dd9b-932d-464f-be18-ac49bae1aa15,support_query_builder=false,} searchAction=nyt connections hints searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 8bc66379-1ce9-48af-b7ce-f2d4c7525c98
-12-17 04:07:03.050   400  1067 D PermissionCache: checking android.permission.WAKEUP_SURFACE_FLINGER for uid=10169 => granted (2093 us)
-12-17 04:07:03.050   400  1067 W VsyncModulator: setTransactionSchedule: Unexpected EarlyEnd
-12-17 04:07:03.056   521   928 I ImeTracker: com.google.android.apps.nexuslauncher:5ff660: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-12-17 04:07:03.057   521   928 I ImeTracker: com.google.android.apps.nexuslauncher:5ff660: onCancelled at PHASE_SERVER_SHOULD_HIDE
-12-17 04:07:03.110  1505  1505 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
-12-17 04:07:03.124  5142  5142 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@134e211 in: DESTROYED
-12-17 04:07:03.124  5142  5142 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
-12-17 04:07:03.124  5142  5142 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@298e42f
-12-17 04:07:03.168  1505  1505 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
-12-17 04:07:03.168  1505  1505 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
-12-17 04:07:03.168  1505  1505 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
-12-17 04:07:03.170  1505  1505 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
-12-17 04:07:03.189   835   835 I ImeTracker: com.android.systemui:d00375d9: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-12-17 04:07:03.190   835   835 I ImeTracker: com.android.systemui:d00375d9: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-17 04:07:03.202   835   835 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:07:03.209  5332  5339 I .gms.persistent: Background young concurrent copying GC freed 348700(11MB) AllocSpace objects, 8(216KB) LOS objects, 35% free, 19MB/30MB, paused 79.145ms,14us total 259.483ms
-12-17 04:07:03.250  1103  1814 D EGL_emulation: app_time_stats: avg=172.57ms min=11.32ms max=564.77ms count=7
-12-17 04:07:03.266   521  2265 W InputManager-JNI: Input channel object 'aae71f6 com.edjo.reminder/com.edjo.reminder.MainActivity (client)' was disposed without first being removed with the input manager!
-12-17 04:07:03.326  1103  1103 W FrameTracker: Missed App frame:UNKNOWN: 76, 11503, 0, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
-12-17 04:07:03.326  1103  1103 W FrameTracker: Missed SF frame:UNKNOWN: 76, 11503, 0, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
-12-17 04:07:03.327  1103  1103 W FrameTracker: Missing HWUI jank callback for vsyncId: 11503, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
-12-17 04:07:03.328  1103  1103 W FrameTracker: Missed App frame:UNKNOWN: 76, 11525, 910272495, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
-12-17 04:07:03.328  1103  1103 W FrameTracker: Missed SF frame:UNKNOWN: 76, 11525, 910272495, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
-12-17 04:07:03.328  1103  1103 W FrameTracker: Missed App frame:UNKNOWN: 328, 11568, 0, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
-12-17 04:07:03.328  1103  1103 W FrameTracker: Missing HWUI jank callback for vsyncId: 11568, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
-12-17 04:07:03.352  1103  2007 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-9 - not enough time since last trigger
-12-17 04:07:03.544   479   833 D BufferPoolAccessor2.0: bufferpool2 0x7bb6d90fa818 : 0(0 size) total buffers - 0(0 size) used buffers - 93/97 (recycle/alloc) - 4/96 (fetch/transfer)
-12-17 04:07:03.544   479   833 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
-12-17 04:07:03.564   473  5391 D BufferPoolAccessor2.0: bufferpool2 0x7d7fa6ede978 : 0(0 size) total buffers - 0(0 size) used buffers - 96/104 (recycle/alloc) - 8/198 (fetch/transfer)
-12-17 04:07:03.564   473  5391 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
-12-17 04:07:03.583  5142  5197 I TestRunner: finished: theVoicesScreenDraws(com.edjo.reminder.DeviceScreensTest)
+12-17 04:27:50.627  5303  5356 I TestRunner: started: theVoicesScreenDraws(com.edjo.reminder.DeviceScreensTest)
+12-17 04:27:50.694  1087  1087 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=181517000000, downTime=181517000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 04:27:50.695  1087  1087 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=181517000000, downTime=181517000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 04:27:50.695  1087  1087 D TaplTarget: Opening options popup on key up
+12-17 04:27:50.705   838   838 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 04:27:50.780  6188  6188 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 04:27:50.791  6188  6188 I AndroidRuntime: Using default boot image
+12-17 04:27:50.791  6188  6188 I AndroidRuntime: Leaving lock profiling enabled
+12-17 04:27:50.795  6188  6188 I app_process: Core platform API reporting enabled, enforcing=false
+12-17 04:27:50.815  6188  6188 I app_process: Using CollectorTypeCC GC.
+12-17 04:27:50.834   517   517 D FlashNotifController: requestStartFlashNotification
+12-17 04:27:50.835   517   517 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 04:27:50.835   517   517 D FlashNotifController: Flash notification is disabled
+12-17 04:27:50.852  1642  2013 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 04:27:50.853  1642  2013 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 04:27:50.947   473   890 D NuPlayerDriver: NuPlayerDriver(0x7b4364d21bd0) created, clientPid(838)
+12-17 04:27:50.952   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 04:27:50.953   473   890 D MediaPlayerService: OMX service is not available
+12-17 04:27:50.956   473  6215 D GenericSource: FileSource remote
+12-17 04:27:50.968   838   882 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 04:27:50.992  6188  6188 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-17 04:27:51.003  6188  6188 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-17 04:27:51.003  6188  6188 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+12-17 04:27:51.009  6188  6188 W app_process: Unexpected CPU variant for x86: x86_64.
+12-17 04:27:51.009  6188  6188 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-17 04:27:51.027  1087  1893 D EGL_emulation: app_time_stats: avg=66.58ms min=33.48ms max=176.42ms count=15
+12-17 04:27:51.044  6188  6188 W main    : type=1400 audit(0.0:135): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 04:27:51.057  6188  6188 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-17 04:27:51.071  6188  6188 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-17 04:27:51.071  6188  6188 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-17 04:27:51.075  6188  6188 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
+12-17 04:27:51.080  6188  6188 D AndroidRuntime: Shutting down VM
+12-17 04:27:51.056  6188  6188 W main    : type=1400 audit(0.0:136): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 04:27:51.068  6188  6188 W main    : type=1400 audit(0.0:137): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 04:27:51.135  1642  2013 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 04:27:51.136  1642  2013 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 04:27:51.137   517  1170 I MediaFocusControl: requestAudioFocus() from uid/pid 10168/838 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@9e28e20 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
+12-17 04:27:51.138   517  1170 I AudioService.FadeOutManager: unfadeOutUid() uid:10168
+12-17 04:27:51.138  5604  5604 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.pseudonymous.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-17 04:27:51.138  5604  5604 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-17 04:27:51.178   838   838 W ndroid.systemui: Long monitor contention with owner SysUiBg (882) at android.content.res.XmlBlock android.content.res.AssetManager.openXmlBlockAsset(int, java.lang.String)(AssetManager.java:1128) waiters=0 in java.lang.CharSequence android.content.res.AssetManager.getResourceText(int) for 147ms
+12-17 04:27:51.186  5303  5356 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 04:27:51.192  5303  5356 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 04:27:51.241  5303  5356 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-17 04:27:51.249   838   882 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 04:27:51.254   838   882 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 04:27:51.308  5782  5782 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.constellation.service.START pkg=com.google.android.gms }
+12-17 04:27:51.359   838   878 D SplashScreenView: Build android.window.SplashScreenView{240a5b1 V.E...... ......ID 0,0-0,0}
+12-17 04:27:51.359   838   878 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-17 04:27:51.359   838   878 D SplashScreenView: Branding: view: android.view.View{fe8aa96 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-17 04:27:51.363   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-17 04:27:51.465  5303  5303 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@43aef3c in: PRE_ON_CREATE
+12-17 04:27:51.466  5303  5303 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-17 04:27:51.510  5303  5303 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@43aef3c in: CREATED
+12-17 04:27:51.511  5303  5303 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.edjo.reminder.MainActivity@43aef3c
+12-17 04:27:51.512  5303  5303 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@43aef3c in: STARTED
+12-17 04:27:51.514  5303  5303 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.edjo.reminder.MainActivity@43aef3c
+12-17 04:27:51.516  5303  5303 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@43aef3c in: RESUMED
+12-17 04:27:51.516  5303  5303 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.edjo.reminder.MainActivity@43aef3c
+12-17 04:27:51.523   838   838 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-17 04:27:51.721   838   838 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-17 04:27:51.721   838   838 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-17 04:27:51.721   838   838 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-17 04:27:51.748   517   532 W system_server: Long monitor contention with owner android.anim (540) at void com.android.server.wm.WindowAnimator.lambda$new$1(long)(WindowAnimator.java:103) waiters=0 in int com.android.server.wm.WindowManagerService.addWindow(com.android.server.wm.Session, android.view.IWindow, android.view.WindowManager$LayoutParams, int, int, int, int, android.view.InputChannel, android.view.InsetsState, android.view.InsetsSourceControl$Array, android.graphics.Rect, float[]) for 186ms
+12-17 04:27:51.749   473  6214 I GenericSource: start
+12-17 04:27:51.760   473  6251 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-17 04:27:51.794   473  6251 I CCodec  : setting up 'default' as default (vendor) store
+12-17 04:27:51.799   473  6251 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-17 04:27:51.800   473  6251 D CCodecConfig: read media type: audio/vorbis
+12-17 04:27:51.801   473  6251 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-17 04:27:51.801   473  6251 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-17 04:27:51.802   473  6251 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-17 04:27:51.802   473  6251 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-17 04:27:51.803   473  6251 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-17 04:27:51.803   473  6251 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-17 04:27:51.803   838   838 I ImeTracker: com.android.systemui:b7ba29e5: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-17 04:27:51.804   473  6251 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-17 04:27:51.804   838   838 I ImeTracker: com.android.systemui:b7ba29e5: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-17 04:27:51.806   473  6251 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 04:27:51.806   473  6251 D CCodecConfig: c2 config diff is Dict {
+12-17 04:27:51.806   473  6251 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-17 04:27:51.806   473  6251 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-17 04:27:51.806   473  6251 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-17 04:27:51.806   473  6251 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-17 04:27:51.806   473  6251 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-17 04:27:51.806   473  6251 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-17 04:27:51.806   473  6251 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-17 04:27:51.806   473  6251 D CCodecConfig: }
+12-17 04:27:51.807   473  6251 D MediaCodec: flushMediametrics
+12-17 04:27:51.809   473  6251 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-17 04:27:51.809   473  6251 D CCodecConfig: no c2 equivalents for durationUs
+12-17 04:27:51.809   473  6251 D CCodecConfig: no c2 equivalents for csd-1
+12-17 04:27:51.809   473  6251 D CCodecConfig: no c2 equivalents for flags
+12-17 04:27:51.824   473  6251 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
+12-17 04:27:51.825   473  6251 W Codec2Client: query -- param skipped: index = 1107298332.
+12-17 04:27:51.825   473  6251 D CCodec  : encoding statistics level = 0
+12-17 04:27:51.825   473  6251 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-17 04:27:51.825   473  6251 D CCodec  :   int32_t bitrate = 70000
+12-17 04:27:51.825   473  6251 D CCodec  :   int32_t channel-count = 1
+12-17 04:27:51.825   473  6251 D CCodec  :   int32_t max-input-size = 32768
+12-17 04:27:51.825   473  6251 D CCodec  :   string mime = "audio/vorbis"
+12-17 04:27:51.825   473  6251 D CCodec  :   int32_t sample-rate = 48000
+12-17 04:27:51.825   473  6251 D CCodec  : }
+12-17 04:27:51.825   473  6251 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-17 04:27:51.825   473  6251 D CCodec  :   int32_t channel-count = 1
+12-17 04:27:51.825   473  6251 D CCodec  :   string mime = "audio/raw"
+12-17 04:27:51.825   473  6251 D CCodec  :   int32_t sample-rate = 48000
+12-17 04:27:51.825   473  6251 D CCodec  :   int32_t channel-mask = 1
+12-17 04:27:51.825   473  6251 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-17 04:27:51.825   473  6251 D CCodec  : }
+12-17 04:27:51.825   473  6251 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 04:27:51.825   473  6251 I MediaCodec: MediaCodec will operate in async mode
+12-17 04:27:51.826   473  6250 D MediaCodec: keep callback message for reclaim
+12-17 04:27:51.826   838   838 I ImeTracker: com.android.systemui:697ffacb: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-17 04:27:51.827   838   838 I ImeTracker: com.android.systemui:697ffacb: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-17 04:27:51.916   473  6251 W Codec2Client: query -- param skipped: index = 1342179345.
+12-17 04:27:51.916   473  6251 W Codec2Client: query -- param skipped: index = 2415921170.
+12-17 04:27:51.937   473  6251 D CCodecBufferChannel: [c2.android.vorbis.decoder#175] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
+12-17 04:27:51.952   473  5486 D BufferPoolAccessor2.0: bufferpool2 0x7b42c4d1c978 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 2/4 (fetch/transfer)
+12-17 04:27:51.952   473  5486 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7b42c4d1c978 cached: 0/0M, 0/0% in use; allocs: 5, 0% recycled; transfers: 4, 50% unfetched
+12-17 04:27:51.952   473  6251 I CCodecBufferChannel: [c2.android.vorbis.decoder#175] Created output block pool with allocatorID 16 => poolID 27 - OK
+12-17 04:27:51.956   473  6251 D CCodecBufferChannel: [c2.android.vorbis.decoder#175] Configured output block pool ids 27 => OK
+12-17 04:27:51.968   478  6254 D SimpleC2Component: Using output block pool with poolID 27 => got 27 - 0
+12-17 04:27:52.099  5303  5303 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-17 04:27:52.106   395  5248 D AudioFlinger: Client defaulted notificationFrames to 12512 for frameCount 25024
+12-17 04:27:52.109   395  5248 D AF::TrackHandle: OpPlayAudio: track:56 usage:5 not muted
+12-17 04:27:52.117   395   591 D audioserver: FGS Logger Transaction failed
+12-17 04:27:52.117   395   591 D audioserver: -129
+12-17 04:27:52.169   838   883 D EGL_emulation: app_time_stats: avg=7276.62ms min=7276.62ms max=7276.62ms count=1
+12-17 04:27:52.170   473  6249 D AudioTrack: getTimestamp_l(16): device stall time corrected using current time 182994567668
+12-17 04:27:52.174   838   838 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 04:27:52.174   838   838 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 04:27:52.176  1642  2013 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 04:27:52.189  1642  2013 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 04:27:52.223   517   528 I system_server: Background young concurrent copying GC freed 1090695(22MB) AllocSpace objects, 13(260KB) LOS objects, 44% free, 27MB/49MB, paused 77us,52us total 180.219ms
+12-17 04:27:52.227  5604  5897 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.checkin.CheckinService started execution. cause:4 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+12-17 04:27:52.268  5303  5303 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-17 04:27:52.268  5303  5303 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-17 04:27:52.270  5303  5310 W m.edjo.reminder: Cleared Reference was only reachable from finalizer (only reported once)
+12-17 04:27:52.294  5604  5933 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.checkin.CheckinService finished executing. cause:4 result: 3 elapsed_millis: 300 uptime_millis: 300 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+12-17 04:27:52.299  5782  5782 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.checkin.START pkg=com.google.android.gms }
+12-17 04:27:52.362  5604  5933 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+12-17 04:27:52.365  5604  5933 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:4 result: 1 elapsed_millis: 59 uptime_millis: 59 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+12-17 04:27:52.397  5303  5303 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10192; state: ENABLED
+12-17 04:27:52.409   517   533 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-17 04:27:52.462   517   517 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-17 04:27:52.467   517   533 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-17 04:27:52.469   517  1170 I RemoteProvisionSysSvc: Fetching key 10131 for client 249979492
+12-17 04:27:52.470   517  1170 I RegistrationProxy: getKeyAsync operation started with callback 81346768
+12-17 04:27:52.472  3925  4036 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 12326395
+12-17 04:27:52.473  3925  4036 I RkpdRegistrationBinder: Key successfully assigned to client
+12-17 04:27:52.473   517   517 I RemoteProvisionSysSvc: Successfully fetched key for client 249979492
+12-17 04:27:52.488  5604  5897 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+12-17 04:27:52.493  5782  5833 I TelephonySpamChimeraSer: Running Telephony Spam Chimera Service [CONTEXT service_id=150 ]
+12-17 04:27:52.497  5604  5897 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.telephonyspam.sync.SpamListSyncTaskService started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+12-17 04:27:52.522  3309  6262 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-17 04:27:52.522  3309  6262 W libc    : Access denied finding property "service.adb.tls.port"
+12-17 04:27:52.508  3309  3309 W IntentService[D: type=1400 audit(0.0:138): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-17 04:27:52.520  3309  3309 W IntentService[D: type=1400 audit(0.0:139): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-17 04:27:52.535   334  6264 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-17 04:27:52.537  3309  6262 D TrafficStats: tagSocket(118) with statsTag=0x1809, statsUid=-1
+12-17 04:27:52.539  3309  6262 D TrafficStats: tagSocket(118) with statsTag=0x1809, statsUid=-1
+12-17 04:27:52.542  3309  6262 D TrafficStats: tagSocket(118) with statsTag=0x1809, statsUid=-1
+12-17 04:27:52.568  3309  6262 W SystemServiceRegistry: No service published for: persistent_data_block
+12-17 04:27:52.629  5604  5933 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 209 uptime_millis: 209 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+12-17 04:27:52.647  5604  5933 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.telephonyspam.sync.SpamListSyncTaskService finished executing. cause:5 result: 2 elapsed_millis: 200 uptime_millis: 200 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+12-17 04:27:52.760  5604  5611 I .gms.persistent: Background concurrent copying GC freed 220857(11MB) AllocSpace objects, 0(0B) LOS objects, 49% free, 11MB/23MB, paused 57us,16us total 315.989ms
+12-17 04:27:52.857  5604  5897 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+12-17 04:27:52.893  5604  5933 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.phenotype.service.sync.PhenotypeConfigurator started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+12-17 04:27:52.908   838  1354 I OpenGLRenderer: Davey! duration=983ms; Flags=1, FrameTimelineVsyncId=10199, IntendedVsync=182735128297, Vsync=183001794953, InputEventId=0, HandleInputStart=183005395370, AnimationStart=183005395750, PerformTraversalsStart=183005939264, DrawStart=183234946769, FrameDeadline=182751794963, FrameInterval=183005286437, FrameStartTime=16666666, SyncQueued=183260263333, SyncStart=183260575345, IssueDrawCommandsStart=183260831563, SwapBuffers=183619737489, FrameCompleted=183718721164, DequeueBufferDuration=2845, QueueBufferDuration=152685, GpuCompleted=183718721164, SwapBuffersCompleted=183712072274, DisplayPresentTime=0, CommandSubmissionCompleted=183619737489,
+12-17 04:27:52.922   838   838 I Choreographer: Skipped 43 frames!  The application may be doing too much work on its main thread.
+12-17 04:27:53.089   838  1354 I OpenGLRenderer: Davey! duration=1136ms; Flags=1, FrameTimelineVsyncId=10199, IntendedVsync=182735128297, Vsync=183001794953, InputEventId=0, HandleInputStart=183005395370, AnimationStart=183005395750, PerformTraversalsStart=183005939264, DrawStart=183712485450, FrameDeadline=183035128285, FrameInterval=183005286437, FrameStartTime=16666666, SyncQueued=183712593161, SyncStart=183740819458, IssueDrawCommandsStart=183740872006, SwapBuffers=183895241072, FrameCompleted=183899917176, DequeueBufferDuration=4559, QueueBufferDuration=4037383, GpuCompleted=183899847195, SwapBuffersCompleted=183899917176, DisplayPresentTime=0, CommandSubmissionCompleted=183895241072,
+12-17 04:27:53.174   838  1354 I OpenGLRenderer: Davey! duration=805ms; Flags=0, FrameTimelineVsyncId=10305, IntendedVsync=183018461619, Vsync=183735128257, InputEventId=0, HandleInputStart=183755180113, AnimationStart=183755180514, PerformTraversalsStart=183755314434, DrawStart=183755617279, FrameDeadline=183751794923, FrameInterval=183745962238, FrameStartTime=16666666, SyncQueued=183755880190, SyncStart=183900120576, IssueDrawCommandsStart=183916800034, SwapBuffers=183933764576, FrameCompleted=183968598779, DequeueBufferDuration=3457, QueueBufferDuration=283840, GpuCompleted=183968598779, SwapBuffersCompleted=183954195283, DisplayPresentTime=0, CommandSubmissionCompleted=183933764576,
+12-17 04:27:53.200   838   883 D EGL_emulation: app_time_stats: avg=513.55ms min=124.40ms max=902.69ms count=2
+12-17 04:27:53.202  5604  5709 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService finished executing. cause:5 result: 1 elapsed_millis: 372 uptime_millis: 372 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+12-17 04:27:53.220   838   838 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@b3e03b4
+12-17 04:27:53.221   838   838 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@fc09bdd
+12-17 04:27:53.224   838   838 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 04:27:53.224   838   838 D DLObserver: onDockEvent mDockState = 0
+12-17 04:27:53.235   838   838 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 04:27:53.238   838   838 D DLObserver: onDockEvent mDockState = 0
+12-17 04:27:53.243   838   838 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@e6de352
+12-17 04:27:53.243   838   838 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@378f623
+12-17 04:27:53.254   395   499 D AudioFlinger: mixer(0x7c3a73ee3930) throttle end: throttle time(1)
+12-17 04:27:53.268   838   838 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 04:27:53.268   838   838 D DLObserver: onDockEvent mDockState = 0
+12-17 04:27:53.268   838   838 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 04:27:53.268   838   838 D DLObserver: onDockEvent mDockState = 0
+12-17 04:27:53.285   838   838 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@cb018d9
+12-17 04:27:53.285   838   838 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@f62e29e
+12-17 04:27:53.288   838   882 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 04:27:53.289   838   882 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 04:27:53.290   838   838 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 04:27:53.290   838   838 D DLObserver: onDockEvent mDockState = 0
+12-17 04:27:53.291   838   838 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 04:27:53.291   838   838 D DLObserver: onDockEvent mDockState = 0
+12-17 04:27:53.292  5604  5604 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.nearby.exposurenotification.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-17 04:27:53.294   395   499 D AudioFlinger: mixer(0x7c3a73ee3930) throttle end: throttle time(18)
+12-17 04:27:53.307  5782  5838 E WakeLock: DG:service ** IS FORCE-RELEASED ON TIMEOUT **
+12-17 04:27:53.318  5782  5782 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.cryptauth.cryptauthservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-17 04:27:53.324  5782  5782 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-17 04:27:53.326  5782  5782 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mobstore.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-17 04:27:53.331   838   882 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 04:27:53.334  5604  5604 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-17 04:27:53.361   838   882 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 04:27:53.369   838   882 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 04:27:53.369   838   882 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 04:27:53.372   838   882 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 04:27:53.401   838   882 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 04:27:53.411  5782  5782 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdd.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-17 04:27:53.411  5782  5782 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-17 04:27:53.421  5604  5604 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.gmscompliance.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-17 04:27:53.557   517   766 D ConnectivityService: releasing NetworkRequest [ REQUEST id=125, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ] (release request)
+12-17 04:27:53.559   517   766 I ConnectivityService: Update capabilities for net 101 : -FOREGROUND
+12-17 04:27:53.564  5303  5315 I OpenGLRenderer: Davey! duration=2016ms; Flags=1, FrameTimelineVsyncId=10088, IntendedVsync=182335128313, Vsync=182785128295, InputEventId=0, HandleInputStart=182797903251, AnimationStart=182797908771, PerformTraversalsStart=182797911516, DrawStart=183690814142, FrameDeadline=182351794979, FrameInterval=182785965536, FrameStartTime=16666666, SyncQueued=183932371927, SyncStart=183965724243, IssueDrawCommandsStart=183965831353, SwapBuffers=184197670198, FrameCompleted=184385254897, DequeueBufferDuration=2093, QueueBufferDuration=111318, GpuCompleted=184385254897, SwapBuffersCompleted=184375959034, DisplayPresentTime=48, CommandSubmissionCompleted=184197670198,
+12-17 04:27:53.564   334   368 I netd    : networkSetPermissionForNetwork(101, 1) <4.88ms>
+12-17 04:27:53.578  5303  5770 D TrafficStats: tagSocket(120) with statsTag=0xffffffff, statsUid=-1
+12-17 04:27:53.592   838   877 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@8dee7a0
+12-17 04:27:53.593   517  2479 W InputManager-JNI: Input channel object 'ce722e0 Splash Screen com.edjo.reminder (client)' was disposed without first being removed with the input manager!
+12-17 04:27:53.606  5303  5303 I Choreographer: Skipped 96 frames!  The application may be doing too much work on its main thread.
+12-17 04:27:53.628   395   499 D AudioFlinger: mixer(0x7c3a73ee3930) throttle end: throttle time(62)
+12-17 04:27:53.714   473  6249 D AudioTrack: stop(16): called with 82980 frames delivered
+12-17 04:27:53.775   395   499 D AudioFlinger: mixer(0x7c3a73ee3930) throttle end: throttle time(12)
+12-17 04:27:53.903   517   536 W ziparchive: Unable to open '/data/app/~~dKOiSrmTKBw38eQk17rGrw==/com.edjo.reminder-jQinR2_h1TERfkpXbi39Gg==/base.dm': No such file or directory
+12-17 04:27:53.904   517   536 I ActivityTaskManager: Displayed com.edjo.reminder/.MainActivity for user 0: +2s645ms
+12-17 04:27:53.915  5303  5770 D TrafficStats: tagSocket(126) with statsTag=0xffffffff, statsUid=-1
+12-17 04:27:53.916  5303  5315 I OpenGLRenderer: Davey! duration=1912ms; Flags=1, FrameTimelineVsyncId=10244, IntendedVsync=182818461627, Vsync=184418461563, InputEventId=0, HandleInputStart=184431208794, AnimationStart=184431212792, PerformTraversalsStart=184431215878, DrawStart=184677888033, FrameDeadline=182835128293, FrameInterval=184430350202, FrameStartTime=16666666, SyncQueued=184699302186, SyncStart=184703604226, IssueDrawCommandsStart=184703642928, SwapBuffers=184705839256, FrameCompleted=184735406603, DequeueBufferDuration=4028, QueueBufferDuration=1862314, GpuCompleted=184735406603, SwapBuffersCompleted=184723904614, DisplayPresentTime=0, CommandSubmissionCompleted=184705839256,
+12-17 04:27:53.930  1087  1130 I ImeTracker: com.google.android.apps.nexuslauncher:402337b0: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-17 04:27:53.931   517  2469 I ImeTracker: com.google.android.apps.nexuslauncher:402337b0: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 04:27:53.937  1773  2933 I PBSessionCacheImpl: Deleted sessionId[7799533945720863] from persistence.
+12-17 04:27:53.940  1087  2304 D OneSearchSuggestProvider: Shut down the binder channel
+12-17 04:27:53.941  1087  1111 I IPCThreadState: oneway function results for code 2 on binder at 0x788c832e9390 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-17 04:27:53.954  1773  2920 W SearchServiceCore: Abort, client detached.
+12-17 04:27:53.955  1773  2920 W SearchServiceCore: Abort, client detached.
+12-17 04:27:53.956  1773  2920 W SearchServiceCore: Abort, client detached.
+12-17 04:27:53.956  1773  2920 W SearchServiceCore: Abort, client detached.
+12-17 04:27:53.964  1019  1350 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-17 04:27:53.966  1019  1350 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-17 04:27:53.968  1019  1350 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-17 04:27:53.976  1773  2920 W SearchServiceCore: Abort, client detached.
+12-17 04:27:53.977  1773  2920 W SearchServiceCore: Abort, client detached.
+12-17 04:27:53.977  1773  2920 W SearchServiceCore: Abort, client detached.
+12-17 04:27:54.110   517  2420 I MediaFocusControl: abandonAudioFocus() from uid/pid 10168/838 clientId=android.media.AudioManager@9e28e20
+12-17 04:27:54.112   838  6212 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-17 04:27:54.113   838  6212 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-17 04:27:54.113   473  3533 D NuPlayerDriver: reset(0x7b4364d21bd0) at state 6
+12-17 04:27:54.122   473  6250 D MediaCodec: flushMediametrics
+12-17 04:27:54.123   473  6214 D NuPlayerDriver: notifyResetComplete(0x7b4364d21bd0)
+12-17 04:27:54.124   473  3533 W AMessage: failed to post message as target looper for handler 0 is gone.
+12-17 04:27:54.125   478   887 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 04:27:54.125   478   887 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 04:27:54.125   473  6276 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 04:27:54.156   395   499 D audioserver: FGS Logger Transaction failed
+12-17 04:27:54.156   395   499 D audioserver: -129
+12-17 04:27:54.171   395   499 D audioserver: FGS Logger Transaction failed
+12-17 04:27:54.171   395   499 D audioserver: -129
+12-17 04:27:54.298  5604  5611 I .gms.persistent: Background young concurrent copying GC freed 192588(11MB) AllocSpace objects, 2(40KB) LOS objects, 42% free, 13MB/23MB, paused 35us,26us total 218.564ms
+12-17 04:27:54.303   517  2479 I ImeTracker: com.edjo.reminder:1e1e1f01: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-17 04:27:54.303   517  2479 I ImeTracker: com.edjo.reminder:1e1e1f01: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 04:27:54.304  1544  1544 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-17 04:27:54.313  1544  1544 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-17 04:27:54.313  1544  1544 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.edjo.reminder fieldId=0 fieldName=null extras=null}, false)
+12-17 04:27:54.313  1544  1544 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-17 04:27:54.313  1544  1544 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-17 04:27:54.473  5604  5604 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.icing.LIGHTWEIGHT_INDEX_SERVICE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-17 04:27:54.545   838   883 D EGL_emulation: app_time_stats: avg=276.28ms min=43.83ms max=999.53ms count=6
+12-17 04:27:54.907  5604  5897 E bwel    : Phenotype registration failed [CONTEXT service_id=51 ]
+12-17 04:27:54.907  5604  5897 E bwel    : java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-17 04:27:54.907  5604  5897 E bwel    : 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 04:27:54.907  5604  5897 E bwel    : 	at bwel.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+12-17 04:27:54.907  5604  5897 E bwel    : 	at com.google.android.gms.phenotype.sync.HeterodyneSyncTaskChimeraService.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-17 04:27:54.907  5604  5897 E bwel    : 	at com.google.android.gms.phenotype.sync.HeterodyneSyncTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
+12-17 04:27:54.907  5604  5897 E bwel    : 	at avzs.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 04:27:54.907  5604  5897 E bwel    : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-17 04:27:54.907  5604  5897 E bwel    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 04:27:54.907  5604  5897 E bwel    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-17 04:27:54.907  5604  5897 E bwel    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 04:27:54.907  5604  5897 E bwel    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 04:27:54.907  5604  5897 E bwel    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 04:27:54.907  5604  5897 E bwel    : 	at java.lang.Thread.run(Thread.java:1012)
+12-17 04:27:55.334   517   528 I system_server: Background young concurrent copying GC freed 1038962(22MB) AllocSpace objects, 2(40KB) LOS objects, 44% free, 27MB/49MB, paused 54us,59us total 104.461ms
+12-17 04:27:55.534  1773  2448 W A       : Batch timed out; batchId=1 taskId=-1000006
+12-17 04:27:55.576   838   883 D EGL_emulation: app_time_stats: avg=69.65ms min=7.73ms max=123.79ms count=14
+12-17 04:27:56.071  5604  5611 I .gms.persistent: Background concurrent copying GC freed 187263(10MB) AllocSpace objects, 0(0B) LOS objects, 49% free, 14MB/29MB, paused 45us,18us total 563.692ms
+12-17 04:27:56.090  1773  1814 I earchbox:search: Background concurrent copying GC freed 330330(16MB) AllocSpace objects, 41(2268KB) LOS objects, 49% free, 18MB/36MB, paused 35us,23us total 248.957ms
+12-17 04:27:56.191  1773  5163 D t       : Starting download: https://www.gstatic.com/federated_assistant/policy_config_federated_hotword-v610555528.binarypb
+12-17 04:27:56.191  1773  5163 V t       : Is http uri, downloading (uri: https://www.gstatic.com/federated_assistant/policy_config_federated_hotword-v610555528.binarypb)
+12-17 04:27:56.194  1773  2300 D t       : Starting download: https://www.gstatic.com/assistant/appintegration/models/1/662c5aa4617258c027708e2bb9323ead.binarypb
+12-17 04:27:56.194  1773  2300 V t       : Is http uri, downloading (uri: https://www.gstatic.com/assistant/appintegration/models/1/662c5aa4617258c027708e2bb9323ead.binarypb)
+12-17 04:27:56.197  1773  2448 I A       : NGA Sync: MDD Task: MDD.CHARGING.PERIODIC.TASK done.
+12-17 04:27:56.198  1773  2448 I A       : NGA Sync: isNgaSyncEnabled: false; enableFileGroupPopulator: false; requiresMddAssets: false
+12-17 04:27:56.198  1773  2390 I A       : Refresh account policy.
+12-17 04:27:56.203  1773  2920 W SearchServiceCore: Abort, client detached.
+12-17 04:27:56.203  1773  2920 W SearchServiceCore: Abort, client detached.
+12-17 04:27:56.270  1773  5163 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797481594073
+12-17 04:27:56.271  1773  2300 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797481594071
+12-17 04:27:56.304  1773  5151 D t       : Starting download: https://www.gstatic.com/assistant/appintegration/models/1/05a8f7c516a3ad6c26cc4161a3dd6ac6.binarypb
+12-17 04:27:56.304  1773  5151 V t       : Is http uri, downloading (uri: https://www.gstatic.com/assistant/appintegration/models/1/05a8f7c516a3ad6c26cc4161a3dd6ac6.binarypb)
+12-17 04:27:56.310  1773  5150 D t       : Starting download: https://dl.google.com/assistant/nga/1/4bce3720332aff95260f75ee29bbe97bd379e868.mddz
+12-17 04:27:56.310  1773  5150 V t       : Is http uri, downloading (uri: https://dl.google.com/assistant/nga/1/4bce3720332aff95260f75ee29bbe97bd379e868.mddz)
+12-17 04:27:56.316  1773  5151 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797481594072
+12-17 04:27:56.319  1773  2300 D t       : Starting download: https://dl.google.com/assistant/nga/1/17d453d07f334b7d810f8e6e05dbd6001dc45eea.mddz
+12-17 04:27:56.319  1773  2300 V t       : Is http uri, downloading (uri: https://dl.google.com/assistant/nga/1/17d453d07f334b7d810f8e6e05dbd6001dc45eea.mddz)
+12-17 04:27:56.504  1773  2613 E SingleDataFileGroupPop: Failed to add file group
+12-17 04:27:56.598   838   883 D EGL_emulation: app_time_stats: avg=63.21ms min=30.79ms max=104.56ms count=15
+12-17 04:27:56.671  1773  5150 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797481594074_1d48ae4b292cd15bc945ae5ddedb9565d268f7e2
+12-17 04:27:56.955   473  5514 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-17 04:27:57.002   340  1683 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 507008
+12-17 04:27:57.274  1773  2300 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797481594075_a64a3f98d26fa7e7180cd6d29bf44fced216fc32
+12-17 04:27:57.291  1773  5151 D t       : Starting download: https://dl.google.com/assistant/nga/1/c11ffd9ddd4f0c6433a5cb07a437812b735fa547.mddz
+12-17 04:27:57.291  1773  5151 V t       : Is http uri, downloading (uri: https://dl.google.com/assistant/nga/1/c11ffd9ddd4f0c6433a5cb07a437812b735fa547.mddz)
+12-17 04:27:57.415  1773  5151 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797481594076_5e9da2701f510020f2592c1e5b468922569445d7
+12-17 04:27:57.445   838   838 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-17 04:27:57.604   838   838 I ImeTracker: com.android.systemui:a9691875: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-17 04:27:57.605   838   838 I ImeTracker: com.android.systemui:a9691875: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-17 04:27:57.658   838   838 I ImeTracker: com.android.systemui:d6d1ecd2: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-17 04:27:57.658   838   838 I ImeTracker: com.android.systemui:d6d1ecd2: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-17 04:27:57.664  1773  2300 D t       : Starting download: https://dl.google.com/assistant/nga/1/1658155c551c182a9c9cbdff0bc6cd4293920bc3.mddz
+12-17 04:27:57.664  1773  2300 V t       : Is http uri, downloading (uri: https://dl.google.com/assistant/nga/1/1658155c551c182a9c9cbdff0bc6cd4293920bc3.mddz)
+12-17 04:27:57.678   838   883 D EGL_emulation: app_time_stats: avg=81.92ms min=39.22ms max=138.46ms count=11
+12-17 04:27:57.689  1773  2300 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797481594077_b56351a773b9354cf1ebcacf86f309b6489173ac
+12-17 04:27:57.711   838   883 D EGL_emulation: app_time_stats: avg=1503.68ms min=161.06ms max=4124.56ms count=3
+12-17 04:27:57.829   838   838 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-17 04:27:58.010   838   838 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-17 04:27:58.111   838   838 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@b3e03b4
+12-17 04:27:58.114   838   838 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@fc09bdd
+12-17 04:27:58.116   838   838 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@e6de352
+12-17 04:27:58.117   838   838 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@378f623
+12-17 04:27:58.118   838   838 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@cb018d9
+12-17 04:27:58.120   838   838 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@f62e29e
+12-17 04:27:58.124   838   838 W FrameTracker: Missing SF jank callback for vsyncId: 11173, CUJ=J<NOTIFICATION_HEADS_UP_DISAPPEAR>
+12-17 04:27:58.124   838   873 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-13 - not enough time since last trigger
+12-17 04:27:58.154   838   882 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 04:27:58.193   838   882 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 04:27:58.193   838   882 D ControlsListingControllerImpl: Unsubscribing callback
+12-17 04:27:58.193   838   882 D ControlsListingControllerImpl: Unsubscribing callback
+12-17 04:27:58.193   838   882 D ControlsListingControllerImpl: Unsubscribing callback
+12-17 04:27:58.224   838   838 I ImeTracker: com.android.systemui:76d411f2: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-17 04:27:58.224   838   838 I ImeTracker: com.android.systemui:76d411f2: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-17 04:27:58.239   838   838 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 04:27:58.298   838   878 D SplashScreenView: Build android.window.SplashScreenView{e7cb829 V.E...... ......ID 0,0-0,0}
+12-17 04:27:58.298   838   878 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-17 04:27:58.298   838   878 D SplashScreenView: Branding: view: android.view.View{3ed17ae G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-17 04:27:58.306  5303  5303 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@43aef3c in: PAUSED
+12-17 04:27:58.307  5303  5303 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.edjo.reminder.MainActivity@43aef3c
+12-17 04:27:58.324  1773  2613 W earchbox:search: Long monitor contention with owner BG Thread #3 (2390) at java.util.Map com.google.android.libraries.phenotype.client.d.c()(PG:7) waiters=0 in java.util.Map com.google.android.libraries.phenotype.client.d.c() for 1.820s
+12-17 04:27:58.324  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.326  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.326  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.326  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.326  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.326  1773  2613 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@5d3ad3c} with executor MoreExecutors.directExecutor()
+12-17 04:27:58.326  1773  2613 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.android.libraries.mdi.download.h.bq.gH(PG:2)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.apps.tiktok.tracing.ej.gH(PG:2)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.common.util.concurrent.cb.run(PG:7)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.common.util.concurrent.d.i(PG:1)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.common.util.concurrent.d.iq(PG:5)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.common.util.concurrent.ci.t(PG:1)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.android.libraries.mdi.download.h.bu.b(PG:26)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.android.libraries.mdi.download.gs.p(PG:3)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.android.libraries.mdi.download.gf.apply(Unknown Source:4)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.apps.tiktok.tracing.eo.apply(PG:2)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.common.util.concurrent.h.e(PG:2)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.common.util.concurrent.j.run(PG:9)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.common.util.concurrent.do.run(PG:4)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-17 04:27:58.326  1773  2613 E d       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 04:27:58.326  1773  2613 E d       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.android.libraries.i.i.run(PG:2)
+12-17 04:27:58.326  1773  2613 E d       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-17 04:27:58.326  1773  2613 E d       : 	at java.lang.Thread.run(Thread.java:1012)
+12-17 04:27:58.337  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.337  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.337  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.337  1773  2300 I A       : Starting new batch; batchId=2 corpus=1004
+12-17 04:27:58.337  1773  5163 I A       : Joining existing batch; batchId=2 corpus=1015
+12-17 04:27:58.337  1773  5151 I A       : Joining existing batch; batchId=2 corpus=1008
+12-17 04:27:58.337  1773  5150 I A       : Joining existing batch; batchId=2 corpus=1014
+12-17 04:27:58.337  1773  2613 I A       : Download file group for language pack: en-US
+12-17 04:27:58.337  1773  2613 W A       : Locale en-US is not compatible, please check manifest exists
+12-17 04:27:58.338  1773  2613 I A       : Using proto config with mendel
+12-17 04:27:58.338  1773  2613 I A       : Using proto config with mendel
+12-17 04:27:58.338  1773  2613 I A       : Using proto config with mendel
+12-17 04:27:58.338  1773  2613 I A       : Merging legacy hotword config map with new proto.
+12-17 04:27:58.338  1773  2613 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-17 04:27:58.338  1773  2613 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-17 04:27:58.338  1773  2613 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-17 04:27:58.338  1773  2613 I A       : Skipping. Expected model: 2 Found: 1
+12-17 04:27:58.338  1773  2613 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-17 04:27:58.338  1773  2613 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-17 04:27:58.338  1773  2613 I A       : Using proto config with mendel
+12-17 04:27:58.339  1773  2613 I A       : Using proto config with mendel
+12-17 04:27:58.339  1773  2613 I A       : Merging legacy hotword config map with new proto.
+12-17 04:27:58.339  1773  2613 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-17 04:27:58.339  1773  2613 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-17 04:27:58.339  1773  2613 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-17 04:27:58.339  1773  2613 I A       : Skipping. Expected model: 2 Found: 1
+12-17 04:27:58.339  1773  2613 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-17 04:27:58.339  1773  2613 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-17 04:27:58.339  1773  2613 I A       : Using proto config with mendel
+12-17 04:27:58.339  1773  2613 I A       : Merging legacy hotword config map with new proto.
+12-17 04:27:58.339  1773  2613 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-17 04:27:58.339  1773  2613 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-17 04:27:58.339  1773  2613 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-17 04:27:58.339  1773  2613 I A       : Skipping. Expected model: 2 Found: 1
+12-17 04:27:58.340  1773  2613 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-17 04:27:58.340  1773  2613 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-17 04:27:58.348   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-17 04:27:58.566  5623  5646 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-17 04:27:58.573   517  2085 W system_server: Long monitor contention with owner binder:517_1F (2481) at android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(int)(ActivityTaskManagerService.java:1133) waiters=0 in boolean com.android.server.wm.ActivityClientController.finishActivity(android.os.IBinder, int, android.content.Intent, int) for 112ms
+12-17 04:27:58.705  1773  2613 D PhFileGroupPop: Added file groups assistant_appintegration_appactions_config
+12-17 04:27:58.709  1773  2613 D PhFileGroupPop: Added file groups fedass_policy_config_group
+12-17 04:27:58.709  1773  2613 D PhFileGroupPop: Added file groups tapas_cortex
+12-17 04:27:58.717   838   883 D EGL_emulation: app_time_stats: avg=335.37ms min=60.08ms max=809.24ms count=3
+12-17 04:27:58.720  1773  2388 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797481594070]
+12-17 04:27:58.722  1773  2388 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-17 04:27:58.761  1773  2613 E SingleDataFileGroupPop: Failed to add file group
+12-17 04:27:58.763  1773  2341 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797481594070]
+12-17 04:27:58.763  1773  2341 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-17 04:27:58.764  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.764  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.764  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.764  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.764  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.764  1773  2613 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@eb2b32b} with executor MoreExecutors.directExecutor()
+12-17 04:27:58.764  1773  2613 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.android.libraries.mdi.download.h.bq.gH(PG:2)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.apps.tiktok.tracing.ej.gH(PG:2)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.common.util.concurrent.cb.run(PG:7)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.common.util.concurrent.d.i(PG:1)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.common.util.concurrent.d.iq(PG:5)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.common.util.concurrent.ci.t(PG:1)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.android.libraries.mdi.download.h.bu.b(PG:26)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.android.libraries.mdi.download.gs.p(PG:3)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.android.libraries.mdi.download.gf.apply(Unknown Source:4)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.apps.tiktok.tracing.eo.apply(PG:2)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.common.util.concurrent.h.e(PG:2)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.common.util.concurrent.j.run(PG:9)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.common.util.concurrent.do.run(PG:4)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-17 04:27:58.764  1773  2613 E d       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 04:27:58.764  1773  2613 E d       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.android.libraries.i.i.run(PG:2)
+12-17 04:27:58.764  1773  2613 E d       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-17 04:27:58.764  1773  2613 E d       : 	at java.lang.Thread.run(Thread.java:1012)
+12-17 04:27:58.765  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.765  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.765  1773  2613 E PhFileGroupPop: Failed to add file group
+12-17 04:27:58.765  1773  2613 I A       : Download file group for language pack: en-US
+12-17 04:27:58.765  1773  2613 W A       : Locale en-US is not compatible, please check manifest exists
+12-17 04:27:58.765  1773  2613 I A       : Using proto config with mendel
+12-17 04:27:58.765  1773  2613 I A       : Using proto config with mendel
+12-17 04:27:58.766  1773  5151 I A       : Joining existing batch; batchId=2 corpus=1008
+12-17 04:27:58.770  1773  5150 I A       : Joining existing batch; batchId=2 corpus=1004
+12-17 04:27:58.770  1773  5163 I A       : Joining existing batch; batchId=2 corpus=1014
+12-17 04:27:58.770  1773  2300 I A       : Joining existing batch; batchId=2 corpus=1015
+12-17 04:27:58.773  1773  2613 I A       : Using proto config with mendel
+12-17 04:27:58.773  1773  2613 I A       : Merging legacy hotword config map with new proto.
+12-17 04:27:58.773  1773  2613 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-17 04:27:58.773  1773  2613 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-17 04:27:58.773  1773  2613 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-17 04:27:58.773  1773  2613 I A       : Skipping. Expected model: 2 Found: 1
+12-17 04:27:58.773  1773  2613 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-17 04:27:58.773  1773  2613 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-17 04:27:58.773  1773  2613 I A       : Using proto config with mendel
+12-17 04:27:58.773  1773  2613 I A       : Using proto config with mendel
+12-17 04:27:58.773  1773  2613 I A       : Merging legacy hotword config map with new proto.
+12-17 04:27:58.773  1773  2613 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-17 04:27:58.773  1773  2613 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-17 04:27:58.773  1773  2613 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-17 04:27:58.773  1773  2613 I A       : Skipping. Expected model: 2 Found: 1
+12-17 04:27:58.774  1773  2613 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-17 04:27:58.774  1773  2613 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-17 04:27:58.774  1773  2613 I A       : Using proto config with mendel
+12-17 04:27:58.774  1773  2613 I A       : Merging legacy hotword config map with new proto.
+12-17 04:27:58.774  1773  2613 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-17 04:27:58.774  1773  2613 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-17 04:27:58.774  1773  2613 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-17 04:27:58.774  1773  2613 I A       : Skipping. Expected model: 2 Found: 1
+12-17 04:27:58.774  1773  2613 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-17 04:27:58.774  1773  2613 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-17 04:27:58.786  1773  2389 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797481594070]
+12-17 04:27:58.786  1773  2613 D PhFileGroupPop: Added file groups assistant_appintegration_appactions_config
+12-17 04:27:58.786  1773  2613 D PhFileGroupPop: Added file groups fedass_policy_config_group
+12-17 04:27:58.786  1773  2389 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-17 04:27:58.786  1773  2613 D PhFileGroupPop: Added file groups tapas_cortex
+12-17 04:27:58.791  1773  2390 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797481594070]
+12-17 04:27:58.791  1773  2390 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-17 04:27:58.792  1773  2388 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797481594070]
+12-17 04:27:58.792  1773  2388 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-17 04:27:58.792  1773  2388 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797481594070]
+12-17 04:27:58.793  1773  2388 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-17 04:27:59.027  1087  1102 W System  : A resource failed to call release.
+12-17 04:27:59.028  1087  1102 W System  : A resource failed to call release.
+12-17 04:27:59.029  1087  1102 W System  : A resource failed to call release.
+12-17 04:27:59.032  1087  1102 W System  : A resource failed to call release.
+12-17 04:27:59.032  1087  1102 W System  : A resource failed to call release.
+12-17 04:27:59.033  1087  1102 W System  : A resource failed to call release.
+12-17 04:27:59.101  5623  5623 I Choreographer: Skipped 34 frames!  The application may be doing too much work on its main thread.
+12-17 04:27:59.108   517   536 W ziparchive: Unable to open '/data/app/~~DXfVvbj_QexaKdNkCs3GpQ==/com.edjo.reminder.test-lyF4BiEpNU3Npvc_94kDJQ==/base.dm': No such file or directory
+12-17 04:27:59.135  5623  5637 I OpenGLRenderer: Davey! duration=700ms; Flags=1, FrameTimelineVsyncId=11349, IntendedVsync=189218461371, Vsync=189218461371, InputEventId=0, HandleInputStart=189222385583, AnimationStart=189222389781, PerformTraversalsStart=189222393397, DrawStart=189693135390, FrameDeadline=189235128037, FrameInterval=189222368511, FrameStartTime=16666666, SyncQueued=189693778660, SyncStart=189699782161, IssueDrawCommandsStart=189699840069, SwapBuffers=189746568635, FrameCompleted=189924588134, DequeueBufferDuration=2625, QueueBufferDuration=2079410, GpuCompleted=189924535346, SwapBuffersCompleted=189924588134, DisplayPresentTime=0, CommandSubmissionCompleted=189746568635,
+12-17 04:27:59.241  1642  3550 I IPCThreadState: oneway function results for code 2 on binder at 0x788c832f4790 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-17 04:27:59.295   517   536 I ActivityTaskManager: Displayed com.edjo.reminder.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +827ms
+12-17 04:27:59.308   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-17 04:27:59.386   517  1692 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-17 04:27:59.388  1087  2304 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=21, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@9b68fc4
+12-17 04:27:59.399   838   877 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@1d6fd99
+12-17 04:27:59.402   517  2149 W InputManager-JNI: Input channel object '83382fd Splash Screen com.edjo.reminder.test (client)' was disposed without first being removed with the input manager!
+12-17 04:27:59.431  5303  5303 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@43aef3c in: STOPPED
+12-17 04:27:59.431  5303  5303 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.edjo.reminder.MainActivity@43aef3c
+12-17 04:27:59.469  5303  5303 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@7b5301
+12-17 04:27:59.479  1773  2613 I A       : Scheduled one-off task for batch; batchId=2 taskId=-1000008 corpora=[1004,1008,1014,1015]
+12-17 04:27:59.480  1773  2613 I A       : Pending callbacks: 1
+12-17 04:27:59.493  5604  5656 E bwfc    : Phenotype API error. Event # edax@78105e4d, EventCode: 5 [CONTEXT service_id=51 ]
+12-17 04:27:59.493  5604  5656 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.libraries.consentverifier#com.google.android.gms(change count changed - expected 1  but was 0)
+12-17 04:27:59.493  5604  5656 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-17 04:27:59.493  5604  5656 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 04:27:59.493  5604  5656 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 04:27:59.493  5604  5656 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 04:27:59.493  5604  5656 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-17 04:27:59.493  5604  5656 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-17 04:27:59.493  5604  5656 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 04:27:59.493  5604  5656 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 04:27:59.493  5604  5656 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-17 04:27:59.493  5604  5656 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 04:27:59.493  5604  5656 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 04:27:59.493  5604  5656 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 04:27:59.493  5604  5656 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-17 04:27:59.493  5604  5656 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-17 04:27:59.493  5604  5656 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.libraries.consentverifier#com.google.android.gms(change count changed - expected 1  but was 0), resolution=null}]
+12-17 04:27:59.493  5604  5656 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 04:27:59.493  5604  5656 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 04:27:59.493  5604  5656 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-17 04:27:59.493  5604  5656 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-17 04:27:59.493  5604  5656 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 04:27:59.493  5604  5656 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 04:27:59.493  5604  5656 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-17 04:27:59.493  5604  5656 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 04:27:59.493  5604  5656 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 04:27:59.493  5604  5656 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 04:27:59.493  5604  5656 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 04:27:59.502  5782  5838 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.libraries.consentverifier#com.google.android.gms, triggering flag update. Experiments may be delayed til next app start.
+12-17 04:27:59.513  5782  5869 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.games [CONTEXT service_id=231 ]
+12-17 04:27:59.513  5782  5869 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.maps#com.google.android.gms [CONTEXT service_id=231 ]
+12-17 04:27:59.514  5782  5869 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.cast [CONTEXT service_id=231 ]
+12-17 04:27:59.514  5782  5869 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.mobile_data_plan [CONTEXT service_id=231 ]
+12-17 04:27:59.515  5782  5869 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.udc [CONTEXT service_id=231 ]
+12-17 04:27:59.526   517  2464 W InputManager-JNI: Input channel object 'a0f137a com.edjo.reminder/com.edjo.reminder.MainActivity (client)' was disposed without first being removed with the input manager!
+12-17 04:27:59.574  1642  1991 I AiAiEcho: Predicting[0]:
+12-17 04:27:59.574  1642  1991 I AiAiEcho: EchoTargets:
+12-17 04:27:59.574  1642  1991 I AiAiEcho: Filtered by AiAi flag check:
+12-17 04:27:59.574  1642  1991 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-17 04:27:59.575  1642  1991 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 04:27:59.602  1773  1773 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-17 04:27:59.611  1773  2920 I A       : Using proto config with mendel
+12-17 04:27:59.611  1773  2920 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-17 04:27:59.620  1773  2419 I A       : group apa_head_suggest not present without account in *
+12-17 04:27:59.621  5303  5303 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@43aef3c in: DESTROYED
+12-17 04:27:59.622  5303  5303 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-17 04:27:59.622  5303  5303 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@3d12ee7
+12-17 04:27:59.633  1773  2419 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.025S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT2M33.162S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT1M24.87S (ONE_TO_FIVE_MINUTES))
+12-17 04:27:59.655  5604  6101 W .gms.persistent: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.PersistentIntentOperationChimeraService-Executor] processing com.google.android.gms.common.config.PhenotypeUpdateOperation for action com.google.android.gms.phenotype.UPDATE (5881) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 13.364s
+12-17 04:27:59.659  1773  2419 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
+12-17 04:27:59.674   517   930 W InputManager-JNI: Input channel object 'b2c8b0d com.edjo.reminder/com.edjo.reminder.MainActivity (client)' was disposed without first being removed with the input manager!
+12-17 04:27:59.731  5604  6101 I PTCommittedOperation: Receive new configuration for com.google.android.gms.notifications
+12-17 04:27:59.734  1087  1087 D SearchTargetUtil:  query= size=15
+12-17 04:27:59.735  5604  6101 I PTCommittedOperation: Receive new configuration for com.google.android.gms.tapandpay
+12-17 04:27:59.735  1087  1087 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=anthropic ai workers ratio,group_id=web44910,response_id=c2847c8c-1cca-4ed2-bdad-ddb9a4a9fbfb,support_query_builder=false,} searchAction=anthropic ai workers ratio searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: a62e9b78-b6fd-425b-8c53-95f035694c2b
+12-17 04:27:59.736  1087  1087 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=lindsey vonn net worth,group_id=web44910,response_id=c2847c8c-1cca-4ed2-bdad-ddb9a4a9fbfb,support_query_builder=false,} searchAction=lindsey vonn net worth searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 623a33a7-3d22-45df-b38e-335adf5c4ea0
+12-17 04:27:59.736  1087  1087 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=dutton ranch the madison news,group_id=web44910,response_id=c2847c8c-1cca-4ed2-bdad-ddb9a4a9fbfb,support_query_builder=false,} searchAction=dutton ranch the madison news searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: ac76072a-0763-4fb5-9096-c89890ff104b
+12-17 04:27:59.736  1087  1087 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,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
+12-17 04:27:59.736  1087  1087 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=angelina jolie daughter shiloh,group_id=web44910,response_id=c2847c8c-1cca-4ed2-bdad-ddb9a4a9fbfb,support_query_builder=false,} searchAction=angelina jolie daughter shiloh searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: f1120af7-acb1-46e6-ab53-7c3efd451cbf
+12-17 04:27:59.739  1087  1087 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/png;base64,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,suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=true,is_personal=false,suggest_raw_text=san francisco 49ers,group_id=web44910,response_id=c2847c8c-1cca-4ed2-bdad-ddb9a4a9fbfb,support_query_builder=false,} searchAction=San Francisco 49ers searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,sugges
+12-17 04:27:59.739  1087  1087 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nvidia ceo jensen huang news,group_id=web44910,response_id=c2847c8c-1cca-4ed2-bdad-ddb9a4a9fbfb,support_query_builder=false,} searchAction=nvidia ceo jensen huang news searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 6051e803-2b48-443c-a245-624767b4ff0f
+12-17 04:27:59.739  1087  1087 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==,suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=true,is_personal=false,suggest_raw_text=la mayor nithya raman,group_id=web44910,response_id=c2847c8c-1cca-4ed2-bdad-ddb9a4a9fbfb,support_query_builder=false,} searchAction=Nithya Raman searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 97945c3e-0241-4847-9f8b-c81a14f0a540
+12-17 04:27:59.739  1087  1087 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=google pixel 9,group_id=web44910,response_id=c2847c8c-1cca-4ed2-bdad-ddb9a4a9fbfb,support_query_builder=false,} searchAction=google pixel 9 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 4fc43077-c6a4-4293-b113-c4746c65c8cf
+12-17 04:27:59.739  1087  1087 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=kling 4.5 preview,group_id=web44910,response_id=c2847c8c-1cca-4ed2-bdad-ddb9a4a9fbfb,support_query_builder=false,} searchAction=kling 4.5 preview searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 6d1f85cf-49a9-4eb7-bb09-36bbbbc0248a
+12-17 04:27:59.739  1087  1087 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=gemini titanium cyber defense,group_id=web44910,response_id=c2847c8c-1cca-4ed2-bdad-ddb9a4a9fbfb,support_query_builder=false,} searchAction=gemini titanium cyber defense searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 80d5f56b-7142-4ffd-970d-8d944a3135f4
+12-17 04:27:59.739  1087  1087 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=snow storm weather forecast,group_id=web44910,response_id=c2847c8c-1cca-4ed2-bdad-ddb9a4a9fbfb,support_query_builder=false,} searchAction=snow storm weather forecast searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 5a68648d-cc92-4ed8-9897-170e54b9de98
+12-17 04:27:59.739  1087  1087 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=grand jury rejects james comey,group_id=web44910,response_id=c2847c8c-1cca-4ed2-bdad-ddb9a4a9fbfb,support_query_builder=false,} searchAction=grand jury rejects james comey searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: ba4ab48d-0ef6-4175-91e2-3fa0fb3a08b5
+12-17 04:27:59.740  1087  1087 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=wyatt hoffman padres retirement,group_id=web44910,response_id=c2847c8c-1cca-4ed2-bdad-ddb9a4a9fbfb,support_query_builder=false,} searchAction=wyatt hoffman padres retirement searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 4dcc45f0-9b24-43bf-85ee-096dea02c174
+12-17 04:27:59.740  1087  1087 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=costco upcoming warehouse locations,group_id=web44910,response_id=c2847c8c-1cca-4ed2-bdad-ddb9a4a9fbfb,support_query_builder=false,} searchAction=costco upcoming warehouse locations searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 5820ce54-727b-40e8-b318-fe7357ffe0e4
+12-17 04:27:59.743   517   930 I ImeTracker: com.google.android.apps.nexuslauncher:9ebdc071: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-17 04:27:59.743   517   930 I ImeTracker: com.google.android.apps.nexuslauncher:9ebdc071: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 04:27:59.745  1544  1544 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-17 04:27:59.748   838   883 D EGL_emulation: app_time_stats: avg=331.56ms min=26.04ms max=588.36ms count=3
+12-17 04:27:59.752  1544  1544 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-17 04:27:59.752  1544  1544 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+12-17 04:27:59.752  1544  1544 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-17 04:27:59.752  1544  1544 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-17 04:27:59.759  5604  6289 I PTCommittedOperation: Receive new configuration for com.google.android.gms.places
+12-17 04:27:59.760  5604  6289 I PTCommittedOperation: Receive new configuration for com.google.android.gms.nnapi.drivermanager
+12-17 04:27:59.773  5604  6289 I PTCommittedOperation: Receive new configuration for com.google.android.gms.signin
+12-17 04:27:59.830  1773  2920 I A       : Using proto config with mendel
+12-17 04:28:00.005   478   836 D BufferPoolAccessor2.0: bufferpool2 0x76b7ac98a128 : 0(0 size) total buffers - 0(0 size) used buffers - 93/97 (recycle/alloc) - 4/96 (fetch/transfer)
+12-17 04:28:00.005   478   836 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-17 04:28:00.005   473  5514 D BufferPoolAccessor2.0: bufferpool2 0x7b42c4d21cb8 : 0(0 size) total buffers - 0(0 size) used buffers - 93/101 (recycle/alloc) - 8/198 (fetch/transfer)
+12-17 04:28:00.005   473  5514 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-17 04:28:00.021  5303  5356 I TestRunner: finished: theVoicesScreenDraws(com.edjo.reminder.DeviceScreensTest)

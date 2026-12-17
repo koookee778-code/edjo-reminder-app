@@ -1,112 +1,30 @@
-12-17 04:06:32.582  5142  5197 I TestRunner: started: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)
-12-17 04:06:32.607  3556  4765 I ConfigUpdater: Update downloaded, starting installation
-12-17 04:06:32.660  3556  4765 I ConfigUpdater: doneInstall
-12-17 04:06:32.672  2004  4456 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt via provider delete
-12-17 04:06:32.673  2004  5290 D DownloadManager: [12] Starting
-12-17 04:06:32.704  1622  1669 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt
-12-17 04:06:32.705  1622  1669 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
-12-17 04:06:32.815  1103  1103 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=119661000000, downTime=119661000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 04:06:32.824  1103  1103 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=119661000000, downTime=119661000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 04:06:32.825  1103  1103 D TaplTarget: Opening options popup on key up
-12-17 04:06:32.879   521   521 D FlashNotifController: requestStartFlashNotification
-12-17 04:06:32.887   521   521 I FlashNotifController: startFlashNotification: type=1, tag=android
-12-17 04:06:32.890   521   521 D FlashNotifController: Flash notification is disabled
-12-17 04:06:32.903  1614  2011 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:06:32.905  1614  2011 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:06:32.909  1422  4647 I ChimeraModuleLdr: Module config changed, forcing restart due to module com.google.android.gms.rcs
-12-17 04:06:32.909  1422  4647 I Process : Sending signal. PID: 1422 SIG: 9
-12-17 04:06:32.928   835   835 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 04:06:32.951   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:06:32.989  2004  4456 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt via provider delete
-12-17 04:06:32.991  1622  1669 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt
-12-17 04:06:32.992   990  1001 I rkstack.process: Background young concurrent copying GC freed 40004(2386KB) AllocSpace objects, 0(0B) LOS objects, 42% free, 3214KB/5566KB, paused 28us,10us total 152.148ms
-12-17 04:06:32.993   335  5298 I resolv  : GetAddrInfoHandler::run: {101 983141 101 983141 10087 0}
-12-17 04:06:32.999   335  5301 I resolv  : res_nmkquery: (QUERY, IN, A)
-12-17 04:06:32.999   335  5301 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7da8b931a8d0
-12-17 04:06:32.999   335  5301 I resolv  : doQuery: rcode=0, ancount=8, return value=161
-12-17 04:06:32.999   335  5300 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
-12-17 04:06:33.000   335  5300 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7da939320610
-12-17 04:06:33.000   335  5300 I resolv  : doQuery: rcode=0, ancount=8, return value=257
-12-17 04:06:33.002   335   370 I netd    : tetherGetStats() -> {[]} <1.11ms>
-12-17 04:06:33.007   335   370 I netd    : bandwidthSetGlobalAlert(2097152) <0.11ms>
-12-17 04:06:33.008   473   473 D NuPlayerDriver: NuPlayerDriver(0x7d80a6ee5150) created, clientPid(835)
-12-17 04:06:33.009   335   370 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.57ms>
-12-17 04:06:33.010   335   370 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.36ms>
-12-17 04:06:33.012  2004  5290 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10129
-12-17 04:06:33.019  1622  1669 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 27ms, 0 inserts 0 updates 0 deletes
-12-17 04:06:33.021   136   136 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
-12-17 04:06:33.022   473   473 D MediaPlayerService: OMX service is not available
-12-17 04:06:33.024   835   878 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:06:33.067   521   540 I ServiceWatcher: [GeocoderProxy] disconnected from 10131/com.google.android.gms/.location.geocode.GeocodeService@2
-12-17 04:06:33.067   521   540 I ServiceWatcher: [HardwareActivityRecognitionProxy] disconnected from 10131/com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService@1
-12-17 04:06:33.067   521   540 I ServiceWatcher: [network] disconnected from 10131/com.google.android.gms/com.google.android.location.network.NetworkLocationService@2
-12-17 04:06:33.068   521   553 I libprocessgroup: Successfully killed process cgroup uid 10131 pid 1422 in 0ms
-12-17 04:06:33.072  1017  1413 D BtGatt.GattService: Binder is dead - unregistering scanner (1)!
-12-17 04:06:33.075  1017  4870 D BtGatt.GattService: Binder is dead - unregistering scanner (2)!
-12-17 04:06:33.076  1017  4870 D BtGatt.GattService: stopScan() - queue size =2
-12-17 04:06:33.077  1017  1413 D BtGatt.GattService: stopScan() - queue size =2
-12-17 04:06:33.082   521   540 I ServiceWatcher: [fused] disconnected from 10131/com.google.android.gms/com.google.android.location.fused.FusedLocationService@1
-12-17 04:06:33.082   521   540 I ServiceWatcher: [GeofenceProxy] disconnected from 10131/com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService@1
-12-17 04:06:33.082   521   540 I ServiceWatcher: [RealLocationTimeZoneProviderProxy] disconnected from 10131/com.google.android.gms/.geotimezone.GeoTimeZoneService@1
-12-17 04:06:33.083  1017  4870 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
-12-17 04:06:33.083  1017  4870 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
-12-17 04:06:33.083  1017  1310 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10131]]
-12-17 04:06:33.083  1017  1310 D BtGatt.ScanManager: stop gattClientScanNative
-12-17 04:06:33.083  1017  1310 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
-12-17 04:06:33.083  1017  1189 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:588 stop_scan: Scanning already stopped, return!
-12-17 04:06:33.083  1017  1310 W bt_shim_scanner: packages/modules/Bluetooth/system/main/shim/le_scanning_manager.cc:190 Scan: Invalid state: start:0, current scan state: 0
-12-17 04:06:33.083  1017  1310 W BtGatt.ScanManager: There is no scan radio to stop
-12-17 04:06:33.083  1017  1310 D BtGatt.ScanManager: app died, unregister scanner - 2
-12-17 04:06:33.083  1017  1310 D BtGatt.GattService: unregisterScanner() - scannerId=2
-12-17 04:06:33.084  1017  1310 I bt_stack: [INFO:le_scanning_manager.cc(162)] Unregister in shim layer, scanner_id:2
-12-17 04:06:33.097  1017  1413 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
-12-17 04:06:33.097  1017  1413 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
-12-17 04:06:33.097  1017  1310 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10131]]
-12-17 04:06:33.097  1017  1310 D BtGatt.ScanManager: stop gattClientScanNative
-12-17 04:06:33.097  1017  1310 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
-12-17 04:06:33.097  1017  1189 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:588 stop_scan: Scanning already stopped, return!
-12-17 04:06:33.097  1017  1310 W bt_shim_scanner: packages/modules/Bluetooth/system/main/shim/le_scanning_manager.cc:190 Scan: Invalid state: start:0, current scan state: 0
-12-17 04:06:33.097  1017  1310 W BtGatt.ScanManager: There is no scan radio to stop
-12-17 04:06:33.097  1017  1310 D BtGatt.ScanManager: app died, unregister scanner - 1
-12-17 04:06:33.098  1017  1310 D BtGatt.GattService: unregisterScanner() - scannerId=1
-12-17 04:06:33.101  1017  1310 I bt_stack: [INFO:le_scanning_manager.cc(162)] Unregister in shim layer, scanner_id:1
-12-17 04:06:33.105  1764  2032 E A       : Failed updating experiments for package com.google.android.libraries.search.assistant.invocation.device#com.google.android.googlequicksearchbox
-12-17 04:06:33.105  1764  2032 E A       : com.google.android.libraries.phenotype.client.a.h: 20: 20: The connection to Google Play services was lost due to service disconnection.
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.libraries.phenotype.client.a.j.apply(PG:1)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.common.util.concurrent.a.e(PG:2)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.common.util.concurrent.c.run(PG:12)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.common.util.concurrent.d.i(PG:1)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.common.util.concurrent.d.l(PG:12)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.common.util.concurrent.d.o(PG:3)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.libraries.v.c.a(PG:5)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.gms.tasks.n.run(PG:1)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.gms.tasks.o.a(PG:3)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.gms.tasks.ad.b(PG:5)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.gms.tasks.aj.s(PG:4)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.gms.tasks.f.run(PG:5)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.gms.tasks.g.a(PG:1)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.gms.tasks.ad.b(PG:5)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.gms.tasks.aj.u(PG:4)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.gms.common.api.internal.ad.a(PG:13)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.gms.common.api.internal.bk.k(PG:7)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.gms.common.api.internal.bk.lb(PG:2)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.gms.common.internal.aa.b(PG:1)
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.gms.common.internal.f.handleMessage(PG:27)
-12-17 04:06:33.105  1764  2032 E A       : 	at android.os.Handler.dispatchMessage(Handler.java:106)
-12-17 04:06:33.105  1764  2032 E A       : 	at android.os.Looper.loopOnce(Looper.java:205)
-12-17 04:06:33.105  1764  2032 E A       : 	at android.os.Looper.loop(Looper.java:294)
-12-17 04:06:33.105  1764  2032 E A       : 	at android.os.HandlerThread.run(HandlerThread.java:67)
-12-17 04:06:33.105  1764  2032 E A       : Caused by: com.google.android.gms.common.api.n: 20: The connection to Google Play services was lost due to service disconnection.
-12-17 04:06:33.105  1764  2032 E A       : 	at com.google.android.gms.common.api.internal.ad.a(PG:12)
-12-17 04:06:33.105  1764  2032 E A       : 	... 8 more
-12-17 04:06:33.112   521   763 D ConnectivityService: releasing NetworkRequest [ REQUEST id=106, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10131 RequestorUid: 10131 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ] (release request)
-12-17 04:06:33.145   336   336 I Zygote  : Process 1422 exited due to signal 9 (Killed)
-12-17 04:06:33.160  5142  5197 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 04:06:33.162   336   336 I Zygote  : Entering forkRepeatedly native zygote loop
-12-17 04:06:33.188   521   760 W WificondScannerImpl: stopBatchedScan() is not supported
-12-17 04:06:33.188   473  5313 D GenericSource: FileSource remote
-12-17 04:06:33.202  1764  2066 E A       : Failed to commit flags to Phenotype. The connection to Google Play services was lost (8)
-12-17 04:06:33.222  5142  5197 I TestRunner: finished: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)
+12-17 04:27:25.730  5303  5356 I TestRunner: started: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)
+12-17 04:27:25.938  4432  4567 W BugleRcsEngine: [63] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-17 04:27:25.963  1087  1087 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=156786000000, downTime=156786000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 04:27:26.018  4432  4570 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.rcsprovisioning.RcsProvisioningBroadcastReceiver@8cc6a48
+12-17 04:27:26.020  1427  4938 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 04:27:26.064  1427  2926 W .gms.persistent: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.PersistentIntentOperationChimeraService-Executor] processing com.google.android.gms.fitness.service.init.FitnessIntentHandlers$OnPackageChangedOperation for action android.intent.action.PACKAGE_CHANGED (4938) at void hjy.i(int)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=1 in void hjy.i(int) for 332ms
+12-17 04:27:26.068  1087  1087 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=156786000000, downTime=156786000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 04:27:26.071  1087  1087 D TaplTarget: Opening options popup on key up
+12-17 04:27:26.083   517   517 D FlashNotifController: requestStartFlashNotification
+12-17 04:27:26.083   517   517 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 04:27:26.083   517   517 D FlashNotifController: Flash notification is disabled
+12-17 04:27:26.102  1642  2013 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 04:27:26.102  1642  2013 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 04:27:26.138  4432  4567 I BugleRcsEngine: [63] zzm.run: Skipping provisioning scheduling since RCS is disabled
+12-17 04:27:26.144   517   532 W system_server: Long monitor contention with owner binder:517_20 (2482) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13195) waiters=0 in android.content.Intent com.android.server.am.ActivityManagerService.registerReceiverWithFeature(android.app.IApplicationThread, java.lang.String, java.lang.String, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int) for 362ms
+12-17 04:27:26.167   517  1841 W system_server: Long monitor contention with owner binder:517_20 (2482) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13195) waiters=1 in void com.android.server.am.ActivityManagerService.serviceDoneExecuting(android.os.IBinder, int, int, int) for 294ms
+12-17 04:27:26.173   517  1170 W system_server: Long monitor contention with owner binder:517_20 (2482) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13195) waiters=4 in android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String) for 109ms
+12-17 04:27:26.243  1427  4938 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 04:27:26.252  1427  4937 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 04:27:26.267  1463  3761 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+12-17 04:27:26.275   838   883 D EGL_emulation: app_time_stats: avg=426.95ms min=316.23ms max=553.67ms count=3
+12-17 04:27:26.293   838   838 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 04:27:26.302  4432  4540 I BugleRcsProvisioning: RcsProvisioningTrigger: Schedule provisioning on system binding.
+12-17 04:27:26.302  4432  4540 I BugleRcsProvisioning: scheduleProvisioning using legacy code path
+12-17 04:27:26.304  4432  4540 W BugleRcsEngine: [46] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-17 04:27:26.304  4432  4540 I BugleRcsProvisioning: RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-17 04:27:26.324   334   368 I netd    : tetherGetStats() -> {[]} <6.58ms>
+12-17 04:27:26.363  5303  5356 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 04:27:26.381  4432  4567 W BugleRcsEngine: [63] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-17 04:27:26.458  5303  5356 I TestRunner: finished: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)
