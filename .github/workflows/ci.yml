@@ -27,6 +27,9 @@ jobs:
         working-directory: android-app
     steps:
       - uses: actions/checkout@v4
+        with:
+          # a shallow clone cannot push new commits back ("shallow update not allowed")
+          fetch-depth: 0
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
@@ -94,12 +97,15 @@ jobs:
           git checkout -B ci-evidence-ci origin/ci-evidence-ci 2>/dev/null || git checkout -B ci-evidence-ci
           git add -f ci-out
           git commit -m "unit evidence from run ${GITHUB_RUN_NUMBER}" || true
-          PUSH_OUT=$(git push origin ci-evidence-ci 2>&1); PUSH_RC=$?
+          PUSH_RC=0
+          PUSH_OUT=$(git push origin ci-evidence-ci 2>&1) || PUSH_RC=$?
           echo "$PUSH_OUT" | tail -5
           if [ $PUSH_RC -ne 0 ]; then
             echo "::error::evidence push failed (rc=$PUSH_RC): $(echo "$PUSH_OUT" | tail -3 | tr '\n' ' ')"
           fi
           echo "::notice::evidence commit: $(git log -1 --oneline)"
+          # publishing evidence must never decide whether the build passed
+          exit 0
 
       - name: Fail if the unit tests reported a failure
         if: always()
@@ -123,6 +129,9 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          # a shallow clone cannot push new commits back ("shallow update not allowed")
+          fetch-depth: 0
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
@@ -212,12 +221,15 @@ jobs:
           git checkout -B ci-evidence-ci origin/ci-evidence-ci 2>/dev/null || git checkout -B ci-evidence-ci
           git add -f ci-out
           git commit -m "instrumented evidence from run ${GITHUB_RUN_NUMBER}" || true
-          PUSH_OUT=$(git push origin ci-evidence-ci 2>&1); PUSH_RC=$?
+          PUSH_RC=0
+          PUSH_OUT=$(git push origin ci-evidence-ci 2>&1) || PUSH_RC=$?
           echo "$PUSH_OUT" | tail -5
           if [ $PUSH_RC -ne 0 ]; then
             echo "::error::evidence push failed (rc=$PUSH_RC): $(echo "$PUSH_OUT" | tail -3 | tr '\n' ' ')"
           fi
           echo "::notice::evidence commit: $(git log -1 --oneline)"
+          # publishing evidence must never decide whether the build passed
+          exit 0
 
       - name: Fail if any instrumented test failed
         if: always()
@@ -241,6 +253,9 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          # a shallow clone cannot push new commits back ("shallow update not allowed")
+          fetch-depth: 0
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
@@ -320,12 +335,15 @@ jobs:
           git checkout -B ci-evidence-ci origin/ci-evidence-ci 2>/dev/null || git checkout -B ci-evidence-ci
           git add -f ci-out
           git commit -m "screenshots from run ${GITHUB_RUN_NUMBER}" || true
-          PUSH_OUT=$(git push origin ci-evidence-ci 2>&1); PUSH_RC=$?
+          PUSH_RC=0
+          PUSH_OUT=$(git push origin ci-evidence-ci 2>&1) || PUSH_RC=$?
           echo "$PUSH_OUT" | tail -5
           if [ $PUSH_RC -ne 0 ]; then
             echo "::error::evidence push failed (rc=$PUSH_RC): $(echo "$PUSH_OUT" | tail -3 | tr '\n' ' ')"
           fi
           echo "::notice::evidence commit: $(git log -1 --oneline)"
+          # publishing evidence must never decide whether the build passed
+          exit 0
 
       - name: Upload the screenshots
         if: always()
