@@ -78,6 +78,7 @@ class DeviceScreensTest {
         // an app uid cannot write into /sdcard directly on API 34. MediaStore is the route that
         // survives: the frame lands in Downloads, where the CI job pulls it after the run.
         runCatching {
+            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) return@runCatching
             val values = android.content.ContentValues().apply {
                 put(android.provider.MediaStore.Downloads.DISPLAY_NAME, "edjo-$name.png")
                 put(android.provider.MediaStore.Downloads.MIME_TYPE, "image/png")
