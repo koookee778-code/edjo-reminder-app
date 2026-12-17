@@ -1,7 +1,7 @@
 
-
+
 d
-ApprovalFlowTestcom.edjo.reminder!silentSettingUsesTheSilentChannel2ÌàÙÀ‹íˆ:ÍàÙÀ¦ä…"ó
+ApprovalFlowTestcom.edjo.reminder!silentSettingUsesTheSilentChannel2ŒùÙÀµéÒ:ùÙÀÌ¨ö"ó
 
 logcatandroidİ
 Ú/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.ApprovalFlowTest-silentSettingUsesTheSilentChannel.txt"·
@@ -15,7 +15,7 @@ d
 device-info.cpuinfoandroid•
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo
 l
-ApprovalFlowTestcom.edjo.reminder)paymentNotificationHasTwoActionsAndASound2ÍàÙ€—Ú‘:ÎàÙÀ¼şì"û
+ApprovalFlowTestcom.edjo.reminder)paymentNotificationHasTwoActionsAndASound2ùÙ€™¶ş:ùÙÀî«“"û
 
 logcatandroidå
 â/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.ApprovalFlowTest-paymentNotificationHasTwoActionsAndASound.txt"·
@@ -27,9 +27,9 @@ l
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"¸
 
 device-info.cpuinfoandroid•
-’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo€
-]
-ApprovalFlowTestcom.edjo.reminderexpiredPaymentHasNoButtons2ÎàÙÀÓÆŠ:ÏàÙ€›€÷"ì
+’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoÿ
+\
+ApprovalFlowTestcom.edjo.reminderexpiredPaymentHasNoButtons2ùÙÀ÷¥”:ùÙ€Í¤#"ì
 
 logcatandroidÖ
 Ó/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.ApprovalFlowTest-expiredPaymentHasNoButtons.txt"·
@@ -43,7 +43,7 @@ l
 device-info.cpuinfoandroid•
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo¯
 t
-ApprovalFlowTestcom.edjo.reminder2approveWithoutPinRecordsTheApprovalAndSuggestsAPin2ÏàÙÀ¦ä…:ĞàÙ€¼ŞW"„
+ApprovalFlowTestcom.edjo.reminder2approveWithoutPinRecordsTheApprovalAndSuggestsAPin2ùÙ€Ö$:ùÙÀ²ß¯"„
 
 logcatandroidî
 ë/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.ApprovalFlowTest-approveWithoutPinRecordsTheApprovalAndSuggestsAPin.txt"·
@@ -55,9 +55,9 @@ t
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"¸
 
 device-info.cpuinfoandroid•
-’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo¨
-p
-ApprovalFlowTestcom.edjo.reminder/wrongPinIsRejectedAndRightPinRecordsTheApproval2ĞàÙÀÒZ:ØàÙÀå¨"
+’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoª
+r
+ApprovalFlowTestcom.edjo.reminder/wrongPinIsRejectedAndRightPinRecordsTheApproval2ùÙ€À–±:“ùÙÀ²è©"
 
 logcatandroidë
 è/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.ApprovalFlowTest-wrongPinIsRejectedAndRightPinRecordsTheApproval.txt"·
@@ -71,7 +71,7 @@ p
 device-info.cpuinfoandroid•
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoû
 Z
-DeviceScreensTestcom.edjo.remindertheDownloadsScreenDraws2ØàÙÀãÕ%:âàÙ€üôˆ"ê
+DeviceScreensTestcom.edjo.remindertheDownloadsScreenDraws2”ùÙ€õ²:šùÙ€«ª€"ê
 
 logcatandroidÔ
 Ñ/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.DeviceScreensTest-theDownloadsScreenDraws.txt"·
@@ -83,18 +83,10 @@ Z
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"¸
 
 device-info.cpuinfoandroid•
-’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoû
-e
-DeviceScreensTestcom.edjo.reminder!theChatScreenDrawsEdjosFaceInCyan2âàÙ€éŠ:ìàÙÀ§›¶è
-äjava.lang.AssertionError: no cyan eye pixels in the face area: the face did not draw. band 12%-55%: lit=117746 cyan-ish=3106 sample=null brightestSum=738 size=1080x2340
-at org.junit.Assert.fail(Assert.java:89)
-at org.junit.Assert.assertTrue(Assert.java:42)
-at com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan(DeviceScreensTest.kt:179)
-java.lang.AssertionErroräjava.lang.AssertionError: no cyan eye pixels in the face area: the face did not draw. band 12%-55%: lit=117746 cyan-ish=3106 sample=null brightestSum=738 size=1080x2340
-at org.junit.Assert.fail(Assert.java:89)
-at org.junit.Assert.assertTrue(Assert.java:42)
-at com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan(DeviceScreensTest.kt:179)
-"ô
+’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo
+c
+DeviceScreensTestcom.edjo.reminder!theChatScreenDrawsEdjosFaceInCyan2šùÙ€´¤:
+¢ùÙ€‰z"ô
 
 logcatandroidŞ
 Û/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.DeviceScreensTest-theChatScreenDrawsEdjosFaceInCyan.txt"·
@@ -106,9 +98,9 @@ at com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan(DeviceS
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"¸
 
 device-info.cpuinfoandroid•
-’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo¨
-q
-DeviceScreensTestcom.edjo.reminder-thePaymentNotificationCarriesEdjosMarkAndCyan2ìàÙ€µÒ·:íàÙÀà¿"€
+’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo§
+p
+DeviceScreensTestcom.edjo.reminder-thePaymentNotificationCarriesEdjosMarkAndCyan2¢ùÙÀ–±:¢ùÙ€Ä¼–"€
 
 logcatandroidê
 ç/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.DeviceScreensTest-thePaymentNotificationCarriesEdjosMarkAndCyan.txt"·
@@ -120,9 +112,9 @@ q
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"¸
 
 device-info.cpuinfoandroid•
-’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoõ
-W
-DeviceScreensTestcom.edjo.remindertheVoicesScreenDraws2íàÙ€—Á:ùàÙ€ùák"ç
+’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoö
+X
+DeviceScreensTestcom.edjo.remindertheVoicesScreenDraws2¢ùÙ€Ö°˜:«ùÙ€¥Ÿ´"ç
 
 logcatandroidÑ
 Î/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.DeviceScreensTest-theVoicesScreenDraws.txt"·
@@ -136,7 +128,7 @@ W
 device-info.cpuinfoandroid•
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoƒ
 ^
-DeviceScreensTestcom.edjo.remindertheHomeScreenDrawsOnADevice2ùàÙÀ†™m:€áÙ€—Ñ—"î
+DeviceScreensTestcom.edjo.remindertheHomeScreenDrawsOnADevice2«ùÙÀÿúØ:±ùÙ€–£a"î
 
 logcatandroidØ
 Õ/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.DeviceScreensTest-theHomeScreenDrawsOnADevice.txt"·
@@ -150,7 +142,7 @@ W
 device-info.cpuinfoandroid•
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo÷
 X
-DownloadFlowTestcom.edjo.reminderanApkDownloadsAndLands2€áÙ€ÿã½:áÙÀ‚ê"è
+DownloadFlowTestcom.edjo.reminderanApkDownloadsAndLands2±ùÙ€‰ƒ{:±ùÙÀˆ‡Î"è
 
 logcatandroidÒ
 Ï/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.DownloadFlowTest-anApkDownloadsAndLands.txt"·
@@ -164,7 +156,7 @@ X
 device-info.cpuinfoandroid•
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo‡
 `
-DownloadFlowTestcom.edjo.reminderaTwoMegabyteFileDownloadsWhole2áÙÀ‹ä:‚áÙÀ¨Àò"ğ
+DownloadFlowTestcom.edjo.reminderaTwoMegabyteFileDownloadsWhole2±ùÙÀ‘Ï:³ùÙ€Ç«K"ğ
 
 logcatandroidÚ
 ×/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.DownloadFlowTest-aTwoMegabyteFileDownloadsWhole.txt"·
@@ -176,9 +168,9 @@ X
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"¸
 
 device-info.cpuinfoandroid•
-’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoö
-X
-DownloadFlowTestcom.edjo.reminderaPdfDownloadsAndLands2‚áÙ€—ã‹:„áÙÀïë½"ç
+’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoõ
+W
+DownloadFlowTestcom.edjo.reminderaPdfDownloadsAndLands2³ùÙÀµÎd:³ùÙÀ°•·"ç
 
 logcatandroidÑ
 Î/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.DownloadFlowTest-aPdfDownloadsAndLands.txt"·
@@ -192,7 +184,7 @@ X
 device-info.cpuinfoandroid•
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo§
 p
-DownloadFlowTestcom.edjo.reminder.aMissingFileFailsAndIsRecordedAsASourceProblem2…áÙÀ‡¾):…áÙÀÚö’"€
+DownloadFlowTestcom.edjo.reminder.aMissingFileFailsAndIsRecordedAsASourceProblem2³ùÙÀ®ÂÄ:µùÙÀ…ë6"€
 
 logcatandroidê
 ç/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.DownloadFlowTest-aMissingFileFailsAndIsRecordedAsASourceProblem.txt"·
@@ -204,9 +196,9 @@ p
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"¸
 
 device-info.cpuinfoandroid•
-’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfoø
-Y
-DownloadFlowTestcom.edjo.reminderanMp4DownloadsAndLands2…áÙÀìê”:‡áÙ€™­„"è
+’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo÷
+X
+DownloadFlowTestcom.edjo.reminderanMp4DownloadsAndLands2µùÙÀïĞO:·ùÙÀ¿ˆ"è
 
 logcatandroidÒ
 Ï/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.DownloadFlowTest-anMp4DownloadsAndLands.txt"·
@@ -220,7 +212,7 @@ Y
 device-info.cpuinfoandroid•
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo®
 t
-DownloadFlowTestcom.edjo.reminder1aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued2‡áÙÀê„:‡áÙ€øÅ©"ƒ
+DownloadFlowTestcom.edjo.reminder1aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued2·ùÙ€¹øœ:·ùÙ€ùüÙ"ƒ
 
 logcatandroidí
 ê/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.DownloadFlowTest-aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued.txt"·
@@ -234,7 +226,7 @@ t
 device-info.cpuinfoandroid•
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo™
 i
-DownloadFlowTestcom.edjo.reminder'anEmptyBodyIsNotReportedAsAFinishedFile2‡áÙÀ²ß¯:ˆáÙÀå7"ù
+DownloadFlowTestcom.edjo.reminder'anEmptyBodyIsNotReportedAsAFinishedFile2¸ùÙÀ”Ş:¸ùÙ€€›î"ù
 
 logcatandroidã
 à/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.DownloadFlowTest-anEmptyBodyIsNotReportedAsAFinishedFile.txt"·
@@ -248,7 +240,7 @@ i
 device-info.cpuinfoandroid•
 ’/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo÷
 X
-DownloadFlowTestcom.edjo.reminderanMp3DownloadsAndLands2ˆáÙ€¥–::ˆáÙÀİ÷»"è
+DownloadFlowTestcom.edjo.reminderanMp3DownloadsAndLands2¸ùÙÀ„Øî:¹ùÙÀ“¹S"è
 
 logcatandroidÒ
 Ï/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.DownloadFlowTest-anMp3DownloadsAndLands.txt"·

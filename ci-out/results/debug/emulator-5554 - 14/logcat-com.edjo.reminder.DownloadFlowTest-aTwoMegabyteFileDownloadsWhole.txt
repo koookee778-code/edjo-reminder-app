@@ -1,143 +1,261 @@
-12-17 05:17:52.815  5001  5135 I TestRunner: started: aTwoMegabyteFileDownloadsWhole(com.edjo.reminder.DownloadFlowTest)
-12-17 05:17:52.828  5001  5135 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 05:17:52.837  3896  4367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 194 [CONTEXT service_id=218 ]
-12-17 05:17:52.860  5001  5135 D TrafficStats: tagSocket(103) with statsTag=0xffffffff, statsUid=-1
-12-17 05:17:52.921  3896  4077 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 73 uptime_millis: 73 exec_start_elapsed_seconds: 194 [CONTEXT service_id=218 ]
-12-17 05:17:53.050  2308  6113 D DownloadManager: [15] Starting
-12-17 05:17:53.081  2308  6113 D TrafficStats: tagSocket(80) with statsTag=0xffffff01, statsUid=10192
-12-17 05:17:53.092  5001  6108 D TrafficStats: tagSocket(108) with statsTag=0xffffffff, statsUid=-1
-12-17 05:17:53.108   336  6116 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
-12-17 05:17:53.124   838   838 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@a805c36
-12-17 05:17:53.125   838   838 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@c83e737
-12-17 05:17:53.125   838   838 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 05:17:53.125   838   838 D DLObserver: onDockEvent mDockState = 0
-12-17 05:17:53.125   838   838 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 05:17:53.125   838   838 D DLObserver: onDockEvent mDockState = 0
-12-17 05:17:53.165  1678  4960 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 05:17:53.200   838   838 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@ddb020d
-12-17 05:17:53.200   838   838 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@3ee05c2
-12-17 05:17:53.204   838   905 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
-12-17 05:17:53.204   838   905 D ControlsListingControllerImpl: Subscribing callback, service count: 0
-12-17 05:17:53.205   838   838 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@8b72710
-12-17 05:17:53.205   838   838 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@a42b209
-12-17 05:17:53.205   838   838 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 05:17:53.205   838   838 D DLObserver: onDockEvent mDockState = 0
-12-17 05:17:53.205   838   838 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 05:17:53.205   838   838 D DLObserver: onDockEvent mDockState = 0
-12-17 05:17:53.205   838   838 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 05:17:53.205   838   838 D DLObserver: onDockEvent mDockState = 0
-12-17 05:17:53.206   838   838 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
-12-17 05:17:53.206   838   838 D DLObserver: onDockEvent mDockState = 0
-12-17 05:17:53.218   838   905 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
-12-17 05:17:53.225   838   905 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
-12-17 05:17:53.225   838   905 D ControlsListingControllerImpl: Subscribing callback, service count: 0
-12-17 05:17:53.229   838   905 D ControlsListingControllerImpl: Subscribing callback, service count: 0
-12-17 05:17:53.252  1648  2021 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 05:17:53.252  1648  2021 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 05:17:53.254  3896  4078 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 194 [CONTEXT service_id=218 ]
-12-17 05:17:53.269   476  6101 I GenericSource: start
-12-17 05:17:53.282   476  6121 D CCodec  : allocate(c2.android.vorbis.decoder)
-12-17 05:17:53.286   476  6121 I CCodec  : setting up 'default' as default (vendor) store
-12-17 05:17:53.287   476  6121 I CCodec  : Created component [c2.android.vorbis.decoder]
-12-17 05:17:53.287   476  6121 D CCodecConfig: read media type: audio/vorbis
-12-17 05:17:53.288   476  6121 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
-12-17 05:17:53.288   476  6121 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
-12-17 05:17:53.288   476  6121 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
-12-17 05:17:53.288   476  6121 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
-12-17 05:17:53.288   476  6121 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
-12-17 05:17:53.288   476  6121 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
-12-17 05:17:53.288   476  6121 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
-12-17 05:17:53.292   476  6121 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 05:17:53.292   476  6121 D CCodecConfig: c2 config diff is Dict {
-12-17 05:17:53.292   476  6121 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
-12-17 05:17:53.292   476  6121 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
-12-17 05:17:53.292   476  6121 D CCodecConfig:   c2::u32 input.delay.value = 0
-12-17 05:17:53.292   476  6121 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
-12-17 05:17:53.292   476  6121 D CCodecConfig:   string output.media-type.value = "audio/raw"
-12-17 05:17:53.292   476  6121 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
-12-17 05:17:53.292   476  6121 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
-12-17 05:17:53.292   476  6121 D CCodecConfig: }
-12-17 05:17:53.294   476  6121 D MediaCodec: flushMediametrics
-12-17 05:17:53.294   476  6121 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
-12-17 05:17:53.294   476  6121 D CCodecConfig: no c2 equivalents for durationUs
-12-17 05:17:53.294   476  6121 D CCodecConfig: no c2 equivalents for csd-1
-12-17 05:17:53.294   476  6121 D CCodecConfig: no c2 equivalents for flags
-12-17 05:17:53.294   476  6121 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
-12-17 05:17:53.294   476  6121 W Codec2Client: query -- param skipped: index = 1107298332.
-12-17 05:17:53.294   476  6121 D CCodec  : encoding statistics level = 0
-12-17 05:17:53.294   476  6121 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
-12-17 05:17:53.294   476  6121 D CCodec  :   int32_t bitrate = 70000
-12-17 05:17:53.294   476  6121 D CCodec  :   int32_t channel-count = 1
-12-17 05:17:53.294   476  6121 D CCodec  :   int32_t max-input-size = 32768
-12-17 05:17:53.294   476  6121 D CCodec  :   string mime = "audio/vorbis"
-12-17 05:17:53.294   476  6121 D CCodec  :   int32_t sample-rate = 48000
-12-17 05:17:53.294   476  6121 D CCodec  : }
-12-17 05:17:53.295   476  6121 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
-12-17 05:17:53.295   476  6121 D CCodec  :   int32_t channel-count = 1
-12-17 05:17:53.295   476  6121 D CCodec  :   string mime = "audio/raw"
-12-17 05:17:53.295   476  6121 D CCodec  :   int32_t sample-rate = 48000
-12-17 05:17:53.295   476  6121 D CCodec  :   int32_t channel-mask = 1
-12-17 05:17:53.295   476  6121 D CCodec  :   int32_t android._config-pcm-encoding = 2
-12-17 05:17:53.295   476  6121 D CCodec  : }
-12-17 05:17:53.299   476  6121 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 05:17:53.299   476  6121 I MediaCodec: MediaCodec will operate in async mode
-12-17 05:17:53.299   476  6120 D MediaCodec: keep callback message for reclaim
-12-17 05:17:53.338   838   838 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 05:17:53.338   838   838 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 05:17:53.343   476  6121 W Codec2Client: query -- param skipped: index = 1342179345.
-12-17 05:17:53.347   476  6121 W Codec2Client: query -- param skipped: index = 2415921170.
-12-17 05:17:53.348   476  6121 D CCodecBufferChannel: [c2.android.vorbis.decoder#324] Created input block pool with allocatorID 16 => poolID 21 - OK (0)
-12-17 05:17:53.348   481   494 D BufferPoolAccessor2.0: bufferpool2 0x7e67f6f4b758 : 0(0 size) total buffers - 0(0 size) used buffers - 93/97 (recycle/alloc) - 4/96 (fetch/transfer)
-12-17 05:17:53.354   476  5121 D BufferPoolAccessor2.0: bufferpool2 0x707722a0f7b8 : 0(0 size) total buffers - 0(0 size) used buffers - 93/101 (recycle/alloc) - 8/198 (fetch/transfer)
-12-17 05:17:53.354   476  5121 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x707722a0f7b8 cached: 0/0M, 0/0% in use; allocs: 101, 92% recycled; transfers: 198, 96% unfetched
-12-17 05:17:53.355   476  6121 I CCodecBufferChannel: [c2.android.vorbis.decoder#324] Created output block pool with allocatorID 16 => poolID 30 - OK
-12-17 05:17:53.355   476  6121 D CCodecBufferChannel: [c2.android.vorbis.decoder#324] Configured output block pool ids 30 => OK
-12-17 05:17:53.361   481   494 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7e67f6f4b758 cached: 0/0M, 0/0% in use; allocs: 97, 96% recycled; transfers: 96, 96% unfetched
-12-17 05:17:53.363  1648  2021 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 05:17:53.363  1648  2021 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 05:17:53.364   481  6122 D SimpleC2Component: Using output block pool with poolID 30 => got 30 - 0
-12-17 05:17:53.373  3896  4367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 105 uptime_millis: 105 exec_start_elapsed_seconds: 194 [CONTEXT service_id=218 ]
-12-17 05:17:53.381   398  3748 D AudioFlinger: Client defaulted notificationFrames to 12512 for frameCount 25024
-12-17 05:17:53.381   398  3748 D AF::TrackHandle: OpPlayAudio: track:57 usage:5 not muted
-12-17 05:17:53.396   398  3748 D audioserver: FGS Logger Transaction failed
-12-17 05:17:53.396   398  3748 D audioserver: -129
-12-17 05:17:53.407   476  6119 D AudioTrack: getTimestamp_l(17): device stall time corrected using current time 195125055586
-12-17 05:17:53.434   398   501 D AudioFlinger: mixer(0x7d8d8a8c5930) throttle end: throttle time(64)
-12-17 05:17:53.525   838   905 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 05:17:53.530   838   905 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 05:17:53.535  1648  2021 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 05:17:53.535  1648  2021 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 05:17:53.536   398   501 D AudioFlinger: mixer(0x7d8d8a8c5930) throttle end: throttle time(45)
-12-17 05:17:53.688  2308  6113 D DownloadManager: [15] Finished with status SUCCESS
-12-17 05:17:53.695   398   501 D AudioFlinger: mixer(0x7d8d8a8c5930) throttle end: throttle time(2)
-12-17 05:17:53.745   838   906 D EGL_emulation: app_time_stats: avg=170.30ms min=115.46ms max=319.60ms count=6
-12-17 05:17:53.847   838   852 I ndroid.systemui: Background young concurrent copying GC freed 115740(7462KB) AllocSpace objects, 2(40KB) LOS objects, 25% free, 21MB/28MB, paused 71us,39us total 173.433ms
-12-17 05:17:53.848   398   501 D AudioFlinger: mixer(0x7d8d8a8c5930) throttle end: throttle time(8)
-12-17 05:17:53.849  1648  2021 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 05:17:53.849  1648  2021 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 05:17:53.867   838   905 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 05:17:53.922  1648  2021 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 05:17:53.933   398   501 D AudioFlinger: mixer(0x7d8d8a8c5930) throttle end: throttle time(24)
-12-17 05:17:53.934  1648  2021 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 05:17:54.054   398   501 D AudioFlinger: mixer(0x7d8d8a8c5930) throttle end: throttle time(2)
-12-17 05:17:54.112   522   531 I system_server: Background young concurrent copying GC freed 1086355(23MB) AllocSpace objects, 9(228KB) LOS objects, 43% free, 28MB/50MB, paused 55us,67us total 389.328ms
-12-17 05:17:54.145   398   501 D AudioFlinger: mixer(0x7d8d8a8c5930) throttle end: throttle time(18)
-12-17 05:17:54.155   838   905 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 05:17:54.158   838   906 D EGL_emulation: app_time_stats: avg=131.06ms min=66.22ms max=188.13ms count=9
-12-17 05:17:54.165  1678  3670 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 05:17:54.173   398   501 D AudioFlinger: mixer(0x7d8d8a8c5930) throttle end: throttle time(5)
-12-17 05:17:54.203  1678  3670 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.providers.downloads.ui. Reason: owner_package_changed:/storage/emulated/0/Download/ملف-كبير.bin
-12-17 05:17:54.208  2308  2308 D DownloadManager: onStopJob id=15, reason=cancel() called by app, callingUid=10085 uid=10085 jobId=15
-12-17 05:17:54.212  2308  2372 V DownloadManager: Deleting /storage/emulated/0/Download/ملف-كبير.bin via provider delete
-12-17 05:17:54.297  1678  4405 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.providers.downloads.ui
-12-17 05:17:54.328  1678  1699 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/ملف-كبير.bin: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/ملف-كبير.bin
-12-17 05:17:54.329  1678  1699 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
-12-17 05:17:54.338  1678  3670 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/ملف-كبير.bin: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/ملف-كبير.bin
-12-17 05:17:54.341  1678  3670 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 4ms, 0 inserts 0 updates 0 deletes
-12-17 05:17:54.355   398   501 D AudioFlinger: mixer(0x7d8d8a8c5930) throttle end: throttle time(16)
-12-17 05:17:54.382   336   365 I netd    : tetherGetStats() -> {[]} <0.76ms>
-12-17 05:17:54.425  1648  2021 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 05:17:54.426  1648  2021 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 05:17:54.489   398   501 D AudioFlinger: mixer(0x7d8d8a8c5930) throttle end: throttle time(12)
-12-17 05:17:54.498   336   365 I netd    : bandwidthSetGlobalAlert(2097152) <0.15ms>
-12-17 05:17:54.570  5001  5135 I TestRunner: finished: aTwoMegabyteFileDownloadsWhole(com.edjo.reminder.DownloadFlowTest)
+12-17 06:09:53.689  5293  5336 I TestRunner: started: aTwoMegabyteFileDownloadsWhole(com.edjo.reminder.DownloadFlowTest)
+12-17 06:09:53.691   834   834 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 06:09:53.691   834   834 D DLObserver: onDockEvent mDockState = 0
+12-17 06:09:53.693  5293  5336 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 06:09:53.703  5293  5336 D TrafficStats: tagSocket(92) with statsTag=0xffffffff, statsUid=-1
+12-17 06:09:53.715   834   898 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 06:09:53.777  5374  5579 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 165 [CONTEXT service_id=218 ]
+12-17 06:09:53.784  5374  5579 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 62 uptime_millis: 62 exec_start_elapsed_seconds: 165 [CONTEXT service_id=218 ]
+12-17 06:09:53.814   834   898 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 06:09:53.814   834   898 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 06:09:53.815   834   898 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 06:09:53.816   834   898 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 06:09:53.816   834   898 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 06:09:53.820  1984  6670 D DownloadManager: [15] Starting
+12-17 06:09:53.822   834   834 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 06:09:53.822   834   834 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 06:09:53.824   475  6659 I GenericSource: start
+12-17 06:09:53.826   475  3022 D NuPlayerDriver: NuPlayerDriver(0x7438d59080d0) created, clientPid(834)
+12-17 06:09:53.828   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 06:09:53.829   475  3022 D MediaPlayerService: OMX service is not available
+12-17 06:09:53.833   475  6676 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-17 06:09:53.834   475  6676 I CCodec  : setting up 'default' as default (vendor) store
+12-17 06:09:53.835   475  6676 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-17 06:09:53.835   475  6676 D CCodecConfig: read media type: audio/vorbis
+12-17 06:09:53.835   475  6676 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-17 06:09:53.836   475  6676 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-17 06:09:53.836   475  6676 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-17 06:09:53.836   475  6676 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-17 06:09:53.836   475  6676 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-17 06:09:53.836   475  6676 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-17 06:09:53.836   475  6676 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-17 06:09:53.837   475  6676 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 06:09:53.837   475  6676 D CCodecConfig: c2 config diff is Dict {
+12-17 06:09:53.837   475  6676 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-17 06:09:53.837   475  6676 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-17 06:09:53.837   475  6676 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-17 06:09:53.837   475  6676 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-17 06:09:53.837   475  6676 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-17 06:09:53.837   475  6676 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-17 06:09:53.837   475  6676 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-17 06:09:53.837   475  6676 D CCodecConfig: }
+12-17 06:09:53.838   475  6676 D MediaCodec: flushMediametrics
+12-17 06:09:53.838   475  6676 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-17 06:09:53.838   475  6676 D CCodecConfig: no c2 equivalents for durationUs
+12-17 06:09:53.839   475  6676 D CCodecConfig: no c2 equivalents for csd-1
+12-17 06:09:53.839   475  6676 D CCodecConfig: no c2 equivalents for flags
+12-17 06:09:53.839   475  6676 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
+12-17 06:09:53.839   475  6676 W Codec2Client: query -- param skipped: index = 1107298332.
+12-17 06:09:53.839   475  6676 D CCodec  : encoding statistics level = 0
+12-17 06:09:53.839   475  6676 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-17 06:09:53.839   475  6676 D CCodec  :   int32_t bitrate = 70000
+12-17 06:09:53.839   475  6676 D CCodec  :   int32_t channel-count = 1
+12-17 06:09:53.839   475  6676 D CCodec  :   int32_t max-input-size = 32768
+12-17 06:09:53.839   475  6676 D CCodec  :   string mime = "audio/vorbis"
+12-17 06:09:53.839   475  6676 D CCodec  :   int32_t sample-rate = 48000
+12-17 06:09:53.839   475  6676 D CCodec  : }
+12-17 06:09:53.839   475  6676 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-17 06:09:53.839   475  6676 D CCodec  :   int32_t channel-count = 1
+12-17 06:09:53.839   475  6676 D CCodec  :   string mime = "audio/raw"
+12-17 06:09:53.839   475  6676 D CCodec  :   int32_t sample-rate = 48000
+12-17 06:09:53.839   475  6676 D CCodec  :   int32_t channel-mask = 1
+12-17 06:09:53.839   475  6676 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-17 06:09:53.839   475  6676 D CCodec  : }
+12-17 06:09:53.839   475  6676 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 06:09:53.839   475  6676 I MediaCodec: MediaCodec will operate in async mode
+12-17 06:09:53.839   475  6675 D MediaCodec: keep callback message for reclaim
+12-17 06:09:53.844   475  6676 W Codec2Client: query -- param skipped: index = 1342179345.
+12-17 06:09:53.844   475  6676 W Codec2Client: query -- param skipped: index = 2415921170.
+12-17 06:09:53.844   481   481 D BufferPoolAccessor2.0: bufferpool2 0x7f1ddda5c378 : 0(0 size) total buffers - 0(0 size) used buffers - 93/97 (recycle/alloc) - 4/96 (fetch/transfer)
+12-17 06:09:53.845   481   481 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7f1ddda5c378 cached: 0/0M, 0/0% in use; allocs: 97, 96% recycled; transfers: 96, 96% unfetched
+12-17 06:09:53.845   475  6676 D CCodecBufferChannel: [c2.android.vorbis.decoder#782] Created input block pool with allocatorID 16 => poolID 19 - OK (0)
+12-17 06:09:53.845   475  5649 D BufferPoolAccessor2.0: bufferpool2 0x7437d59089d8 : 0(0 size) total buffers - 0(0 size) used buffers - 93/101 (recycle/alloc) - 8/198 (fetch/transfer)
+12-17 06:09:53.845   475  5649 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7437d59089d8 cached: 0/0M, 0/0% in use; allocs: 101, 92% recycled; transfers: 198, 96% unfetched
+12-17 06:09:53.845   475  6676 I CCodecBufferChannel: [c2.android.vorbis.decoder#782] Created output block pool with allocatorID 16 => poolID 28 - OK
+12-17 06:09:53.845   475  6676 D CCodecBufferChannel: [c2.android.vorbis.decoder#782] Configured output block pool ids 28 => OK
+12-17 06:09:53.848   481  6677 D SimpleC2Component: Using output block pool with poolID 28 => got 28 - 0
+12-17 06:09:53.855   398   398 D AudioFlinger: Client defaulted notificationFrames to 12512 for frameCount 25024
+12-17 06:09:53.855   398   398 D AF::TrackHandle: OpPlayAudio: track:57 usage:5 not muted
+12-17 06:09:53.859   398   398 D audioserver: FGS Logger Transaction failed
+12-17 06:09:53.859   398   398 D audioserver: -129
+12-17 06:09:53.886   475  6678 D GenericSource: FileSource remote
+12-17 06:09:53.907   834  1110 W MessageQueue: Handler (android.media.MediaPlayer$EventHandler) {edf5634} sending message to a Handler on a dead thread
+12-17 06:09:53.907   834  1110 W MessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaPlayer$EventHandler) {edf5634} sending message to a Handler on a dead thread
+12-17 06:09:53.907   834  1110 W MessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:560)
+12-17 06:09:53.907   834  1110 W MessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:786)
+12-17 06:09:53.907   834  1110 W MessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:735)
+12-17 06:09:53.907   834  1110 W MessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:705)
+12-17 06:09:53.907   834  1110 W MessageQueue: 	at android.os.Handler.sendMessage(Handler.java:643)
+12-17 06:09:53.907   834  1110 W MessageQueue: 	at android.media.MediaPlayer.postEventFromNative(MediaPlayer.java:3868)
+12-17 06:09:53.912  1984  6670 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10192
+12-17 06:09:53.912   398   503 D AudioFlinger: mixer(0x781e8cca0930) throttle end: throttle time(31)
+12-17 06:09:53.914   834  1854 W MessageQueue: Handler (android.media.MediaPlayer$EventHandler) {edf5634} sending message to a Handler on a dead thread
+12-17 06:09:53.914   834  1854 W MessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaPlayer$EventHandler) {edf5634} sending message to a Handler on a dead thread
+12-17 06:09:53.914   834  1854 W MessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:560)
+12-17 06:09:53.914   834  1854 W MessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:786)
+12-17 06:09:53.914   834  1854 W MessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:735)
+12-17 06:09:53.914   834  1854 W MessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:705)
+12-17 06:09:53.914   834  1854 W MessageQueue: 	at android.os.Handler.sendMessage(Handler.java:643)
+12-17 06:09:53.914   834  1854 W MessageQueue: 	at android.media.MediaPlayer.postEventFromNative(MediaPlayer.java:3868)
+12-17 06:09:53.918  5293  6667 D TrafficStats: tagSocket(95) with statsTag=0xffffffff, statsUid=-1
+12-17 06:09:53.920   335  6683 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
+12-17 06:09:53.946  1650  1975 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 06:09:53.961   398   503 D AudioFlinger: mixer(0x781e8cca0930) throttle end: throttle time(33)
+12-17 06:09:54.025  1647  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 06:09:54.025  1647  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 06:09:54.043  1468  1468 V ContactsProvider: Scheduled notifyChange started.
+12-17 06:09:54.046  1019  1019 D BluetoothPbapService:  onChange on contact uri
+12-17 06:09:54.097   335  3131 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.07ms>
+12-17 06:09:54.098   335  3131 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.03ms>
+12-17 06:09:54.099   335  3131 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.03ms>
+12-17 06:09:54.100   335  3131 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.02ms>
+12-17 06:09:54.102  1019  6684 D BluetoothPbapUtils: primaryVersionCounter = 0, secondaryVersionCounter=0
+12-17 06:09:54.138  5374  5577 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 165 [CONTEXT service_id=218 ]
+12-17 06:09:54.140  1647  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 06:09:54.142  1647  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 06:09:54.144   834  1854 W MessageQueue: Handler (android.media.MediaPlayer$EventHandler) {edf5634} sending message to a Handler on a dead thread
+12-17 06:09:54.144   834  1854 W MessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaPlayer$EventHandler) {edf5634} sending message to a Handler on a dead thread
+12-17 06:09:54.144   834  1854 W MessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:560)
+12-17 06:09:54.144   834  1854 W MessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:786)
+12-17 06:09:54.144   834  1854 W MessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:735)
+12-17 06:09:54.144   834  1854 W MessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:705)
+12-17 06:09:54.144   834  1854 W MessageQueue: 	at android.os.Handler.sendMessage(Handler.java:643)
+12-17 06:09:54.144   834  1854 W MessageQueue: 	at android.media.MediaPlayer.postEventFromNative(MediaPlayer.java:3868)
+12-17 06:09:54.146  5374  5577 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 49 uptime_millis: 49 exec_start_elapsed_seconds: 165 [CONTEXT service_id=218 ]
+12-17 06:09:54.217  1647  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 06:09:54.217  1647  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 06:09:54.349  1647  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 06:09:54.352  1647  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 06:09:54.367   834   900 D EGL_emulation: app_time_stats: avg=174.14ms min=80.09ms max=286.23ms count=6
+12-17 06:09:54.370  1984  6670 D DownloadManager: [15] Finished with status SUCCESS
+12-17 06:09:54.371   834   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 06:09:54.414   834   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 06:09:54.415   475  6673 I GenericSource: start
+12-17 06:09:54.416   475  3279 D NuPlayerDriver: pause(0x7438d5907650)
+12-17 06:09:54.418   834  1854 W MessageQueue: Handler (android.media.MediaPlayer$EventHandler) {edf5634} sending message to a Handler on a dead thread
+12-17 06:09:54.418   834  1854 W MessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaPlayer$EventHandler) {edf5634} sending message to a Handler on a dead thread
+12-17 06:09:54.418   834  1854 W MessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:560)
+12-17 06:09:54.418   834  1854 W MessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:786)
+12-17 06:09:54.418   834  1854 W MessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:735)
+12-17 06:09:54.418   834  1854 W MessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:705)
+12-17 06:09:54.418   834  1854 W MessageQueue: 	at android.os.Handler.sendMessage(Handler.java:643)
+12-17 06:09:54.418   834  1854 W MessageQueue: 	at android.media.MediaPlayer.postEventFromNative(MediaPlayer.java:3868)
+12-17 06:09:54.418   834  1854 W MessageQueue: Handler (android.media.MediaPlayer$EventHandler) {edf5634} sending message to a Handler on a dead thread
+12-17 06:09:54.418   834  1854 W MessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaPlayer$EventHandler) {edf5634} sending message to a Handler on a dead thread
+12-17 06:09:54.418   834  1854 W MessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:560)
+12-17 06:09:54.418   834  1854 W MessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:786)
+12-17 06:09:54.418   834  1854 W MessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:735)
+12-17 06:09:54.418   834  1854 W MessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:705)
+12-17 06:09:54.418   834  1854 W MessageQueue: 	at android.os.Handler.sendMessage(Handler.java:643)
+12-17 06:09:54.418   834  1854 W MessageQueue: 	at android.media.MediaPlayer.postEventFromNative(MediaPlayer.java:3868)
+12-17 06:09:54.420   475  6687 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-17 06:09:54.421   475  6687 I CCodec  : setting up 'default' as default (vendor) store
+12-17 06:09:54.429   475  6687 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-17 06:09:54.429   475  6687 D CCodecConfig: read media type: audio/vorbis
+12-17 06:09:54.429   475  6687 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-17 06:09:54.430   475  6687 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-17 06:09:54.430   475  6687 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-17 06:09:54.430   475  6687 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-17 06:09:54.430   475  6687 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-17 06:09:54.430   475  6687 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-17 06:09:54.430   475  6687 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-17 06:09:54.430   475  6687 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 06:09:54.430   475  6687 D CCodecConfig: c2 config diff is Dict {
+12-17 06:09:54.430   475  6687 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-17 06:09:54.430   475  6687 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-17 06:09:54.430   475  6687 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-17 06:09:54.430   475  6687 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-17 06:09:54.430   475  6687 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-17 06:09:54.430   475  6687 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-17 06:09:54.430   475  6687 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-17 06:09:54.430   475  6687 D CCodecConfig: }
+12-17 06:09:54.431   475  6687 D MediaCodec: flushMediametrics
+12-17 06:09:54.431   475  6687 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-17 06:09:54.431   475  6687 D CCodecConfig: no c2 equivalents for durationUs
+12-17 06:09:54.431   475  6687 D CCodecConfig: no c2 equivalents for csd-1
+12-17 06:09:54.431   475  6687 D CCodecConfig: no c2 equivalents for flags
+12-17 06:09:54.431   475  6687 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
+12-17 06:09:54.431   475  6687 W Codec2Client: query -- param skipped: index = 1107298332.
+12-17 06:09:54.431   475  6687 D CCodec  : encoding statistics level = 0
+12-17 06:09:54.431   475  6687 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-17 06:09:54.431   475  6687 D CCodec  :   int32_t bitrate = 70000
+12-17 06:09:54.431   475  6687 D CCodec  :   int32_t channel-count = 1
+12-17 06:09:54.431   475  6687 D CCodec  :   int32_t max-input-size = 32768
+12-17 06:09:54.431   475  6687 D CCodec  :   string mime = "audio/vorbis"
+12-17 06:09:54.431   475  6687 D CCodec  :   int32_t sample-rate = 48000
+12-17 06:09:54.431   475  6687 D CCodec  : }
+12-17 06:09:54.431   475  6687 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-17 06:09:54.431   475  6687 D CCodec  :   int32_t channel-count = 1
+12-17 06:09:54.431   475  6687 D CCodec  :   string mime = "audio/raw"
+12-17 06:09:54.431   475  6687 D CCodec  :   int32_t sample-rate = 48000
+12-17 06:09:54.431   475  6687 D CCodec  :   int32_t channel-mask = 1
+12-17 06:09:54.431   475  6687 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-17 06:09:54.431   475  6687 D CCodec  : }
+12-17 06:09:54.431   475  6687 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 06:09:54.432   475  6687 I MediaCodec: MediaCodec will operate in async mode
+12-17 06:09:54.432   475  6686 D MediaCodec: keep callback message for reclaim
+12-17 06:09:54.432   475  6687 W Codec2Client: query -- param skipped: index = 1342179345.
+12-17 06:09:54.432   475  6687 W Codec2Client: query -- param skipped: index = 2415921170.
+12-17 06:09:54.432   475  6687 D CCodecBufferChannel: [c2.android.vorbis.decoder#434] Created input block pool with allocatorID 16 => poolID 20 - OK (0)
+12-17 06:09:54.434   475  6687 I CCodecBufferChannel: [c2.android.vorbis.decoder#434] Created output block pool with allocatorID 16 => poolID 29 - OK
+12-17 06:09:54.434   475  6687 D CCodecBufferChannel: [c2.android.vorbis.decoder#434] Configured output block pool ids 29 => OK
+12-17 06:09:54.435   481  6688 D SimpleC2Component: Using output block pool with poolID 29 => got 29 - 0
+12-17 06:09:54.439   398   398 D AudioFlinger: Client defaulted notificationFrames to 12512 for frameCount 25024
+12-17 06:09:54.447   398   398 D AF::TrackHandle: OpPlayAudio: track:58 usage:5 not muted
+12-17 06:09:54.454  5374  5545 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService started execution. cause:9 exec_start_elapsed_seconds: 165 [CONTEXT service_id=218 ]
+12-17 06:09:54.463   834   834 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 06:09:54.463   834   834 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 06:09:54.470   834   834 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 06:09:54.470   834   834 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 06:09:54.479   398   398 D audioserver: FGS Logger Transaction failed
+12-17 06:09:54.479   398   398 D audioserver: -129
+12-17 06:09:54.480   475  6685 D AudioTrack: getTimestamp_l(18): device stall time corrected using current time 165769144509
+12-17 06:09:54.518   834  6671 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-17 06:09:54.518   834  6671 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-17 06:09:54.520   475  3279 D NuPlayerDriver: reset(0x7438d5907650) at state 6
+12-17 06:09:54.521   475  6676 D CCodecBuffers: [c2.android.vorbis.decoder#782:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 0
+12-17 06:09:54.521   475  6676 D CCodecBuffers: [c2.android.vorbis.decoder#782:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 1
+12-17 06:09:54.521   475  6676 D CCodecBuffers: [c2.android.vorbis.decoder#782:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 2
+12-17 06:09:54.525   475  6675 D MediaCodec: flushMediametrics
+12-17 06:09:54.526   475  6659 D NuPlayerDriver: notifyResetComplete(0x7438d5907650)
+12-17 06:09:54.526   475  3279 W AMessage: failed to post message as target looper for handler 0 is gone.
+12-17 06:09:54.526   481  6239 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 06:09:54.526   475  6689 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 06:09:54.544   834  6656 W RingtonePlayer: Notification sound delayed by 1098msecs
+12-17 06:09:54.563   475  3279 D NuPlayerDriver: stop(0x7438d59080d0)
+12-17 06:09:54.572   398   503 D audioserver: FGS Logger Transaction failed
+12-17 06:09:54.572   398   503 D audioserver: -129
+12-17 06:09:54.573  5374  5577 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService finished executing. cause:9 result: 1 elapsed_millis: 183 uptime_millis: 183 exec_start_elapsed_seconds: 165 [CONTEXT service_id=218 ]
+12-17 06:09:54.587   834  6656 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-17 06:09:54.587   834  6656 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-17 06:09:54.594   475  3279 D NuPlayerDriver: reset(0x7438d59080d0) at state 8
+12-17 06:09:54.656   398   503 D audioserver: FGS Logger Transaction failed
+12-17 06:09:54.656   398   503 D audioserver: -129
+12-17 06:09:54.657   475  6687 D CCodecBuffers: [c2.android.vorbis.decoder#434:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 0
+12-17 06:09:54.657   475  6687 D CCodecBuffers: [c2.android.vorbis.decoder#434:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 1
+12-17 06:09:54.657   475  6687 D CCodecBuffers: [c2.android.vorbis.decoder#434:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 2
+12-17 06:09:54.659   475  6686 D MediaCodec: flushMediametrics
+12-17 06:09:54.661   475  6673 D NuPlayerDriver: notifyResetComplete(0x7438d59080d0)
+12-17 06:09:54.661   475  3279 W AMessage: failed to post message as target looper for handler 0 is gone.
+12-17 06:09:54.667   481   481 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 06:09:54.667   481   481 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 06:09:54.667   475  6690 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 06:09:54.668   520  2392 I MediaFocusControl: abandonAudioFocus() from uid/pid 10168/834 clientId=android.media.AudioManager@976ee0d
+12-17 06:09:54.683   834   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 06:09:54.692  1984  1984 D DownloadManager: onStopJob id=15, reason=cancel() called by app, callingUid=10087 uid=10087 jobId=15
+12-17 06:09:54.693  1984  2038 V DownloadManager: Deleting /storage/emulated/0/Download/ملف-كبير.bin via provider delete
+12-17 06:09:54.698  1650  2537 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.soundpicker
+12-17 06:09:54.700   834   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 06:09:54.702  1650  1675 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/ملف-كبير.bin: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/ملف-كبير.bin
+12-17 06:09:54.702  1650  1675 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-17 06:09:54.704  1650  1675 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 06:09:54.707  1650  1675 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/ملف-كبير.bin: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/ملف-كبير.bin
+12-17 06:09:54.720   398   503 D audioserver: FGS Logger Transaction failed
+12-17 06:09:54.720   398   503 D audioserver: -129
+12-17 06:09:54.737   398   503 D audioserver: FGS Logger Transaction failed
+12-17 06:09:54.737   398   503 D audioserver: -129
+12-17 06:09:54.756  1650  1675 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to scan triggered by reason: REASON_DEMAND
+12-17 06:09:54.758  1650  1675 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 51ms, 0 inserts 0 updates 1 deletes
+12-17 06:09:54.762   834   900 D EGL_emulation: app_time_stats: avg=140.13ms min=47.43ms max=272.86ms count=9
+12-17 06:09:54.770  1984  2646 W ContentResolver: Failed to get type for: content://downloads/all_downloads/15 (null)
+12-17 06:09:54.885  5293  5336 I TestRunner: finished: aTwoMegabyteFileDownloadsWhole(com.edjo.reminder.DownloadFlowTest)

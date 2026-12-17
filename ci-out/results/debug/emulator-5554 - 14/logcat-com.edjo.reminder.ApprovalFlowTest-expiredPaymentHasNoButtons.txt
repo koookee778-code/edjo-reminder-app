@@ -1,52 +1,73 @@
-12-17 05:17:02.340  5001  5135 I TestRunner: started: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)
-12-17 05:17:02.386  1648  2021 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 05:17:02.387  1648  2021 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: Could not register for notifications with InnerTube:
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: abqx: zvm: Precondition check failed.
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at abqn.apply(Unknown Source:4)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at yyi.r(PG:5)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at yyi.b(PG:2)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at abqp.d(PG:4)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at agsb.c(PG:63)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at agsb.j(PG:38)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at agsb.d(PG:3)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at agrz.run(Unknown Source:2)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at smg.run(PG:2)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at snu.run(PG:5)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: Caused by: zvm: Precondition check failed.
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at abpb.e(PG:5)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at zhp.f(PG:1)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at zhp.e(PG:1)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at zgl.run(PG:19)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at aosb.run(PG:3)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at yxr.run(PG:11)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: Caused by: efc
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	at zgl.run(PG:13)
-12-17 05:17:02.427  1761  2792 W YouTubeMusic: 	... 5 more
-12-17 05:17:02.550  1102  1892 D EGL_emulation: app_time_stats: avg=69.44ms min=14.89ms max=180.08ms count=15
-12-17 05:17:02.553  1102  1102 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=144253000000, downTime=144253000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 05:17:02.586   476  3175 D NuPlayerDriver: NuPlayerDriver(0x707852a0a310) created, clientPid(838)
-12-17 05:17:02.605   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
-12-17 05:17:02.605   476  3175 D MediaPlayerService: OMX service is not available
-12-17 05:17:02.633  3896  4862 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-17 05:17:02.651   476  5230 D GenericSource: FileSource remote
-12-17 05:17:02.662  1102  1102 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=144253000000, downTime=144253000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 05:17:02.662  1102  1102 D TaplTarget: Opening options popup on key up
-12-17 05:17:02.801  1648  1648 I AiAiEcho: AppFetcherImpl onPackageChanged com.edjo.reminder.
-12-17 05:17:02.867  1648  2667 I AiAiEcho: AppIndexer Package:[com.edjo.reminder] UserProfile:[0] Enabled:[true].
-12-17 05:17:02.877  1648  2667 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.edjo.reminder], userId:[0], reason:[package is updated.].
-12-17 05:17:02.943  5001  5135 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 05:17:02.992   522   637 I MediaFocusControl: requestAudioFocus() from uid/pid 10168/838 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@7066b2 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
-12-17 05:17:03.007   522   637 I AudioService.FadeOutManager: unfadeOutUid() uid:10168
-12-17 05:17:03.067   522  2294 W system_server: Long monitor contention with owner Thread-83 (5214) at void com.android.server.notification.NotificationManagerService.lambda$playVibration$10(com.android.server.notification.NotificationRecord, android.os.VibrationEffect)(NotificationManagerService.java:8585) waiters=0 in android.content.pm.ParceledListSlice com.android.server.notification.NotificationManagerService$11.getAppActiveNotifications(java.lang.String, int) for 278ms
-12-17 05:17:03.161   522  2266 W system_server: Long monitor contention with owner android.bg (548) at void com.android.server.am.ContentProviderHelper.handleProviderRemoval(com.android.server.am.ContentProviderConnection, boolean, boolean)(ContentProviderHelper.java:1522) waiters=1 in android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String) for 115ms
-12-17 05:17:03.271   838   906 D EGL_emulation: app_time_stats: avg=429.65ms min=175.84ms max=729.97ms count=3
-12-17 05:17:03.297  5001  5135 I TestRunner: finished: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)
+12-17 06:09:18.042  5293  5336 I TestRunner: started: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)
+12-17 06:09:18.051   520   539 I ServiceWatcher: [GeofenceProxy] connected to {com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService}
+12-17 06:09:18.060  5374  5495 D CompatibilityChangeReporter: Compat change id reported: 150935354; UID 10131; state: ENABLED
+12-17 06:09:18.062  5389  5472 I EsimModuleInit: onHandleIntent action: com.google.android.gms.chimera.container.CONTAINER_UPDATED [CONTEXT service_id=333 ]
+12-17 06:09:18.063  5389  5472 I MlBenchmarkInstaller: Intent: com.google.android.gms.chimera.container.CONTAINER_UPDATED [CONTEXT service_id=340 ]
+12-17 06:09:18.083  5389  5473 W libc    : Access denied finding property "ro.hardware.chipname"
+12-17 06:09:18.085  5389  5473 W ChipsetHelper: Unknown chipset! [CONTEXT service_id=301 ]
+12-17 06:09:18.085  5389  5473 I NnApiDriverManager: Registering application with chipset 'unknown' [CONTEXT service_id=301 ]
+12-17 06:09:18.093  5389  5478 I NearbySharing: Runtime state initialization complete. Sharing is enabled. [CONTEXT service_id=194 ]
+12-17 06:09:18.103  5389  5511 D CompatibilityChangeReporter: Compat change id reported: 3400644; UID 10131; state: DISABLED
+12-17 06:09:18.104  5389  5473 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-17 06:09:18.105  5389  5511 I NearbySharing: onBindSlice failed since shareTargets is empty [CONTEXT service_id=194 ]
+12-17 06:09:18.108  5389  5473 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-17 06:09:18.109  3152  5148 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor$WorkerThreadHandler.handleMessage:221 executing task com.android.voicemail.impl.ActivationTask@2500048 [CONTEXT enable_persistent_logger=true ]
+12-17 06:09:18.110  3152  3152 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: VVM_ACTIVATION_STARTED
+12-17 06:09:18.114  3152  5148 I DialerPreOMigrationHandler: com.android.voicemail.impl.PreOMigrationHandler.migrate:76 ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} already migrated [CONTEXT enable_persistent_logger=true ]
+12-17 06:09:18.118  3152  5148 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.isCarrierAppInstalled:637 carrier app not installed in this device [CONTEXT ratelimit_period="1 MINUTES [skipped: 4]" ]
+12-17 06:09:18.118  3152  5148 I DialerVoicemailStatus: com.android.voicemail.impl.VoicemailStatus$Editor.apply:112 enter
+12-17 06:09:18.120  3152  5148 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.insertOrUpdateVoicemailStatus:196 enter
+12-17 06:09:18.120  5389  5511 I NearbySharing: Granted slice and Uri permissions to android [CONTEXT service_id=194 ]
+12-17 06:09:18.120  5389  5473 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-17 06:09:18.128  5374  5495 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-17 06:09:18.138  4272  4272 I ChimeraModuleLdr: Module config changed, forcing restart due to module com.google.android.gms.core_download
+12-17 06:09:18.138  4272  4272 I Process : Sending signal. PID: 4272 SIG: 9
+12-17 06:09:18.144  5389  5470 I Vision  : Supported ABIS: [x86_64, arm64-v8a]
+12-17 06:09:18.149  5389  5471 I GmsDebugLogger: [73] 1801
+12-17 06:09:18.151  5389  5471 W ZappDownloader: No successful module downloads for requested features [maps_core, mlkit.barcode.ui, tflite_dynamite, vision.ocr, mlkit.ocr.common].
+12-17 06:09:18.151  5389  5471 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.integ:231112103100800],[MlkitBarcodeUi.optional:231818100000]
+12-17 06:09:18.152   336   336 I Zygote  : Process 4272 exited due to signal 9 (Killed)
+12-17 06:09:18.153   520   551 I libprocessgroup: Successfully killed process cgroup uid 10131 pid 4272 in 0ms
+12-17 06:09:18.158  5389  5471 I ChimeraConfigService: Scheduling checkin for one-off execution between [3300,43201] seconds from now (1797487758158) [CONTEXT service_id=264 ]
+12-17 06:09:18.158  5389  5471 I ChimeraConfigurator: Update complete: success
+12-17 06:09:18.197  5374  5495 W SystemServiceRegistry: No service published for: wifirtt
+12-17 06:09:18.205  5389  5471 I GmsModuleFndr: Beginning GMS chimera module scan
+12-17 06:09:18.238   520   520 D FlashNotifController: requestStartFlashNotification
+12-17 06:09:18.248   520   520 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 06:09:18.248   520   520 D FlashNotifController: Flash notification is disabled
+12-17 06:09:18.256  1647  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 06:09:18.256  1647  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 06:09:18.272  3152  5111 I DialerRestVoicemailEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVoicemailEnabledFn.isEnabled:51 disabled by flag [CONTEXT ratelimit_period="1 MINUTES [skipped: 35]" ]
+12-17 06:09:18.276  3152  5111 I DialerCvvmEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.omtp.protocol.cvvm.CvvmEnabledFn.isEnabled:37 disabled by flag [CONTEXT ratelimit_period="1 MINUTES [skipped: 17]" ]
+12-17 06:09:18.285  1084  1892 D EGL_emulation: app_time_stats: avg=351.67ms min=243.40ms max=559.19ms count=3
+12-17 06:09:18.292  5374  5374 W .gms.persistent: Accessing hidden method Landroid/net/ConnectivityManager;->isNetworkTypeMobile(I)Z (max-target-p, reflection, denied)
+12-17 06:09:18.292  5374  5374 W .gms.persistent: Accessing hidden method Landroid/os/PowerManager;->isLightDeviceIdleMode()Z (max-target-s, reflection, denied)
+12-17 06:09:18.307  5374  5495 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-17 06:09:18.340  5389  5471 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-17 06:09:18.387  5389  5471 I ModuleSetMgr: Pending container module APKs: []
+12-17 06:09:18.388  5389  5471 I ModuleSetMgr: Pending non-container module APKs: []
+12-17 06:09:18.425   834   842 I ndroid.systemui: Background concurrent copying GC freed 196488(10MB) AllocSpace objects, 9(180KB) LOS objects, 49% free, 18MB/36MB, paused 31us,58us total 299.040ms
+12-17 06:09:18.459  3152  5111 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-17 06:09:18.460  3152  5111 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.lambda$insertOrUpdateVoicemailStatus$5:213 merged status: # kee@6600c263
+12-17 06:09:18.462  3152  5148 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:292 VVM content provider configured - vvm_type_cvvm PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-17 06:09:18.462  3152  5148 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.updateVoicemailsWithIccId:477 conversion disabled [CONTEXT enable_persistent_logger=true ]
+12-17 06:09:18.463  3152  5148 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_ACTIVATING PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-17 06:09:18.463  3152  5148 I DialerVoicemailStatus: com.android.voicemail.impl.VoicemailStatus$Editor.apply:112 enter
+12-17 06:09:18.467  3152  5148 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.insertOrUpdateVoicemailStatus:196 enter
+12-17 06:09:18.470  5389  5480 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.chimera.container.FileApkIntentOperation for action com.google.android.chimera.FileApkManager.DELETE_UNUSED_FILEAPKS (5468) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 201ms
+12-17 06:09:18.505   475   875 D NuPlayerDriver: NuPlayerDriver(0x7438d5909950) created, clientPid(834)
+12-17 06:09:18.509   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 06:09:18.509   475   875 D MediaPlayerService: OMX service is not available
+12-17 06:09:18.521  5374  5495 W SystemServiceRegistry: No service published for: wifirtt
+12-17 06:09:18.529  5389  5473 I NnApiDriverManager: Registering application with GPU 'Android Emulator OpenGL ES Translator (Google SwiftShader)' by 'Google (Google Inc.)' [CONTEXT service_id=301 ]
+12-17 06:09:18.553  5293  5336 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 06:09:18.580  3152  5111 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-17 06:09:18.581  3152  5111 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.lambda$insertOrUpdateVoicemailStatus$5:213 merged status: # kee@6600c263
+12-17 06:09:18.588  3152  5148 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:339 sending an activation request [CONTEXT enable_persistent_logger=true ]
+12-17 06:09:18.605  1043  1896 D SmsNumberUtils: enter filterDestAddr. destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-17 06:09:18.605  1043  1896 D SmsNumberUtils: destAddr is not formatted.
+12-17 06:09:18.605  1043  1896 D SmsNumberUtils: leave filterDestAddr, new destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-17 06:09:18.711   475  5559 D GenericSource: FileSource remote
+12-17 06:09:18.717  3152  5148 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:46 Impression: CVVM_SEND_VVM_SMS
+12-17 06:09:18.724   520   762 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
+12-17 06:09:18.784  5293  5336 I TestRunner: finished: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)

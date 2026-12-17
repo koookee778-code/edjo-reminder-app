@@ -1,32 +1,26 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<testsuite name="com.edjo.reminder.ApprovalFlowTest" tests="18" failures="1" errors="0" skipped="0" time="62.421" timestamp="2026-12-17T05:18:02" hostname="localhost">
+<testsuite name="com.edjo.reminder.ApprovalFlowTest" tests="18" failures="0" errors="0" skipped="0" time="45.262" timestamp="2026-12-17T06:10:02" hostname="localhost">
   <properties>
     <property name="device" value="emulator-5554 - 14" />
     <property name="flavor" value="" />
     <property name="project" value=":app" />
   </properties>
-  <testcase name="silentSettingUsesTheSilentChannel" classname="com.edjo.reminder.ApprovalFlowTest" time="1.146" />
-  <testcase name="paymentNotificationHasTwoActionsAndASound" classname="com.edjo.reminder.ApprovalFlowTest" time="0.911" />
-  <testcase name="expiredPaymentHasNoButtons" classname="com.edjo.reminder.ApprovalFlowTest" time="0.966" />
-  <testcase name="approveWithoutPinRecordsTheApprovalAndSuggestsAPin" classname="com.edjo.reminder.ApprovalFlowTest" time="0.644" />
-  <testcase name="wrongPinIsRejectedAndRightPinRecordsTheApproval" classname="com.edjo.reminder.ApprovalFlowTest" time="7.859" />
-  <testcase name="theDownloadsScreenDraws" classname="com.edjo.reminder.DeviceScreensTest" time="10.742" />
-  <testcase name="theChatScreenDrawsEdjosFaceInCyan" classname="com.edjo.reminder.DeviceScreensTest" time="10.095">
-    <failure>java.lang.AssertionError: no cyan eye pixels in the face area: the face did not draw. band 12%-55%: lit=117746 cyan-ish=3106 sample=null brightestSum=738 size=1080x2340
-at org.junit.Assert.fail(Assert.java:89)
-at org.junit.Assert.assertTrue(Assert.java:42)
-at com.edjo.reminder.DeviceScreensTest.theChatScreenDrawsEdjosFaceInCyan(DeviceScreensTest.kt:179)
-</failure>
-  </testcase>
-  <testcase name="thePaymentNotificationCarriesEdjosMarkAndCyan" classname="com.edjo.reminder.DeviceScreensTest" time="1.016" />
-  <testcase name="theVoicesScreenDraws" classname="com.edjo.reminder.DeviceScreensTest" time="11.295" />
-  <testcase name="theHomeScreenDrawsOnADevice" classname="com.edjo.reminder.DeviceScreensTest" time="7.087" />
-  <testcase name="anApkDownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="0.635" />
-  <testcase name="aTwoMegabyteFileDownloadsWhole" classname="com.edjo.reminder.DownloadFlowTest" time="1.743" />
-  <testcase name="aPdfDownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="2.106" />
-  <testcase name="aMissingFileFailsAndIsRecordedAsASourceProblem" classname="com.edjo.reminder.DownloadFlowTest" time="0.764" />
-  <testcase name="anMp4DownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="1.694" />
-  <testcase name="aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued" classname="com.edjo.reminder.DownloadFlowTest" time="0.087" />
-  <testcase name="anEmptyBodyIsNotReportedAsAFinishedFile" classname="com.edjo.reminder.DownloadFlowTest" time="0.483" />
-  <testcase name="anMp3DownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="0.811" />
+  <testcase name="silentSettingUsesTheSilentChannel" classname="com.edjo.reminder.ApprovalFlowTest" time="0.749" />
+  <testcase name="paymentNotificationHasTwoActionsAndASound" classname="com.edjo.reminder.ApprovalFlowTest" time="0.507" />
+  <testcase name="expiredPaymentHasNoButtons" classname="com.edjo.reminder.ApprovalFlowTest" time="0.756" />
+  <testcase name="approveWithoutPinRecordsTheApprovalAndSuggestsAPin" classname="com.edjo.reminder.ApprovalFlowTest" time="0.567" />
+  <testcase name="wrongPinIsRejectedAndRightPinRecordsTheApproval" classname="com.edjo.reminder.ApprovalFlowTest" time="4.256" />
+  <testcase name="theDownloadsScreenDraws" classname="com.edjo.reminder.DeviceScreensTest" time="6.778" />
+  <testcase name="theChatScreenDrawsEdjosFaceInCyan" classname="com.edjo.reminder.DeviceScreensTest" time="7.193" />
+  <testcase name="thePaymentNotificationCarriesEdjosMarkAndCyan" classname="com.edjo.reminder.DeviceScreensTest" time="0.582" />
+  <testcase name="theVoicesScreenDraws" classname="com.edjo.reminder.DeviceScreensTest" time="8.794" />
+  <testcase name="theHomeScreenDrawsOnADevice" classname="com.edjo.reminder.DeviceScreensTest" time="5.749" />
+  <testcase name="anApkDownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="0.712" />
+  <testcase name="aTwoMegabyteFileDownloadsWhole" classname="com.edjo.reminder.DownloadFlowTest" time="1.186" />
+  <testcase name="aPdfDownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="0.711" />
+  <testcase name="aMissingFileFailsAndIsRecordedAsASourceProblem" classname="com.edjo.reminder.DownloadFlowTest" time="1.168" />
+  <testcase name="anMp4DownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="2.669" />
+  <testcase name="aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued" classname="com.edjo.reminder.DownloadFlowTest" time="0.144" />
+  <testcase name="anEmptyBodyIsNotReportedAsAFinishedFile" classname="com.edjo.reminder.DownloadFlowTest" time="0.73" />
+  <testcase name="anMp3DownloadsAndLands" classname="com.edjo.reminder.DownloadFlowTest" time="0.405" />
 </testsuite>

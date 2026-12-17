@@ -1,8 +1,10 @@
-12-17 05:17:59.346  5001  5135 I TestRunner: started: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
-12-17 05:17:59.350  5001  5135 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 05:17:59.397   522   531 I system_server: Background young concurrent copying GC freed 990022(22MB) AllocSpace objects, 10(200KB) LOS objects, 40% free, 30MB/50MB, paused 82us,67us total 461.186ms
-12-17 05:17:59.410  1648  2021 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 05:17:59.410  1648  2021 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 05:17:59.411   336  6217 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
-12-17 05:17:59.412  5001  5135 D TrafficStats: tagSocket(92) with statsTag=0xffffffff, statsUid=-1
-12-17 05:17:59.420  5001  5135 I TestRunner: finished: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
+12-17 06:09:59.570  5293  5336 I TestRunner: started: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
+12-17 06:09:59.598  5374  5577 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+12-17 06:09:59.600  5293  5336 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 06:09:59.632   834   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 06:09:59.635  1647  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 06:09:59.635  1647  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 06:09:59.636   834   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 06:09:59.706   335  6783 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-17 06:09:59.707  5293  5336 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-17 06:09:59.709  5293  5336 I TestRunner: finished: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)

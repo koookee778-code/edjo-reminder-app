@@ -1,82 +1,87 @@
-12-17 05:17:03.315  5001  5135 I TestRunner: started: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
-12-17 05:17:03.403   522   522 D FlashNotifController: requestStartFlashNotification
-12-17 05:17:03.413   522   522 I FlashNotifController: startFlashNotification: type=1, tag=android
-12-17 05:17:03.414   522   522 D FlashNotifController: Flash notification is disabled
-12-17 05:17:03.539   838  5213 W RingtonePlayer: Notification sound delayed by 1315msecs
-12-17 05:17:03.540   476  5229 I GenericSource: start
-12-17 05:17:03.549  1102  1102 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=145162000000, downTime=145162000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 05:17:03.565   476  3175 D NuPlayerDriver: stop(0x707852a0a310)
-12-17 05:17:03.570   838  5213 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-12-17 05:17:03.570   838  5213 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-12-17 05:17:03.571   476  3175 D NuPlayerDriver: reset(0x707852a0a310) at state 8
-12-17 05:17:03.606  1648  2021 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 05:17:03.610  1648  2021 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 05:17:03.667  1102  1892 D EGL_emulation: app_time_stats: avg=66.67ms min=35.34ms max=118.72ms count=16
-12-17 05:17:03.668  1102  1102 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=145162000000, downTime=145162000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 05:17:03.669   476  5253 D CCodec  : allocate(c2.android.vorbis.decoder)
-12-17 05:17:03.670  1102  1102 D TaplTarget: Opening options popup on key up
-12-17 05:17:03.692   476  5253 I CCodec  : setting up 'default' as default (vendor) store
-12-17 05:17:03.693   476  5253 I CCodec  : Created component [c2.android.vorbis.decoder]
-12-17 05:17:03.694   476  5253 D CCodecConfig: read media type: audio/vorbis
-12-17 05:17:03.695   476  5253 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
-12-17 05:17:03.698   476  5253 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
-12-17 05:17:03.705   476  5253 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
-12-17 05:17:03.705   476  5253 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
-12-17 05:17:03.705   476  5253 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
-12-17 05:17:03.705   476  5253 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
-12-17 05:17:03.705   476  5253 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
-12-17 05:17:03.706   476  5253 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 05:17:03.706   476  5253 D CCodecConfig: c2 config diff is Dict {
-12-17 05:17:03.706   476  5253 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
-12-17 05:17:03.706   476  5253 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
-12-17 05:17:03.706   476  5253 D CCodecConfig:   c2::u32 input.delay.value = 0
-12-17 05:17:03.706   476  5253 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
-12-17 05:17:03.706   476  5253 D CCodecConfig:   string output.media-type.value = "audio/raw"
-12-17 05:17:03.706   476  5253 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
-12-17 05:17:03.706   476  5253 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
-12-17 05:17:03.706   476  5253 D CCodecConfig: }
-12-17 05:17:03.782   476  5253 D MediaCodec: flushMediametrics
-12-17 05:17:03.782   476  5253 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
-12-17 05:17:03.782   476  5253 D CCodecConfig: no c2 equivalents for durationUs
-12-17 05:17:03.783   476  5253 D CCodecConfig: no c2 equivalents for csd-1
-12-17 05:17:03.783   476  5253 D CCodecConfig: no c2 equivalents for flags
-12-17 05:17:03.783   476  5253 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
-12-17 05:17:03.784   476  5253 W Codec2Client: query -- param skipped: index = 1107298332.
-12-17 05:17:03.784   476  5253 D CCodec  : encoding statistics level = 0
-12-17 05:17:03.784   476  5253 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
-12-17 05:17:03.784   476  5253 D CCodec  :   int32_t bitrate = 70000
-12-17 05:17:03.784   476  5253 D CCodec  :   int32_t channel-count = 1
-12-17 05:17:03.784   476  5253 D CCodec  :   int32_t max-input-size = 32768
-12-17 05:17:03.784   476  5253 D CCodec  :   string mime = "audio/vorbis"
-12-17 05:17:03.784   476  5253 D CCodec  :   int32_t sample-rate = 48000
-12-17 05:17:03.784   476  5253 D CCodec  : }
-12-17 05:17:03.784   476  5253 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
-12-17 05:17:03.784   476  5253 D CCodec  :   int32_t channel-count = 1
-12-17 05:17:03.784   476  5253 D CCodec  :   string mime = "audio/raw"
-12-17 05:17:03.784   476  5253 D CCodec  :   int32_t sample-rate = 48000
-12-17 05:17:03.784   476  5253 D CCodec  :   int32_t channel-mask = 1
-12-17 05:17:03.784   476  5253 D CCodec  :   int32_t android._config-pcm-encoding = 2
-12-17 05:17:03.784   476  5253 D CCodec  : }
-12-17 05:17:03.784   476  5253 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 05:17:03.784   476  5253 I MediaCodec: MediaCodec will operate in async mode
-12-17 05:17:03.784   476  5252 D MediaCodec: keep callback message for reclaim
-12-17 05:17:03.785   476  5253 W Codec2Client: query -- param skipped: index = 1342179345.
-12-17 05:17:03.785   476  5253 W Codec2Client: query -- param skipped: index = 2415921170.
-12-17 05:17:03.785   476  5253 D CCodecBufferChannel: [c2.android.vorbis.decoder#678] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
-12-17 05:17:03.800   476  5253 I CCodecBufferChannel: [c2.android.vorbis.decoder#678] Created output block pool with allocatorID 16 => poolID 27 - OK
-12-17 05:17:03.800   476  5253 D CCodecBufferChannel: [c2.android.vorbis.decoder#678] Configured output block pool ids 27 => OK
-12-17 05:17:03.807   481  5254 D SimpleC2Component: Using output block pool with poolID 27 => got 27 - 0
-12-17 05:17:03.816   476  5255 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 05:17:03.819   481   494 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7e67f6f4b758 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
-12-17 05:17:03.820   481   494 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 05:17:03.827  3896  4368 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.phenotype.service.sync.PhenotypeConfigurator finished executing. cause:7 result: 1 elapsed_millis: 44757 uptime_millis: 44757 exec_start_elapsed_seconds: 100 [CONTEXT service_id=218 ]
-12-17 05:17:03.831   476  5252 D MediaCodec: flushMediametrics
-12-17 05:17:03.832   476  5229 D NuPlayerDriver: notifyResetComplete(0x707852a0a310)
-12-17 05:17:03.833   522  2266 I MediaFocusControl: abandonAudioFocus() from uid/pid 10168/838 clientId=android.media.AudioManager@7066b2
-12-17 05:17:03.836   476  5252 W AMessage: failed to post message as target looper for handler 0 is gone.
-12-17 05:17:03.848   838   838 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 05:17:03.908  5001  5135 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 05:17:03.945   476  3175 D NuPlayerDriver: NuPlayerDriver(0x707852a0b650) created, clientPid(838)
-12-17 05:17:03.952   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
-12-17 05:17:03.952   476  3175 D MediaPlayerService: OMX service is not available
-12-17 05:17:03.987  5001  5135 I TestRunner: finished: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
+12-17 06:09:18.785  5293  5336 I TestRunner: started: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
+12-17 06:09:18.830  1647  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 06:09:18.830  1647  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 06:09:18.912   520   539 I ServiceWatcher: [RealLocationTimeZoneProviderProxy] connected to {com.google.android.gms/com.google.android.gms.geotimezone.GeoTimeZoneService}
+12-17 06:09:18.951  5374  5450 I NetworkScheduler: Using standalone scheduling engine [CONTEXT service_id=218 ]
+12-17 06:09:18.954  5389  5394 I gle.android.gms: Compiler allocated 4838KB to compile java.util.ArrayList hje.c(java.util.List, boolean)
+12-17 06:09:18.954   335  5582 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-17 06:09:18.957   335  5583 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 06:09:18.959   335  5583 I resolv  : res_nsend: used send_dg 91 terrno: 0
+12-17 06:09:18.959   335  5583 I resolv  : doQuery: rcode=0, ancount=2, return value=91
+12-17 06:09:18.959   335  5584 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 06:09:18.961  5374  5374 D BoundBrokerSvc: onBind: Intent { act=com.google.android.contextmanager.service.ContextManagerService.START pkg=com.google.android.gms }
+12-17 06:09:18.962  5374  5374 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.contextmanager.service.ContextManagerService.START pkg=com.google.android.gms }
+12-17 06:09:18.965   335  5584 I resolv  : res_nsend: used send_dg 107 terrno: 0
+12-17 06:09:18.965   335  5584 I resolv  : doQuery: rcode=0, ancount=2, return value=107
+12-17 06:09:18.967  5374  5580 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-17 06:09:18.967  5374  5580 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-17 06:09:18.967  5374  5580 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
+12-17 06:09:18.968  5374  5374 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.phenotype.service.START pkg=com.google.android.gms }
+12-17 06:09:18.968  5374  5374 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.phenotype.service.START pkg=com.google.android.gms }
+12-17 06:09:18.970   520  2095 I MediaFocusControl: requestAudioFocus() from uid/pid 10168/834 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@5f1bab0 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
+12-17 06:09:18.971   520  2095 I AudioService.FadeOutManager: unfadeOutUid() uid:10168
+12-17 06:09:18.978  5374  5374 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.gmscompliance.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-17 06:09:18.978   520   539 I ServiceWatcher: [fused] connected to {com.google.android.gms/com.google.android.location.fused.FusedLocationService}
+12-17 06:09:18.978  5374  5374 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.gmscompliance.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-17 06:09:18.978   520  2095 I LocationManagerService: fused provider loaded extra attribution tags: [activity_recognition_provider, awareness_provider, current_semantic_location, fused_location_provider, geofencer_provider, network_location_calibration, network_location_provider, wearable_flp_shim]
+12-17 06:09:18.982  5374  5580 D TrafficStats: tagSocket(-1) with statsTag=0x30000407, statsUid=-1
+12-17 06:09:18.985  5374  5374 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.phenotype.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-17 06:09:18.986  5374  5374 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.phenotype.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-17 06:09:18.986  5374  5580 I TrafficStats: tagSocketFd(-1, 805307399, -1) failed with errno-9
+12-17 06:09:18.992  5374  5374 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.pseudonymous.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-17 06:09:18.992  5374  5374 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.pseudonymous.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-17 06:09:18.993  5374  5580 D TrafficStats: tagSocket(145) with statsTag=0x30000407, statsUid=-1
+12-17 06:09:18.994  5374  5374 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.clearcut.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-17 06:09:18.994  5374  5374 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.clearcut.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-17 06:09:18.995  5374  5374 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-17 06:09:18.996  5374  5374 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-17 06:09:19.000  5374  5442 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 06:09:19.005  5374  5374 W ctxmgr  : [ContextManagerPersistentService]Unable to start system_memory_cache. [CONTEXT service_id=47 ]
+12-17 06:09:19.005  5374  5442 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 06:09:19.032  5374  5442 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 06:09:19.069   834   900 D EGL_emulation: app_time_stats: avg=408.41ms min=402.19ms max=414.20ms count=3
+12-17 06:09:19.141  5374  5495 W SystemServiceRegistry: No service published for: wifirtt
+12-17 06:09:19.167   834   834 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@d7592e5
+12-17 06:09:19.167   834   834 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@fef81ba
+12-17 06:09:19.170   834   834 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 06:09:19.181   336   336 D Zygote  : Forked child process 5598
+12-17 06:09:19.183  5374  5374 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.nearby.sharing.START_SERVICE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-17 06:09:19.183  5374  5374 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.nearby.sharing.START_SERVICE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-17 06:09:19.184  5374  5374 I NearbySharing: NearbySharingService onCreate [CONTEXT service_id=194 ]
+12-17 06:09:19.171   834   834 D DLObserver: onDockEvent mDockState = 0
+12-17 06:09:19.194   834   834 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 06:09:19.194   834   834 D DLObserver: onDockEvent mDockState = 0
+12-17 06:09:19.194   834   834 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@25d186b
+12-17 06:09:19.194   834   834 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@cd62fc8
+12-17 06:09:19.194   834   834 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@6717861
+12-17 06:09:19.194   834   834 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@d03ff86
+12-17 06:09:19.246  3152  3152 I DialerStatusSmsFetcher: com.android.voicemail.impl.sms.StatusSmsFetcher.onReceive:106 Request SMS successfully sent [CONTEXT enable_persistent_logger=true ]
+12-17 06:09:19.259  5598  5598 I .android.gms.ui: Using CollectorTypeCC GC.
+12-17 06:09:19.259  5598  5598 W .android.gms.ui: Unexpected CPU variant for x86: x86_64.
+12-17 06:09:19.259  5598  5598 W .android.gms.ui: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-17 06:09:19.263  5598  5598 E .android.gms.ui: Not starting debugger since process cannot load the jdwp agent.
+12-17 06:09:19.287   834   834 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 06:09:19.288   834   834 D DLObserver: onDockEvent mDockState = 0
+12-17 06:09:19.289   834   834 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 06:09:19.289   834   834 D DLObserver: onDockEvent mDockState = 0
+12-17 06:09:19.289   834   834 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 06:09:19.289   834   834 D DLObserver: onDockEvent mDockState = 0
+12-17 06:09:19.289   834   834 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 06:09:19.289   834   834 D DLObserver: onDockEvent mDockState = 0
+12-17 06:09:19.298  5374  5441 E bwfc    : Phenotype API error. Event # edax@2bed0047, EventCode: 5 [CONTEXT service_id=51 ]
+12-17 06:09:19.298  5374  5441 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.trustlet_onbody(change count changed - expected 1  but was 0)
+12-17 06:09:19.298  5374  5441 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-17 06:09:19.298  5374  5441 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 06:09:19.298  5374  5441 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 06:09:19.298  5374  5441 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 06:09:19.298  5374  5441 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-17 06:09:19.298  5374  5441 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-17 06:09:19.298  5374  5441 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 06:09:19.298  5374  5441 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 06:09:19.298  5374  5441 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-17 06:09:19.298  5374  5441 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 06:09:19.298  5374  5441 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 06:09:19.298  5374  5441 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 06:09:19.298  5374  5441 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-17 06:09:19.299  5293  5336 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 06:09:19.345  5293  5336 I TestRunner: finished: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
