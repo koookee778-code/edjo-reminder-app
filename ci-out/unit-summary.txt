@@ -1,31 +1,40 @@
-run 36 sha 7ab177ab2baa2b51e892f516786d9abfc69aa985
-Thu Dec 17 06:31:48 UTC 2026
+run 37 sha 30400c380fc8bccbe39d2a6a38b20f1a671e8c22
+Thu Dec 17 06:57:00 UTC 2026
 android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.ChatAttachmentTest.xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.ChatAttachmentTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:29:21" hostname="runnervmee2he" time="0.077">
+<testsuite name="com.edjo.reminder.ChatAttachmentTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:53:45" hostname="runnervm5g69j" time="0.108">
   <properties/>
-  <testcase name="aGoodAttachmentIsRead" classname="com.edjo.reminder.ChatAttachmentTest" time="0.016"/>
-  <testcase name="aLinkThatIsNotHttpIsRefused" classname="com.edjo.reminder.ChatAttachmentTest" time="0.016"/>
-  <testcase name="theNameOnDiskCannotEscapeTheAppFolder" classname="com.edjo.reminder.ChatAttachmentTest" time="0.017"/>
-  <testcase name="aBigFileAsksFirst" classname="com.edjo.reminder.ChatAttachmentTest" time="0.015"/>
-  <testcase name="anEntryWithoutIdOrNameIsDropped" classname="com.edjo.reminder.ChatAttachmentTest" time="0.012"/>
+  <testcase name="aGoodAttachmentIsRead" classname="com.edjo.reminder.ChatAttachmentTest" time="0.023"/>
+  <testcase name="aLinkThatIsNotHttpIsRefused" classname="com.edjo.reminder.ChatAttachmentTest" time="0.02"/>
+  <testcase name="theNameOnDiskCannotEscapeTheAppFolder" classname="com.edjo.reminder.ChatAttachmentTest" time="0.023"/>
+  <testcase name="aBigFileAsksFirst" classname="com.edjo.reminder.ChatAttachmentTest" time="0.021"/>
+  <testcase name="anEntryWithoutIdOrNameIsDropped" classname="com.edjo.reminder.ChatAttachmentTest" time="0.018"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
+android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.TaskRunnerTest.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.edjo.reminder.TaskRunnerTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:56:12" hostname="runnervm5g69j" time="0.059">
+  <properties/>
+  <testcase name="aThirdJobWaitsInLineAndThenRuns" classname="com.edjo.reminder.TaskRunnerTest" time="0.059"/>
+  <testcase name="theCeilingIsTwoForBothKinds" classname="com.edjo.reminder.TaskRunnerTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
 android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.RenderScreensTest.xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.RenderScreensTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:30:58" hostname="runnervmee2he" time="2.449">
+<testsuite name="com.edjo.reminder.RenderScreensTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:56:09" hostname="runnervm5g69j" time="2.982">
   <properties/>
-  <testcase name="renderThePaymentNotificationBody" classname="com.edjo.reminder.RenderScreensTest" time="0.088"/>
-  <testcase name="renderTheSettingsTab" classname="com.edjo.reminder.RenderScreensTest" time="0.571"/>
-  <testcase name="renderProviderKeyScreen" classname="com.edjo.reminder.RenderScreensTest" time="0.292"/>
-  <testcase name="renderTheAppWithTheChatTab" classname="com.edjo.reminder.RenderScreensTest" time="0.308"/>
-  <testcase name="renderTheDownloadsTab" classname="com.edjo.reminder.RenderScreensTest" time="0.214"/>
-  <testcase name="renderTypedCodeGate" classname="com.edjo.reminder.RenderScreensTest" time="0.151"/>
-  <testcase name="renderTheChatWithFiles" classname="com.edjo.reminder.RenderScreensTest" time="0.206"/>
-  <testcase name="renderTheCallScreenWithEdjosFace" classname="com.edjo.reminder.RenderScreensTest" time="0.24"/>
-  <testcase name="renderFingerprintGate" classname="com.edjo.reminder.RenderScreensTest" time="0.162"/>
-  <testcase name="renderTheHomeTab" classname="com.edjo.reminder.RenderScreensTest" time="0.217"/>
+  <testcase name="renderThePaymentNotificationBody" classname="com.edjo.reminder.RenderScreensTest" time="0.091"/>
+  <testcase name="renderTheSettingsTab" classname="com.edjo.reminder.RenderScreensTest" time="0.643"/>
+  <testcase name="renderProviderKeyScreen" classname="com.edjo.reminder.RenderScreensTest" time="0.303"/>
+  <testcase name="renderTheAppWithTheChatTab" classname="com.edjo.reminder.RenderScreensTest" time="0.361"/>
+  <testcase name="renderTheDownloadsTab" classname="com.edjo.reminder.RenderScreensTest" time="0.461"/>
+  <testcase name="renderTypedCodeGate" classname="com.edjo.reminder.RenderScreensTest" time="0.156"/>
+  <testcase name="renderTheChatWithFiles" classname="com.edjo.reminder.RenderScreensTest" time="0.33"/>
+  <testcase name="renderTheCallScreenWithEdjosFace" classname="com.edjo.reminder.RenderScreensTest" time="0.253"/>
+  <testcase name="renderFingerprintGate" classname="com.edjo.reminder.RenderScreensTest" time="0.169"/>
+  <testcase name="renderTheHomeTab" classname="com.edjo.reminder.RenderScreensTest" time="0.214"/>
   <system-out><![CDATA[notification contentView is not built under Robolectric - the notification chrome needs a device
 wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/9-settings-tab.png
 wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/3-provider-key.png
@@ -39,122 +48,42 @@ wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/buil
 ]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
-android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.ChatStoreTest.xml
+android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.StorageAdvisorTest.xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.ChatStoreTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:29:21" hostname="runnervmee2he" time="0.235">
+<testsuite name="com.edjo.reminder.StorageAdvisorTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:56:12" hostname="runnervm5g69j" time="0.129">
   <properties/>
-  <testcase name="theChatIsFetchedWithBothChannelsInOneList" classname="com.edjo.reminder.ChatStoreTest" time="0.081"/>
-  <testcase name="syncWithoutPairingSaysSoInsteadOfPretending" classname="com.edjo.reminder.ChatStoreTest" time="0.041"/>
-  <testcase name="mergeKeepsOneCopyPerMessageInTimeOrder" classname="com.edjo.reminder.ChatStoreTest" time="0.021"/>
-  <testcase name="aMissingChatEndpointLeavesTheCacheAlone" classname="com.edjo.reminder.ChatStoreTest" time="0.037"/>
-  <testcase name="aTypedMessageShowsImmediatelyEvenBeforeItIsSent" classname="com.edjo.reminder.ChatStoreTest" time="0.023"/>
-  <testcase name="sendingPostsTheTextAndTakesBackTheServersMessage" classname="com.edjo.reminder.ChatStoreTest" time="0.031"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>
-android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.TasksAndTimingTest.xml
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.TasksAndTimingTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:31:01" hostname="runnervmee2he" time="0.118">
-  <properties/>
-  <testcase name="aRunningDownloadShowsUpAsATaskAndFinishesItself" classname="com.edjo.reminder.TasksAndTimingTest" time="0.024"/>
-  <testcase name="aCancelledTaskIsDroppedFromTheLine" classname="com.edjo.reminder.TasksAndTimingTest" time="0.015"/>
-  <testcase name="timingRecordsTheFirstSoundOnlyOnce" classname="com.edjo.reminder.TasksAndTimingTest" time="0.017"/>
-  <testcase name="cancelOnlyWorksOnAnActiveCancellableTask" classname="com.edjo.reminder.TasksAndTimingTest" time="0.012"/>
-  <testcase name="activeTasksHeadlineCountsProgressAndTheRest" classname="com.edjo.reminder.TasksAndTimingTest" time="0.011"/>
-  <testcase name="finishedTasksLeaveTheHeadlineButStayInTheList" classname="com.edjo.reminder.TasksAndTimingTest" time="0.012"/>
-  <testcase name="timingKeepsOnlyTheLastTwentyTurns" classname="com.edjo.reminder.TasksAndTimingTest" time="0.015"/>
-  <testcase name="aTaskSurvivesTheJsonRoundTrip" classname="com.edjo.reminder.TasksAndTimingTest" time="0.012"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>
-android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.FaceFlowTest.xml
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.FaceFlowTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:30:56" hostname="runnervmee2he" time="0.001">
-  <properties/>
-  <testcase name="theAnswerShowsDoneThenGoesQuiet" classname="com.edjo.reminder.FaceFlowTest" time="0.001"/>
-  <testcase name="silenceNeverOpensTheMouth" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
-  <testcase name="theSpeakingWindowIsBounded" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
-  <testcase name="aMessageInFlightIsThinking" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
-  <testcase name="realAudioGivesSpeakingThenDone" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
-  <testcase name="aFreshAppWithNoTurnIsIdle" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
+  <testcase name="theReportShowsThePhonesOwnSpace" classname="com.edjo.reminder.StorageAdvisorTest" time="0.063"/>
+  <testcase name="anAppIsOnlyEverSuggestedAndOpenedInTheSystemSettings" classname="com.edjo.reminder.StorageAdvisorTest" time="0.036"/>
+  <testcase name="sizesAreReadableForAPerson" classname="com.edjo.reminder.StorageAdvisorTest" time="0.014"/>
+  <testcase name="withoutUsageAccessItSaysSoInsteadOfInventingAList" classname="com.edjo.reminder.StorageAdvisorTest" time="0.016"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
 android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.LoadingFramesTest.xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.LoadingFramesTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:30:57" hostname="runnervmee2he" time="0.189">
+<testsuite name="com.edjo.reminder.LoadingFramesTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:56:09" hostname="runnervm5g69j" time="0.194">
   <properties/>
-  <testcase name="drawTheLoadingLoop" classname="com.edjo.reminder.LoadingFramesTest" time="0.189"/>
+  <testcase name="drawTheLoadingLoop" classname="com.edjo.reminder.LoadingFramesTest" time="0.194"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
-android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.DownloadsTest.xml
+android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.DesignPreviewTest.xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.DownloadsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:29:24" hostname="runnervmee2he" time="0.103">
+<testsuite name="com.edjo.reminder.DesignPreviewTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:53:45" hostname="runnervm5g69j" time="2.691">
   <properties/>
-  <testcase name="theDownloadNotificationShowsRealProgressOnAHeadsUpChannel" classname="com.edjo.reminder.DownloadsTest" time="0.027"/>
-  <testcase name="aBrokenSourceSwitchesToTheAlternativeEdjoOffered" classname="com.edjo.reminder.DownloadsTest" time="0.022"/>
-  <testcase name="aDownloadIsRememberedWithItsStateAndSize" classname="com.edjo.reminder.DownloadsTest" time="0.021"/>
-  <testcase name="aFailureIsRetriedAndThenGivesUpHonestly" classname="com.edjo.reminder.DownloadsTest" time="0.015"/>
-  <testcase name="theDeviceFactsAreRealValues" classname="com.edjo.reminder.DownloadsTest" time="0.017"/>
-  <system-out><![CDATA[]]></system-out>
+  <testcase name="renderThePaymentNotification" classname="com.edjo.reminder.DesignPreviewTest" time="2.565"/>
+  <testcase name="renderTheFloatingEdjo" classname="com.edjo.reminder.DesignPreviewTest" time="0.126"/>
+  <system-out><![CDATA[wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/20-notification.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/21-floating.png
+]]></system-out>
   <system-err><![CDATA[]]></system-err>
-</testsuite>
-android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.FaceCompareRenderTest.xml
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.FaceCompareRenderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:29:24" hostname="runnervmee2he" time="92.708">
-  <properties/>
-  <testcase name="renderTheRestingFace" classname="com.edjo.reminder.FaceCompareRenderTest" time="92.708"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[Exception in thread "SDK 33 Main Thread @coroutine#4" java.lang.OutOfMemoryError: Java heap space
-	at _COROUTINE._BOUNDARY._(CoroutineDebugging.kt:42)
-	at androidx.compose.runtime.PausableMonotonicFrameClock.withFrameNanos(PausableMonotonicFrameClock.kt:63)
-	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2.invokeSuspend(Recomposer.kt:551)
-	at androidx.compose.runtime.Recomposer$recompositionRunner$2$3.invokeSuspend(Recomposer.kt:1004)
-	at androidx.compose.runtime.Recomposer$recompositionRunner$2.invokeSuspend(Recomposer.kt:1003)
-	at androidx.compose.ui.platform.WindowRecomposer_androidKt$createLifecycleAwareWindowRecomposer$2$onStateChanged$1.invokeSuspend(WindowRecomposer.android.kt:394)
-	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.runtime.PausableMonotonicFrameClock@733e7df8, androidx.compose.ui.platform.MotionDurationScaleImpl@f794d3f, CoroutineId(1), "coroutine#1":StandaloneCoroutine{Cancelling}@69182bff, AndroidUiDispatcher@35da91ca]
-Caused by: java.lang.OutOfMemoryError: Java heap space
-	at java.base/java.util.Arrays.copyOf(Arrays.java:3481)
-	at java.base/java.util.ArrayDeque.grow(ArrayDeque.java:149)
-	at java.base/java.util.ArrayDeque.addLast(ArrayDeque.java:307)
-	at java.base/java.util.ArrayDeque.offerLast(ArrayDeque.java:352)
-	at java.base/java.util.ArrayDeque.offer(ArrayDeque.java:508)
-	at org.robolectric.shadows.ShadowTrace.endSection(ShadowTrace.java:75)
-	at java.base/java.lang.invoke.DirectMethodHandle$Holder.invokeStatic(DirectMethodHandle$Holder)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f16c425c400.guardWithCatch(LambdaForm$MH)
-	at java.base/java.lang.invoke.DelegatingMethodHandle$Holder.delegate(DelegatingMethodHandle$Holder)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f16c425d400.guard(LambdaForm$MH)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f16c425d800.linkToCallSite(LambdaForm$MH)
-	at android.os.Trace.endSection(Trace.java)
-	at androidx.compose.runtime.Trace.endSection(ActualAndroid.android.kt:36)
-	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$1.invoke(Recomposer.kt:1569)
-	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$1.invoke(Recomposer.kt:551)
-	at androidx.compose.ui.platform.AndroidUiFrameClock$withFrameNanos$2$callback$1.doFrame(AndroidUiFrameClock.android.kt:41)
-	at androidx.compose.ui.platform.AndroidUiDispatcher.performFrameDispatch(AndroidUiDispatcher.android.kt:109)
-	at androidx.compose.ui.platform.AndroidUiDispatcher.access$performFrameDispatch(AndroidUiDispatcher.android.kt:41)
-	at androidx.compose.ui.platform.AndroidUiDispatcher$dispatchCallback$1.doFrame(AndroidUiDispatcher.android.kt:69)
-	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1229)
-	at java.base/java.lang.invoke.LambdaForm$DMH/0x00007f16c426bc00.invokeSpecial(LambdaForm$DMH)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f16c434e400.guardWithCatch(LambdaForm$MH)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f16c4327000.delegate(LambdaForm$MH)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f16c434fc00.guard(LambdaForm$MH)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f16c4350000.linkToCallSite(LambdaForm$MH)
-	at android.view.Choreographer$CallbackRecord.run(Choreographer.java)
-	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1239)
-	at java.base/java.lang.invoke.LambdaForm$DMH/0x00007f16c418d400.invokeSpecial(LambdaForm$DMH)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f16c41a2400.guardWithCatch(LambdaForm$MH)
-	at java.base/java.lang.invoke.DelegatingMethodHandle$Holder.delegate(DelegatingMethodHandle$Holder)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f16c41a3c00.guard(LambdaForm$MH)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f16c41a4000.linkToCallSite(LambdaForm$MH)
-]]></system-err>
 </testsuite>
 android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.FaceScreenRenderTest.xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.FaceScreenRenderTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:30:57" hostname="runnervmee2he" time="0.203">
+<testsuite name="com.edjo.reminder.FaceScreenRenderTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:56:08" hostname="runnervm5g69j" time="0.207">
   <properties/>
-  <testcase name="drawTheContentStates" classname="com.edjo.reminder.FaceScreenRenderTest" time="0.074"/>
-  <testcase name="drawTheScreenStates" classname="com.edjo.reminder.FaceScreenRenderTest" time="0.129"/>
+  <testcase name="drawTheContentStates" classname="com.edjo.reminder.FaceScreenRenderTest" time="0.08"/>
+  <testcase name="drawTheScreenStates" classname="com.edjo.reminder.FaceScreenRenderTest" time="0.127"/>
   <system-out><![CDATA[wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-content-card.png
 wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-content-picture.png
 wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-idle.png
@@ -170,84 +99,173 @@ wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/buil
 ]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
-android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.FacePackRenderTest.xml
+android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.EdjoLookTest.xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.FacePackRenderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:30:56" hostname="runnervmee2he" time="0.437">
+<testsuite name="com.edjo.reminder.EdjoLookTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:53:48" hostname="runnervm5g69j" time="0.0">
   <properties/>
-  <testcase name="drawPackStates" classname="com.edjo.reminder.FacePackRenderTest" time="0.437"/>
-  <system-out><![CDATA[wrote 16 state frames to /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face
-]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>
-android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.TaskRunnerTest.xml
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.TaskRunnerTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:31:01" hostname="runnervmee2he" time="0.043">
-  <properties/>
-  <testcase name="aThirdJobWaitsInLineAndThenRuns" classname="com.edjo.reminder.TaskRunnerTest" time="0.043"/>
-  <testcase name="theCeilingIsTwoForBothKinds" classname="com.edjo.reminder.TaskRunnerTest" time="0.0"/>
+  <testcase name="theCharacterUsersSeeIsThe2dRobot" classname="com.edjo.reminder.EdjoLookTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>
-android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.RobotFramesTest.xml
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.RobotFramesTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:31:00" hostname="runnervmee2he" time="0.177">
-  <properties/>
-  <testcase name="drawTheRobotStateSheet" classname="com.edjo.reminder.RobotFramesTest" time="0.177"/>
-  <system-out><![CDATA[wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/7-robot-states.png
-]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>
-android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.DesignPreviewTest.xml
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.DesignPreviewTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:29:21" hostname="runnervmee2he" time="2.349">
-  <properties/>
-  <testcase name="renderThePaymentNotification" classname="com.edjo.reminder.DesignPreviewTest" time="2.234"/>
-  <testcase name="renderTheFloatingEdjo" classname="com.edjo.reminder.DesignPreviewTest" time="0.115"/>
-  <system-out><![CDATA[wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/20-notification.png
-wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/21-floating.png
-]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
 android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.PinHashTest.xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.PinHashTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:30:58" hostname="runnervmee2he" time="0.161">
+<testsuite name="com.edjo.reminder.PinHashTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:56:09" hostname="runnervm5g69j" time="0.162">
   <properties/>
-  <testcase name="acceptsFourToEightDigitsOnly" classname="com.edjo.reminder.PinHashTest" time="0.001"/>
+  <testcase name="acceptsFourToEightDigitsOnly" classname="com.edjo.reminder.PinHashTest" time="0.0"/>
   <testcase name="hashIsStableForSameSaltAndDifferentAcrossSalts" classname="com.edjo.reminder.PinHashTest" time="0.065"/>
   <testcase name="verifyAcceptsOnlyTheRightPin" classname="com.edjo.reminder.PinHashTest" time="0.064"/>
-  <testcase name="emptySaltOrHashNeverVerifies" classname="com.edjo.reminder.PinHashTest" time="0.015"/>
+  <testcase name="emptySaltOrHashNeverVerifies" classname="com.edjo.reminder.PinHashTest" time="0.016"/>
   <testcase name="hashNeverEqualsThePin" classname="com.edjo.reminder.PinHashTest" time="0.016"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
-android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.StorageAdvisorTest.xml
+android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.FacePackRenderTest.xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.StorageAdvisorTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:31:00" hostname="runnervmee2he" time="0.124">
+<testsuite name="com.edjo.reminder.FacePackRenderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:56:08" hostname="runnervm5g69j" time="0.495">
   <properties/>
-  <testcase name="theReportShowsThePhonesOwnSpace" classname="com.edjo.reminder.StorageAdvisorTest" time="0.065"/>
-  <testcase name="anAppIsOnlyEverSuggestedAndOpenedInTheSystemSettings" classname="com.edjo.reminder.StorageAdvisorTest" time="0.032"/>
-  <testcase name="sizesAreReadableForAPerson" classname="com.edjo.reminder.StorageAdvisorTest" time="0.011"/>
-  <testcase name="withoutUsageAccessItSaysSoInsteadOfInventingAList" classname="com.edjo.reminder.StorageAdvisorTest" time="0.016"/>
+  <testcase name="drawPackStates" classname="com.edjo.reminder.FacePackRenderTest" time="0.495"/>
+  <system-out><![CDATA[wrote 16 state frames to /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
+android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.FaceFlowTest.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.edjo.reminder.FaceFlowTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:56:08" hostname="runnervm5g69j" time="0.001">
+  <properties/>
+  <testcase name="theAnswerShowsDoneThenGoesQuiet" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
+  <testcase name="silenceNeverOpensTheMouth" classname="com.edjo.reminder.FaceFlowTest" time="0.001"/>
+  <testcase name="theSpeakingWindowIsBounded" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
+  <testcase name="aMessageInFlightIsThinking" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
+  <testcase name="realAudioGivesSpeakingThenDone" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
+  <testcase name="aFreshAppWithNoTurnIsIdle" classname="com.edjo.reminder.FaceFlowTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
+android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.DownloadsTest.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.edjo.reminder.DownloadsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:53:48" hostname="runnervm5g69j" time="0.104">
+  <properties/>
+  <testcase name="theDownloadNotificationShowsRealProgressOnAHeadsUpChannel" classname="com.edjo.reminder.DownloadsTest" time="0.026"/>
+  <testcase name="aBrokenSourceSwitchesToTheAlternativeEdjoOffered" classname="com.edjo.reminder.DownloadsTest" time="0.023"/>
+  <testcase name="aDownloadIsRememberedWithItsStateAndSize" classname="com.edjo.reminder.DownloadsTest" time="0.018"/>
+  <testcase name="aFailureIsRetriedAndThenGivesUpHonestly" classname="com.edjo.reminder.DownloadsTest" time="0.019"/>
+  <testcase name="theDeviceFactsAreRealValues" classname="com.edjo.reminder.DownloadsTest" time="0.018"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
+android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.FaceVoiceFramesTest.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.edjo.reminder.FaceVoiceFramesTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:56:08" hostname="runnervm5g69j" time="0.352">
+  <properties/>
+  <testcase name="drawTheFaceAtEachLevel" classname="com.edjo.reminder.FaceVoiceFramesTest" time="0.352"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
+android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.TasksAndTimingTest.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.edjo.reminder.TasksAndTimingTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:56:12" hostname="runnervm5g69j" time="0.143">
+  <properties/>
+  <testcase name="aRunningDownloadShowsUpAsATaskAndFinishesItself" classname="com.edjo.reminder.TasksAndTimingTest" time="0.024"/>
+  <testcase name="aCancelledTaskIsDroppedFromTheLine" classname="com.edjo.reminder.TasksAndTimingTest" time="0.02"/>
+  <testcase name="timingRecordsTheFirstSoundOnlyOnce" classname="com.edjo.reminder.TasksAndTimingTest" time="0.018"/>
+  <testcase name="cancelOnlyWorksOnAnActiveCancellableTask" classname="com.edjo.reminder.TasksAndTimingTest" time="0.015"/>
+  <testcase name="activeTasksHeadlineCountsProgressAndTheRest" classname="com.edjo.reminder.TasksAndTimingTest" time="0.018"/>
+  <testcase name="finishedTasksLeaveTheHeadlineButStayInTheList" classname="com.edjo.reminder.TasksAndTimingTest" time="0.016"/>
+  <testcase name="timingKeepsOnlyTheLastTwentyTurns" classname="com.edjo.reminder.TasksAndTimingTest" time="0.016"/>
+  <testcase name="aTaskSurvivesTheJsonRoundTrip" classname="com.edjo.reminder.TasksAndTimingTest" time="0.016"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
+android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.FaceCompareRenderTest.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.edjo.reminder.FaceCompareRenderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:53:48" hostname="runnervm5g69j" time="139.904">
+  <properties/>
+  <testcase name="renderTheRestingFace" classname="com.edjo.reminder.FaceCompareRenderTest" time="139.904"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Exception in thread "SDK 33 Main Thread @coroutine#4" java.lang.OutOfMemoryError: Java heap space
+	at _COROUTINE._BOUNDARY._(CoroutineDebugging.kt:42)
+	at androidx.compose.runtime.PausableMonotonicFrameClock.withFrameNanos(PausableMonotonicFrameClock.kt:63)
+	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2.invokeSuspend(Recomposer.kt:551)
+	at androidx.compose.runtime.Recomposer$recompositionRunner$2$3.invokeSuspend(Recomposer.kt:1004)
+	at androidx.compose.runtime.Recomposer$recompositionRunner$2.invokeSuspend(Recomposer.kt:1003)
+	at androidx.compose.ui.platform.WindowRecomposer_androidKt$createLifecycleAwareWindowRecomposer$2$onStateChanged$1.invokeSuspend(WindowRecomposer.android.kt:394)
+	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.runtime.PausableMonotonicFrameClock@1dcc5857, androidx.compose.ui.platform.MotionDurationScaleImpl@9c92b95, CoroutineId(1), "coroutine#1":StandaloneCoroutine{Cancelling}@5a0825d9, AndroidUiDispatcher@49c1d8e]
+Caused by: java.lang.OutOfMemoryError: Java heap space
+	at java.base/java.util.Arrays.copyOf(Arrays.java:3481)
+	at java.base/java.util.ArrayDeque.grow(ArrayDeque.java:149)
+	at java.base/java.util.ArrayDeque.addLast(ArrayDeque.java:307)
+	at java.base/java.util.ArrayDeque.offerLast(ArrayDeque.java:352)
+	at java.base/java.util.ArrayDeque.offer(ArrayDeque.java:508)
+	at org.robolectric.shadows.ShadowTrace.endSection(ShadowTrace.java:75)
+	at java.base/java.lang.invoke.DirectMethodHandle$Holder.invokeStatic(DirectMethodHandle$Holder)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x000079e47c25c400.guardWithCatch(LambdaForm$MH)
+	at java.base/java.lang.invoke.DelegatingMethodHandle$Holder.delegate(DelegatingMethodHandle$Holder)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x000079e47c25d400.guard(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x000079e47c25d800.linkToCallSite(LambdaForm$MH)
+	at android.os.Trace.endSection(Trace.java)
+	at androidx.compose.runtime.Trace.endSection(ActualAndroid.android.kt:36)
+	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$1.invoke(Recomposer.kt:1569)
+	at androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$1.invoke(Recomposer.kt:551)
+	at androidx.compose.ui.platform.AndroidUiFrameClock$withFrameNanos$2$callback$1.doFrame(AndroidUiFrameClock.android.kt:41)
+	at androidx.compose.ui.platform.AndroidUiDispatcher.performFrameDispatch(AndroidUiDispatcher.android.kt:109)
+	at androidx.compose.ui.platform.AndroidUiDispatcher.access$performFrameDispatch(AndroidUiDispatcher.android.kt:41)
+	at androidx.compose.ui.platform.AndroidUiDispatcher$dispatchCallback$1.doFrame(AndroidUiDispatcher.android.kt:69)
+	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1229)
+	at java.base/java.lang.invoke.LambdaForm$DMH/0x000079e47c26bc00.invokeSpecial(LambdaForm$DMH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x000079e47c34dc00.guardWithCatch(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x000079e47c327000.delegate(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x000079e47c34f400.guard(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x000079e47c34f800.linkToCallSite(LambdaForm$MH)
+	at android.view.Choreographer$CallbackRecord.run(Choreographer.java)
+	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1239)
+	at java.base/java.lang.invoke.LambdaForm$DMH/0x000079e47c18d400.invokeSpecial(LambdaForm$DMH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x000079e47c1a2400.guardWithCatch(LambdaForm$MH)
+	at java.base/java.lang.invoke.DelegatingMethodHandle$Holder.delegate(DelegatingMethodHandle$Holder)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x000079e47c1a3c00.guard(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x000079e47c1a4000.linkToCallSite(LambdaForm$MH)
+]]></system-err>
+</testsuite>
+android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.AlarmRingingTest.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.edjo.reminder.AlarmRingingTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:53:37" hostname="runnervm5g69j" time="5.642">
+  <properties/>
+  <testcase name="ringingPostsAnAlarmWithStopAndSnooze" classname="com.edjo.reminder.AlarmRingingTest" time="5.43"/>
+  <testcase name="theDefaultIsThePhonesOwnAlarmSound" classname="com.edjo.reminder.AlarmRingingTest" time="0.063"/>
+  <testcase name="aSoundListIsAlwaysOfferedAndTheChoiceIsRemembered" classname="com.edjo.reminder.AlarmRingingTest" time="0.103"/>
+  <testcase name="anAlarmScheduledNowStartsTheRingingService" classname="com.edjo.reminder.AlarmRingingTest" time="0.046"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
+android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.ChatStoreTest.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.edjo.reminder.ChatStoreTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:53:45" hostname="runnervm5g69j" time="0.188">
+  <properties/>
+  <testcase name="theChatIsFetchedWithBothChannelsInOneList" classname="com.edjo.reminder.ChatStoreTest" time="0.074"/>
+  <testcase name="syncWithoutPairingSaysSoInsteadOfPretending" classname="com.edjo.reminder.ChatStoreTest" time="0.028"/>
+  <testcase name="mergeKeepsOneCopyPerMessageInTimeOrder" classname="com.edjo.reminder.ChatStoreTest" time="0.024"/>
+  <testcase name="aMissingChatEndpointLeavesTheCacheAlone" classname="com.edjo.reminder.ChatStoreTest" time="0.022"/>
+  <testcase name="aTypedMessageShowsImmediatelyEvenBeforeItIsSent" classname="com.edjo.reminder.ChatStoreTest" time="0.019"/>
+  <testcase name="sendingPostsTheTextAndTakesBackTheServersMessage" classname="com.edjo.reminder.ChatStoreTest" time="0.019"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
 android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.ApprovalRobolectricTest.xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.ApprovalRobolectricTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:29:19" hostname="runnervmee2he" time="2.135">
+<testsuite name="com.edjo.reminder.ApprovalRobolectricTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:53:42" hostname="runnervm5g69j" time="2.318">
   <properties/>
-  <testcase name="confirmingWithoutAPinAsksHimToSetOneNextTime" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.049"/>
-  <testcase name="paymentNotificationIsPostedWithTwoActionsAndASoundChannel" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.128"/>
-  <testcase name="confirmingWithAPinDoesNotNagAgain" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.102"/>
-  <testcase name="pinScreenRejectsAWrongPinAndAcceptsTheRightOne" classname="com.edjo.reminder.ApprovalRobolectricTest" time="1.225"/>
-  <testcase name="silentSettingSwitchesToTheSilentChannel" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.037"/>
-  <testcase name="aTypedDirectionIsRecordedAsANoteAgainstTheEvent" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.035"/>
-  <testcase name="theChoicesTheEventCarriesAreTheOnesShown" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.027"/>
-  <testcase name="aDownloadRequestGoesToThePhonesDownloadManager" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.044"/>
+  <testcase name="confirmingWithoutAPinAsksHimToSetOneNextTime" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.053"/>
+  <testcase name="paymentNotificationIsPostedWithTwoActionsAndASoundChannel" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.078"/>
+  <testcase name="confirmingWithAPinDoesNotNagAgain" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.094"/>
+  <testcase name="pinScreenRejectsAWrongPinAndAcceptsTheRightOne" classname="com.edjo.reminder.ApprovalRobolectricTest" time="1.392"/>
+  <testcase name="silentSettingSwitchesToTheSilentChannel" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.047"/>
+  <testcase name="aTypedDirectionIsRecordedAsANoteAgainstTheEvent" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.048"/>
+  <testcase name="theChoicesTheEventCarriesAreTheOnesShown" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.04"/>
+  <testcase name="aDownloadRequestGoesToThePhonesDownloadManager" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.041"/>
   <testcase name="theProviderLinkOpensAKeyScreenAndRefusesWhenNotPaired" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.192"/>
-  <testcase name="aDownloadWithNoUsableLinkIsRefusedInsteadOfQueued" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.029"/>
-  <testcase name="theDirectionBoxIsOnTheNotificationAndAnswersWithoutOpeningTheApp" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.033"/>
-  <testcase name="whenThePhoneHasAFingerprintTheGateAsksForItFirst" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.143"/>
-  <testcase name="withoutAFingerprintOrAPinTheTypedCodeScreenIsTheGate" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.089"/>
+  <testcase name="aDownloadWithNoUsableLinkIsRefusedInsteadOfQueued" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.025"/>
+  <testcase name="theDirectionBoxIsOnTheNotificationAndAnswersWithoutOpeningTheApp" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.03"/>
+  <testcase name="whenThePhoneHasAFingerprintTheGateAsksForItFirst" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.164"/>
+  <testcase name="withoutAFingerprintOrAPinTheTypedCodeScreenIsTheGate" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.11"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[System.logW: A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
 java.lang.Throwable: Explicit termination method 'AbstractCursor.close' not called
@@ -267,7 +285,8 @@ java.lang.Throwable: Explicit termination method 'AbstractCursor.close' not call
 	at android.media.RingtoneManager.$$robo$$android_media_RingtoneManager$getCursor(RingtoneManager.java:451)
 	at android.media.RingtoneManager.getCursor(RingtoneManager.java)
 	at com.edjo.reminder.AlarmSounds.list(AlarmSounds.kt:23)
-	at com.edjo.reminder.AlarmRingingTest.aSoundListIsAlwaysOfferedAndTheChoiceIsRemembered(AlarmRingingTest.kt:31)
+	at com.edjo.reminder.AlarmSounds.nameOf(AlarmSounds.kt:36)
+	at com.edjo.reminder.AlarmRingingTest.aSoundListIsAlwaysOfferedAndTheChoiceIsRemembered(AlarmRingingTest.kt:35)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -304,8 +323,7 @@ java.lang.Throwable: Explicit termination method 'AbstractCursor.close' not call
 	at android.media.RingtoneManager.$$robo$$android_media_RingtoneManager$getCursor(RingtoneManager.java:451)
 	at android.media.RingtoneManager.getCursor(RingtoneManager.java)
 	at com.edjo.reminder.AlarmSounds.list(AlarmSounds.kt:23)
-	at com.edjo.reminder.AlarmSounds.nameOf(AlarmSounds.kt:36)
-	at com.edjo.reminder.AlarmRingingTest.aSoundListIsAlwaysOfferedAndTheChoiceIsRemembered(AlarmRingingTest.kt:35)
+	at com.edjo.reminder.AlarmRingingTest.aSoundListIsAlwaysOfferedAndTheChoiceIsRemembered(AlarmRingingTest.kt:31)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -318,30 +336,12 @@ java.lang.Throwable: Explicit termination method 'AbstractCursor.close' not call
 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
 	at org.robolectric.RobolectricTestRunner$HelperTestRunner$1.evaluate(RobolectricTestRunner.java:489)
 	at org.robolectric.internal.SandboxTestRunner$2.lambda$evaluate$2(SandboxTestRunner.java:291)
-	at org.robolectric.internal.bandroid-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.FaceVoiceFramesTest.xml
+	at org.robolectric.internal.byteandroid-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.RobotFramesTest.xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.FaceVoiceFramesTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:30:57" hostname="runnervmee2he" time="0.326">
+<testsuite name="com.edjo.reminder.RobotFramesTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:56:12" hostname="runnervm5g69j" time="0.191">
   <properties/>
-  <testcase name="drawTheFaceAtEachLevel" classname="com.edjo.reminder.FaceVoiceFramesTest" time="0.326"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>
-android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.AlarmRingingTest.xml
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.AlarmRingingTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:29:14" hostname="runnervmee2he" time="4.521">
-  <properties/>
-  <testcase name="ringingPostsAnAlarmWithStopAndSnooze" classname="com.edjo.reminder.AlarmRingingTest" time="4.355"/>
-  <testcase name="theDefaultIsThePhonesOwnAlarmSound" classname="com.edjo.reminder.AlarmRingingTest" time="0.057"/>
-  <testcase name="aSoundListIsAlwaysOfferedAndTheChoiceIsRemembered" classname="com.edjo.reminder.AlarmRingingTest" time="0.068"/>
-  <testcase name="anAlarmScheduledNowStartsTheRingingService" classname="com.edjo.reminder.AlarmRingingTest" time="0.041"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>
-android-app/app/build/test-results/testDebugUnitTest/TEST-com.edjo.reminder.EdjoLookTest.xml
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.EdjoLookTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:29:24" hostname="runnervmee2he" time="0.001">
-  <properties/>
-  <testcase name="theCharacterUsersSeeIsThe2dRobot" classname="com.edjo.reminder.EdjoLookTest" time="0.001"/>
-  <system-out><![CDATA[]]></system-out>
+  <testcase name="drawTheRobotStateSheet" classname="com.edjo.reminder.RobotFramesTest" time="0.191"/>
+  <system-out><![CDATA[wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/7-robot-states.png
+]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
