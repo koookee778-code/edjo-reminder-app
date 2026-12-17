@@ -14,32 +14,32 @@ Daemon will be stopped at the end of the build
 > Task :app:parseDebugLocalResources
 > Task :app:processDebugMainManifest
 > Task :app:processDebugManifest
-> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:processDebugManifestForPackage
 > Task :app:javaPreCompileDebug
+> Task :app:preDebugAndroidTestBuild SKIPPED
 > Task :app:checkDebugAndroidTestAarMetadata
 > Task :app:generateDebugAndroidTestResValues
 > Task :app:mapDebugAndroidTestSourceSetPaths
 > Task :app:generateDebugAndroidTestResources
 > Task :app:mergeDebugAndroidTestResources
 > Task :app:processDebugAndroidTestManifest
-> Task :app:processDebugManifestForPackage
 > Task :app:javaPreCompileDebugAndroidTest
 > Task :app:mergeDebugShaders
 > Task :app:compileDebugShaders NO-SOURCE
 > Task :app:generateDebugAssets UP-TO-DATE
 > Task :app:processDebugAndroidTestResources
 > Task :app:mergeDebugAssets
+> Task :app:processDebugResources
+> Task :app:compressDebugAssets
 > Task :app:desugarDebugFileDependencies
 > Task :app:mergeDebugStartupProfile
-> Task :app:compressDebugAssets
 > Task :app:mergeDebugJniLibFolders
-> Task :app:checkDebugDuplicateClasses
 > Task :app:mergeDebugNativeLibs NO-SOURCE
-> Task :app:processDebugResources
 > Task :app:stripDebugDebugSymbols NO-SOURCE
-> Task :app:mergeLibDexDebug
+> Task :app:checkDebugDuplicateClasses
 > Task :app:validateSigningDebug
 > Task :app:writeDebugAppMetadata
+> Task :app:mergeLibDexDebug
 > Task :app:writeDebugSigningConfigVersions
 > Task :app:mergeDebugAndroidTestShaders
 > Task :app:compileDebugAndroidTestShaders NO-SOURCE
@@ -81,8 +81,8 @@ w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/
 > Task :app:mergeProjectDexDebugAndroidTest
 > Task :app:mergeDebugAndroidTestJavaResource
 > Task :app:packageDebug
-> Task :app:packageDebugAndroidTest
 > Task :app:createDebugApkListingFileRedirect
+> Task :app:packageDebugAndroidTest
 > Task :app:createDebugAndroidTestApkListingFileRedirect
 [EmulatorConsole]: Failed to start Emulator console for 5554
 
@@ -91,22 +91,22 @@ Starting 18 tests on emulator-5554 - 14
 
 emulator-5554 - 14 Tests 5/18 completed. (0 skipped) (0 failed)
 emulator-5554 - 14 Tests 6/18 completed. (0 skipped) (0 failed)
-emulator-5554 - 14 Tests 8/18 completed. (0 skipped) (0 failed)
-emulator-5554 - 14 Tests 11/18 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 9/18 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 13/18 completed. (0 skipped) (0 failed)
 Finished 18 tests on emulator-5554 - 14
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__reactivecircus_android-emulator-runner-1797492048571.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__reactivecircus_android-emulator-runner-1797494940562.json
 
-BUILD SUCCESSFUL in 2m 24s
+BUILD SUCCESSFUL in 2m 6s
 62 actionable tasks: 62 executed
-/sdcard/Download/: 4 files pulled, 0 skipped. 91.2 MB/s (1024602 bytes in 0.011s)
+/sdcard/Download/: 4 files pulled, 0 skipped. 19.5 MB/s (1026763 bytes in 0.050s)
 --- frames pulled
 total 1008
--rw-r--r-- 1 runner runner 234286 Dec 17 07:23 01-home.png
--rw-r--r-- 1 runner runner 325909 Dec 17 07:23 02-chat.png
--rw-r--r-- 1 runner runner 249452 Dec 17 07:23 03-voices.png
--rw-r--r-- 1 runner runner 214955 Dec 17 07:23 04-downloads.png
+-rw-r--r-- 1 runner runner 235016 Dec 17 08:11 01-home.png
+-rw-r--r-- 1 runner runner 326612 Dec 17 08:11 02-chat.png
+-rw-r--r-- 1 runner runner 249452 Dec 17 08:11 03-voices.png
+-rw-r--r-- 1 runner runner 215683 Dec 17 08:11 04-downloads.png
 total 1024
--rwxrwx--- 1 u0_a181 media_rw 234286 2026-12-17 07:22 edjo-01-home.png
--rwxrwx--- 1 u0_a181 media_rw 325909 2026-12-17 07:22 edjo-02-chat.png
--rwxrwx--- 1 u0_a181 media_rw 249452 2026-12-17 07:22 edjo-03-voices.png
--rwxrwx--- 1 u0_a181 media_rw 214955 2026-12-17 07:22 edjo-04-downloads.png
+-rwxrwx--- 1 u0_a185 media_rw 235016 2026-12-17 08:10 edjo-01-home.png
+-rwxrwx--- 1 u0_a185 media_rw 326612 2026-12-17 08:10 edjo-02-chat.png
+-rwxrwx--- 1 u0_a185 media_rw 249452 2026-12-17 08:10 edjo-03-voices.png
+-rwxrwx--- 1 u0_a185 media_rw 215683 2026-12-17 08:10 edjo-04-downloads.png

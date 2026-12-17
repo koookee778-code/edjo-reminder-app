@@ -1,104 +1,701 @@
-12-17 07:23:01.336  5350  5376 I TestRunner: started: anMp3DownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
-12-17 07:23:01.339  5350  5376 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 07:23:01.360  5350  5376 D TrafficStats: tagSocket(92) with statsTag=0xffffffff, statsUid=-1
-12-17 07:23:01.372  5780  6348 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 173 [CONTEXT service_id=218 ]
-12-17 07:23:01.374  5780  5807 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 33 uptime_millis: 33 exec_start_elapsed_seconds: 173 [CONTEXT service_id=218 ]
-12-17 07:23:01.405   467  6511 I GenericSource: start
-12-17 07:23:01.407   467  4737 D NuPlayerDriver: stop(0x79c7a9f45010)
-12-17 07:23:01.408   828  6508 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-12-17 07:23:01.408   828  6508 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-12-17 07:23:01.408   467  4737 D NuPlayerDriver: reset(0x79c7a9f45010) at state 8
-12-17 07:23:01.410   467  6545 D CCodec  : allocate(c2.android.vorbis.decoder)
-12-17 07:23:01.413   828   828 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 07:23:01.413   828   828 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
-12-17 07:23:01.414   467  6545 I CCodec  : setting up 'default' as default (vendor) store
-12-17 07:23:01.415   828   879 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 07:23:01.416   467  6545 I CCodec  : Created component [c2.android.vorbis.decoder]
-12-17 07:23:01.416   467  6545 D CCodecConfig: read media type: audio/vorbis
-12-17 07:23:01.417  2356  6543 D DownloadManager: [20] Starting
-12-17 07:23:01.418   467  6545 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
-12-17 07:23:01.418   467  6545 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
-12-17 07:23:01.419   467  6545 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
-12-17 07:23:01.419   467  6545 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
-12-17 07:23:01.419   828   879 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 07:23:01.420   467  6545 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
-12-17 07:23:01.420   467  6545 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
-12-17 07:23:01.420   467  6545 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
-12-17 07:23:01.440  2356  6543 D TrafficStats: tagSocket(80) with statsTag=0xffffff01, statsUid=10192
-12-17 07:23:01.443   467  6545 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 07:23:01.443   467  6545 D CCodecConfig: c2 config diff is Dict {
-12-17 07:23:01.443   467  6545 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
-12-17 07:23:01.443   467  6545 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
-12-17 07:23:01.443   467  6545 D CCodecConfig:   c2::u32 input.delay.value = 0
-12-17 07:23:01.443   467  6545 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
-12-17 07:23:01.443   467  6545 D CCodecConfig:   string output.media-type.value = "audio/raw"
-12-17 07:23:01.443   467  6545 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
-12-17 07:23:01.443   467  6545 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
-12-17 07:23:01.443   467  6545 D CCodecConfig: }
-12-17 07:23:01.447   467  6545 D MediaCodec: flushMediametrics
-12-17 07:23:01.447   467  6545 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
-12-17 07:23:01.447   467  6545 D CCodecConfig: no c2 equivalents for durationUs
-12-17 07:23:01.447   467  6545 D CCodecConfig: no c2 equivalents for csd-1
-12-17 07:23:01.447   467  6545 D CCodecConfig: no c2 equivalents for flags
-12-17 07:23:01.450  5350  6539 D TrafficStats: tagSocket(99) with statsTag=0xffffffff, statsUid=-1
-12-17 07:23:01.451   467  6545 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
-12-17 07:23:01.451   467  6545 W Codec2Client: query -- param skipped: index = 1107298332.
-12-17 07:23:01.451   467  6545 D CCodec  : encoding statistics level = 0
-12-17 07:23:01.451   467  6545 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
-12-17 07:23:01.451   467  6545 D CCodec  :   int32_t bitrate = 70000
-12-17 07:23:01.451   467  6545 D CCodec  :   int32_t channel-count = 1
-12-17 07:23:01.451   467  6545 D CCodec  :   int32_t max-input-size = 32768
-12-17 07:23:01.451   467  6545 D CCodec  :   string mime = "audio/vorbis"
-12-17 07:23:01.451   467  6545 D CCodec  :   int32_t sample-rate = 48000
-12-17 07:23:01.451   467  6545 D CCodec  : }
-12-17 07:23:01.451   467  6545 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
-12-17 07:23:01.451   467  6545 D CCodec  :   int32_t channel-count = 1
-12-17 07:23:01.451   467  6545 D CCodec  :   string mime = "audio/raw"
-12-17 07:23:01.451   467  6545 D CCodec  :   int32_t sample-rate = 48000
-12-17 07:23:01.451   467  6545 D CCodec  :   int32_t channel-mask = 1
-12-17 07:23:01.451   467  6545 D CCodec  :   int32_t android._config-pcm-encoding = 2
-12-17 07:23:01.451   467  6545 D CCodec  : }
-12-17 07:23:01.452   467  6545 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 07:23:01.455   467  6545 I MediaCodec: MediaCodec will operate in async mode
-12-17 07:23:01.455   467  6544 D MediaCodec: keep callback message for reclaim
-12-17 07:23:01.456   467  6545 W Codec2Client: query -- param skipped: index = 1342179345.
-12-17 07:23:01.456   467  6545 W Codec2Client: query -- param skipped: index = 2415921170.
-12-17 07:23:01.456   467  6545 D CCodecBufferChannel: [c2.android.vorbis.decoder#973] Created input block pool with allocatorID 16 => poolID 23 - OK (0)
-12-17 07:23:01.458   467  6545 I CCodecBufferChannel: [c2.android.vorbis.decoder#973] Created output block pool with allocatorID 16 => poolID 32 - OK
-12-17 07:23:01.458   467  6545 D CCodecBufferChannel: [c2.android.vorbis.decoder#973] Configured output block pool ids 32 => OK
-12-17 07:23:01.458   334  6549 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
-12-17 07:23:01.459   480  6546 D SimpleC2Component: Using output block pool with poolID 32 => got 32 - 0
-12-17 07:23:01.461  1719  3979 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 07:23:01.462   480  6546 D SimpleC2Component: work form old generation: was 1 now 0
-12-17 07:23:01.464   467  6545 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 07:23:01.464   480   894 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 07:23:01.465   467  6544 D MediaCodec: flushMediametrics
-12-17 07:23:01.466   467  6511 D NuPlayerDriver: notifyResetComplete(0x79c7a9f45010)
-12-17 07:23:01.466   467  4737 W AMessage: failed to post message as target looper for handler 0 is gone.
-12-17 07:23:01.467   518   589 I MediaFocusControl: abandonAudioFocus() from uid/pid 10168/828 clientId=android.media.AudioManager@613fb53
-12-17 07:23:01.467   480   894 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7c57133a12b8 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
-12-17 07:23:01.490  5780  5924 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 173 [CONTEXT service_id=218 ]
-12-17 07:23:01.498  5780  6348 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 22 uptime_millis: 22 exec_start_elapsed_seconds: 173 [CONTEXT service_id=218 ]
-12-17 07:23:01.509  2356  6543 D DownloadManager: [20] Finished with status SUCCESS
-12-17 07:23:01.516  1719  3384 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 07:23:01.518  1719  3384 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.providers.media. Reason: owner_package_changed:/storage/emulated/0/Download/أغنية.mp3
-12-17 07:23:01.529   467  4737 W Parcel  : Expecting binder but got null!
-12-17 07:23:01.529  1719  3384 W ModernMediaScanner: Trouble scanning /storage/emulated/0/Download/أغنية.mp3: java.lang.RuntimeException: setDataSource failed: status = 0x80000000
-12-17 07:23:01.532  5780  5924 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 173 [CONTEXT service_id=218 ]
-12-17 07:23:01.536  5780  5925 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 173 [CONTEXT service_id=218 ]
-12-17 07:23:01.598  1672  2140 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 07:23:01.599  1672  2140 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 07:23:01.609   828   880 D EGL_emulation: app_time_stats: avg=78.53ms min=11.69ms max=272.70ms count=14
-12-17 07:23:01.714  2356  3012 V DownloadManager: Deleting /storage/emulated/0/Download/أغنية.mp3 via provider delete
-12-17 07:23:01.715   518   518 D FlashNotifController: requestStartFlashNotification
-12-17 07:23:01.716   518   518 I FlashNotifController: startFlashNotification: type=1, tag=android
-12-17 07:23:01.717   518   518 D FlashNotifController: Flash notification is disabled
-12-17 07:23:01.717  1719  5506 I MediaProvider: Deleted 0 0 1 0 0 0 0 items on external_primary due to com.android.providers.media
-12-17 07:23:01.720  1672  2140 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 07:23:01.720  1672  2140 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 07:23:01.720  1719  3384 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/أغنية.mp3: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/أغنية.mp3
-12-17 07:23:01.722  1719  3384 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 3ms, 0 inserts 0 updates 0 deletes
-12-17 07:23:01.723   467  4737 D NuPlayerDriver: NuPlayerDriver(0x79c7a9f48f10) created, clientPid(828)
-12-17 07:23:01.724   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
-12-17 07:23:01.724   467  4737 D MediaPlayerService: OMX service is not available
-12-17 07:23:01.733  5350  5376 I TestRunner: finished: anMp3DownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
+12-17 08:10:57.854  5800  5833 I TestRunner: started: anMp3DownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
+12-17 08:10:57.855  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:57.855  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:57.856  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.856  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:57.856  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:57.856  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.856  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:57.856  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:57.856  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:57.857  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:57.857  5800  5833 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 08:10:57.857  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:57.857  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:57.857  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:57.857  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:57.858  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:57.858  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:57.858  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:57.858  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:57.859  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:57.859  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:57.859  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:57.862  5800  5833 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-17 08:10:57.869  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:57.870  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:57.872  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.872  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:57.872  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:57.872  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.872  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:57.872  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:57.873  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:57.873  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:57.873  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:57.874  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:57.874  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:57.874  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:57.874  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:57.875  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:57.875  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:57.875  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:57.875  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:57.875  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:57.876  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:57.879  5912  6323 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 161 [CONTEXT service_id=218 ]
+12-17 08:10:57.889  5912  6319 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 23 uptime_millis: 23 exec_start_elapsed_seconds: 161 [CONTEXT service_id=218 ]
+12-17 08:10:57.892  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:57.893  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:57.893  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.894  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:57.894  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:57.894  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.894  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:57.894  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:57.894  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:57.894  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:57.894  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:57.894  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:57.894  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:57.895  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:57.895  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:57.895  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:57.895  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:57.895  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:57.895  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:57.895  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:57.895  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:57.896  2010  7107 D DownloadManager: [20] Starting
+12-17 08:10:57.899  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:57.900  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:57.900  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.900  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:57.900  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:57.900  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.900  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:57.901  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:57.901  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:57.901  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:57.901  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:57.901  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:57.902  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:57.902  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:57.902  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:57.902  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:57.902  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:57.902  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:57.902  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:57.902  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:57.902  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:57.904   336  7108 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10087 0}
+12-17 08:10:57.905  2010  7107 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10192
+12-17 08:10:57.906  5800  7103 D TrafficStats: tagSocket(100) with statsTag=0xffffffff, statsUid=-1
+12-17 08:10:57.908   336  7111 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
+12-17 08:10:57.909  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:57.909  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:57.909  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.910  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:57.910  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:57.910  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.910  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:57.910  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:57.910  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:57.910  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:57.910  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:57.910  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:57.910  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:57.910  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:57.910  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:57.911  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:57.911  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:57.911  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:57.911  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:57.911  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:57.911  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:57.912  1622  2033 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 08:10:57.916  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:57.916  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:57.916  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.916  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:57.916  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:57.917  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.917  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:57.917  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:57.917  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:57.917  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:57.917  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:57.917  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:57.917  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:57.917  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:57.917  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:57.917  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:57.917  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:57.918  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:57.918  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:57.918  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:57.918  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:57.920  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:57.920  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:57.921  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.921  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:57.921  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:57.921  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.921  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:57.921  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:57.921  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:57.921  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:57.921  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:57.921  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:57.922  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:57.922  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:57.922  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:57.922  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:57.922  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:57.923  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:57.923  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:57.923  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:57.923  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:57.926  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:57.926  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:57.926  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.926  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:57.926  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:57.927  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.927  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:57.927  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:57.927  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:57.927  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:57.927  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:57.927  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:57.927  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:57.927  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:57.928  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:57.928  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:57.928  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:57.928  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:57.928  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:57.928  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:57.928  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:57.932  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:57.933  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:57.934  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.934  5912  6322 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 161 [CONTEXT service_id=218 ]
+12-17 08:10:57.936  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:57.937  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:57.937  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.937  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:57.937  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:57.937  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:57.938  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:57.938  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:57.938  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:57.938  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:57.938  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:57.938  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:57.938  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:57.938  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:57.938  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:57.939  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:57.939  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:57.939  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:57.940  5912  6319 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 15 uptime_millis: 15 exec_start_elapsed_seconds: 161 [CONTEXT service_id=218 ]
+12-17 08:10:57.948  5912  6908 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:57.948  5912  6908 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:57.948  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.948  5912  6908 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:57.948  5912  6908 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:57.948  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.948  5912  6908 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:57.948  5912  6908 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:57.948  5912  6908 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:57.948  5912  6908 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:57.948  5912  6908 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:57.949  5912  6908 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:57.949  5912  6908 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:57.949  5912  6908 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:57.949  5912  6908 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:57.949  5912  6908 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:57.949  5912  6908 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:57.949  5912  6908 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:57.949  5912  6908 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:57.949  5912  6908 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:57.949  5912  6908 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:57.954  5912  6908 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:57.954  5912  6908 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:57.954  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.954  5912  6908 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:57.954  5912  6908 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:57.955  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.955  5912  6908 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:57.955  5912  6908 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:57.955  5912  6908 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:57.955  5912  6908 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:57.955  5912  6908 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:57.956  5912  6908 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:57.956  5912  6908 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:57.956  5912  6908 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:57.956  5912  6908 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:57.956  5912  6908 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:57.956  5912  6908 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:57.956  5912  6908 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:57.957  5912  6908 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:57.957  5912  6908 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:57.957  5912  6908 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:57.971  5912  6908 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:57.971  5912  6908 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:57.972  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.972  5912  6908 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:57.972  5912  6908 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:57.972  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.972  5912  6908 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:57.972  5912  6908 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:57.973  5912  6908 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:57.973  5912  6908 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:57.973  5912  6908 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:57.973  5912  6908 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:57.973  5912  6908 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:57.973  5912  6908 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:57.973  5912  6908 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:57.974  5912  6908 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:57.974  5912  6908 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:57.974  2010  7107 D DownloadManager: [20] Finished with status SUCCESS
+12-17 08:10:57.974  5912  6908 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:57.974  5912  6908 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:57.974  5912  6908 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:57.974  5912  6908 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:57.987  5912  6908 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:57.987  5912  6908 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:57.987  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.987  5912  6908 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:57.988  5912  6908 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:57.988  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:57.988  5912  6908 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:57.988  5912  6908 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:57.988  5912  6908 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:57.988  5912  6908 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:57.988  5912  6908 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:57.988  5912  6908 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:57.988  5912  6908 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:57.988  5912  6908 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:57.988  5912  6908 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:57.988  5912  6908 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:57.988  5912  6908 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:57.988  5912  6908 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:57.989  5912  6908 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:57.989  5912  6908 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:57.989  5912  6908 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:57.997   826   897 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:10:58.018   826   897 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 08:10:58.024  5912  6908 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.027  5912  6908 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.028  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.028  5912  6908 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.028  5912  6908 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.028  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.028  5912  6908 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.028  5912  6908 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.028  5912  6908 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.028  5912  6908 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.028  5912  6908 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.028  5912  6908 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.028  5912  6908 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.029  5912  6908 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.029  5912  6908 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.029  5912  6908 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.029  5912  6908 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.029  5912  6908 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.029  5912  6908 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.029  5912  6908 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.029  5912  6908 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.040  5912  6908 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.040  5912  6908 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.040  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.040  5912  6908 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.040  5912  6908 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.041  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.041  5912  6908 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.041  5912  6908 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.041  5912  6908 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.041  5912  6908 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.041  5912  6908 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.041  5912  6908 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.042  5912  6908 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.042  5912  6908 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.042  5912  6908 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.042  5912  6908 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.042  5912  6908 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.042  5912  6908 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.042  5912  6908 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.042  5912  6908 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.042  5912  6908 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.043  1622  3264 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 08:10:58.045  5912  6908 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.045  5912  6908 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.045  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.045  5912  6908 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.045  5912  6908 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.045  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.045  5912  6908 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.045  5912  6908 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.045  5912  6908 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.045  5912  6908 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.045  5912  6908 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.045  5912  6908 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.045  5912  6908 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.046  5912  6908 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.046  5912  6908 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.046  5912  6908 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.046  5912  6908 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.046  5912  6908 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.046  5912  6908 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.046  5912  6908 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.046  5912  6908 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.050  1622  3264 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.providers.downloads. Reason: owner_package_changed:/storage/emulated/0/Download/أغنية.mp3
+12-17 08:10:58.051  5912  6908 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.051  5912  6908 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.051  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.052  5912  6908 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.052  5912  6908 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.052  5912  6908 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.052  5912  6908 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.052  5912  6908 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.052  5912  6908 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.052  5912  6908 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.052  5912  6908 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.053  5912  6908 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.053  5912  6908 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.053  5912  6908 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.055  5912  6908 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.055  5912  6908 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.055  5912  6908 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.055  5912  6908 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.055  5912  6908 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.055  5912  6908 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.055  5912  6908 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.063  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.063  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.064  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.064  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.064  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.064  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.064  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.064  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.064  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.074  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.074  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.074  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.074  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.074  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.074  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.074  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.074  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.074  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.074  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.074  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.074  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.077  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.077  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.078  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.079  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.079  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.079  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.081   475  2835 W Parcel  : Expecting binder but got null!
+12-17 08:10:58.081  1622  3264 W ModernMediaScanner: Trouble scanning /storage/emulated/0/Download/أغنية.mp3: java.lang.RuntimeException: setDataSource failed: status = 0x80000000
+12-17 08:10:58.093  1591  2019 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 08:10:58.093  1591  2019 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 08:10:58.105  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.105  5912  5986 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 161 [CONTEXT service_id=218 ]
+12-17 08:10:58.106  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.107  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.107  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.107  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.108  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.108  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.109  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.109  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.109  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.109  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.109  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.110  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.110  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.110  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.110  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.110  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.110  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.111  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.111  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.111  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.120  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.120  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.121  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.121  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.121  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.121  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.121  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.121  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.124  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.124  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.124  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.124  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.125  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.125  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.125  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.125  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.125  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.125  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.125  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.125  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.125  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.130  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.130  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.130  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.131  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.131  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.131  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.131  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.131  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.131  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.131  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.131  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.131  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.131  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.131  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.131  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.132  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.132  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.132  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.132  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.132  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.132  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.138  5912  7045 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.138  5912  7045 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.138  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.138  5912  7045 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.138  5912  7045 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.138  5912  7045 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.138  5912  7045 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.138  5912  7045 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.138  5912  7045 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.139  5912  7045 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.139  5912  7045 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.139  5912  7045 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.139  5912  7045 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.139  5912  7045 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.139  5912  7045 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.139  5912  7045 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.139  5912  7045 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.139  5912  7045 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.139  5912  7045 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.139  5912  7045 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.139  5912  7045 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.144  5912  7067 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.144  5912  7067 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.145  5912  7067 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.145  5912  7067 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.145  5912  7067 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.145  5912  7067 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.145  5912  7067 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.145  5912  7067 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.145  5912  7067 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.145  5912  7067 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.145  5912  7067 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.145  5912  7067 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.146  5912  7067 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.146  5912  7067 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.146  5912  7067 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.146  5912  7067 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.146  5912  7067 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.146  5912  7067 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.147  5912  7067 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.147  5912  7067 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.147  5912  7067 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.152  5912  7067 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.153  5912  7067 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.153  5912  7067 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.153  5912  7067 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.153  5912  7067 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.153  5912  7067 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.153  5912  7067 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.153  5912  7067 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.153  5912  7067 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.154  5912  7067 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.154  5912  7067 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.155  5912  7067 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.155  5912  7067 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.155  5912  7067 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.157  5912  7067 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.157  5912  7067 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.158  5912  7067 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.160  5912  7067 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.160  5912  7067 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.160  5912  7067 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.160  5912  7067 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.166  5912  7066 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.167  5912  7066 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.167  5912  7066 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.167  5912  7066 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.167  5912  7066 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.167  5912  7066 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.168  5912  7066 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.168  5912  7066 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.168  5912  7066 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.168  5912  7066 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.168  5912  7066 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.169  5912  7066 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.169  5912  7066 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.169  5912  7066 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.169  5912  7066 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.169  5912  7066 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.169  5912  7066 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.169  5912  7066 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.170  5912  7066 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.170  5912  7066 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.170  5912  7066 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.173  5912  7066 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.173  5912  7066 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.173  5912  7066 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.173  5912  7066 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.173  5912  7066 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.173  5912  7066 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.174  5912  7066 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.174  5912  7066 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.174  5912  7066 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.174  5912  7066 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.174  5912  7066 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.174  5912  7066 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.174  5912  7066 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.175  5912  7066 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.175  5912  7066 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.175  5912  7066 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.175  5912  7066 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.175  5912  7066 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.175  5912  7066 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.175  5912  7066 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.176  5912  7066 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.178  5912  6319 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 89 uptime_millis: 89 exec_start_elapsed_seconds: 161 [CONTEXT service_id=218 ]
+12-17 08:10:58.179  5912  7066 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.179  5912  7066 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.179  5912  7066 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.180  5912  7066 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.180  5912  7066 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.180  5912  7066 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.180  5912  7066 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.180  5912  7066 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.180  5912  7066 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.181  5912  7066 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.181  5912  7066 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.181  5912  7066 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.181  5912  7066 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.181  5912  7066 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.181  5912  7066 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.181  5912  7066 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.181  5912  7066 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.182  5912  7066 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.182  5912  7066 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.182  5912  7066 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.182  5912  7066 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.185  5912  7066 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.185  5912  7066 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.185  5912  7066 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.186  5912  7066 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.186  5912  7066 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.186  5912  7066 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.186  5912  7066 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.186  5912  7066 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.186  5912  7066 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.186  5912  7066 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.186  5912  7066 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.186  5912  7066 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.187  5912  7066 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.187  5912  7066 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.187  5912  7066 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.187  5912  7066 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.187  5912  7066 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.187  5912  7066 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.187  5912  7066 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.187  5912  7066 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.188  5912  7066 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.190  5912  7066 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.190  5912  7066 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.190  5912  7066 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.190  5912  7066 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.190  5912  7066 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.190  5912  7066 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.191  5912  7066 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.191  5912  7066 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.191  5912  7066 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.191  5912  7066 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.192  5912  7066 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.192  5912  7066 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.193  5912  7066 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.193  5912  7066 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.193  5912  7066 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.193  5912  7066 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.193  5912  7066 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.193  5912  7066 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.194  5912  7066 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.194  5912  7066 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.194  5912  7066 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.205  5912  7066 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.206  5912  7066 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.206  5912  7066 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.206  5912  7066 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.207  5912  7066 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.207  5912  7066 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.207  5912  7066 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.207  5912  7066 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.207  5912  7066 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.208  5912  7066 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.208  5912  7066 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.208  5912  7066 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.208  5912  7066 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.208  5912  7066 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.209  5912  7066 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.209  5912  7066 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.209  2010  7112 V DownloadManager: Deleting /storage/emulated/0/Download/أغنية.mp3 via provider delete
+12-17 08:10:58.209  5912  7066 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.209  5912  7066 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.210  5912  7066 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.210  5912  7066 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.210  5912  7066 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.212  5912  7066 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 08:10:58.213  5912  7066 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 08:10:58.213  5912  7066 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.213  5912  7066 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 08:10:58.213  5912  7066 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 08:10:58.214  5912  7066 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 08:10:58.214  5912  7066 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 08:10:58.214  5912  7066 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 08:10:58.214  5912  7066 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 08:10:58.214  5912  7066 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 08:10:58.214  1622  2067 I MediaProvider: Deleted 0 0 1 0 0 0 0 items on external_primary due to com.android.providers.downloads
+12-17 08:10:58.214  5912  7066 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 08:10:58.215  5912  7066 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 08:10:58.215  5912  7066 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 08:10:58.215  5912  7066 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 08:10:58.215  5912  7066 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 08:10:58.215  5912  7066 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 08:10:58.216  1622  3264 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/أغنية.mp3: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/أغنية.mp3
+12-17 08:10:58.217  5912  7066 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 08:10:58.217  5912  7066 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 08:10:58.218  1622  3264 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-17 08:10:58.218  5912  7066 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 08:10:58.218  5912  7066 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 08:10:58.218  5912  7066 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 08:10:58.223  5800  5833 I TestRunner: finished: anMp3DownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
