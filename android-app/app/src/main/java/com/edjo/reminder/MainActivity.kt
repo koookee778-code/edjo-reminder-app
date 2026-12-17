@@ -40,6 +40,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -162,66 +163,82 @@ class MainActivity : ComponentActivity() {
                     mutableStateOf(Prefs.pinSuggestionPending(this@MainActivity) && !Prefs.hasPin(this@MainActivity))
                 }
 
-                ProGlassBackdrop(preset) {
-                    if (!gatePassed) {
-                        PermissionsGateScreen(
-                            preset = preset,
-                            refreshTick = tick,
-                            onGrantNotifications = {
-                                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-                                    requestPermissions.launch(arrayOf(Manifest.permission.POST_NOTIFICATIONS))
-                                }
-                            },
-                            onGrantMic = {
-                                requestPermissions.launch(arrayOf(Manifest.permission.RECORD_AUDIO))
-                            },
-                            onGrantOverlay = { openOverlaySettings() },
-                            onGrantExactAlarm = { openExactAlarmSettings() },
-                            onGrantBattery = { openBatteryOptimization() },
-                            onContinue = {
-                                Prefs.setPermissionsGatePassed(this@MainActivity, true)
-                                gatePassed = true
-                            }
-                        )
-                    } else if (!paired) {
-                        PairingScreen(
-                            preset = preset,
-                            initialToken = deepToken,
-                            initialUrl = deepUrl.ifBlank { Prefs.serverUrl(this@MainActivity) },
-                            initialCode = deepCode,
-                            onPaired = {
-                                paired = true
-                                startForegroundStream()
-                            }
-                        )
-                    } else {
-                        if (suggestPin) {
-                            PinSetupDialog(
-                                onDismiss = {
-                                    suggestPin = false
-                                    Prefs.setPinSuggestionPending(this@MainActivity, false)
-                                },
-                                onSaved = {
-                                    suggestPin = false
-                                    Prefs.setPinSuggestionPending(this@MainActivity, false)
-                                },
-                                title = "تحمي تأكيد الدفع برمز؟",
-                                intro = "أكدت دفع من غير رمز. تحب تضيف رمز PIN (4-8 أرقام) يتطلب منك قبل أي تأكيد دفع؟"
-                            )
+                // The splash: the identity's eyes while the app really starts. It leaves once the
+                // animation has played and the content has drawn, whichever is later.
+                val splashFreezeMs = intent.getIntExtra("splash_freeze_ms", -1).let { if (it >= 0) it else null }
+                var splashDone by remember { mutableStateOf(splashFreezeMs != null) }
+                var contentReady by remember { mutableStateOf(false) }
+                Box(Modifier.fillMaxSize()) {
+                    Box(
+                        Modifier.fillMaxSize().onGloballyPositioned {
+                            if (it.size.width > 0 && it.size.height > 0) contentReady = true
                         }
-                        MainDashboard(
-                            preset = preset,
-                            onThemeChanged = { id ->
-                                Prefs.setThemeId(this@MainActivity, id)
-                                themeId = id
-                            },
-                            onOpenPermissions = { gatePassed = false },
-                            onUnpair = {
-                                Prefs.clearPairing(this@MainActivity)
-                                stopService(Intent(this@MainActivity, EdjoStreamService::class.java))
-                                paired = false
+                    ) {
+                        ProGlassBackdrop(preset) {
+                            if (!gatePassed) {
+                                PermissionsGateScreen(
+                                    preset = preset,
+                                    refreshTick = tick,
+                                    onGrantNotifications = {
+                                        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                                            requestPermissions.launch(arrayOf(Manifest.permission.POST_NOTIFICATIONS))
+                                        }
+                                    },
+                                    onGrantMic = {
+                                        requestPermissions.launch(arrayOf(Manifest.permission.RECORD_AUDIO))
+                                    },
+                                    onGrantOverlay = { openOverlaySettings() },
+                                    onGrantExactAlarm = { openExactAlarmSettings() },
+                                    onGrantBattery = { openBatteryOptimization() },
+                                    onContinue = {
+                                        Prefs.setPermissionsGatePassed(this@MainActivity, true)
+                                        gatePassed = true
+                                    }
+                                )
+                            } else if (!paired) {
+                                PairingScreen(
+                                    preset = preset,
+                                    initialToken = deepToken,
+                                    initialUrl = deepUrl.ifBlank { Prefs.serverUrl(this@MainActivity) },
+                                    initialCode = deepCode,
+                                    onPaired = {
+                                        paired = true
+                                        startForegroundStream()
+                                    }
+                                )
+                            } else {
+                                if (suggestPin) {
+                                    PinSetupDialog(
+                                        onDismiss = {
+                                            suggestPin = false
+                                            Prefs.setPinSuggestionPending(this@MainActivity, false)
+                                        },
+                                        onSaved = {
+                                            suggestPin = false
+                                            Prefs.setPinSuggestionPending(this@MainActivity, false)
+                                        },
+                                        title = "تحمي تأكيد الدفع برمز؟",
+                                        intro = "أكدت دفع من غير رمز. تحب تضيف رمز PIN (4-8 أرقام) يتطلب منك قبل أي تأكيد دفع؟"
+                                    )
+                                }
+                                MainDashboard(
+                                    preset = preset,
+                                    onThemeChanged = { id ->
+                                        Prefs.setThemeId(this@MainActivity, id)
+                                        themeId = id
+                                    },
+                                    onOpenPermissions = { gatePassed = false },
+                                    onUnpair = {
+                                        Prefs.clearPairing(this@MainActivity)
+                                        stopService(Intent(this@MainActivity, EdjoStreamService::class.java))
+                                        paired = false
+                                    }
+                                )
                             }
-                        )
+                        }
+                    }
+                    if (splashFreezeMs != null || !splashDone || !contentReady) {
+                        EdjoSplash(freezeAtMs = splashFreezeMs, onDone = { splashDone = true })
                     }
                 }
             }

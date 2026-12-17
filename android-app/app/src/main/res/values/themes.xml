@@ -2,5 +2,7 @@
     <style name="Theme.EdjoReminder" parent="android:Theme.Material.NoActionBar">
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
+        <!-- the first frame is black, so nothing white flashes before the splash -->
+        <item name="android:windowBackground">#FF000000</item>
     </style>
 </resources>
