@@ -130,7 +130,11 @@ class SplashFramesTest {
     fun theEyesArriveAndSettle() = launch(EdjoSplashTiming.SETTLE_END)
 
     @Test
-    fun theEyesBlink() = launch((EdjoSplashTiming.BLINK_START + EdjoSplashTiming.BLINK_END) / 2)
+    fun theEyesBlink() = launch(
+        // the moment the eyes are actually shut, not halfway through the blink
+        EdjoSplashTiming.BLINK_START +
+            ((EdjoSplashTiming.BLINK_END - EdjoSplashTiming.BLINK_START) * 0.4f).toInt()
+    )
 
     @Test
     fun theEyesShakeWithJoy() = launch(EdjoSplashTiming.HAPPY_END - 30)
