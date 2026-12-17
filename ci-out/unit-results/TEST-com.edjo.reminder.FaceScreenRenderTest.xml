@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.FaceScreenRenderTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:56:08" hostname="runnervm5g69j" time="0.207">
+<testsuite name="com.edjo.reminder.FaceScreenRenderTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-17T07:17:09" hostname="runnervm5g69j" time="0.268">
   <properties/>
-  <testcase name="drawTheContentStates" classname="com.edjo.reminder.FaceScreenRenderTest" time="0.08"/>
-  <testcase name="drawTheScreenStates" classname="com.edjo.reminder.FaceScreenRenderTest" time="0.127"/>
+  <testcase name="drawTheContentStates" classname="com.edjo.reminder.FaceScreenRenderTest" time="0.095"/>
+  <testcase name="drawTheScreenStates" classname="com.edjo.reminder.FaceScreenRenderTest" time="0.173"/>
   <system-out><![CDATA[wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-content-card.png
 wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-content-picture.png
 wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/face-idle.png

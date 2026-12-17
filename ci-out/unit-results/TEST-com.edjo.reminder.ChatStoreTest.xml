@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.ChatStoreTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:53:45" hostname="runnervm5g69j" time="0.188">
+<testsuite name="com.edjo.reminder.ChatStoreTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-17T07:14:55" hostname="runnervm5g69j" time="0.259">
   <properties/>
-  <testcase name="theChatIsFetchedWithBothChannelsInOneList" classname="com.edjo.reminder.ChatStoreTest" time="0.074"/>
-  <testcase name="syncWithoutPairingSaysSoInsteadOfPretending" classname="com.edjo.reminder.ChatStoreTest" time="0.028"/>
-  <testcase name="mergeKeepsOneCopyPerMessageInTimeOrder" classname="com.edjo.reminder.ChatStoreTest" time="0.024"/>
-  <testcase name="aMissingChatEndpointLeavesTheCacheAlone" classname="com.edjo.reminder.ChatStoreTest" time="0.022"/>
-  <testcase name="aTypedMessageShowsImmediatelyEvenBeforeItIsSent" classname="com.edjo.reminder.ChatStoreTest" time="0.019"/>
-  <testcase name="sendingPostsTheTextAndTakesBackTheServersMessage" classname="com.edjo.reminder.ChatStoreTest" time="0.019"/>
+  <testcase name="theChatIsFetchedWithBothChannelsInOneList" classname="com.edjo.reminder.ChatStoreTest" time="0.097"/>
+  <testcase name="syncWithoutPairingSaysSoInsteadOfPretending" classname="com.edjo.reminder.ChatStoreTest" time="0.04"/>
+  <testcase name="mergeKeepsOneCopyPerMessageInTimeOrder" classname="com.edjo.reminder.ChatStoreTest" time="0.022"/>
+  <testcase name="aMissingChatEndpointLeavesTheCacheAlone" classname="com.edjo.reminder.ChatStoreTest" time="0.037"/>
+  <testcase name="aTypedMessageShowsImmediatelyEvenBeforeItIsSent" classname="com.edjo.reminder.ChatStoreTest" time="0.031"/>
+  <testcase name="sendingPostsTheTextAndTakesBackTheServersMessage" classname="com.edjo.reminder.ChatStoreTest" time="0.031"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
