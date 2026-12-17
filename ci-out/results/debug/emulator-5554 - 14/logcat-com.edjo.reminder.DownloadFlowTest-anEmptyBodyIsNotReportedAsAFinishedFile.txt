@@ -1,923 +1,104 @@
-12-17 04:28:17.447  5303  5356 I TestRunner: started: anEmptyBodyIsNotReportedAsAFinishedFile(com.edjo.reminder.DownloadFlowTest)
-12-17 04:28:17.451  5303  5356 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 04:28:17.458  1773  6556 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/262d6f61914ff6e28557d9adfcb3632975ddf9d2
-12-17 04:28:17.458  1773  6556 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/262d6f61914ff6e28557d9adfcb3632975ddf9d2)
-12-17 04:28:17.459  5604  6307 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 04:28:17.473  5303  5356 D TrafficStats: tagSocket(106) with statsTag=0xffffffff, statsUid=-1
-12-17 04:28:17.506  5604  6307 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 04:28:17.507  1773  6556 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797481594081
-12-17 04:28:17.513   473  3456 D NuPlayerDriver: NuPlayerDriver(0x7b4364d21310) created, clientPid(838)
-12-17 04:28:17.516   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
-12-17 04:28:17.517   473  3456 D MediaPlayerService: OMX service is not available
-12-17 04:28:17.526   334  6647 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
-12-17 04:28:17.531  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.biometrics.combination.BiometricFingerprintStatusPreferenceController
-12-17 04:28:17.536  6508  6554 I ActiveUnlockStatusUtils: authority not set
-12-17 04:28:17.536  6508  6554 I ActiveUnlockStatusUtils: authority not set
-12-17 04:28:17.536  6508  6554 I ActiveUnlockStatusUtils: authority not set
-12-17 04:28:17.536  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.biometrics.combination.BiometricSettingsKeyguardPreferenceController
-12-17 04:28:17.536  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.biometrics.combination.BiometricSettingsAppPreferenceController
-12-17 04:28:17.538  6508  6554 I ActiveUnlockStatusUtils: authority not set
-12-17 04:28:17.544  5604  6307 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:17.545  5604  6307 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 04:28:17.546  5604  6307 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 04:28:17.547  5604  6307 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:17.547  5604  6307 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 04:28:17.549  5604  6307 I NamespaceManager: Package rkpd name not found! Using module version.
-12-17 04:28:17.550  5604  6307 I NamespaceManager: Package android.companion name not found! Using module version.
-12-17 04:28:17.553  5604  6307 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
-12-17 04:28:17.557  5604  6307 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
-12-17 04:28:17.561  5604  6307 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
-12-17 04:28:17.562  5604  6307 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
-12-17 04:28:17.565  5604  6307 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
-12-17 04:28:17.572  6508  6554 I ActiveUnlockStatusUtils: authority not set
-12-17 04:28:17.604  5604  6307 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
-12-17 04:28:17.606  5604  6307 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
-12-17 04:28:17.610  6508  6554 I ActiveUnlockStatusUtils: authority not set
-12-17 04:28:17.621  5604  6307 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
-12-17 04:28:17.624  5604  6307 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
-12-17 04:28:17.626  5604  6307 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
-12-17 04:28:17.630  5604  6307 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
-12-17 04:28:17.631  5604  6307 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
-12-17 04:28:17.632  5604  6307 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.auth_cryptauth [CONTEXT service_id=204 ]
-12-17 04:28:17.632  5604  6307 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.auth_cryptauth
-12-17 04:28:17.632  5604  6307 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 04:28:17.632  5604  6307 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:17.632  5604  6307 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
-12-17 04:28:17.632  5604  6307 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:17.632  5604  6307 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:17.632  5604  6307 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 04:28:17.632  5604  6307 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
-12-17 04:28:17.632  5604  6307 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:17.632  5604  6307 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 04:28:17.632  5604  6307 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 04:28:17.632  5604  6307 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 04:28:17.647  1650  1953 W MediaProvider: Failed to update quota for uri: content://media/external_primary/file/1000000023
-12-17 04:28:17.647  1650  1953 W MediaProvider: java.io.FileNotFoundException: No item at content://media/external_primary/file/1000000023
-12-17 04:28:17.647  1650  1953 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForSingleItem(MediaProvider.java:8574)
-12-17 04:28:17.647  1650  1953 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForDataFile(MediaProvider.java:8514)
-12-17 04:28:17.647  1650  1953 W MediaProvider: 	at com.android.providers.media.MediaProvider.queryForDataFile(MediaProvider.java:8506)
-12-17 04:28:17.647  1650  1953 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:844)
-12-17 04:28:17.647  1650  1953 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(MediaProvider.java:0)
-12-17 04:28:17.647  1650  1953 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.lambda$onInsert$0(MediaProvider.java:916)
-12-17 04:28:17.647  1650  1953 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.$r8$lambda$fpXVCCb4tNgN0rBFXazZWCUznbc(MediaProvider.java:0)
-12-17 04:28:17.647  1650  1953 W MediaProvider: 	at com.android.providers.media.MediaProvider$5$$ExternalSyntheticLambda1.run(R8$$SyntheticClass:0)
-12-17 04:28:17.647  1650  1953 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:958)
-12-17 04:28:17.647  1650  1953 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
-12-17 04:28:17.647  1650  1953 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:205)
-12-17 04:28:17.647  1650  1953 W MediaProvider: 	at android.os.Looper.loop(Looper.java:294)
-12-17 04:28:17.647  1650  1953 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
-12-17 04:28:17.649  6508  6554 I ActiveUnlockStatusUtils: authority not set
-12-17 04:28:17.650  6508  6554 I ActiveUnlockStatusUtils: authority not set
-12-17 04:28:17.651  6508  6554 I ActiveUnlockStatusUtils: authority not set
-12-17 04:28:17.652  5782  5833 I ChimeraConfigurator: Starting update, reason: 1 urgentFeatures:
-12-17 04:28:17.680  6508  6554 I ActiveUnlockStatusUtils: authority not set
-12-17 04:28:17.695  6508  6554 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
-12-17 04:28:17.695  6508  6554 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
-12-17 04:28:17.696  6508  6554 V SettingsSearchProvider: com.android.settings.gestures.AssistGestureSettings$1@9a3fdb6 tried to add an empty non-indexable key
-12-17 04:28:17.700  6508  6554 V SettingsSearchProvider: com.android.settings.wifi.WifiSettings$4@7eaa224 tried to add an empty non-indexable key
-12-17 04:28:17.701  6508  6554 D PrefControllerMixin: shouldHidePreference():false
-12-17 04:28:17.701  6508  6554 V WifiManager: registerSoftApCallback: callback=com.android.settings.wifi.tether.WifiTetherSecurityPreferenceController@b6a3f42, executor=android.os.HandlerExecutor@ae59f95
-12-17 04:28:17.703  6508  6522 V WifiManager: SoftApCallbackProxy on mode 1, send InfoChanged, newInfo: SoftApInfo{bandwidth= 0, frequency= 0, wifiStandard= 0, mApInstanceIdentifier= null, mIdleShutdownTimeoutMillis= 0}
-12-17 04:28:17.703  6508  6522 V WifiManager: SoftApCallbackProxy on mode 1, send InfoChanged, changedInfoList: []
-12-17 04:28:17.703  6508  6522 V WifiManager: SoftApCallbackProxy on mode 1, send onConnectedClientsChanged(clients): []
-12-17 04:28:17.703  6508  6508 I wifi_tether_security: WPA3 SAE is not supported on this device
-12-17 04:28:17.703  6508  6508 V WifiManager: unregisterSoftApCallback: callback=com.android.settings.wifi.tether.WifiTetherSecurityPreferenceController@b6a3f42
-12-17 04:28:17.706  6508  6554 D WifiTetherMaximizeCompatibilityPref: mShouldHidePreference:false
-12-17 04:28:17.711  6508  6554 D WifiTetherMaximizeCompatibilityPref: getBand:1
-12-17 04:28:17.713  6508  6554 V SettingsSearchProvider: com.android.settings.notification.SoundWorkSettings$1@841bc90 tried to add an empty non-indexable key
-12-17 04:28:17.713  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.LocationInjectedServicesPreferenceController
-12-17 04:28:17.714  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.LocationServicesWifiScanningPreferenceController
-12-17 04:28:17.714  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.LocationServicesBluetoothScanningPreferenceController
-12-17 04:28:17.714  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController
-12-17 04:28:17.714  6508  6554 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController
-12-17 04:28:17.714  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.fuelgauge.batteryusage.BatteryUsageBreakdownController
-12-17 04:28:17.714  6508  6554 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.fuelgauge.batteryusage.BatteryUsageBreakdownController
-12-17 04:28:17.714  6508  6554 W PrefCtrlListHelper: screen_on_time_category already has a controller
-12-17 04:28:17.747  2153  6648 D DownloadManager: [19] Starting
-12-17 04:28:17.753  6508  6554 V SettingsSearchProvider: com.android.settings.development.featureflags.FeatureFlagsDashboard$1@8ed0545 tried to add an empty non-indexable key
-12-17 04:28:17.754  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.SystemNavigationPreferenceController
-12-17 04:28:17.754  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.OneHandedEnablePreferenceController
-12-17 04:28:17.754  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.PowerButtonEndsCallPreferenceController
-12-17 04:28:17.754  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.LockScreenRotationPreferenceController
-12-17 04:28:17.754  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DeviceStateAutoRotateOverviewController
-12-17 04:28:17.755  6508  6554 W SettingsPrefController: Skipping updateNonIndexableKeys, key already in list. com.android.settings.gestures.OneHandedEnablePreferenceController@1e8c1cb
-12-17 04:28:17.756  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.vrlistener.VrListenerScreenPreferenceController
-12-17 04:28:17.756  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.PrimaryMonoPreferenceController
-12-17 04:28:17.758  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesController
-12-17 04:28:17.758  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.enterprise.ManageDeviceAdminPreferenceController
-12-17 04:28:17.758  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
-12-17 04:28:17.758  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.SystemAlertWindowPreferenceController
-12-17 04:28:17.758  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.zenaccess.ZenAccessController
-12-17 04:28:17.758  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.notificationaccess.NotificationAccessController
-12-17 04:28:17.758  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.spa.app.specialaccess.UseFullScreenIntentPreferenceController
-12-17 04:28:17.759  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.pictureinpicture.PictureInPictureController
-12-17 04:28:17.759  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.premiumsms.PremiumSmsController
-12-17 04:28:17.759  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.DataSaverController
-12-17 04:28:17.759  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.vrlistener.EnabledVrListenersController
-12-17 04:28:17.759  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.MoreSpecialAccessPreferenceController
-12-17 04:28:17.761  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.nfc.NfcTagAppsPreferenceController
-12-17 04:28:17.763  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.DoubleTwistPreferenceController
-12-17 04:28:17.763  6508  6554 W libc    : Access denied finding property "ro.vendor.aware_available"
-12-17 04:28:17.763  6508  6554 V SettingsSearchProvider: com.google.android.settings.aware.SilenceGestureSettings$1@e2d9f43 tried to add an empty non-indexable key
-12-17 04:28:17.786  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.credentials.CredentialManagerPreferenceController
-12-17 04:28:17.786  6508  6554 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.applications.credentials.CredentialManagerPreferenceController
-12-17 04:28:17.790  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AutoBrightnessDetailPreferenceController
-12-17 04:28:17.790  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.regionalpreferences.FirstDayOfWeekItemCategoryController
-12-17 04:28:17.790  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.UserDictionaryListPreferenceController
-12-17 04:28:17.790  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.SpatialAudioPreferenceController
-12-17 04:28:17.790  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.SpatialAudioWiredHeadphonesController
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: No service published for: ethernet
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:166)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$139.createService(SystemServiceRegistry.java:1872)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:1971)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1645)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2212)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:934)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at android.content.Context.getSystemService(Context.java:4420)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at com.android.settings.network.tether.TetherSettings$2.getNonIndexableKeys(TetherSettings.java:662)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getNonIndexableKeysFromProvider(SettingsSearchIndexablesProvider.java:284)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryNonIndexableKeys(SettingsSearchIndexablesProvider.java:157)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:127)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
-12-17 04:28:17.803  6508  6554 E SystemServiceRegistry: 	at android.os.Binder.execTransact(Binder.java:1275)
-12-17 04:28:17.808  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AutoBrightnessPreferenceController
-12-17 04:28:17.809  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.screenlock.LockScreenPreferenceController
-12-17 04:28:17.809  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ScreenTimeoutPreferenceController
-12-17 04:28:17.809  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DarkUIPreferenceController
-12-17 04:28:17.809  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ScreenSaverPreferenceController
-12-17 04:28:17.809  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.TextReadingFragmentForDisplaySettingsController
-12-17 04:28:17.809  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.SystemNavigationPreferenceController
-12-17 04:28:17.809  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DisplayWhiteBalancePreferenceController
-12-17 04:28:17.809  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.NightDisplayPreferenceController
-12-17 04:28:17.810  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ColorModePreferenceController
-12-17 04:28:17.811  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotatePreferenceController
-12-17 04:28:17.811  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DeviceStateAutoRotateOverviewController
-12-17 04:28:17.811  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ScreenResolutionController
-12-17 04:28:17.811  6508  6554 E ScreenResolutionController: No support
-12-17 04:28:17.811  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.PeakRefreshRatePreferenceController
-12-17 04:28:17.811  6508  6554 D RefreshRatePrefCtr: DEFAULT_REFRESH_RATE : 60.0 mPeakRefreshRate : 60.0
-12-17 04:28:17.812  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.touch.TouchSensitivityPreferenceController
-12-17 04:28:17.897  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.reversecharging.ReverseChargingSwitchPreferenceController
-12-17 04:28:17.899  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.reversecharging.ReverseChargingTopIntroController
-12-17 04:28:17.899  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.reversecharging.ReverseChargingSeekBarController
-12-17 04:28:17.899  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.reversecharging.ReverseChargingAutoTurnOnSwitchPreferenceController
-12-17 04:28:17.899  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.development.DevelopmentMemtagPreferenceController
-12-17 04:28:17.900  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
-12-17 04:28:17.900  6508  6554 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
-12-17 04:28:17.902  6508  6554 V SettingsSearchProvider: com.android.settings.search.BaseSearchIndexProvider@16a8a25 tried to add an empty non-indexable key
-12-17 04:28:17.903  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.sound.MediaControlsPreferenceController
-12-17 04:28:17.903  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.sound.MediaControlsLockScreenPreferenceController
-12-17 04:28:17.903  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.sound.MediaControlsRecommendationController
-12-17 04:28:17.904  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.batterysaver.BatterySaverSchedulePreferenceController
-12-17 04:28:17.904  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.fuelgauge.batterysaver.BatterySaverStickyPreferenceController
-12-17 04:28:17.904  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.batterysaver.BatterySaverReminderPreferenceController
-12-17 04:28:17.905  6508  6554 V SettingsSearchProvider: com.android.settings.connecteddevice.NfcAndPaymentFragment$1@32ce9c6 tried to add an empty non-indexable key
-12-17 04:28:17.907  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AutoRotateSwitchBarController
-12-17 04:28:17.907  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AutoRotatePreferenceController
-12-17 04:28:17.907  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotatePermissionController
-12-17 04:28:17.908  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotateCameraStateController
-12-17 04:28:17.908  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotateBatterySaverController
-12-17 04:28:17.908  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotateController
-12-17 04:28:17.913  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.DoubleTapPowerPreferenceController
-12-17 04:28:17.914  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
-12-17 04:28:17.914  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
-12-17 04:28:17.914  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
-12-17 04:28:17.914  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:187)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.PreferenceControllerListHelper.getPreferenceControllersFromXml(PreferenceControllerListHelper.java:83)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getPreferenceControllers(BaseSearchIndexProvider.java:149)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.BaseSearchIndexProvider.getNonIndexableKeys(BaseSearchIndexProvider.java:114)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getNonIndexableKeysFromProvider(SettingsSearchIndexablesProvider.java:284)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryNonIndexableKeys(SettingsSearchIndexablesProvider.java:157)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:127)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1596)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
-12-17 04:28:17.915  6508  6554 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
-12-17 04:28:17.915  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.pictureinpicture.PictureInPictureScreenPreferenceController
-12-17 04:28:17.915  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.RecentLocationAccessSeeAllPreferenceController
-12-17 04:28:17.915  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.MemtagPreferenceController
-12-17 04:28:17.916  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.MemtagFooterPreferenceController
-12-17 04:28:17.916  6508  6554 W SettingsPrefController: Skipping updateNonIndexableKeys, key already in list. com.android.settings.security.MemtagFooterPreferenceController@d62464c
-12-17 04:28:17.916  6508  6554 V SettingsSearchProvider: com.android.settings.search.BaseSearchIndexProvider@f0b4695 tried to add an empty non-indexable key
-12-17 04:28:17.916  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.deviceadmin.DeviceAdminListPreferenceController
-12-17 04:28:17.923  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AvailableHearingDevicePreferenceController
-12-17 04:28:17.923  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.AddDevicePreferenceController
-12-17 04:28:17.923  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.SavedHearingDevicePreferenceController
-12-17 04:28:17.923  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.HearingAidAudioRoutingPreferenceController
-12-17 04:28:17.923  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.HearingAidCompatibilityPreferenceController
-12-17 04:28:17.923  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.HearingDeviceFooterPreferenceController
-12-17 04:28:17.932  1642  2013 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:28:17.932  1642  2013 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:28:17.942  5782  5869 W PrereqChecker: No rear-facing camera detected.
-12-17 04:28:17.944  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.MagnificationModePreferenceController
-12-17 04:28:17.949  6508  6554 V SettingsSearchProvider: com.android.settings.backup.PrivacySettings$1@1f6677 tried to add an empty non-indexable key
-12-17 04:28:17.949  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.CredentialManagementAppHeaderController
-12-17 04:28:17.949  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.CredentialManagementAppButtonsController
-12-17 04:28:17.949  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.CredentialManagementAppPolicyController
-12-17 04:28:17.949  6508  6554 W libc    : Access denied finding property "ro.vendor.aware_available"
-12-17 04:28:17.949  6508  6554 V SettingsSearchProvider: com.google.android.settings.aware.SkipGestureSettings$1@491fe02 tried to add an empty non-indexable key
-12-17 04:28:17.951  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.storage.StorageSelectionPreferenceController
-12-17 04:28:17.951  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.storage.StorageUsageProgressBarPreferenceController
-12-17 04:28:17.951  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.storage.AutomaticStorageManagementSwitchPreferenceController
-12-17 04:28:17.951  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.storage.ManageStoragePreferenceController
-12-17 04:28:17.951  6508  6554 W SettingsPrefController: Skipping updateNonIndexableKeys, key already in list. com.android.settings.deviceinfo.storage.StorageSelectionPreferenceController@7ce7950
-12-17 04:28:17.951  6508  6554 W SettingsPrefController: Skipping updateNonIndexableKeys, key already in list. com.android.settings.deviceinfo.storage.StorageUsageProgressBarPreferenceController@fc03749
-12-17 04:28:17.951  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.slices.SlicePreferenceController
-12-17 04:28:17.951  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.AddDevicePreferenceController
-12-17 04:28:17.952  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.PreviouslyConnectedDevicePreferenceController
-12-17 04:28:17.952  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.AdvancedConnectedDeviceController
-12-17 04:28:17.952  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.DiscoverableFooterPreferenceController
-12-17 04:28:17.952  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.dream.DreamMainSwitchPreferenceController
-12-17 04:28:17.952  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.dream.DreamComplicationPreferenceController
-12-17 04:28:17.954  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.dream.DreamHomeControlsPreferenceController
-12-17 04:28:17.955  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesController
-12-17 04:28:17.955  6508  6554 W PrefCtrlListHelper: Controller requires key but it's not defined in xml: com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesController
-12-17 04:28:17.983   473  6649 D GenericSource: FileSource remote
-12-17 04:28:18.026  5782  5869 I OcrModelUpStIntentOp: Downloading text recognizer
-12-17 04:28:18.035   517   528 I system_server: Background young concurrent copying GC freed 592179(20MB) AllocSpace objects, 22(424KB) LOS objects, 39% free, 29MB/49MB, paused 58us,47us total 348.043ms
-12-17 04:28:18.037   517   529 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
-12-17 04:28:18.037   517   529 I BpBinder: onLastStrongRef automatically unlinking death recipients:
-12-17 04:28:18.037   517   529 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
-12-17 04:28:18.038   517   529 I BpBinder: onLastStrongRef automatically unlinking death recipients:
-12-17 04:28:18.046  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.users.MultiUserTopIntroPreferenceController
-12-17 04:28:18.084  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.users.TimeoutToDockUserPreferenceController
-12-17 04:28:18.084  6508  6554 V SettingsSearchProvider: com.android.settings.language.LanguageAndInputSettings$1@600db67 tried to add an empty non-indexable key
-12-17 04:28:18.086  6508  6554 D SlotSimStatus: Number of active SIM: 1
-12-17 04:28:18.086  6508  6554 W BaseSearchIndex: Error initial controller
-12-17 04:28:18.086  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.DeviceNamePreferenceController
-12-17 04:28:18.086  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.BrandedAccountPreferenceController
-12-17 04:28:18.086  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.PhoneNumberPreferenceController
-12-17 04:28:18.086  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.warranty.WarrantyPreferenceController
-12-17 04:28:18.086  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.simstatus.SimStatusPreferenceController
-12-17 04:28:18.086  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
-12-17 04:28:18.086  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.imei.ImeiInfoPreferenceController
-12-17 04:28:18.086  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionPreferenceController
-12-17 04:28:18.087  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.BuildNumberPreferenceController
-12-17 04:28:18.087  6508  6554 V SettingsSearchProvider: com.android.settings.display.ColorModePreferenceFragment$3@809ebb2 tried to add an empty non-indexable key
-12-17 04:28:18.089  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.CaptioningTogglePreferenceController
-12-17 04:28:18.090  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.CaptioningAppearancePreferenceController
-12-17 04:28:18.090  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.CaptioningFooterPreferenceController
-12-17 04:28:18.091  6508  6554 V SettingsSearchProvider: com.android.settings.accessibility.ToggleReduceBrightColorsPreferenceFragment$1@5d6daac tried to add an empty non-indexable key
-12-17 04:28:18.091  6508  6554 V SettingsSearchProvider: com.android.settings.security.ScreenPinningSettings$2@15f3f0a tried to add an empty non-indexable key
-12-17 04:28:18.097  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.ToggleAutoclickPreferenceController
-12-17 04:28:18.097  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.ToggleAutoclickPreferenceController
-12-17 04:28:18.097  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.ToggleAutoclickPreferenceController
-12-17 04:28:18.097  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.ToggleAutoclickPreferenceController
-12-17 04:28:18.097  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.ToggleAutoclickPreferenceController
-12-17 04:28:18.098  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.ToggleAutoclickCustomSeekbarController
-12-17 04:28:18.099  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.ToggleAutoclickFooterPreferenceController
-12-17 04:28:18.099  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.bluetooth.BluetoothDeviceRenamePreferenceController
-12-17 04:28:18.100  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.AddDevicePreferenceController
-12-17 04:28:18.111   517   529 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
-12-17 04:28:18.111   517   529 I BpBinder: onLastStrongRef automatically unlinking death recipients:
-12-17 04:28:18.111   517   529 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
-12-17 04:28:18.111   517   529 I BpBinder: onLastStrongRef automatically unlinking death recipients:
-12-17 04:28:18.119  5604  6299 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 04:28:18.119  5604  6299 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 04:28:18.119  5604  6299 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:18.120  5604  6299 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 04:28:18.120  5604  6299 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 04:28:18.120  5604  6299 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:18.121  5604  6299 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 04:28:18.121  5604  6299 I NamespaceManager: Package rkpd name not found! Using module version.
-12-17 04:28:18.121  5604  6299 I NamespaceManager: Package android.companion name not found! Using module version.
-12-17 04:28:18.122  5604  6299 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
-12-17 04:28:18.122  5604  6299 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
-12-17 04:28:18.122  5604  6299 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
-12-17 04:28:18.123  5604  6299 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
-12-17 04:28:18.123  5604  6299 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
-12-17 04:28:18.124  5604  6299 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
-12-17 04:28:18.124  5604  6299 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
-12-17 04:28:18.124  5604  6299 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
-12-17 04:28:18.125  5604  6299 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
-12-17 04:28:18.129  5604  6299 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
-12-17 04:28:18.129  5604  6299 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
-12-17 04:28:18.129  5604  6299 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
-12-17 04:28:18.130  5604  6299 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.kidssettings#com.google.android.gms [CONTEXT service_id=204 ]
-12-17 04:28:18.130  5604  6299 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.kidssettings#com.google.android.gms
-12-17 04:28:18.130  5604  6299 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 04:28:18.130  5604  6299 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:18.130  5604  6299 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
-12-17 04:28:18.130  5604  6299 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:18.130  5604  6299 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:18.130  5604  6299 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 04:28:18.130  5604  6299 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
-12-17 04:28:18.130  5604  6299 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:18.130  5604  6299 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 04:28:18.130  5604  6299 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 04:28:18.130  5604  6299 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 04:28:18.136  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.adaptivecharging.AdaptiveChargingMainSwitchPreferenceController
-12-17 04:28:18.136  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.adaptivecharging.AdaptiveChargingFooterPreferenceController
-12-17 04:28:18.137  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.RecentLocationAccessPreferenceController
-12-17 04:28:18.137  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.RecentLocationAccessSeeAllButtonPreferenceController
-12-17 04:28:18.137  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.LocationForWorkPreferenceController
-12-17 04:28:18.138  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.AppLocationPermissionPreferenceController
-12-17 04:28:18.138  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.LocationServicesPreferenceController
-12-17 04:28:18.138  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.LocationSettingsFooterPreferenceController
-12-17 04:28:18.139  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.BluetoothWiFiResetPreferenceController
-12-17 04:28:18.139  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.EraseEuiccDataController
-12-17 04:28:18.139  5604  6294 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 04:28:18.140  5604  6294 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 04:28:18.140  5604  6294 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:18.140  5604  6294 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 04:28:18.140  5604  6294 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 04:28:18.140  5604  6294 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:18.141  5604  6294 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 04:28:18.141  5604  6294 I NamespaceManager: Package rkpd name not found! Using module version.
-12-17 04:28:18.141  5604  6294 I NamespaceManager: Package android.companion name not found! Using module version.
-12-17 04:28:18.141  5604  6294 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
-12-17 04:28:18.142  5604  6294 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
-12-17 04:28:18.142  5604  6294 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
-12-17 04:28:18.142  5604  6294 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
-12-17 04:28:18.143  5604  6294 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
-12-17 04:28:18.143  5604  6294 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
-12-17 04:28:18.143  5604  6294 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
-12-17 04:28:18.143  5604  6294 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
-12-17 04:28:18.144  5604  6294 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
-12-17 04:28:18.144  5604  6294 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
-12-17 04:28:18.144  5604  6294 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
-12-17 04:28:18.144  5604  6294 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
-12-17 04:28:18.145  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.CaptioningLocalePreferenceController
-12-17 04:28:18.145  6508  6554 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.CaptioningFooterPreferenceController
-12-17 04:28:18.145  5604  6294 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.gaia_experiments#com.google.android.gms [CONTEXT service_id=204 ]
-12-17 04:28:18.145  5604  6294 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.gaia_experiments#com.google.android.gms
-12-17 04:28:18.145  5604  6294 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 04:28:18.145  5604  6294 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:18.145  5604  6294 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
-12-17 04:28:18.145  5604  6294 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:18.145  5604  6294 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:18.145  5604  6294 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 04:28:18.145  5604  6294 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
-12-17 04:28:18.145  5604  6294 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:18.145  5604  6294 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 04:28:18.145  5604  6294 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 04:28:18.145  5604  6294 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 04:28:18.156   334  6653 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10087 0}
-12-17 04:28:18.159   517  1369 I MediaFocusControl: requestAudioFocus() from uid/pid 10168/838 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@871da78 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
-12-17 04:28:18.159   517  1369 I AudioService.FadeOutManager: unfadeOutUid() uid:10168
-12-17 04:28:18.162  2153  6648 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10192
-12-17 04:28:18.204  5319  6663 E IPCThreadState: Binder transaction failure: 637512/29202/0
-12-17 04:28:18.204  5319  6663 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 560)
-12-17 04:28:18.214  5319  6665 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.google.android.apps.nexuslauncher/settings/dynamic_indexables_raw
-12-17 04:28:18.214  5782  5782 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
-12-17 04:28:18.214  5782  5782 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
-12-17 04:28:18.219  5319  6662 E IPCThreadState: Binder transaction failure: 637718/29202/0
-12-17 04:28:18.219  5319  6662 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 560)
-12-17 04:28:18.224   838   883 D EGL_emulation: app_time_stats: avg=193.22ms min=28.49ms max=373.09ms count=5
-12-17 04:28:18.226  5303  6644 D TrafficStats: tagSocket(122) with statsTag=0xffffffff, statsUid=-1
-12-17 04:28:18.266   517  2420 E IPCThreadState: Binder transaction failure: 637833/29202/0
-12-17 04:28:18.272   517   548 I libprocessgroup: Successfully killed process cgroup uid 10164 pid 4429 in 0ms
-12-17 04:28:18.284   838   882 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:28:18.284   334   365 I netd    : tetherGetStats() -> {[]} <0.37ms>
-12-17 04:28:18.286   838   882 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:28:18.296   517  2149 E IPCThreadState: Binder transaction failure: 637907/29202/0
-12-17 04:28:18.303   334   365 I netd    : bandwidthSetGlobalAlert(2097152) <0.08ms>
-12-17 04:28:18.306   334   365 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.45ms>
-12-17 04:28:18.307   334   365 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.26ms>
-12-17 04:28:18.317   334  6676 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
-12-17 04:28:18.318   335   335 I Zygote  : Process 3250 exited due to signal 9 (Killed)
-12-17 04:28:18.318   335   335 I Zygote  : Process 4429 exited due to signal 9 (Killed)
-12-17 04:28:18.319   517   548 I libprocessgroup: Successfully killed process cgroup uid 10116 pid 3250 in 0ms
-12-17 04:28:18.322  1650  6420 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 04:28:18.325  5604  6294 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 04:28:18.325  5604  6294 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 04:28:18.326  5604  6294 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:18.326  5604  6294 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 04:28:18.326  5604  6294 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 04:28:18.327  5604  6294 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:18.327  5604  6294 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 04:28:18.327  5604  6294 I NamespaceManager: Package rkpd name not found! Using module version.
-12-17 04:28:18.327  5604  6294 I NamespaceManager: Package android.companion name not found! Using module version.
-12-17 04:28:18.327  5604  6294 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
-12-17 04:28:18.328  5604  6294 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
-12-17 04:28:18.329  5604  6294 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
-12-17 04:28:18.329  5604  6294 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
-12-17 04:28:18.329  5604  6294 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
-12-17 04:28:18.332  4432  5231 I Bugle   : MessagesSearchIndexablesProvider: Querying XmlResources.
-12-17 04:28:18.334  5319  6665 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.google.android.settings.intelligence.routines.impl/settings/dynamic_indexables_raw
-12-17 04:28:18.341  5604  6294 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
-12-17 04:28:18.342  5604  6294 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
-12-17 04:28:18.343  5319  6665 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.google.android.settings.intelligence.provider.search/settings/dynamic_indexables_raw
-12-17 04:28:18.347  5604  6294 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
-12-17 04:28:18.347  5604  5611 I .gms.persistent: Background concurrent copying GC freed 452040(15MB) AllocSpace objects, 0(0B) LOS objects, 50% free, 16MB/32MB, paused 86us,15us total 889.312ms
-12-17 04:28:18.350  5604  6294 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
-12-17 04:28:18.350  5604  6294 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
-12-17 04:28:18.351  5604  6294 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
-12-17 04:28:18.354  5604  6294 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
-12-17 04:28:18.354  5319  6665 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.google.android.settings.intelligence.smartringer.impl/settings/dynamic_indexables_raw
-12-17 04:28:18.356  5319  6664 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.google.android.apps.messaging.settings.search/settings/dynamic_indexables_raw
-12-17 04:28:18.357  4432  6468 I Bugle   : MessagesSearchIndexablesProvider: Querying NonIndexableKeys.
-12-17 04:28:18.369  5604  6294 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.thunderbird [CONTEXT service_id=204 ]
-12-17 04:28:18.369  5604  6294 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.thunderbird
-12-17 04:28:18.369  5604  6294 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 04:28:18.369  5604  6294 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:18.369  5604  6294 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
-12-17 04:28:18.369  5604  6294 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:18.369  5604  6294 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:18.369  5604  6294 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 04:28:18.369  5604  6294 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
-12-17 04:28:18.369  5604  6294 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:18.369  5604  6294 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 04:28:18.369  5604  6294 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 04:28:18.369  5604  6294 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 04:28:18.370  5604  6293 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 04:28:18.372  5319  6504 E IPCThreadState: Binder transaction failure: 638406/29202/0
-12-17 04:28:18.373  5319  6504 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 572)
-12-17 04:28:18.374  5604  6293 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 04:28:18.374  5319  6506 E IPCThreadState: Binder transaction failure: 638474/29202/0
-12-17 04:28:18.375  1549  6455 W fyg     : <DWB> Unsupported: feature flag disabled.
-12-17 04:28:18.376  5319  6506 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 584)
-12-17 04:28:18.376  5319  6503 E IPCThreadState: Binder transaction failure: 638444/29202/0
-12-17 04:28:18.376  5319  6503 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 576)
-12-17 04:28:18.378  5604  6293 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:18.378  5604  6293 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 04:28:18.379  5604  6293 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 04:28:18.379  5604  6293 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:18.379  5604  6293 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 04:28:18.379  5604  6293 I NamespaceManager: Package rkpd name not found! Using module version.
-12-17 04:28:18.383  5604  6293 I NamespaceManager: Package android.companion name not found! Using module version.
-12-17 04:28:18.383  5604  6293 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
-12-17 04:28:18.383  5604  6293 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
-12-17 04:28:18.383  5604  6293 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
-12-17 04:28:18.385   335   335 D Zygote  : Forked child process 6702
-12-17 04:28:18.387  5604  6293 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
-12-17 04:28:18.387  5604  6293 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
-12-17 04:28:18.387  5604  6293 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
-12-17 04:28:18.387  5604  6293 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
-12-17 04:28:18.387  5604  6293 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
-12-17 04:28:18.387  5604  6293 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
-12-17 04:28:18.387  5604  6293 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
-12-17 04:28:18.387  5604  6293 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
-12-17 04:28:18.387  5604  6293 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
-12-17 04:28:18.388  5604  6293 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.magictether [CONTEXT service_id=204 ]
-12-17 04:28:18.388  5604  6293 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.magictether
-12-17 04:28:18.388  5604  6293 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 04:28:18.388  5604  6293 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:18.388  5604  6293 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
-12-17 04:28:18.388  5604  6293 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:18.388  5604  6293 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:18.388  5604  6293 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 04:28:18.388  5604  6293 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
-12-17 04:28:18.388  5604  6293 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:18.388  5604  6293 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 04:28:18.388  5604  6293 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 04:28:18.388  5604  6293 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 04:28:18.399  5604  5897 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 208 [CONTEXT service_id=218 ]
-12-17 04:28:18.405   517  1842 E IPCThreadState: Binder transaction failure: 638635/29202/0
-12-17 04:28:18.411  5319  6505 E IPCThreadState: Binder transaction failure: 638667/29202/0
-12-17 04:28:18.411  5319  6505 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 576)
-12-17 04:28:18.417  5319  6675 E IPCThreadState: Binder transaction failure: 638753/29202/0
-12-17 04:28:18.417  5319  6675 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 564)
-12-17 04:28:18.417   517  2467 E IPCThreadState: Binder transaction failure: 638758/29202/0
-12-17 04:28:18.419  1544  2771 I SettingsSearchIndexablesProvider: SettingsSearchIndexablesProvider.queryXmlResources():81 queryXmlResources
-12-17 04:28:18.443   517   548 I libprocessgroup: Successfully killed process cgroup uid 10178 pid 843 in 27ms
-12-17 04:28:18.457   517  2479 E IPCThreadState: Binder transaction failure: 639121/29202/0
-12-17 04:28:18.464  6702  6702 I droid.emergency: Using CollectorTypeCC GC.
-12-17 04:28:18.464  6702  6702 W droid.emergency: Unexpected CPU variant for x86: x86_64.
-12-17 04:28:18.464  6702  6702 W droid.emergency: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-17 04:28:18.467  5319  6507 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.google.android.marvin.talkback.preference.search.TalkBackSearchIndexablesProvider/settings/indexables_xml_res
-12-17 04:28:18.468  5319  6674 E IPCThreadState: Binder transaction failure: 639217/29189/-3
-12-17 04:28:18.469   335   335 D Zygote  : Forked child process 6709
-12-17 04:28:18.470  6709  6709 I android.traceur: Using CollectorTypeCC GC.
-12-17 04:28:18.471  5319  6673 E IPCThreadState: Binder transaction failure: 639240/29202/0
-12-17 04:28:18.471  5319  6673 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 572)
-12-17 04:28:18.471  6709  6709 W android.traceur: Unexpected CPU variant for x86: x86_64.
-12-17 04:28:18.471  6709  6709 W android.traceur: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-17 04:28:18.476   517  1170 E IPCThreadState: Binder transaction failure: 639259/29202/0
-12-17 04:28:18.483  1642  2013 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:28:18.483  1642  2013 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:28:18.486  5319  6666 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.google.android.apps.wellbeing/settings/dynamic_indexables_raw
-12-17 04:28:18.486  5604  6491 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 656 uptime_millis: 656 exec_start_elapsed_seconds: 208 [CONTEXT service_id=218 ]
-12-17 04:28:18.487  1544  2771 I SettingsSearchIndexablesProvider: SettingsSearchIndexablesProvider.queryRawData():89 queryRawData
-12-17 04:28:18.493  1544  2771 W ListPreference: Setting a summary with a String formatting marker is no longer supported. You should use a SummaryProvider instead.
-12-17 04:28:18.493  1544  2771 W ListPreference: Setting a summary with a String formatting marker is no longer supported. You should use a SummaryProvider instead.
-12-17 04:28:18.493  1544  2771 W ListPreference: Setting a summary with a String formatting marker is no longer supported. You should use a SummaryProvider instead.
-12-17 04:28:18.497  5782  5833 I GmsDebugLogger: [73] 1801
-12-17 04:28:18.498   335   335 I Zygote  : Process 5970 exited due to signal 9 (Killed)
-12-17 04:28:18.499  5782  5833 W ZappDownloader: No successful module downloads for requested features [].
-12-17 04:28:18.499  5782  5833 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.integ:231112103100800],[MlkitBarcodeUi.optional:231818100000]
-12-17 04:28:18.501  5782  5782 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalApiService }
-12-17 04:28:18.501  5782  5782 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalApiService }
-12-17 04:28:18.502  6702  6702 E droid.emergency: Not starting debugger since process cannot load the jdwp agent.
-12-17 04:28:18.509  6709  6709 E android.traceur: Not starting debugger since process cannot load the jdwp agent.
-12-17 04:28:18.517  5604  6293 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 04:28:18.517  5604  6293 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 04:28:18.517  5604  6293 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:18.517  5604  6293 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 04:28:18.517  5604  6293 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 04:28:18.517  5604  6293 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:18.517  5604  6293 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 04:28:18.517  5604  6293 I NamespaceManager: Package rkpd name not found! Using module version.
-12-17 04:28:18.518  5604  6293 I NamespaceManager: Package android.companion name not found! Using module version.
-12-17 04:28:18.518  5604  6293 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
-12-17 04:28:18.518  5604  6293 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
-12-17 04:28:18.519  5604  6293 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
-12-17 04:28:18.521  5604  6293 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
-12-17 04:28:18.523  5604  6293 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
-12-17 04:28:18.525  5782  5833 I ChimeraConfigService: Scheduling checkin for one-off execution between [3300,43201] seconds from now (1797481698524) [CONTEXT service_id=264 ]
-12-17 04:28:18.527  5782  6285 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
-12-17 04:28:18.529  5604  6491 W NetworkScheduler: The extras of the task (com.google.android.gms.ocr.service.ModelCleanUpTaskService:type_[2]) are not valid to be persisted so that the task is not persisted [CONTEXT service_id=218 ]
-12-17 04:28:18.529  5604  6491 W NetworkScheduler: java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
-12-17 04:28:18.529  5604  6491 W NetworkScheduler: 	at awaz.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
-12-17 04:28:18.529  5604  6491 W NetworkScheduler: 	at byui.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):44)
-12-17 04:28:18.529  5604  6491 W NetworkScheduler: 	at bytb.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 04:28:18.529  5604  6491 W NetworkScheduler: 	at bytb.u(:com.google.android.gms@231818047@23.18.18 (190800-535401451):20)
-12-17 04:28:18.529  5604  6491 W NetworkScheduler: 	at bytb.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 04:28:18.529  5604  6491 W NetworkScheduler: 	at byot.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
-12-17 04:28:18.529  5604  6491 W NetworkScheduler: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 04:28:18.529  5604  6491 W NetworkScheduler: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-17 04:28:18.529  5604  6491 W NetworkScheduler: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 04:28:18.529  5604  6491 W NetworkScheduler: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 04:28:18.529  5604  6491 W NetworkScheduler: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 04:28:18.529  5604  6491 W NetworkScheduler: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 04:28:18.534   335   335 D Zygote  : Forked child process 6737
-12-17 04:28:18.534   335   335 I Zygote  : Process 4459 exited due to signal 9 (Killed)
-12-17 04:28:18.542  5319  6677 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.google.android.apps.gsa.opa.AssistantSettingsProvider/settings/dynamic_indexables_raw
-12-17 04:28:18.550   335   335 I Zygote  : Process 843 exited due to signal 9 (Killed)
-12-17 04:28:18.552   335   335 I Zygote  : Process 1310 exited due to signal 9 (Killed)
-12-17 04:28:18.556  5782  5833 I ChimeraConfigService: Scheduling checkin every 43201 seconds, with flex of 21600 seconds [CONTEXT service_id=264 ]
-12-17 04:28:18.556  5604  6293 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
-12-17 04:28:18.566  6702  6702 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10164; state: ENABLED
-12-17 04:28:18.566  6702  6702 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10164; state: ENABLED
-12-17 04:28:18.573  5604  6293 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
-12-17 04:28:18.573  5604  6293 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
-12-17 04:28:18.577  5604  6293 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
-12-17 04:28:18.578  5604  6293 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
-12-17 04:28:18.578  5604  6293 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
-12-17 04:28:18.578  5604  6293 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
-12-17 04:28:18.579  5604  6293 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.metrics [CONTEXT service_id=204 ]
-12-17 04:28:18.579  5604  6293 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.metrics
-12-17 04:28:18.579  5604  6293 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 04:28:18.579  5604  6293 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:18.579  5604  6293 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
-12-17 04:28:18.579  5604  6293 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:18.579  5604  6293 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:18.579  5604  6293 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 04:28:18.579  5604  6293 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
-12-17 04:28:18.579  5604  6293 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:18.579  5604  6293 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 04:28:18.579  5604  6293 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 04:28:18.579  5604  6293 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 04:28:18.588  5782  5782 D StrictMode: StrictMode policy violation: android.os.strictmode.UnsafeIntentLaunchViolation: Launch of unsafe intent: Intent { act=com.google.android.gms.chimera.container.CHIMERA_LOG cat=[targeted_intent_op_prefix:.chimera.container.FileApkIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.os.StrictMode.onUnsafeIntentLaunch(StrictMode.java:2366)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.content.Intent.prepareToLeaveProcess(Intent.java:12157)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.content.Intent.prepareToLeaveProcess(Intent.java:12069)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:1930)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.app.ContextImpl.startService(ContextImpl.java:1900)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.content.ContextWrapper.startService(ContextWrapper.java:825)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.content.ContextWrapper.startService(ContextWrapper.java:825)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at aoea.apply(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at aoeb.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at aoeb.startService(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.content.ContextWrapper.startService(ContextWrapper.java:825)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at com.google.android.gms.chimera.container.FileApkIntentOperation$ExternalFileApkChimeraService.onStartCommand(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at hhn.onStartCommand(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at zdg.onStartCommand(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.app.ActivityThread.handleServiceArgs(ActivityThread.java:4821)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.app.ActivityThread.-$$Nest$mhandleServiceArgs(Unknown Source:0)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2289)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.os.Handler.dispatchMessage(Handler.java:106)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.os.Looper.loopOnce(Looper.java:205)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.os.Looper.loop(Looper.java:294)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at java.lang.reflect.Method.invoke(Native Method)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
-12-17 04:28:18.588  5782  5782 D StrictMode: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
-12-17 04:28:18.592   335   335 D Zygote  : Forked child process 6743
-12-17 04:28:18.595  2153  6648 D DownloadManager: [19] Finished with status SUCCESS
-12-17 04:28:18.603  5782  6285 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
-12-17 04:28:18.611  5782  6285 I GmsDebugLogger: [73] 1801
-12-17 04:28:18.611  5782  6285 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
-12-17 04:28:18.612  5782  6285 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
-12-17 04:28:18.613  6709  6709 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10116; state: ENABLED
-12-17 04:28:18.613  6709  6709 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10116; state: DISABLED
-12-17 04:28:18.614  6709  6709 D CompatibilityChangeReporter: Compat change id reported: 3400644; UID 10116; state: DISABLED
-12-17 04:28:18.615  6709  6709 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
-12-17 04:28:18.615  6709  6709 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
-12-17 04:28:18.617  6702  6702 D CompatibilityChangeReporter: Compat change id reported: 3400644; UID 10164; state: ENABLED
-12-17 04:28:18.618   335   335 D Zygote  : Forked child process 6744
-12-17 04:28:18.623  6709  6709 D nativeloader: Configuring clns-shared-6 for other apk /system/app/Traceur/Traceur.apk. target_sdk_version=33, uses_libraries=, library_path=/system/app/Traceur/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.android.traceur:/system/app/Traceur:/system/lib64:/system_ext/lib64
-12-17 04:28:18.629  5604  6293 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 04:28:18.629  5604  6293 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 04:28:18.630  5604  6293 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:18.630  5604  6293 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 04:28:18.630  5604  6293 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 04:28:18.630  5604  6293 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:18.630  5604  6293 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 04:28:18.631  5604  6293 I NamespaceManager: Package rkpd name not found! Using module version.
-12-17 04:28:18.631  5604  6293 I NamespaceManager: Package android.companion name not found! Using module version.
-12-17 04:28:18.631  5604  6293 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
-12-17 04:28:18.636   517   548 I libprocessgroup: Successfully killed process cgroup uid 10131 pid 5970 in 0ms
-12-17 04:28:18.637   517   548 I libprocessgroup: Successfully killed process cgroup uid 10179 pid 4459 in 0ms
-12-17 04:28:18.642   838   882 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:28:18.643   335   335 D Zygote  : Forked child process 6747
-12-17 04:28:18.645  6743  6743 I nect.controller: Using CollectorTypeCC GC.
-12-17 04:28:18.648  6737  6737 I .android.gms.ui: Using CollectorTypeCC GC.
-12-17 04:28:18.649  6737  6737 W .android.gms.ui: Unexpected CPU variant for x86: x86_64.
-12-17 04:28:18.649  6737  6737 W .android.gms.ui: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-17 04:28:18.651  6747  6747 I ssioncontroller: Using CollectorTypeCC GC.
-12-17 04:28:18.654  6743  6743 W nect.controller: Unexpected CPU variant for x86: x86_64.
-12-17 04:28:18.654  6743  6743 W nect.controller: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-17 04:28:18.655  6747  6747 W ssioncontroller: Unexpected CPU variant for x86: x86_64.
-12-17 04:28:18.655  6747  6747 W ssioncontroller: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-17 04:28:18.657  5782  5789 I gle.android.gms: Background concurrent copying GC freed 184069(6081KB) AllocSpace objects, 62(2968KB) LOS objects, 49% free, 8042KB/15MB, paused 18us,6us total 118.385ms
-12-17 04:28:18.659  6744  6744 I oadcastreceiver: Using CollectorTypeCC GC.
-12-17 04:28:18.660  6744  6744 W oadcastreceiver: Unexpected CPU variant for x86: x86_64.
-12-17 04:28:18.660  6744  6744 W oadcastreceiver: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-17 04:28:18.661   517   548 I libprocessgroup: Successfully killed process cgroup uid 10175 pid 1310 in 0ms
-12-17 04:28:18.660  6702  6702 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
-12-17 04:28:18.662  6702  6702 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
-12-17 04:28:18.662   473  6646 I GenericSource: start
-12-17 04:28:18.663   838  6635 W RingtonePlayer: Notification sound delayed by 1285msecs
-12-17 04:28:18.663   838  6635 W RingtonePlayer: Notification stop delayed by 1251msecs
-12-17 04:28:18.665   473  3456 D NuPlayerDriver: stop(0x7b4364d21310)
-12-17 04:28:18.665  5782  6285 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
-12-17 04:28:18.665  5782  6285 I GmsDebugLogger: [83] 1 [vision.ocr]
-12-17 04:28:18.665   838  6635 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-12-17 04:28:18.666   838  6635 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-12-17 04:28:18.666   838  6637 W MediaPlayer: mediaplayer went away with unhandled events
-12-17 04:28:18.667   473  3456 D NuPlayerDriver: reset(0x7b4364d21310) at state 8
-12-17 04:28:18.669  6702  6702 D nativeloader: Configuring clns-shared-6 for other apk /system_ext/priv-app/EmergencyInfo/EmergencyInfo.apk. target_sdk_version=34, uses_libraries=, library_path=/system_ext/priv-app/EmergencyInfo/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user_de/0/com.android.emergency:/system_ext/priv-app/EmergencyInfo:/system/lib64:/system_ext/lib64
-12-17 04:28:18.670  5319  6502 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.google.android.inputmethod.latin/settings/dynamic_indexables_raw
-12-17 04:28:18.671  1773  5585 I A       : Using proto config with mendel
-12-17 04:28:18.671  1773  5585 I A       : Using proto config with mendel
-12-17 04:28:18.671  1773  5585 I A       : Using proto config with mendel
-12-17 04:28:18.671  1773  5585 I A       : Merging legacy hotword config map with new proto.
-12-17 04:28:18.671  1773  5585 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 04:28:18.672  1773  5585 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
-12-17 04:28:18.672  1773  5585 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
-12-17 04:28:18.672  1773  5585 I A       : Skipping. Expected model: 2 Found: 1
-12-17 04:28:18.672  1773  5585 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 04:28:18.672  1773  5585 I A       : hasHotwordEverywhere-true
-12-17 04:28:18.672  1773  5585 I A       : Using proto config with mendel
-12-17 04:28:18.672  1773  5585 I A       : Using proto config with mendel
-12-17 04:28:18.672  1773  5585 I A       : Using proto config with mendel
-12-17 04:28:18.672  1773  5585 I A       : Merging legacy hotword config map with new proto.
-12-17 04:28:18.672  1773  5585 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 04:28:18.672  1773  5585 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
-12-17 04:28:18.673  1773  5585 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
-12-17 04:28:18.673  1773  5585 I A       : Skipping. Expected model: 2 Found: 1
-12-17 04:28:18.673  1773  5585 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 04:28:18.676  5782  6377 W Vision  : Request for optional module download of ocr failed. Request again.
-12-17 04:28:18.676  5782  6377 W Vision  : Would have logged:
-12-17 04:28:18.676  5782  6377 W Vision  : # dsae@37884fe7
-12-17 04:28:18.676  5782  6377 I Vision  : Schedule retrying download ocr at 209500 with backoff 10 seconds
-12-17 04:28:18.693  5604  6293 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
-12-17 04:28:18.694  5604  6293 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
-12-17 04:28:18.696   473  6762 D CCodec  : allocate(c2.android.vorbis.decoder)
-12-17 04:28:18.697  6744  6744 E oadcastreceiver: Not starting debugger since process cannot load the jdwp agent.
-12-17 04:28:18.697  6702  6702 V GraphicsEnvironment: Currently set values for:
-12-17 04:28:18.697  6702  6702 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
-12-17 04:28:18.697  6702  6702 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
-12-17 04:28:18.698   473  6762 I CCodec  : setting up 'default' as default (vendor) store
-12-17 04:28:18.699  6737  6737 E .android.gms.ui: Not starting debugger since process cannot load the jdwp agent.
-12-17 04:28:18.699  6743  6743 E nect.controller: Not starting debugger since process cannot load the jdwp agent.
-12-17 04:28:18.700   473  6762 I CCodec  : Created component [c2.android.vorbis.decoder]
-12-17 04:28:18.700   473  6762 D CCodecConfig: read media type: audio/vorbis
-12-17 04:28:18.701   473  6762 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
-12-17 04:28:18.701   473  6762 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
-12-17 04:28:18.701   473  6762 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
-12-17 04:28:18.701  6702  6702 V GraphicsEnvironment: ANGLE GameManagerService for com.android.emergency: false
-12-17 04:28:18.701   473  6762 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
-12-17 04:28:18.701   473  6762 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
-12-17 04:28:18.702   473  6762 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
-12-17 04:28:18.702   473  6762 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
-12-17 04:28:18.703   473  6762 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 04:28:18.703   473  6762 D CCodecConfig: c2 config diff is Dict {
-12-17 04:28:18.703   473  6762 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
-12-17 04:28:18.703   473  6762 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
-12-17 04:28:18.703   473  6762 D CCodecConfig:   c2::u32 input.delay.value = 0
-12-17 04:28:18.703   473  6762 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
-12-17 04:28:18.703   473  6762 D CCodecConfig:   string output.media-type.value = "audio/raw"
-12-17 04:28:18.703   473  6762 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
-12-17 04:28:18.703   473  6762 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
-12-17 04:28:18.703   473  6762 D CCodecConfig: }
-12-17 04:28:18.703  6709  6709 V GraphicsEnvironment: Currently set values for:
-12-17 04:28:18.703  6709  6709 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
-12-17 04:28:18.703  6709  6709 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
-12-17 04:28:18.701  6702  6702 V GraphicsEnvironment: com.android.emergency is not listed in per-application setting
-12-17 04:28:18.704   473  6762 D MediaCodec: flushMediametrics
-12-17 04:28:18.704   473  6762 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
-12-17 04:28:18.704   473  6762 D CCodecConfig: no c2 equivalents for durationUs
-12-17 04:28:18.704   473  6762 D CCodecConfig: no c2 equivalents for csd-1
-12-17 04:28:18.704   473  6762 D CCodecConfig: no c2 equivalents for flags
-12-17 04:28:18.704   473  6762 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
-12-17 04:28:18.705   473  6762 W Codec2Client: query -- param skipped: index = 1107298332.
-12-17 04:28:18.705   473  6762 D CCodec  : encoding statistics level = 0
-12-17 04:28:18.705   473  6762 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
-12-17 04:28:18.705   473  6762 D CCodec  :   int32_t bitrate = 70000
-12-17 04:28:18.705   473  6762 D CCodec  :   int32_t channel-count = 1
-12-17 04:28:18.705   473  6762 D CCodec  :   int32_t max-input-size = 32768
-12-17 04:28:18.705   473  6762 D CCodec  :   string mime = "audio/vorbis"
-12-17 04:28:18.705   473  6762 D CCodec  :   int32_t sample-rate = 48000
-12-17 04:28:18.705   473  6762 D CCodec  : }
-12-17 04:28:18.705   473  6762 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
-12-17 04:28:18.705   473  6762 D CCodec  :   int32_t channel-count = 1
-12-17 04:28:18.705   473  6762 D CCodec  :   string mime = "audio/raw"
-12-17 04:28:18.705   473  6762 D CCodec  :   int32_t sample-rate = 48000
-12-17 04:28:18.705   473  6762 D CCodec  :   int32_t channel-mask = 1
-12-17 04:28:18.705   473  6762 D CCodec  :   int32_t android._config-pcm-encoding = 2
-12-17 04:28:18.705   473  6762 D CCodec  : }
-12-17 04:28:18.705   473  6762 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
-12-17 04:28:18.705   473  6762 I MediaCodec: MediaCodec will operate in async mode
-12-17 04:28:18.705   473  6761 D MediaCodec: keep callback message for reclaim
-12-17 04:28:18.707  6709  6709 V GraphicsEnvironment: ANGLE GameManagerService for com.android.traceur: false
-12-17 04:28:18.707  6709  6709 V GraphicsEnvironment: com.android.traceur is not listed in per-application setting
-12-17 04:28:18.708  6709  6709 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
-12-17 04:28:18.708  5604  6293 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
-12-17 04:28:18.709  5604  6293 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
-12-17 04:28:18.709  5604  6293 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
-12-17 04:28:18.710  5604  6293 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
-12-17 04:28:18.710  5604  6293 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
-12-17 04:28:18.711  5604  6293 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
-12-17 04:28:18.712  5319  6507 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.google.android.marvin.talkback.preference.search.TalkBackSearchIndexablesProvider/settings/dynamic_indexables_raw
-12-17 04:28:18.713  6747  6747 E ssioncontroller: Not starting debugger since process cannot load the jdwp agent.
-12-17 04:28:18.716  6702  6702 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
-12-17 04:28:18.718  5604  6293 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
-12-17 04:28:18.721  5319  6507 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.google.android.marvin.talkback.preference.search.TalkBackSearchIndexablesProvider/settings/non_indexables_key
-12-17 04:28:18.730   838   882 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 04:28:18.742  1642  2013 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:28:18.742  1642  2013 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:28:18.753  5319  6662 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.android.emergency/settings/indexables_xml_res
-12-17 04:28:18.756  5319  6662 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.android.emergency/settings/indexables_raw
-12-17 04:28:18.757  5319  6662 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.android.emergency/settings/dynamic_indexables_raw
-12-17 04:28:18.762  5319  6662 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.android.emergency/settings/non_indexables_key
-12-17 04:28:18.773   473  6762 W Codec2Client: query -- param skipped: index = 1342179345.
-12-17 04:28:18.773   473  6762 W Codec2Client: query -- param skipped: index = 2415921170.
-12-17 04:28:18.774   473  6762 D CCodecBufferChannel: [c2.android.vorbis.decoder#235] Created input block pool with allocatorID 16 => poolID 21 - OK (0)
-12-17 04:28:18.775   478   887 D BufferPoolAccessor2.0: bufferpool2 0x76b7ac98a128 : 0(0 size) total buffers - 0(0 size) used buffers - 67/71 (recycle/alloc) - 4/70 (fetch/transfer)
-12-17 04:28:18.775   478   887 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x76b7ac98a128 cached: 0/0M, 0/0% in use; allocs: 71, 94% recycled; transfers: 70, 94% unfetched
-12-17 04:28:18.776   473  5487 D BufferPoolAccessor2.0: bufferpool2 0x7b42c4d20348 : 0(0 size) total buffers - 0(0 size) used buffers - 66/74 (recycle/alloc) - 8/146 (fetch/transfer)
-12-17 04:28:18.776   473  5487 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7b42c4d20348 cached: 0/0M, 0/0% in use; allocs: 74, 89% recycled; transfers: 146, 95% unfetched
-12-17 04:28:18.776   473  6762 I CCodecBufferChannel: [c2.android.vorbis.decoder#235] Created output block pool with allocatorID 16 => poolID 30 - OK
-12-17 04:28:18.776   473  6762 D CCodecBufferChannel: [c2.android.vorbis.decoder#235] Configured output block pool ids 30 => OK
-12-17 04:28:18.778   478  6771 D SimpleC2Component: Using output block pool with poolID 30 => got 30 - 0
-12-17 04:28:18.788   473  6256 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7b42c4d22848 cached: 0/0M, 0/0% in use; allocs: 5, 0% recycled; transfers: 4, 50% unfetched
-12-17 04:28:18.796   473  6762 D CCodecBufferChannel: [c2.android.vorbis.decoder#235] Discard frames from previous generation.
-12-17 04:28:18.806  5604  6293 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
-12-17 04:28:18.807  5604  6293 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
-12-17 04:28:18.809  5604  6293 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.matchstick [CONTEXT service_id=204 ]
-12-17 04:28:18.809  5604  6293 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.matchstick
-12-17 04:28:18.809  5604  6293 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 04:28:18.809  5604  6293 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:18.809  5604  6293 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
-12-17 04:28:18.809  5604  6293 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:18.809  5604  6293 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:18.809  5604  6293 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 04:28:18.809  5604  6293 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
-12-17 04:28:18.809  5604  6293 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:18.809  5604  6293 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 04:28:18.809  5604  6293 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 04:28:18.809  5604  6293 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 04:28:18.817  6743  6743 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10179; state: ENABLED
-12-17 04:28:18.817  6743  6743 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10179; state: ENABLED
-12-17 04:28:18.828  6747  6747 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10178; state: ENABLED
-12-17 04:28:18.829  5319  6663 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.android.traceur/settings/indexables_xml_res
-12-17 04:28:18.830  6743  6743 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
-12-17 04:28:18.830  6743  6743 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
-12-17 04:28:18.830  6747  6747 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10178; state: ENABLED
-12-17 04:28:18.835  6743  6743 D nativeloader: Configuring clns-shared-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=34, uses_libraries=ALL, library_path=/apex/com.android.healthfitness/priv-app/HealthConnectControllerGoogle@340818080/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.healthconnect.controller:/apex/com.android.healthfitness/priv-app/HealthConnectControllerGoogle@340818080:/system/lib64:/system_ext/lib64
-12-17 04:28:18.841  6743  6743 D nativeloader: Configuring clns-shared-7 for other apk /apex/com.android.healthfitness/priv-app/HealthConnectControllerGoogle@340818080/HealthConnectControllerGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/apex/com.android.healthfitness/priv-app/HealthConnectControllerGoogle@340818080/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.healthconnect.controller:/apex/com.android.healthfitness/priv-app/HealthConnectControllerGoogle@340818080:/system/lib64:/system_ext/lib64
-12-17 04:28:18.842  6743  6743 D nativeloader: InitApexLibraries:
-12-17 04:28:18.842  6743  6743 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
-12-17 04:28:18.842  6743  6743 D nativeloader:   com_android_appsearch: libicing.so
-12-17 04:28:18.842  6743  6743 D nativeloader:   com_android_art: libartservice.so
-12-17 04:28:18.842  6743  6743 D nativeloader:   com_android_btservices: libbluetooth_jni.so
-12-17 04:28:18.842  6743  6743 D nativeloader:   com_android_conscrypt: libjavacrypto.so
-12-17 04:28:18.842  6743  6743 D nativeloader:   com_android_extservices: libtflite_support_classifiers_native.so
-12-17 04:28:18.842  6743  6743 D nativeloader:   com_android_os_statsd: libstats_jni.so
-12-17 04:28:18.842  6743  6743 D nativeloader:   com_android_tethering: libandroid_net_connectivity_com_android_net_module_util_jni.so:libcronet.114.0.5735.84.so:libframework-connectivity-jni.so:libframework-connectivity-tiramisu-jni.so:libservice-connectivity.so
-12-17 04:28:18.842  6743  6743 D nativeloader:   com_android_uwb: libuwb_uci_jni_rust.so
-12-17 04:28:18.842  6743  6743 D nativeloader:   com_android_virt: libvirtualizationservice_jni.so:libvirtualmachine_jni.so
-12-17 04:28:18.848  6747  6747 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
-12-17 04:28:18.848  6747  6747 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
-12-17 04:28:18.850  6747  6747 D nativeloader: Configuring clns-shared-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=34, uses_libraries=ALL, library_path=/apex/com.android.permission/priv-app/GooglePermissionController@340818080/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user_de/0/com.google.android.permissioncontroller:/apex/com.android.permission/priv-app/GooglePermissionController@340818080:/system/lib64:/system_ext/lib64
-12-17 04:28:18.854  1773  2419 I A       : NGA Sync: MDD Task: MDD.WIFI.CHARGING.PERIODIC.TASK done.
-12-17 04:28:18.854  1773  2419 I A       : NGA Sync: isNgaSyncEnabled: false; enableFileGroupPopulator: false; requiresMddAssets: false
-12-17 04:28:18.855  1773  2390 I A       : Refresh account policy.
-12-17 04:28:18.855  5319  6663 W RemoteCallableBase: Null cursor. Cannot add index data for Uri: content://com.android.traceur/settings/dynamic_indexables_raw
-12-17 04:28:18.860  6709  6738 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10116; state: ENABLED
-12-17 04:28:18.866  1650  6620 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 04:28:18.875  6744  6744 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10175; state: ENABLED
-12-17 04:28:18.875  6744  6744 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10175; state: ENABLED
-12-17 04:28:18.887  5604  6465 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.chimera.container.ConfigService finished executing. cause:5 result: 2 elapsed_millis: 1555 uptime_millis: 1555 exec_start_elapsed_seconds: 208 [CONTEXT service_id=218 ]
-12-17 04:28:18.887  6743  6743 V GraphicsEnvironment: Currently set values for:
-12-17 04:28:18.887  6743  6743 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
-12-17 04:28:18.890  6743  6743 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
-12-17 04:28:18.902  6747  6747 D nativeloader: Configuring clns-shared-7 for other apk /apex/com.android.permission/priv-app/GooglePermissionController@340818080/GooglePermissionController.apk. target_sdk_version=34, uses_libraries=, library_path=/apex/com.android.permission/priv-app/GooglePermissionController@340818080/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user_de/0/com.google.android.permissioncontroller:/apex/com.android.permission/priv-app/GooglePermissionController@340818080:/system/lib64:/system_ext/lib64
-12-17 04:28:18.905  1642  2013 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:28:18.905  1642  2013 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:28:18.906   473  6762 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 04:28:18.908   478   489 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-17 04:28:18.909   478   489 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x76b7ac986758 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
-12-17 04:28:18.909   473  6761 D MediaCodec: flushMediametrics
-12-17 04:28:18.910  6737  6737 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10131; state: ENABLED
-12-17 04:28:18.912  6737  6737 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10131; state: DISABLED
-12-17 04:28:18.913   473  6646 D NuPlayerDriver: notifyResetComplete(0x7b4364d21310)
-12-17 04:28:18.914   473  3456 W AMessage: failed to post message as target looper for handler 0 is gone.
-12-17 04:28:18.916   517  2469 I MediaFocusControl: abandonAudioFocus() from uid/pid 10168/838 clientId=android.media.AudioManager@871da78
-12-17 04:28:18.925  6747  6747 D nativeloader: InitApexLibraries:
-12-17 04:28:18.925  6747  6747 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
-12-17 04:28:18.925  6747  6747 D nativeloader:   com_android_appsearch: libicing.so
-12-17 04:28:18.925  6747  6747 D nativeloader:   com_android_art: libartservice.so
-12-17 04:28:18.925  6747  6747 D nativeloader:   com_android_btservices: libbluetooth_jni.so
-12-17 04:28:18.925  6747  6747 D nativeloader:   com_android_conscrypt: libjavacrypto.so
-12-17 04:28:18.925  6747  6747 D nativeloader:   com_android_extservices: libtflite_support_classifiers_native.so
-12-17 04:28:18.925  6747  6747 D nativeloader:   com_android_os_statsd: libstats_jni.so
-12-17 04:28:18.925  6747  6747 D nativeloader:   com_android_tethering: libandroid_net_connectivity_com_android_net_module_util_jni.so:libcronet.114.0.5735.84.so:libframework-connectivity-jni.so:libframework-connectivity-tiramisu-jni.so:libservice-connectivity.so
-12-17 04:28:18.925  6747  6747 D nativeloader:   com_android_uwb: libuwb_uci_jni_rust.so
-12-17 04:28:18.925  6747  6747 D nativeloader:   com_android_virt: libvirtualizationservice_jni.so:libvirtualmachine_jni.so
-12-17 04:28:18.925  6743  6743 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.healthconnect.controller: false
-12-17 04:28:18.925  6743  6743 V GraphicsEnvironment: com.google.android.healthconnect.controller is not listed in per-application setting
-12-17 04:28:18.925  6743  6743 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
-12-17 04:28:18.937  1650  6620 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.providers.media. Reason: owner_package_changed:/storage/emulated/0/Download/فاضي.pdf
-12-17 04:28:18.937  5604  5881 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-17 04:28:18.938  5604  5881 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-17 04:28:18.948  6747  6747 V GraphicsEnvironment: Currently set values for:
-12-17 04:28:18.948  6747  6747 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
-12-17 04:28:18.948  6747  6747 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
-12-17 04:28:18.949  6747  6747 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.permissioncontroller: false
-12-17 04:28:18.949  6747  6747 V GraphicsEnvironment: com.google.android.permissioncontroller is not listed in per-application setting
-12-17 04:28:18.949  6747  6747 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
-12-17 04:28:18.961  6747  6834 I carui   : CarUi plugin is disabled
-12-17 04:28:18.982  2153  2153 D DownloadManager: onStopJob id=19, reason=cancel() called by app, callingUid=10087 uid=10087 jobId=19
-12-17 04:28:18.988  6737  6737 D nativeloader: Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
-12-17 04:28:18.991  2153  6652 V DownloadManager: Deleting /storage/emulated/0/Download/فاضي.pdf via provider delete
-12-17 04:28:18.991  6737  6737 D nativeloader: Configuring clns-7 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
-12-17 04:28:18.992  6737  6737 D nativeloader: Configuring clns-8 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
-12-17 04:28:18.993  6737  6737 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
-12-17 04:28:18.993  6737  6737 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
-12-17 04:28:18.997  5604  5881 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:19.003  6737  6737 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
-12-17 04:28:19.003  6737  6737 D nativeloader: Configuring product-clns-9 for unbundled product apk /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk. target_sdk_version=33, uses_libraries=, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms:/product/lib64:/system/product/lib64
-12-17 04:28:19.004  5604  5881 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-17 04:28:19.005  5604  5881 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-17 04:28:19.005  5604  5881 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-17 04:28:19.005  5604  5881 I NamespaceManager: Package 1 name not found! Using module version.
-12-17 04:28:19.005  6737  6737 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:android.hardware.graphics.common@1.0.so:android.hardware.graphics.common@1.1.so:android.hardware.graphics.common@1.2.so:android.hardware.graphics.composer3-V1-ndk.so:android.hardware.graphics.mapper@2.0.so:android.hardware.graphics.mapper@2.1.so:android.hardware.graphics.mapper@3.0.so:android.hardware.graphics.mapper@4.0.so:android.hardware.renderscript@1.0.so:android.hidl.memory.token@1.0.so:android.hidl.memory@1.0-impl.so:android.hidl.memory@1.0.so:android.hidl.safe_union@1.0.so:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
-12-17 04:28:19.006  5604  5881 I NamespaceManager: Package rkpd name not found! Using module version.
-12-17 04:28:19.006  5604  5881 I NamespaceManager: Package android.companion name not found! Using module version.
-12-17 04:28:19.018  5604  5881 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
-12-17 04:28:19.019  5604  5881 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
-12-17 04:28:19.019  5604  5881 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
-12-17 04:28:19.020  5604  5881 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
-12-17 04:28:19.021  5604  5881 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
-12-17 04:28:19.029  1650  6420 I MediaProvider: Deleted 0 0 0 0 0 0 1 items on external_primary due to com.android.providers.media
-12-17 04:28:19.033  5604  5881 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
-12-17 04:28:19.034  6747  6820 I SafetyCenterResContext: Found Safety Center resources APK at: com.google.android.safetycenter.resources
-12-17 04:28:19.035  5604  5881 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
-12-17 04:28:19.035  1650  1680 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/فاضي.pdf: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/فاضي.pdf
-12-17 04:28:19.036  1650  1680 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 2ms, 0 inserts 0 updates 0 deletes
-12-17 04:28:19.037  5604  5881 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
-12-17 04:28:19.045  5604  5881 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
-12-17 04:28:19.045  6744  6744 D nativeloader: Configuring clns-shared-6 for other apk /apex/com.android.cellbroadcast/priv-app/GoogleCellBroadcastApp@340818080/GoogleCellBroadcastApp.apk. target_sdk_version=34, uses_libraries=, library_path=/apex/com.android.cellbroadcast/priv-app/GoogleCellBroadcastApp@340818080/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user_de/0/com.google.android.cellbroadcastreceiver:/apex/com.android.cellbroadcast/priv-app/GoogleCellBroadcastApp@340818080:/system/lib64:/system_ext/lib64
-12-17 04:28:19.047  6737  6737 V GraphicsEnvironment: Currently set values for:
-12-17 04:28:19.047  6737  6737 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
-12-17 04:28:19.047  6737  6737 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
-12-17 04:28:19.050  6744  6744 D nativeloader: InitApexLibraries:
-12-17 04:28:19.050  6744  6744 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
-12-17 04:28:19.050  6744  6744 D nativeloader:   com_android_appsearch: libicing.so
-12-17 04:28:19.050  6744  6744 D nativeloader:   com_android_art: libartservice.so
-12-17 04:28:19.050  6744  6744 D nativeloader:   com_android_btservices: libbluetooth_jni.so
-12-17 04:28:19.050  6744  6744 D nativeloader:   com_android_conscrypt: libjavacrypto.so
-12-17 04:28:19.050  6744  6744 D nativeloader:   com_android_extservices: libtflite_support_classifiers_native.so
-12-17 04:28:19.050  6744  6744 D nativeloader:   com_android_os_statsd: libstats_jni.so
-12-17 04:28:19.050  6744  6744 D nativeloader:   com_android_tethering: libandroid_net_connectivity_com_android_net_module_util_jni.so:libcronet.114.0.5735.84.so:libframework-connectivity-jni.so:libframework-connectivity-tiramisu-jni.so:libservice-connectivity.so
-12-17 04:28:19.050  6744  6744 D nativeloader:   com_android_uwb: libuwb_uci_jni_rust.so
-12-17 04:28:19.050  6744  6744 D nativeloader:   com_android_virt: libvirtualizationservice_jni.so:libvirtualmachine_jni.so
-12-17 04:28:19.052  6737  6737 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.gms: false
-12-17 04:28:19.052  6737  6737 V GraphicsEnvironment: com.google.android.gms is not listed in per-application setting
-12-17 04:28:19.053  6737  6737 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
-12-17 04:28:19.066  5604  5881 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
-12-17 04:28:19.067  5604  5881 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
-12-17 04:28:19.067  5604  5881 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
-12-17 04:28:19.070  5604  5881 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.mainline.release [CONTEXT service_id=204 ]
-12-17 04:28:19.070  5604  5881 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.mainline.release
-12-17 04:28:19.070  5604  5881 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-17 04:28:19.070  5604  5881 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:19.070  5604  5881 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
-12-17 04:28:19.070  5604  5881 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:19.070  5604  5881 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-17 04:28:19.070  5604  5881 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-17 04:28:19.070  5604  5881 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
-12-17 04:28:19.070  5604  5881 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-17 04:28:19.070  5604  5881 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-17 04:28:19.070  5604  5881 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-17 04:28:19.070  5604  5881 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
-12-17 04:28:19.072  5303  5356 I TestRunner: finished: anEmptyBodyIsNotReportedAsAFinishedFile(com.edjo.reminder.DownloadFlowTest)
+12-17 04:54:51.293  5603  5622 I TestRunner: started: anEmptyBodyIsNotReportedAsAFinishedFile(com.edjo.reminder.DownloadFlowTest)
+12-17 04:54:51.299  5603  5622 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 04:54:51.337  5603  5622 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-17 04:54:51.338  6028  6028 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.constellation.service.START pkg=com.google.android.gms }
+12-17 04:54:51.402   336  6824 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
+12-17 04:54:51.549  2169  6825 D DownloadManager: [21] Starting
+12-17 04:54:51.632   336  6826 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10086 0}
+12-17 04:54:51.633  2169  6825 D TrafficStats: tagSocket(79) with statsTag=0xffffff01, statsUid=10192
+12-17 04:54:51.637  5603  6823 D TrafficStats: tagSocket(104) with statsTag=0xffffffff, statsUid=-1
+12-17 04:54:51.672   469  6806 I GenericSource: start
+12-17 04:54:51.729   469  4716 D NuPlayerDriver: stop(0x766421bef6d0)
+12-17 04:54:51.730   828  6803 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-17 04:54:51.731   828  6803 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-17 04:54:51.734   469  4716 D NuPlayerDriver: reset(0x766421bef6d0) at state 8
+12-17 04:54:51.748  1623  1954 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 04:54:51.748  1623  1954 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 04:54:51.749   336  6829 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
+12-17 04:54:51.756  1629  2058 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 04:54:51.759   469  6832 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-17 04:54:51.762   828   828 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 04:54:51.762   828   828 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-17 04:54:51.763   469  6832 I CCodec  : setting up 'default' as default (vendor) store
+12-17 04:54:51.764   469  6832 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-17 04:54:51.764   469  6832 D CCodecConfig: read media type: audio/vorbis
+12-17 04:54:51.766   469  6832 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-17 04:54:51.766   469  6832 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-17 04:54:51.767   469  6832 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-17 04:54:51.767   469  6832 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-17 04:54:51.767   469  6832 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-17 04:54:51.767   469  6832 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-17 04:54:51.767   469  6832 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-17 04:54:51.768   469  6832 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 04:54:51.768   469  6832 D CCodecConfig: c2 config diff is Dict {
+12-17 04:54:51.768   469  6832 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-17 04:54:51.768   469  6832 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-17 04:54:51.768   469  6832 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-17 04:54:51.768   469  6832 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-17 04:54:51.768   469  6832 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-17 04:54:51.768   469  6832 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-17 04:54:51.768   469  6832 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-17 04:54:51.768   469  6832 D CCodecConfig: }
+12-17 04:54:51.768   469  6832 D MediaCodec: flushMediametrics
+12-17 04:54:51.769   469  6832 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-17 04:54:51.769   469  6832 D CCodecConfig: no c2 equivalents for durationUs
+12-17 04:54:51.769   469  6832 D CCodecConfig: no c2 equivalents for csd-1
+12-17 04:54:51.769   469  6832 D CCodecConfig: no c2 equivalents for flags
+12-17 04:54:51.775   469  6832 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
+12-17 04:54:51.776   469  6832 W Codec2Client: query -- param skipped: index = 1107298332.
+12-17 04:54:51.776   469  6832 D CCodec  : encoding statistics level = 0
+12-17 04:54:51.776   469  6832 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-17 04:54:51.776   469  6832 D CCodec  :   int32_t bitrate = 70000
+12-17 04:54:51.776   469  6832 D CCodec  :   int32_t channel-count = 1
+12-17 04:54:51.776   469  6832 D CCodec  :   int32_t max-input-size = 32768
+12-17 04:54:51.776   469  6832 D CCodec  :   string mime = "audio/vorbis"
+12-17 04:54:51.776   469  6832 D CCodec  :   int32_t sample-rate = 48000
+12-17 04:54:51.776   469  6832 D CCodec  : }
+12-17 04:54:51.776   469  6832 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-17 04:54:51.776   469  6832 D CCodec  :   int32_t channel-count = 1
+12-17 04:54:51.776   469  6832 D CCodec  :   string mime = "audio/raw"
+12-17 04:54:51.776   469  6832 D CCodec  :   int32_t sample-rate = 48000
+12-17 04:54:51.776   469  6832 D CCodec  :   int32_t channel-mask = 1
+12-17 04:54:51.776   469  6832 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-17 04:54:51.776   469  6832 D CCodec  : }
+12-17 04:54:51.779   469  6832 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-17 04:54:51.781   469  6832 I MediaCodec: MediaCodec will operate in async mode
+12-17 04:54:51.781   469  6831 D MediaCodec: keep callback message for reclaim
+12-17 04:54:51.781   469  6832 W Codec2Client: query -- param skipped: index = 1342179345.
+12-17 04:54:51.781   469  6832 W Codec2Client: query -- param skipped: index = 2415921170.
+12-17 04:54:51.781   469  6832 D CCodecBufferChannel: [c2.android.vorbis.decoder#368] Created input block pool with allocatorID 16 => poolID 23 - OK (0)
+12-17 04:54:51.784   469  6832 I CCodecBufferChannel: [c2.android.vorbis.decoder#368] Created output block pool with allocatorID 16 => poolID 32 - OK
+12-17 04:54:51.784   469  6832 D CCodecBufferChannel: [c2.android.vorbis.decoder#368] Configured output block pool ids 32 => OK
+12-17 04:54:51.790   476  6833 D SimpleC2Component: Using output block pool with poolID 32 => got 32 - 0
+12-17 04:54:51.792   469  6832 D CCodecBufferChannel: [c2.android.vorbis.decoder#368] Discard frames from previous generation.
+12-17 04:54:51.804   476  6731 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7d018ca0ce48 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+12-17 04:54:51.804   469  6831 D MediaCodec: flushMediametrics
+12-17 04:54:51.806   469  6806 D NuPlayerDriver: notifyResetComplete(0x766421bef6d0)
+12-17 04:54:51.806   469  4716 W AMessage: failed to post message as target looper for handler 0 is gone.
+12-17 04:54:51.806   476   476 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 04:54:51.807   469  6834 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-17 04:54:51.811   516  1730 I MediaFocusControl: abandonAudioFocus() from uid/pid 10165/828 clientId=android.media.AudioManager@5cb6370
+12-17 04:54:51.812  2169  6825 D DownloadManager: [21] Finished with status SUCCESS
+12-17 04:54:51.833  1629  4369 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 04:54:51.842  1629  4369 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.providers.downloads. Reason: owner_package_changed:/storage/emulated/0/Download/فاضي.pdf
+12-17 04:54:51.874  5977  6559 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 158 [CONTEXT service_id=218 ]
+12-17 04:54:51.877   828   828 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-17 04:54:51.885  5977  6559 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 65 uptime_millis: 65 exec_start_elapsed_seconds: 158 [CONTEXT service_id=218 ]
+12-17 04:54:51.903  2169  2169 D DownloadManager: onStopJob id=21, reason=cancel() called by app, callingUid=10086 uid=10086 jobId=21
+12-17 04:54:51.904  2169  5488 V DownloadManager: Deleting /storage/emulated/0/Download/فاضي.pdf via provider delete
+12-17 04:54:51.929  1629  4369 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/فاضي.pdf: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/فاضي.pdf
+12-17 04:54:51.929  1629  2058 I MediaProvider: Deleted 0 0 0 0 0 0 1 items on external_primary due to com.android.providers.downloads
+12-17 04:54:51.932  1629  6776 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/فاضي.pdf: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/فاضي.pdf
+12-17 04:54:51.990  1629  6776 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 58ms, 0 inserts 0 updates 0 deletes
+12-17 04:54:51.992  1629  4369 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 66ms, 0 inserts 0 updates 0 deletes
+12-17 04:54:52.108   516   516 D FlashNotifController: requestStartFlashNotification
+12-17 04:54:52.108   516   516 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 04:54:52.108   516   516 D FlashNotifController: Flash notification is disabled
+12-17 04:54:52.113  1623  1954 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 04:54:52.113  1623  1954 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 04:54:52.124   469  4716 D NuPlayerDriver: NuPlayerDriver(0x766421beee10) created, clientPid(828)
+12-17 04:54:52.128   137   137 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 04:54:52.128   469  4716 D MediaPlayerService: OMX service is not available
+12-17 04:54:52.185   469  6840 D GenericSource: FileSource remote
+12-17 04:54:52.186   828   911 D EGL_emulation: app_time_stats: avg=197.80ms min=97.84ms max=285.00ms count=6
+12-17 04:54:52.209  5603  5622 I TestRunner: finished: anEmptyBodyIsNotReportedAsAFinishedFile(com.edjo.reminder.DownloadFlowTest)

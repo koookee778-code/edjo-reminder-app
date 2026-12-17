@@ -1,30 +1,45 @@
-12-17 04:27:25.730  5303  5356 I TestRunner: started: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)
-12-17 04:27:25.938  4432  4567 W BugleRcsEngine: [63] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-12-17 04:27:25.963  1087  1087 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=156786000000, downTime=156786000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 04:27:26.018  4432  4570 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.rcsprovisioning.RcsProvisioningBroadcastReceiver@8cc6a48
-12-17 04:27:26.020  1427  4938 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-17 04:27:26.064  1427  2926 W .gms.persistent: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.PersistentIntentOperationChimeraService-Executor] processing com.google.android.gms.fitness.service.init.FitnessIntentHandlers$OnPackageChangedOperation for action android.intent.action.PACKAGE_CHANGED (4938) at void hjy.i(int)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=1 in void hjy.i(int) for 332ms
-12-17 04:27:26.068  1087  1087 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=156786000000, downTime=156786000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 04:27:26.071  1087  1087 D TaplTarget: Opening options popup on key up
-12-17 04:27:26.083   517   517 D FlashNotifController: requestStartFlashNotification
-12-17 04:27:26.083   517   517 I FlashNotifController: startFlashNotification: type=1, tag=android
-12-17 04:27:26.083   517   517 D FlashNotifController: Flash notification is disabled
-12-17 04:27:26.102  1642  2013 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 04:27:26.102  1642  2013 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 04:27:26.138  4432  4567 I BugleRcsEngine: [63] zzm.run: Skipping provisioning scheduling since RCS is disabled
-12-17 04:27:26.144   517   532 W system_server: Long monitor contention with owner binder:517_20 (2482) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13195) waiters=0 in android.content.Intent com.android.server.am.ActivityManagerService.registerReceiverWithFeature(android.app.IApplicationThread, java.lang.String, java.lang.String, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int) for 362ms
-12-17 04:27:26.167   517  1841 W system_server: Long monitor contention with owner binder:517_20 (2482) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13195) waiters=1 in void com.android.server.am.ActivityManagerService.serviceDoneExecuting(android.os.IBinder, int, int, int) for 294ms
-12-17 04:27:26.173   517  1170 W system_server: Long monitor contention with owner binder:517_20 (2482) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13195) waiters=4 in android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String) for 109ms
-12-17 04:27:26.243  1427  4938 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-17 04:27:26.252  1427  4937 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-17 04:27:26.267  1463  3761 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
-12-17 04:27:26.275   838   883 D EGL_emulation: app_time_stats: avg=426.95ms min=316.23ms max=553.67ms count=3
-12-17 04:27:26.293   838   838 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 04:27:26.302  4432  4540 I BugleRcsProvisioning: RcsProvisioningTrigger: Schedule provisioning on system binding.
-12-17 04:27:26.302  4432  4540 I BugleRcsProvisioning: scheduleProvisioning using legacy code path
-12-17 04:27:26.304  4432  4540 W BugleRcsEngine: [46] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-12-17 04:27:26.304  4432  4540 I BugleRcsProvisioning: RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
-12-17 04:27:26.324   334   368 I netd    : tetherGetStats() -> {[]} <6.58ms>
-12-17 04:27:26.363  5303  5356 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 04:27:26.381  4432  4567 W BugleRcsEngine: [63] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-12-17 04:27:26.458  5303  5356 I TestRunner: finished: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)
+12-17 04:54:09.782  5603  5622 I TestRunner: started: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)
+12-17 04:54:09.799   516   516 D FlashNotifController: requestStartFlashNotification
+12-17 04:54:09.802   516   516 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 04:54:09.803   516   516 D FlashNotifController: Flash notification is disabled
+12-17 04:54:09.811  1623  1954 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 04:54:09.813  1623  1954 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 04:54:09.827  1405  1414 I .gms.persistent: Background young concurrent copying GC freed 95823(5799KB) AllocSpace objects, 0(0B) LOS objects, 18% free, 23MB/28MB, paused 20us,19us total 114.287ms
+12-17 04:54:09.882   516   530 I system_server: Background young concurrent copying GC freed 418450(10MB) AllocSpace objects, 10(192KB) LOS objects, 18% free, 41MB/50MB, paused 58us,45us total 169.065ms
+12-17 04:54:10.038   469  4060 D NuPlayerDriver: NuPlayerDriver(0x766421bee8d0) created, clientPid(828)
+12-17 04:54:10.044   137   137 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 04:54:10.044   469  4060 D MediaPlayerService: OMX service is not available
+12-17 04:54:10.077   469  5692 D GenericSource: FileSource remote
+12-17 04:54:10.254   828   828 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@e8f0fa1
+12-17 04:54:10.255   828   828 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@132e5c6
+12-17 04:54:10.260   828   828 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@34170b4
+12-17 04:54:10.261   828   828 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@26c04dd
+12-17 04:54:10.262   828   828 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 04:54:10.262   828   828 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 04:54:10.263   828   828 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 04:54:10.263   828   828 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 04:54:10.265   828   828 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@1679852
+12-17 04:54:10.266   828   828 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@af10723
+12-17 04:54:10.266   828   828 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 04:54:10.266   828   828 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-17 04:54:10.277   516  2599 I MediaFocusControl: requestAudioFocus() from uid/pid 10165/828 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@1d25987 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
+12-17 04:54:10.289   516  2599 I AudioService.FadeOutManager: unfadeOutUid() uid:10165
+12-17 04:54:10.310  5603  5622 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 04:54:10.329   828   910 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 04:54:10.368  1071  1818 D EGL_emulation: app_time_stats: avg=264.05ms min=92.54ms max=455.41ms count=4
+12-17 04:54:10.423   828   828 W FrameTracker: Missed App frame:UNKNOWN: 88, 5643, 0, CUJ=J<NOTIFICATION_HEADS_UP_APPEAR>
+12-17 04:54:10.423   828   828 W FrameTracker: Missed SF frame:UNKNOWN: 88, 5643, 0, CUJ=J<NOTIFICATION_HEADS_UP_APPEAR>
+12-17 04:54:10.424   828   828 W FrameTracker: Missing HWUI jank callback for vsyncId: 5643, CUJ=J<NOTIFICATION_HEADS_UP_APPEAR>
+12-17 04:54:10.424   828   828 D DLObserver: onDockEvent mDockState = 0
+12-17 04:54:10.424   828   828 D DLObserver: onDockEvent mDockState = 0
+12-17 04:54:10.424   828   828 D DLObserver: onDockEvent mDockState = 0
+12-17 04:54:10.424   828   828 D DLObserver: onDockEvent mDockState = 0
+12-17 04:54:10.424   828   828 D DLObserver: onDockEvent mDockState = 0
+12-17 04:54:10.424   828   828 D DLObserver: onDockEvent mDockState = 0
+12-17 04:54:10.436   828   911 D EGL_emulation: app_time_stats: avg=279.53ms min=103.96ms max=614.45ms count=4
+12-17 04:54:10.436   828   910 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 04:54:10.443   828   910 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 04:54:10.444   828   910 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 04:54:10.447   828   910 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-17 04:54:10.448   828   910 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-17 04:54:10.577  5603  5622 I TestRunner: finished: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)

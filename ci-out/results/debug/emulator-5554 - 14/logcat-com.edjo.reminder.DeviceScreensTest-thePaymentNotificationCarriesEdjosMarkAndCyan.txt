@@ -1,28 +1,41 @@
-12-17 04:27:49.974  5303  5356 I TestRunner: started: thePaymentNotificationCarriesEdjosMarkAndCyan(com.edjo.reminder.DeviceScreensTest)
-12-17 04:27:50.007  1087  1087 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=180830000000, downTime=180830000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 04:27:50.008  1087  1087 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=180830000000, downTime=180830000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 04:27:50.008  1087  1087 D TaplTarget: Opening options popup on key up
-12-17 04:27:50.019  1087  1893 D EGL_emulation: app_time_stats: avg=131.76ms min=21.01ms max=614.29ms count=11
-12-17 04:27:50.023   838   838 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 04:27:50.085  6136  6136 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-17 04:27:50.090  6136  6136 I AndroidRuntime: Using default boot image
-12-17 04:27:50.090  6136  6136 I AndroidRuntime: Leaving lock profiling enabled
-12-17 04:27:50.093  6136  6136 I app_process: Core platform API reporting enabled, enforcing=false
-12-17 04:27:50.093  6136  6136 I app_process: Using CollectorTypeCC GC.
-12-17 04:27:50.212  6136  6136 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
-12-17 04:27:50.238  6136  6136 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
-12-17 04:27:50.238  6136  6136 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
-12-17 04:27:50.247  5604  5604 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.account.data.service.START pkg=com.google.android.gms }
-12-17 04:27:50.345  6136  6136 W app_process: Unexpected CPU variant for x86: x86_64.
-12-17 04:27:50.345  6136  6136 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-17 04:27:50.453  6136  6136 W libc    : Access denied finding property "ro.product.name_for_attestation"
-12-17 04:27:50.453  6136  6136 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-12-17 04:27:50.453  6136  6136 W libc    : Access denied finding property "ro.product.model_for_attestation"
-12-17 04:27:50.458  6136  6136 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
-12-17 04:27:50.448  6136  6136 W main    : type=1400 audit(0.0:132): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-17 04:27:50.490  5303  5356 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 04:27:50.448  6136  6136 W main    : type=1400 audit(0.0:133): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-17 04:27:50.448  6136  6136 W main    : type=1400 audit(0.0:134): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-17 04:27:50.583  6136  6136 D AndroidRuntime: Shutting down VM
-12-17 04:27:50.588  5303  5356 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 04:27:50.625  5303  5356 I TestRunner: finished: thePaymentNotificationCarriesEdjosMarkAndCyan(com.edjo.reminder.DeviceScreensTest)
+12-17 04:54:31.710  5603  5622 I TestRunner: started: thePaymentNotificationCarriesEdjosMarkAndCyan(com.edjo.reminder.DeviceScreensTest)
+12-17 04:54:31.756  5977  6260 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10131; state: ENABLED
+12-17 04:54:31.765  5977  6239 I PTCommittedOperation: Receive new configuration for com.google.android.gms.droidguard
+12-17 04:54:31.770  6028  6141 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 04:54:31.771  6028  6143 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 04:54:31.784  6028  6133 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-17 04:54:31.785  6028  6143 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 04:54:31.786  6028  6141 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-17 04:54:31.787  6028  6141 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-17 04:54:31.790  6362  6362 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 04:54:31.791  6028  6133 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-17 04:54:31.791  6028  6242 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 04:54:31.791  6028  6133 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.droidguard [CONTEXT service_id=340 ]
+12-17 04:54:31.792  6028  6242 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-17 04:54:31.794  6362  6362 I AndroidRuntime: Using default boot image
+12-17 04:54:31.794  6362  6362 I AndroidRuntime: Leaving lock profiling enabled
+12-17 04:54:31.796  6362  6362 I app_process: Core platform API reporting enabled, enforcing=false
+12-17 04:54:31.797  6362  6362 I app_process: Using CollectorTypeCC GC.
+12-17 04:54:31.798  6028  6141 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-17 04:54:31.800  6028  6141 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-17 04:54:31.805  6028  6141 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-17 04:54:31.851  6362  6362 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-17 04:54:31.859  6362  6362 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-17 04:54:31.859  6362  6362 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+12-17 04:54:31.863  6362  6362 W app_process: Unexpected CPU variant for x86: x86_64.
+12-17 04:54:31.863  6362  6362 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-17 04:54:31.875  6362  6362 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-17 04:54:31.875  6362  6362 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-17 04:54:31.875  6362  6362 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-17 04:54:31.875  6362  6362 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
+12-17 04:54:31.872  6362  6362 W main    : type=1400 audit(0.0:136): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 04:54:31.885  6362  6362 D AndroidRuntime: Shutting down VM
+12-17 04:54:31.872  6362  6362 W main    : type=1400 audit(0.0:137): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 04:54:31.888  6362  6397 W app_process: Thread attaching while runtime is shutting down: binder:6362_2
+12-17 04:54:31.889  6362  6397 I AndroidRuntime: NOTE: attach of thread 'binder:6362_2' failed
+12-17 04:54:31.872  6362  6362 W main    : type=1400 audit(0.0:138): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 04:54:31.923  5977  6171 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.gms.clearcut_client#com.google.android.webview) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-17 04:54:31.929  5977  6171 I HeterodyneSyncer: Removed 0 invalid users [CONTEXT service_id=51 ]
+12-17 04:54:32.231  5603  5622 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 04:54:32.232  5603  5622 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 04:54:32.261  5603  5622 I TestRunner: finished: thePaymentNotificationCarriesEdjosMarkAndCyan(com.edjo.reminder.DeviceScreensTest)
