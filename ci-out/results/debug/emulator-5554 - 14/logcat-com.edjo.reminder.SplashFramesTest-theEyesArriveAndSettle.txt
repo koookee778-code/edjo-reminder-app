@@ -1,0 +1,184 @@
+12-17 13:37:59.105  5432  5513 I TestRunner: started: theEyesArriveAndSettle(com.edjo.reminder.SplashFramesTest)
+12-17 13:37:59.400  1462  1462 V ContactsProvider: Scheduled notifyChange started.
+12-17 13:37:59.479  1028  1028 D BluetoothPbapService:  onChange on contact uri
+12-17 13:37:59.531  5770  5770 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@ea5b899
+12-17 13:37:59.557   523   600 W InputManager-JNI: Input channel object '55cfc40 com.edjo.reminder.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-17 13:37:59.625  1028  7066 D BluetoothPbapUtils: primaryVersionCounter = 0, secondaryVersionCounter=0
+12-17 13:37:59.708  7045  7045 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-17 13:37:59.722  7045  7045 I AndroidRuntime: Using default boot image
+12-17 13:37:59.722  7045  7045 I AndroidRuntime: Leaving lock profiling enabled
+12-17 13:37:59.729  7045  7045 I app_process: Core platform API reporting enabled, enforcing=false
+12-17 13:37:59.730  7045  7045 I app_process: Using CollectorTypeCC GC.
+12-17 13:37:59.737  2644  5494 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor$WorkerThreadHandler.handleMessage:221 executing task com.android.voicemail.impl.ActivationTask@9bff81d [CONTEXT enable_persistent_logger=true ]
+12-17 13:37:59.738  2644  2644 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: VVM_ACTIVATION_STARTED
+12-17 13:37:59.741  2644  5494 I DialerPreOMigrationHandler: com.android.voicemail.impl.PreOMigrationHandler.migrate:76 ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} already migrated [CONTEXT enable_persistent_logger=true ]
+12-17 13:37:59.745  2644  5494 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.isCarrierAppInstalled:637 carrier app not installed in this device [CONTEXT ratelimit_period="1 MINUTES [skipped: 4]" ]
+12-17 13:37:59.746  2644  5494 I DialerVoicemailStatus: com.android.voicemail.impl.VoicemailStatus$Editor.apply:112 enter
+12-17 13:37:59.748  2644  5494 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.insertOrUpdateVoicemailStatus:196 enter
+12-17 13:37:59.751  2644  5130 I DialerRestVoicemailEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVoicemailEnabledFn.isEnabled:51 disabled by flag [CONTEXT ratelimit_period="1 MINUTES [skipped: 23]" ]
+12-17 13:37:59.751  2644  5130 I DialerCvvmEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.omtp.protocol.cvvm.CvvmEnabledFn.isEnabled:37 disabled by flag [CONTEXT ratelimit_period="1 MINUTES [skipped: 11]" ]
+12-17 13:37:59.806  6228  6807 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService started execution. cause:9 exec_start_elapsed_seconds: 235 [CONTEXT service_id=218 ]
+12-17 13:37:59.809  7045  7045 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-17 13:37:59.820  5432  5513 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-17 13:37:59.820  7045  7045 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-17 13:37:59.820  7045  7045 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+12-17 13:37:59.825  7045  7045 W app_process: Unexpected CPU variant for x86: x86_64.
+12-17 13:37:59.825  7045  7045 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-17 13:37:59.845  7045  7045 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-17 13:37:59.845  7045  7045 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-17 13:37:59.845  7045  7045 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-17 13:37:59.846  7045  7045 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
+12-17 13:37:59.844  7045  7045 W main    : type=1400 audit(0.0:160): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 13:37:59.850  2644  5130 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-17 13:37:59.850  2644  5130 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.lambda$insertOrUpdateVoicemailStatus$5:213 merged status: # kee@6600c263
+12-17 13:37:59.853  2644  5494 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:292 VVM content provider configured - vvm_type_cvvm PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-17 13:37:59.853  2644  5494 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.updateVoicemailsWithIccId:477 conversion disabled [CONTEXT enable_persistent_logger=true ]
+12-17 13:37:59.854  7045  7045 D AndroidRuntime: Shutting down VM
+12-17 13:37:59.857  7045  7076 W app_process: Thread attaching while runtime is shutting down: binder:7045_1
+12-17 13:37:59.857  7045  7076 I AndroidRuntime: NOTE: attach of thread 'binder:7045_1' failed
+12-17 13:37:59.844  7045  7045 W main    : type=1400 audit(0.0:161): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 13:37:59.864  2644  5494 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_ACTIVATING PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-17 13:37:59.864  2644  5494 I DialerVoicemailStatus: com.android.voicemail.impl.VoicemailStatus$Editor.apply:112 enter
+12-17 13:37:59.867   835   889 D SplashScreenView: Build android.window.SplashScreenView{245c8d9 V.E...... ......ID 0,0-0,0}
+12-17 13:37:59.867   835   889 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-17 13:37:59.867   835   889 D SplashScreenView: Branding: view: android.view.View{bbed29e G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-17 13:37:59.844  7045  7045 W main    : type=1400 audit(0.0:162): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-17 13:37:59.871  2644  5494 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.insertOrUpdateVoicemailStatus:196 enter
+12-17 13:37:59.923   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-17 13:37:59.940  5432  5432 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@9084250 in: PRE_ON_CREATE
+12-17 13:37:59.941  5432  5432 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-17 13:37:59.960  5432  5432 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@9084250 in: CREATED
+12-17 13:37:59.960  5432  5432 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.edjo.reminder.MainActivity@9084250
+12-17 13:37:59.963  5432  5432 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@9084250 in: STARTED
+12-17 13:37:59.965  5432  5432 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.edjo.reminder.MainActivity@9084250
+12-17 13:37:59.966  5432  5432 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@9084250 in: RESUMED
+12-17 13:37:59.967  5432  5432 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.edjo.reminder.MainActivity@9084250
+12-17 13:37:59.974  6228  6806 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService finished executing. cause:9 result: 1 elapsed_millis: 209 uptime_millis: 209 exec_start_elapsed_seconds: 235 [CONTEXT service_id=218 ]
+12-17 13:37:59.992  5432  5432 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-17 13:38:00.084  1662  2114 I AiAiEcho: Predicting[0]:
+12-17 13:38:00.084  1662  2114 I AiAiEcho: EchoTargets:
+12-17 13:38:00.084  1662  2114 I AiAiEcho: Filtered by AiAi flag check:
+12-17 13:38:00.118  1662  2114 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-17 13:38:00.173  1662  2114 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 13:38:00.217   835   835 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 13:38:00.224  1662  2169 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 13:38:00.224  1662  2169 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 13:38:00.231  1105  1842 D EGL_emulation: app_time_stats: avg=241.62ms min=93.86ms max=656.81ms count=6
+12-17 13:38:00.306   835   908 D EGL_emulation: app_time_stats: avg=605.64ms min=24.42ms max=1893.39ms count=4
+12-17 13:38:00.455  6248  6371 W PeopleGmsPhenoRgstrIntentOp: Google Api connection failed
+12-17 13:38:00.532  2644  5130 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-17 13:38:00.532  2644  5130 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.lambda$insertOrUpdateVoicemailStatus$5:213 merged status: # kee@6600c263
+12-17 13:38:00.536  2644  5494 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:339 sending an activation request [CONTEXT enable_persistent_logger=true ]
+12-17 13:38:00.542  1052  1409 D SmsNumberUtils: enter filterDestAddr. destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-17 13:38:00.544  1052  1409 D SmsNumberUtils: destAddr is not formatted.
+12-17 13:38:00.544  1052  1409 D SmsNumberUtils: leave filterDestAddr, new destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-17 13:38:00.549  1105  1105 W FrameTracker: Missed App frame:UNKNOWN: 74, 18927, 214439583, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-17 13:38:00.549  1105  1105 W FrameTracker: Missed SF frame:UNKNOWN: 74, 18927, 214439583, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-17 13:38:00.549  1105  1105 W FrameTracker: Missing SF jank callback for vsyncId: 18943, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-17 13:38:00.549  1105  1105 W FrameTracker: Missed App frame:UNKNOWN: 74, 18973, 360561891, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-17 13:38:00.549  1105  1105 W FrameTracker: Missed SF frame:UNKNOWN: 74, 18973, 360561891, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-17 13:38:00.549  1105  1105 W FrameTracker: Missed App frame:UNKNOWN: 74, 18996, 0, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-17 13:38:00.549  1105  1105 W FrameTracker: Missed SF frame:UNKNOWN: 74, 18996, 0, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-17 13:38:00.549  1105  1105 W FrameTracker: Missing HWUI jank callback for vsyncId: 18996, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-17 13:38:00.549  1105  2437 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-9 - not enough time since last trigger
+12-17 13:38:00.559   835   907 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 13:38:00.559   835   907 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 13:38:00.563  2644  5494 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:46 Impression: CVVM_SEND_VVM_SMS
+12-17 13:38:00.586  1801  2531 I A       : NGA Sync: MDD Task: MDD.WIFI.CHARGING.PERIODIC.TASK done.
+12-17 13:38:00.587  1801  2531 I A       : NGA Sync: isNgaSyncEnabled: false; enableFileGroupPopulator: false; requiresMddAssets: false
+12-17 13:38:00.587  1801  2351 I A       : Refresh account policy.
+12-17 13:38:00.749  5432  5432 I Choreographer: Skipped 44 frames!  The application may be doing too much work on its main thread.
+12-17 13:38:00.755   523   542 W ziparchive: Unable to open '/data/app/~~_poa9Us1ug8hDDtpZ20tOg==/com.edjo.reminder-iwkzUYJgy6FB_UWmIUS5Yw==/base.dm': No such file or directory
+12-17 13:38:00.767  5432  5763 I OpenGLRenderer: Davey! duration=782ms; Flags=1, FrameTimelineVsyncId=19220, IntendedVsync=236001747509, Vsync=236001747509, InputEventId=0, HandleInputStart=236015187686, AnimationStart=236015191694, PerformTraversalsStart=236015194329, DrawStart=236681849764, FrameDeadline=236018414175, FrameInterval=236015171607, FrameStartTime=16666666, SyncQueued=236728752328, SyncStart=236729732919, IssueDrawCommandsStart=236729824720, SwapBuffers=236736075320, FrameCompleted=236785239027, DequeueBufferDuration=2704, QueueBufferDuration=174856, GpuCompleted=236785239027, SwapBuffersCompleted=236775174858, DisplayPresentTime=0, CommandSubmissionCompleted=236736075320,
+12-17 13:38:00.768   523   542 I ActivityTaskManager: Displayed com.edjo.reminder/.MainActivity for user 0: +904ms
+12-17 13:38:00.769   523   596 I ImeTracker: com.edjo.reminder:10fb48a9: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-17 13:38:00.775   835   888 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@c66ba11
+12-17 13:38:00.778   523   596 I ImeTracker: com.edjo.reminder:10fb48a9: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 13:38:00.780   523  2311 W InputManager-JNI: Input channel object '8b2409a Splash Screen com.edjo.reminder (client)' was disposed without first being removed with the input manager!
+12-17 13:38:00.782  1546  1546 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-17 13:38:00.783  1546  1546 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-17 13:38:00.783  1546  1546 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.edjo.reminder fieldId=0 fieldName=null extras=null}, false)
+12-17 13:38:00.783  1546  1546 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-17 13:38:00.784  1546  1546 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-17 13:38:00.801  5432  5513 W SurfaceComposerClient: Sync transaction timed out waiting for commit callback.
+12-17 13:38:00.804  1028  1315 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-17 13:38:00.804  1028  1315 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-17 13:38:00.804  1028  1315 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-17 13:38:00.814  1105  1133 I ImeTracker: com.google.android.apps.nexuslauncher:56d14696: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-17 13:38:00.814  1105  1133 I ImeTracker: com.google.android.apps.nexuslauncher:56d14696: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-17 13:38:00.837  1105  2246 D OneSearchSuggestProvider: Shut down the binder channel
+12-17 13:38:00.849  1105  1128 I IPCThreadState: oneway function results for code 2 on binder at 0x76d9f899a050 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-17 13:38:00.853  1801  3194 I PBSessionCacheImpl: Deleted sessionId[7922679280986015] from persistence.
+12-17 13:38:00.866  1801  2628 W SearchServiceCore: Abort, client detached.
+12-17 13:38:01.064  2644  2644 I DialerStatusSmsFetcher: com.android.voicemail.impl.sms.StatusSmsFetcher.onReceive:106 Request SMS successfully sent [CONTEXT enable_persistent_logger=true ]
+12-17 13:38:01.636   835   835 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-17 13:38:01.652  6248  7084 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-17 13:38:01.676  6248  7084 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-17 13:38:01.690  6248  7084 I GmsDebugLogger: [73] 1801
+12-17 13:38:01.691  6248  7084 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-17 13:38:01.693  6248  7084 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-17 13:38:01.699  6248  7084 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-17 13:38:01.700  6248  7084 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-17 13:38:01.701  6248  6371 W Vision  : Request for optional module download of ocr failed. Request again.
+12-17 13:38:01.702  6248  6371 W Vision  : Would have logged:
+12-17 13:38:01.702  6248  6371 W Vision  : # dsae@37884fe7
+12-17 13:38:01.702  6248  6371 I Vision  : Schedule retrying download ocr at 237731 with backoff 20 seconds
+12-17 13:38:02.019  5419  5428 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-17 13:38:02.019  5419  5428 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-17 13:38:02.019  5419  5428 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-17 13:38:02.019  5419  5428 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-17 13:38:02.019  5419  5428 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-17 13:38:02.019  5419  5428 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-17 13:38:02.019  5419  5428 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-17 13:38:02.019  5419  5428 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-17 13:38:02.019  5419  5428 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-17 13:38:02.019  5419  5428 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-17 13:38:02.162  1628  1659 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 13:38:02.173  1628  1659 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/edjo-splash-320.png. Uid: 10192
+12-17 13:38:02.202  6228  6826 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 238 [CONTEXT service_id=218 ]
+12-17 13:38:02.209  6228  6806 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 10 uptime_millis: 10 exec_start_elapsed_seconds: 238 [CONTEXT service_id=218 ]
+12-17 13:38:02.225   835   889 D SplashScreenView: Build android.window.SplashScreenView{8af2e7d V.E...... ......ID 0,0-0,0}
+12-17 13:38:02.225   835   889 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-17 13:38:02.225   835   889 D SplashScreenView: Branding: view: android.view.View{46f1172 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-17 13:38:02.231  5432  5432 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@9084250 in: PAUSED
+12-17 13:38:02.232  5432  5432 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.edjo.reminder.MainActivity@9084250
+12-17 13:38:02.240   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-17 13:38:02.277  6228  6228 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.account.workaccount.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-17 13:38:02.373   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-17 13:38:02.431  6228  6228 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-17 13:38:02.442  5770  5788 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-17 13:38:02.475  1052  1052 D CarrierSvcBindHelper: onPackageModified: com.google.android.contacts
+12-17 13:38:02.476  1052  1052 D CarrierSvcBindHelper: No carrier app for: 0
+12-17 13:38:02.478  1028  1028 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 13:38:02.479  1028  1028 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 13:38:02.482   523   625 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-17 13:38:02.482   835   835 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 13:38:02.484  1052  1335 D ImsResolver: maybeAddedImsService, packageName: com.google.android.contacts
+12-17 13:38:02.495   835   907 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-17 13:38:02.498   835   907 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-17 13:38:02.512   835   907 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-17 13:38:02.515   837  5158 I PermissionControllerServiceImpl: Updating user sensitive for uid 10155
+12-17 13:38:02.516   835   907 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-17 13:38:02.522   835   907 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-17 13:38:02.526   835   907 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-17 13:38:02.562   835   907 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-17 13:38:02.591   835   907 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-17 13:38:02.601   523   551 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-17 13:38:02.601   523   551 E system_server: No package ID 7f found for resource ID 0x7f150560.
+12-17 13:38:02.636  1662  1662 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.contacts.
+12-17 13:38:02.646  1662  3236 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
+12-17 13:38:02.646  1662  3236 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.contacts], userId:[0], reason:[package is updated.].
+12-17 13:38:02.664   835   907 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-17 13:38:02.668   835   907 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-17 13:38:02.679   835   907 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-17 13:38:02.683  1028  1315 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-17 13:38:02.684  1028  1315 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-17 13:38:02.684  1028  1315 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-17 13:38:02.697  6248  6248 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.checkin.START pkg=com.google.android.gms }
+12-17 13:38:02.697   523  1666 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-17 13:38:02.700  1105  2246 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=37, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@3bacc52
+12-17 13:38:02.706  5432  5432 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@9084250 in: STOPPED
+12-17 13:38:02.707  5432  5432 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.edjo.reminder.MainActivity@9084250
+12-17 13:38:02.759  5432  5432 D LifecycleMonitor: Lifecycle status change: com.edjo.reminder.MainActivity@9084250 in: DESTROYED
+12-17 13:38:02.759  5432  5432 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-17 13:38:02.760  5432  5513 I TestRunner: finished: theEyesArriveAndSettle(com.edjo.reminder.SplashFramesTest)

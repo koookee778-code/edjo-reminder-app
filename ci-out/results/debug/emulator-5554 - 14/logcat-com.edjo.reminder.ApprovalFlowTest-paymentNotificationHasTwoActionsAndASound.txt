@@ -1,45 +1,211 @@
-12-17 08:19:04.303  5479  5501 I TestRunner: started: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)
-12-17 08:19:04.327  1078  1078 I Choreographer: Skipped 31 frames!  The application may be doing too much work on its main thread.
-12-17 08:19:04.345  1012  1012 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
-12-17 08:19:04.346  1012  1012 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
-12-17 08:19:04.366  1036  1036 D CarrierSvcBindHelper: onPackageModified: com.edjo.reminder
-12-17 08:19:04.391   829  5433 I PermissionControllerServiceImpl: Updating user sensitive for uid 10192
-12-17 08:19:04.392  1036  1036 D CarrierSvcBindHelper: No carrier app for: 0
-12-17 08:19:04.392   827   827 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
-12-17 08:19:04.394  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=114686000000, downTime=114686000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 08:19:04.417  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=114686000000, downTime=114686000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 08:19:04.417  1078  1078 D TaplTarget: Opening options popup on key up
-12-17 08:19:04.437  1036  1338 D ImsResolver: maybeAddedImsService, packageName: com.edjo.reminder
-12-17 08:19:04.445   517   607 I RoleService: Granting default roles...
-12-17 08:19:04.465   517   619 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
-12-17 08:19:04.505   827   898 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
-12-17 08:19:04.525   827   898 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
-12-17 08:19:04.602  2655  5545 W DiskBasedLogger: Disk-based log buffer doesn't exist, so there's nothing to clean up.
-12-17 08:19:04.603   829  4782 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
-12-17 08:19:04.642  1687  2212 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 08:19:04.642  1687  2212 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 08:19:04.654   829  4782 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
-12-17 08:19:04.654   829  4782 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
-12-17 08:19:04.672   827   827 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 08:19:04.718  1687  1687 I AiAiEcho: AppFetcherImpl onPackageChanged com.edjo.reminder.
-12-17 08:19:04.719  1687  3050 I AiAiEcho: AppIndexer Package:[com.edjo.reminder] UserProfile:[0] Enabled:[true].
-12-17 08:19:04.719  1687  3050 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.edjo.reminder], userId:[0], reason:[package is updated.].
-12-17 08:19:04.737   829  4782 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
-12-17 08:19:04.743   827   898 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
-12-17 08:19:04.774   827   898 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
-12-17 08:19:04.777  1078  2135 D EGL_emulation: app_time_stats: avg=99.49ms min=14.26ms max=551.91ms count=10
-12-17 08:19:04.780   827   898 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
-12-17 08:19:04.787  5054  5175 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-17 08:19:04.823  5479  5501 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 08:19:04.841   827   898 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
-12-17 08:19:04.841   827   898 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
-12-17 08:19:04.852   827   898 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
-12-17 08:19:04.852   827   898 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
-12-17 08:19:04.852   827   898 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
-12-17 08:19:04.856  4278  4415 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@ecc1078
-12-17 08:19:04.888   827   901 D EGL_emulation: app_time_stats: avg=4825.43ms min=4825.43ms max=4825.43ms count=1
-12-17 08:19:04.890   517   526 I system_server: Background young concurrent copying GC freed 1227367(24MB) AllocSpace objects, 2(40KB) LOS objects, 39% free, 29MB/49MB, paused 73us,70us total 523.500ms
-12-17 08:19:04.905   827   898 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
-12-17 08:19:04.926  5054  5277 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
-12-17 08:19:04.945  5054  5175 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
-12-17 08:19:04.962  5479  5501 I TestRunner: finished: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)
+12-17 13:36:48.199  5432  5513 I TestRunner: started: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)
+12-17 13:36:48.204  3907  3924 I android.youtube: CollectorTransition concurrent copying GC freed 16516(870KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 5582KB/10MB, paused 252us,14us total 105.248ms
+12-17 13:36:48.204  3828  5555 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 13:36:48.206  3828  5317 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 13:36:48.211  3828  5555 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 13:36:48.225  3828  5555 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 13:36:48.225  3828  5555 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 13:36:48.226  3828  5555 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 13:36:48.226  3828  5555 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 13:36:48.226  3828  5555 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 13:36:48.226  3828  5555 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 13:36:48.226  3828  5555 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 13:36:48.228  1491  5472 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-17 13:36:48.228  1491  5472 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-17 13:36:48.228  1491  5472 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.client_error_logging [CONTEXT service_id=340 ]
+12-17 13:36:48.229  1491  5485 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:48.237  1491  5485 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-17 13:36:48.238  1491  5485 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-17 13:36:48.238  1491  5485 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-17 13:36:48.238  1491  5485 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-17 13:36:48.253  2142  5520 D DownloadManager: [7] Finished with status SUCCESS
+12-17 13:36:48.259  1491  5535 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-17 13:36:48.265  1662  2971 W ogle.android.as: Long monitor contention with owner aiai-min-shared-0 (2182) at java.lang.Object erb.b()(PG:2) waiters=0 in java.lang.Object erb.b() for 548ms
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: Failed to set whitelist for augmented autofill service.
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: java.lang.SecurityException: caller is not user's Augmented Autofill Service
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at android.view.autofill.AutofillManager.setAugmentedAutofillWhitelist(AutofillManager.java:2676)
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at cjj.c(PG:7)
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at cju.g(PG:8)
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at cju.i(Unknown Source:3)
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at cju.h(PG:2)
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at cjv.a(PG:3)
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at dgq.run(PG:41)
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at dgq.run(PG:69)
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at dgq.run(PG:67)
+12-17 13:36:48.269  1662  2182 W AiAiAutofill: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 13:36:48.275  3828  5555 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 13:36:48.275  3828  5555 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 13:36:48.275  3828  5555 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 13:36:48.275  3828  5555 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 13:36:48.276  3828  5555 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 13:36:48.276  3828  5555 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 13:36:48.276  3828  5555 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 13:36:48.276  3828  5555 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 13:36:48.278  3828  5555 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.update [CONTEXT service_id=204 ]
+12-17 13:36:48.278  3828  5555 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.update
+12-17 13:36:48.278  3828  5555 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 13:36:48.278  3828  5555 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 13:36:48.278  3828  5555 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-17 13:36:48.278  3828  5555 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 13:36:48.278  3828  5555 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 13:36:48.278  3828  5555 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-17 13:36:48.278  3828  5555 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-17 13:36:48.278  3828  5555 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 13:36:48.278  3828  5555 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 13:36:48.278  3828  5555 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 13:36:48.278  3828  5555 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 13:36:48.303  3828  4643 I PTCommittedOperation: Receive new configuration for com.google.android.client_error_logging
+12-17 13:36:48.311  3828  5317 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 13:36:48.312  1491  5482 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:48.324  1491  5482 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:48.324  1491  5482 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-17 13:36:48.324  1491  5320 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-17 13:36:48.324  1491  5320 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-17 13:36:48.325  1491  5320 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-17 13:36:48.325  1491  5320 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.romanesco [CONTEXT service_id=340 ]
+12-17 13:36:48.329  1491  5472 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:48.331  1662  1662 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.contacts.
+12-17 13:36:48.337  1491  5485 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:48.337  1662  3236 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
+12-17 13:36:48.338  1662  3236 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.contacts], userId:[0], reason:[package is updated.].
+12-17 13:36:48.339  1052  1335 D ImsResolver: maybeAddedImsService, packageName: com.google.android.contacts
+12-17 13:36:48.339  1052  1052 D CarrierSvcBindHelper: onPackageModified: com.google.android.gms
+12-17 13:36:48.339  1052  1052 D CarrierSvcBindHelper: No carrier app for: 0
+12-17 13:36:48.340  1491  5320 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-17 13:36:48.343  3828  3828 I GCoreUlr: Unbound from all signal providers.
+12-17 13:36:48.343  3828  3828 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-17 13:36:48.348  3828  4643 I PTCommittedOperation: Receive new configuration for com.google.android.gms.romanesco
+12-17 13:36:48.353  1491  5472 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-17 13:36:48.353  1491  5472 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-17 13:36:48.355  1491  5472 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-17 13:36:48.365  1662  2169 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 13:36:48.365  1662  2169 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 13:36:48.367   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.367   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.367   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.368   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.368   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.368   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.369   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.369   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.369   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.369   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.369   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.370   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.370   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.370   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.371   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.371   398  1017 D AF::TrackHandle: OpPlayAudio: track:55 usage:13 not muted
+12-17 13:36:48.382  3828  5336 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 13:36:48.396  1052  1335 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gms
+12-17 13:36:48.401  1491  5472 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:48.402  1491  5472 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:48.403  1491  5472 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:48.404  1491  5472 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-17 13:36:48.405  1491  5472 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-17 13:36:48.422  3828  3828 W ChimeraUtils: Module com.google.android.gms.location__nonwearable missing resource location_module_display_name(0)
+12-17 13:36:48.426  3828  4643 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 13:36:48.430  1491  5586 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-17 13:36:48.431  1491  5586 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-17 13:36:48.431  1491  5586 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.platformconfigurator [CONTEXT service_id=340 ]
+12-17 13:36:48.437  3828  4643 I PTCommittedOperation: Receive new configuration for com.google.android.gms.platformconfigurator
+12-17 13:36:48.440  3828  4643 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 13:36:48.441  3828  4643 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 13:36:48.442  3828  4643 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 13:36:48.443  3828  4643 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 13:36:48.443  3828  4643 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 13:36:48.444  3828  4643 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 13:36:48.445  3828  4643 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 13:36:48.448  4360  4499 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@50837f6
+12-17 13:36:48.449  4360  4499 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@50837f6
+12-17 13:36:48.452  1105  1842 D EGL_emulation: app_time_stats: avg=811.44ms min=675.02ms max=947.87ms count=2
+12-17 13:36:48.454  1105  1105 I Choreographer: Skipped 54 frames!  The application may be doing too much work on its main thread.
+12-17 13:36:48.479  1105  1423 I OpenGLRenderer: Davey! duration=983ms; Flags=0, FrameTimelineVsyncId=5231, IntendedVsync=163501750409, Vsync=163518417075, InputEventId=0, HandleInputStart=163533093067, AnimationStart=163533093308, PerformTraversalsStart=163533180851, DrawStart=163533218391, FrameDeadline=163551750407, FrameInterval=163533086816, FrameStartTime=16666666, SyncQueued=163533408686, SyncStart=163533434875, IssueDrawCommandsStart=163533665636, SwapBuffers=164341893715, FrameCompleted=164485245434, DequeueBufferDuration=3246, QueueBufferDuration=162493, GpuCompleted=164485245434, SwapBuffersCompleted=164480802374, DisplayPresentTime=0, CommandSubmissionCompleted=164341893715,
+12-17 13:36:48.520  1105  1105 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=164302000000, downTime=164302000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 13:36:48.527  3828  4643 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 13:36:48.527  3828  4643 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 13:36:48.538  1105  1105 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=164302000000, downTime=164302000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 13:36:48.539  1105  1105 D TaplTarget: Opening options popup on key up
+12-17 13:36:48.546  3828  4643 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 13:36:48.551  3828  4643 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 13:36:48.551  3828  4643 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 13:36:48.556  3828  4643 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 13:36:48.561  3828  4643 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 13:36:48.561  3828  4643 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 13:36:48.561  3828  4643 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 13:36:48.562  3828  4643 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 13:36:48.562  3828  4643 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 13:36:48.567  1491  4578 I PeopleGalProvider: Gal directories started.
+12-17 13:36:48.568  1491  4578 I PeopleGalProvider: Method 1 completed.
+12-17 13:36:48.568  1491  4578 I PeopleGalProvider: Method 1 finished successfully.
+12-17 13:36:48.569  3828  4643 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 13:36:48.572  3828  4643 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 13:36:48.573  3828  4643 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 13:36:48.598  1105  1423 I OpenGLRenderer: Davey! duration=1001ms; Flags=0, FrameTimelineVsyncId=5253, IntendedVsync=163568417073, Vsync=164468417037, InputEventId=-872456491, HandleInputStart=164507559123, AnimationStart=164507560024, PerformTraversalsStart=164507953689, DrawStart=164508088591, FrameDeadline=164585083699, FrameInterval=164483485999, FrameStartTime=16666666, SyncQueued=164508279657, SyncStart=164540529781, IssueDrawCommandsStart=164540685542, SwapBuffers=164565798306, FrameCompleted=164602140935, DequeueBufferDuration=4127, QueueBufferDuration=189123, GpuCompleted=164602140935, SwapBuffersCompleted=164587207055, DisplayPresentTime=0, CommandSubmissionCompleted=164565798306,
+12-17 13:36:48.598   835   908 D EGL_emulation: app_time_stats: avg=22523.33ms min=22523.33ms max=22523.33ms count=1
+12-17 13:36:48.665  1491  5472 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-17 13:36:48.666  1491  5586 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-17 13:36:48.679  4360  4480 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-17 13:36:48.727  5432  5513 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 13:36:48.762  1491  5586 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-17 13:36:48.772  1491  5586 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-17 13:36:48.794   835   835 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 13:36:48.885   523   552 W system_server: Long monitor contention with owner binder:523_13 (2271) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13195) waiters=0 in boolean com.android.server.am.BroadcastQueueModernImpl.lambda$new$0(android.os.Message) for 195ms
+12-17 13:36:48.890   523   899 W system_server: Long monitor contention with owner binder:523_13 (2271) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13195) waiters=1 in android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String) for 118ms
+12-17 13:36:48.890   336  5593 I resolv  : GetAddrInfoHandler::run: {101 983141 101 983141 10087 0}
+12-17 13:36:48.897   336  5595 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 13:36:48.897   336  5595 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7c3f93c745b0
+12-17 13:36:48.897   336  5595 I resolv  : doQuery: rcode=0, ancount=8, return value=161
+12-17 13:36:48.897   336  5594 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 13:36:48.897   336  5594 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7c3f33c7b790
+12-17 13:36:48.897   336  5594 I resolv  : doQuery: rcode=0, ancount=8, return value=257
+12-17 13:36:48.936  1491  5586 V Backup  : [CustomDownloadSchedulingIO] Received Action: com.google.android.gms.phenotype.com.google.android.gms.backup.COMMITTED
+12-17 13:36:48.937  1491  5586 V Backup  : [CustomDownloadSchedulingIO] listenToSetupWizardFinishedBroadcast or customBackupDownloadEnableSuwTriggerWithGmsUpdateCheck flag on
+12-17 13:36:48.947  1491  5472 V Backup  : [G1ModuleInitIntentOperation] Flags updated
+12-17 13:36:48.955  1491  5582 V Backup  : [ShowPhotosNotifIO] Flag not enabled; returning.
+12-17 13:36:48.985  1491  5472 V Backup  : [G1ModuleInitIntentOperation] Running restore operation is disabled by flag
+12-17 13:36:48.985  2142  5552 D TrafficStats: tagSocket(81) with statsTag=0xffffff01, statsUid=10130
+12-17 13:36:49.034  1491  5472 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
+12-17 13:36:49.057  1491  5580 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:49.058  1491  5580 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-17 13:36:49.062  1491  5580 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-17 13:36:49.062  1491  5581 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:49.068  1491  5579 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-17 13:36:49.068  1491  5579 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-17 13:36:49.068  1491  5579 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_account [CONTEXT service_id=340 ]
+12-17 13:36:49.076  1491  5579 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:49.078  1491  5472 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
+12-17 13:36:49.078  1491  5472 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
+12-17 13:36:49.093  1491  5582 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-17 13:36:49.094  1491  5579 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-17 13:36:49.098  1491  5320 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:49.099  1491  5579 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-17 13:36:49.100  1491  5579 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-17 13:36:49.119  1491  5579 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.com.google.android.gms.mlbenchmark#com.google.android.gms.COMMITTED [CONTEXT service_id=340 ]
+12-17 13:36:49.120  1491  5579 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.mlbenchmark#com.google.android.gms [CONTEXT service_id=340 ]
+12-17 13:36:49.120  1491  5579 I MlBenchmarkInstaller: Phenotype configuration committed. [CONTEXT service_id=340 ]
+12-17 13:36:49.121   336  5597 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10131 0}
+12-17 13:36:49.128  1491  5320 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:49.129  1491  5320 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-17 13:36:49.133  1491  5320 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-17 13:36:49.133  1491  5489 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:49.133  1491  5483 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:49.134  1491  5489 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-17 13:36:49.135  1491  5489 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:49.138   336  5599 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-17 13:36:49.138   336  5598 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-17 13:36:49.140  1491  5489 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-17 13:36:49.141  1491  5320 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-17 13:36:49.152   336  5598 I resolv  : res_nsend: used send_dg 272 terrno: 0
+12-17 13:36:49.152   336  5598 I resolv  : doQuery: rcode=0, ancount=8, return value=272
+12-17 13:36:49.160   336  5599 I resolv  : res_nsend: used send_dg 176 terrno: 0
+12-17 13:36:49.160   336  5599 I resolv  : doQuery: rcode=0, ancount=8, return value=176
+12-17 13:36:49.183  1491  5489 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-17 13:36:49.184  1491  5489 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-17 13:36:49.186  1491  5110 D TrafficStats: tagSocket(158) with statsTag=0x30004901, statsUid=10131
+12-17 13:36:49.218  5432  5513 I TestRunner: finished: paymentNotificationHasTwoActionsAndASound(com.edjo.reminder.ApprovalFlowTest)

@@ -1,152 +1,36 @@
-12-17 08:19:05.890  5479  5501 I TestRunner: started: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
-12-17 08:19:05.928  5054  5175 I NearbySharing: FastInitiation warming period has ended [CONTEXT service_id=194 ]
-12-17 08:19:05.935  5140  5205 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.auth.account.Priority100AuthInitIntentOperation for action android.intent.action.BOOT_COMPLETED (5201) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 6.271s
-12-17 08:19:05.943   827   827 I ImeTracker: com.android.systemui:a178afe9: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-12-17 08:19:05.943   827   827 I ImeTracker: com.android.systemui:a178afe9: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-17 08:19:05.976  5140  5201 I Auth    : [WorkAccount] update authenticator enabled for boot or update
-12-17 08:19:05.979  5140  5213 W SystemServiceRegistry: No service published for: persistent_data_block
-12-17 08:19:06.002  5140  5205 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.games [CONTEXT service_id=231 ]
-12-17 08:19:06.008  1687  2212 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 08:19:06.009  1687  2212 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 08:19:06.037  5054  5054 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.account.workaccount.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 08:19:06.037  5054  5054 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.account.workaccount.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-17 08:19:06.058   827   827 I ImeTracker: com.android.systemui:dae717e1: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-12-17 08:19:06.059  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=116310000000, downTime=116310000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 08:19:06.071   827   827 I ImeTracker: com.android.systemui:dae717e1: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-17 08:19:06.075  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=116310000000, downTime=116310000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 08:19:06.076  1078  1078 D TaplTarget: Opening options popup on key up
-12-17 08:19:06.086  5140  5205 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.maps#com.google.android.gms [CONTEXT service_id=231 ]
-12-17 08:19:06.086  5140  5205 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.cast [CONTEXT service_id=231 ]
-12-17 08:19:06.086  5140  5237 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
-12-17 08:19:06.092  5140  5205 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.mobile_data_plan [CONTEXT service_id=231 ]
-12-17 08:19:06.093  5140  5205 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.udc [CONTEXT service_id=231 ]
-12-17 08:19:06.158  5140  5581 I Auth    : [FRP,FrpUpdateIntentOperation] FRP is not supported for this device / user
-12-17 08:19:06.163  1789  1789 I BgTaskExecutorImpl: Starting EXCLUSIVE background task INTERNAL_PERIODIC_TASK_SYNC.
-12-17 08:19:06.170  5054  5127 I Auth    : [WorkAccountServiceImpl] init work authenticator
-12-17 08:19:06.187  5140  5237 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
-12-17 08:19:06.223   517  2423 I MediaFocusControl: requestAudioFocus() from uid/pid 10168/827 AA=USAGE_NOTIFICATION/CONTENT_TYPE_SONIFICATION clientId=android.media.AudioManager@c50d2b0 callingPack=com.android.systemui req=3 flags=0x0 sdk=34
-12-17 08:19:06.224   517  2423 I AudioService.FadeOutManager: unfadeOutUid() uid:10168
-12-17 08:19:06.274  5140  5140 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.checkin.START pkg=com.google.android.gms }
-12-17 08:19:06.274  5140  5140 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.checkin.START pkg=com.google.android.gms }
-12-17 08:19:06.301  1789  1789 I BgTaskExecutorImpl: Starting PERIODIC background task ACTIVITY_LEVEL_TASK.
-12-17 08:19:06.315  5054  5250 I Nearby  : [MBleClient] Start ble scanning from NearbyDirect:BluetoothAdapterWrapper, context tag = nearby_messages [CONTEXT service_id=49 ]
-12-17 08:19:06.318  5054  5250 D BluetoothAdapter: isLeEnabled(): ON
-12-17 08:19:06.320  1789  1789 I BgTaskExecutorImpl: Starting PERIODIC background task AWARE_TIP_WORKER_PROCESS_TIPS.
-12-17 08:19:06.326  1012  1035 D BtGatt.GattService: stopScan() - queue size =3
-12-17 08:19:06.355  1012  1035 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
-12-17 08:19:06.355  1012  1035 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
-12-17 08:19:06.356  1012  1355 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10131]]
-12-17 08:19:06.356  1012  1355 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
-12-17 08:19:06.357  1012  1325 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
-12-17 08:19:06.357  1012  1325 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
-12-17 08:19:06.357  1012  1355 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
-12-17 08:19:06.358  1012  1325 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
-12-17 08:19:06.358  1012  1325 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
-12-17 08:19:06.358  1012  1355 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
-12-17 08:19:06.358  1012  1325 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
-12-17 08:19:06.358  1012  1325 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
-12-17 08:19:06.358  1012  1355 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
-12-17 08:19:06.358  1012  1325 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
-12-17 08:19:06.359  1012  1325 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
-12-17 08:19:06.359  1012  1355 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
-12-17 08:19:06.360  1012  1325 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
-12-17 08:19:06.360  1012  1325 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
-12-17 08:19:06.360  1012  1355 D BtGatt.ScanManager: configureRegularScanParams() - queue=2
-12-17 08:19:06.369  1789  2684 E TipSharedPrefManager: invalid tip 40070019: tip does not need conditions checked only once
-12-17 08:19:06.371  5140  5581 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 2.
-12-17 08:19:06.374  1012  1035 D BtGatt.GattService: unregisterScanner() - scannerId=2
-12-17 08:19:06.374  1012  1035 I bt_stack: [INFO:le_scanning_manager.cc(162)] Unregister in shim layer, scanner_id:2
-12-17 08:19:06.374  5054  5250 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= OPPORTUNISTIC, filters size = 5 [CONTEXT service_id=49 ]
-12-17 08:19:06.375  5054  5250 D BluetoothAdapter: isLeEnabled(): ON
-12-17 08:19:06.393  1789  2684 E TipSharedPrefManager: invalid tip 40070055: tip does not need conditions checked only once
-12-17 08:19:06.394  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.394  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.395  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.395  1789  2684 I A       : Merging legacy hotword config map with new proto.
-12-17 08:19:06.395  1789  2684 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.395  1789  2684 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
-12-17 08:19:06.395  1789  2684 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
-12-17 08:19:06.395  1789  2684 I A       : Skipping. Expected model: 2 Found: 1
-12-17 08:19:06.395  1789  2684 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.395  1789  2684 E TipSharedPrefManager: invalid tip 40070197: tip does not need conditions checked only once
-12-17 08:19:06.395  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.395  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.395  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.395  1789  2684 I A       : Merging legacy hotword config map with new proto.
-12-17 08:19:06.395  1789  2684 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.408  1012  1033 D BtGatt.GattService: registerScanner() - UUID=6b0b4c01-a797-4e26-b975-c769b4e036db
-12-17 08:19:06.409  1012  1033 I bt_stack: [INFO:le_scanning_manager.cc(155)] RegisterScanner in shim layer
-12-17 08:19:06.409  1012  1325 D BtGatt.GattService: onScannerRegistered() - UUID=6b0b4c01-a797-4e26-b975-c769b4e036db, scannerId=2, status=0
-12-17 08:19:06.411  1789  2684 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
-12-17 08:19:06.411  1789  2684 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
-12-17 08:19:06.411  1789  2684 I A       : Skipping. Expected model: 2 Found: 1
-12-17 08:19:06.411  1789  2684 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.415  5054  5232 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=2 mScannerId=0
-12-17 08:19:06.420  5479  5501 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 08:19:06.421  5140  5581 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 2.
-12-17 08:19:06.422  1012  1033 D BtGatt.GattService: start scan with filters
-12-17 08:19:06.430  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.430  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.430  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.430  1789  2684 I A       : Merging legacy hotword config map with new proto.
-12-17 08:19:06.430  1789  2684 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.430  1789  2684 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
-12-17 08:19:06.431  1789  2684 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
-12-17 08:19:06.431  1789  2684 I A       : Skipping. Expected model: 2 Found: 1
-12-17 08:19:06.431  1789  2684 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.431  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.431  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.431  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.431  1789  2684 I A       : Merging legacy hotword config map with new proto.
-12-17 08:19:06.431  1789  2684 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.431  1789  2684 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
-12-17 08:19:06.431  1789  2684 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
-12-17 08:19:06.431  1789  2684 I A       : Skipping. Expected model: 2 Found: 1
-12-17 08:19:06.431  1789  2684 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.432  1789  2684 E TipSharedPrefManager: invalid tip 40070251: tip does not need conditions checked only once
-12-17 08:19:06.440  5054  5290 I NearbyDiscovery: FastPairScanner: isScreenOn=true, scanWithScreenOff=false, isLocationEnabled=true, disableLocationRequirement=true, isDiscoveryScanningEnabled=true, during24GhzWifiWarmingUpPeriod=false [CONTEXT service_id=265 ]
-12-17 08:19:06.461  5054  5290 D BluetoothAdapter: isLeEnabled(): ON
-12-17 08:19:06.462  1012  1033 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
-12-17 08:19:06.464  1012  1033 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10131]]
-12-17 08:19:06.464  1012  1033 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
-12-17 08:19:06.464  1012  1033 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
-12-17 08:19:06.464  1012  1355 D BtGatt.ScanManager: handling starting scan
-12-17 08:19:06.468  5054  5290 I NearbyDiscovery: FastPairScanner: eventType=INTERNAL_DOWNGRADE_SCAN, intReq=true, scanning=true, scanAllowed=true, bleEnabled=true, bleScanAvailable=false, lockScanRate=false, startScanningByLowPowerMode=false [CONTEXT service_id=265 ]
-12-17 08:19:06.469  5054  5290 I NearbyDiscovery: FastPairScanner: Stopping scan [CONTEXT service_id=265 ]
-12-17 08:19:06.470  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.472  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.472  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.472  1789  2684 I A       : Merging legacy hotword config map with new proto.
-12-17 08:19:06.472  1789  2684 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.472  1789  2684 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
-12-17 08:19:06.472  1789  2684 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
-12-17 08:19:06.472  1789  2684 I A       : Skipping. Expected model: 2 Found: 1
-12-17 08:19:06.472  1789  2684 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.502  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.503  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.503  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.503  1789  2684 I A       : Merging legacy hotword config map with new proto.
-12-17 08:19:06.503  1789  2684 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.504  1789  2684 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
-12-17 08:19:06.504  1789  2684 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
-12-17 08:19:06.504  1789  2684 I A       : Skipping. Expected model: 2 Found: 1
-12-17 08:19:06.504  1789  2684 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.504  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.504  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.504  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.504  1789  2684 I A       : Merging legacy hotword config map with new proto.
-12-17 08:19:06.505  1789  2684 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.505  1789  2684 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
-12-17 08:19:06.505  1789  2684 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
-12-17 08:19:06.505  1789  2684 I A       : Skipping. Expected model: 2 Found: 1
-12-17 08:19:06.505  1789  2684 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.505  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.505  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.505  1789  2684 I A       : Using proto config with mendel
-12-17 08:19:06.505  1789  2684 I A       : Merging legacy hotword config map with new proto.
-12-17 08:19:06.505  1789  2684 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.505  1789  2684 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
-12-17 08:19:06.505  1789  2684 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
-12-17 08:19:06.505  1789  2684 I A       : Skipping. Expected model: 2 Found: 1
-12-17 08:19:06.506  1789  2684 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
-12-17 08:19:06.566  5479  5501 I TestRunner: finished: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
+12-17 13:36:50.202  5432  5513 I TestRunner: started: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)
+12-17 13:36:50.270   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-17 13:36:50.275   470  3115 D MediaPlayerService: OMX service is not available
+12-17 13:36:50.510   523   523 D FlashNotifController: requestStartFlashNotification
+12-17 13:36:50.510   523   523 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 13:36:50.510   523   523 D FlashNotifController: Flash notification is disabled
+12-17 13:36:50.513  3828  5467 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 13:36:50.515   835   835 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-17 13:36:50.520  1105  1842 D EGL_emulation: app_time_stats: avg=57.00ms min=11.23ms max=239.89ms count=16
+12-17 13:36:50.523  1105  1105 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=166484000000, downTime=166484000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 13:36:50.559  1105  1105 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=166484000000, downTime=166484000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 13:36:50.559  1105  1105 D TaplTarget: Opening options popup on key up
+12-17 13:36:50.577   835   835 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-17 13:36:50.577   835   835 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-17 13:36:50.582   835   835 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-17 13:36:50.740  3828  5565 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 13:36:50.753  3828  5163 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-17 13:36:50.753  3828  5317 I FontLog : Package com.edjo.reminder has no metadata [CONTEXT service_id=132 ]
+12-17 13:36:50.754  3828  5317 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-17 13:36:50.782  3828  4623 I ProximityAuth: [RecentAppsMediator] Package added: (user=UserHandle{0}) com.edjo.reminder
+12-17 13:36:50.799  1662  2169 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 13:36:50.799  1662  2169 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 13:36:50.817  3828  5467 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 13:36:50.878   835   835 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 13:36:50.990  5432  5513 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 13:36:50.997   835   835 I ImeTracker: com.android.systemui:c1b8afff: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-17 13:36:50.997   835   835 I ImeTracker: com.android.systemui:c1b8afff: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-17 13:36:50.998   835   835 I ImeTracker: com.android.systemui:2243f3e9: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-17 13:36:50.998   835   835 I ImeTracker: com.android.systemui:2243f3e9: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-17 13:36:51.002  1491  5579 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-17 13:36:51.028  1491  1491 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 13:36:51.028  1491  1491 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-17 13:36:51.047  1491  5579 I BlockstoreStorage: Clearing Blockstore Data for package com.edjo.reminder [CONTEXT service_id=258 ]
+12-17 13:36:51.139  2142  2774 W d.process.media: Long monitor contention with owner Thread-9 (5552) at boolean android.app.ActivityThread.releaseProvider(android.content.IContentProvider, boolean)(ActivityThread.java:7551) waiters=0 in android.content.IContentProvider android.app.ActivityThread.acquireExistingProvider(android.content.Context, java.lang.String, int, boolean) for 972ms
+12-17 13:36:51.141  2142  5623 W d.process.media: Long monitor contention with owner Thread-9 (5552) at boolean android.app.ActivityThread.releaseProvider(android.content.IContentProvider, boolean)(ActivityThread.java:7551) waiters=1 in android.content.IContentProvider android.app.ActivityThread.acquireExistingProvider(android.content.Context, java.lang.String, int, boolean) for 555ms
+12-17 13:36:51.153  5432  5513 I TestRunner: finished: approveWithoutPinRecordsTheApprovalAndSuggestsAPin(com.edjo.reminder.ApprovalFlowTest)

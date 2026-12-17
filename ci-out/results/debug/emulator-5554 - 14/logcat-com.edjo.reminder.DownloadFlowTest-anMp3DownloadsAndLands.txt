@@ -1,37 +1,28 @@
-12-17 08:19:49.029  5479  5501 I TestRunner: started: anMp3DownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
-12-17 08:19:49.031  5479  5501 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 08:19:49.040  5479  5501 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
-12-17 08:19:49.079  5054  5153 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService started execution. cause:9 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
-12-17 08:19:49.083  2041  6510 D DownloadManager: [20] Starting
-12-17 08:19:49.090   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:19:49.091   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:19:49.104  2041  6510 D TrafficStats: tagSocket(80) with statsTag=0xffffff01, statsUid=10192
-12-17 08:19:49.119  5479  6506 D TrafficStats: tagSocket(95) with statsTag=0xffffffff, statsUid=-1
-12-17 08:19:49.131  5054  5153 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService finished executing. cause:9 result: 1 elapsed_millis: 113 uptime_millis: 113 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
-12-17 08:19:49.137   332  6513 I resolv  : GetHostByAddrHandler::run: {100 100 100 983140 10192 0}
-12-17 08:19:49.142  1680  2125 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 08:19:49.195  5054  5153 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
-12-17 08:19:49.196  5054  5153 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 54 uptime_millis: 54 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
-12-17 08:19:49.198  2041  6510 D DownloadManager: [20] Finished with status SUCCESS
-12-17 08:19:49.205  1680  6444 W MediaProvider: isAppCloneUserPair for user 0: false
-12-17 08:19:49.207  1680  6444 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.providers.downloads.ui. Reason: owner_package_changed:/storage/emulated/0/Download/أغنية.mp3
-12-17 08:19:49.212   468   468 W Parcel  : Expecting binder but got null!
-12-17 08:19:49.212  1680  6444 W ModernMediaScanner: Trouble scanning /storage/emulated/0/Download/أغنية.mp3: java.lang.RuntimeException: setDataSource failed: status = 0x80000000
-12-17 08:19:49.218  5054  6172 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
-12-17 08:19:49.219  5054  5273 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 5 uptime_millis: 5 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
-12-17 08:19:49.280  1687  2212 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 08:19:49.280  1687  2212 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 08:19:49.299   827   901 D EGL_emulation: app_time_stats: avg=71.17ms min=2.43ms max=232.97ms count=14
-12-17 08:19:49.365  1789  2682 W A       : Batch timed out; batchId=1 taskId=-1000006
-12-17 08:19:49.375  1789  2627 I A       : NGA Sync: MDD Task: MDD.CHARGING.PERIODIC.TASK done.
-12-17 08:19:49.376  1789  2627 I A       : NGA Sync: isNgaSyncEnabled: false; enableFileGroupPopulator: false; requiresMddAssets: false
-12-17 08:19:49.376  1789  2306 I A       : Refresh account policy.
-12-17 08:19:49.377  1789  3046 D t       : Starting download: https://www.gstatic.com/federated_assistant/policy_config_federated_hotword-v610555528.binarypb
-12-17 08:19:49.377  1789  3046 V t       : Is http uri, downloading (uri: https://www.gstatic.com/federated_assistant/policy_config_federated_hotword-v610555528.binarypb)
-12-17 08:19:49.390  2041  5036 V DownloadManager: Deleting /storage/emulated/0/Download/أغنية.mp3 via provider delete
-12-17 08:19:49.391  1680  2139 I MediaProvider: Deleted 0 0 1 0 0 0 0 items on external_primary due to com.android.providers.downloads.ui
-12-17 08:19:49.392  1789  3046 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797495509224
-12-17 08:19:49.395  1680  6444 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/أغنية.mp3: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/أغنية.mp3
-12-17 08:19:49.396  1680  6444 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
-12-17 08:19:49.397  1789  5622 E SingleDataFileGroupPop: Failed to add file group
-12-17 08:19:49.400  5479  5501 I TestRunner: finished: anMp3DownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
+12-17 13:37:43.963  5432  5513 I TestRunner: started: anMp3DownloadsAndLands(com.edjo.reminder.DownloadFlowTest)
+12-17 13:37:43.969  5432  5513 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 13:37:43.987  5432  5513 D TrafficStats: tagSocket(102) with statsTag=0xffffffff, statsUid=-1
+12-17 13:37:44.039  2142  6757 D DownloadManager: [20] Starting
+12-17 13:37:44.079   835   907 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 13:37:44.080   835   907 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 13:37:44.098  2142  6757 D TrafficStats: tagSocket(77) with statsTag=0xffffff01, statsUid=10192
+12-17 13:37:44.109  5432  6754 D TrafficStats: tagSocket(114) with statsTag=0xffffffff, statsUid=-1
+12-17 13:37:44.130   336  6760 I resolv  : GetHostByAddrHandler::run: {101 101 101 983141 10192 0}
+12-17 13:37:44.136  1628  2125 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 13:37:44.187   470  5689 D BufferPoolAccessor2.0: bufferpool2 0x744db095e378 : 0(0 size) total buffers - 0(0 size) used buffers - 8/16 (recycle/alloc) - 8/30 (fetch/transfer)
+12-17 13:37:44.187   470  5689 D BufferPoolAccessor2.0: bufferpool2 0x744db095f3a8 : 0(0 size) total buffers - 0(0 size) used buffers - 67/75 (recycle/alloc) - 8/148 (fetch/transfer)
+12-17 13:37:44.187   470  5689 D BufferPoolAccessor2.0: evictor expired: 2, evicted: 2
+12-17 13:37:44.212  2142  6757 D DownloadManager: [20] Finished with status SUCCESS
+12-17 13:37:44.222   482   833 D BufferPoolAccessor2.0: bufferpool2 0x7d65fd717728 : 0(0 size) total buffers - 0(0 size) used buffers - 68/72 (recycle/alloc) - 4/71 (fetch/transfer)
+12-17 13:37:44.222   482   833 D BufferPoolAccessor2.0: bufferpool2 0x7d65fd718508 : 0(0 size) total buffers - 0(0 size) used buffers - 9/13 (recycle/alloc) - 4/12 (fetch/transfer)
+12-17 13:37:44.222   482   833 D BufferPoolAccessor2.0: evictor expired: 2, evicted: 2
+12-17 13:37:44.225  1662  2169 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 13:37:44.226  1662  2169 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 13:37:44.229  1628  1659 W MediaProvider: isAppCloneUserPair for user 0: false
+12-17 13:37:44.231  1628  1659 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.providers.media. Reason: owner_package_changed:/storage/emulated/0/Download/أغنية.mp3
+12-17 13:37:44.237   470  3116 W Parcel  : Expecting binder but got null!
+12-17 13:37:44.238  1628  1659 W ModernMediaScanner: Trouble scanning /storage/emulated/0/Download/أغنية.mp3: java.lang.RuntimeException: setDataSource failed: status = 0x80000000
+12-17 13:37:44.341  2142  6743 V DownloadManager: Deleting /storage/emulated/0/Download/أغنية.mp3 via provider delete
+12-17 13:37:44.345  1628  2125 I MediaProvider: Deleted 0 0 1 0 0 0 0 items on external_primary due to com.android.providers.media
+12-17 13:37:44.347  1628  1659 W ModernMediaScanner: Failed to visit /storage/emulated/0/Download/أغنية.mp3: java.nio.file.NoSuchFileException: /storage/emulated/0/Download/أغنية.mp3
+12-17 13:37:44.348  1628  1659 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-17 13:37:44.354  5432  5513 I TestRunner: finished: anMp3DownloadsAndLands(com.edjo.reminder.DownloadFlowTest)

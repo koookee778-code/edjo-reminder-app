@@ -1,27 +1,141 @@
-12-17 08:19:03.578  5479  5501 I TestRunner: started: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)
-12-17 08:19:03.581  5479  5501 I UiAutomation: Initialized for user 0 on display 0
-12-17 08:19:03.613  1687  3294 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
-12-17 08:19:03.613  5479  5504 V UiAutomation: Init UiAutomation@81ea938[id=1, displayId=0, flags=0]
-12-17 08:19:03.616  1687  1902 I AiAiEcho: Predicting[0]:
-12-17 08:19:03.616  1687  1902 I AiAiEcho: EchoTargets:
-12-17 08:19:03.616  1687  1902 I AiAiEcho: Filtered by AiAi flag check:
-12-17 08:19:03.616  1687  1902 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
-12-17 08:19:03.616  1687  1902 I AiAiEcho: Predicting[0]:
-12-17 08:19:03.616  1687  1902 I AiAiEcho: EchoTargets:
-12-17 08:19:03.616  1687  1902 I AiAiEcho: Filtered by AiAi flag check:
-12-17 08:19:03.616  1687  1902 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
-12-17 08:19:03.617  1687  1902 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
-12-17 08:19:03.618  1687  1902 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
-12-17 08:19:03.669  1789  2354 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
-12-17 08:19:03.669  1789  2354 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
-12-17 08:19:03.677  1718  2808 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
-12-17 08:19:03.677  1718  2808 I A       : [Memory] eligibility: StashEligibility{4}
-12-17 08:19:03.679  1718  2257 I A       : Unsubscribed to apa or classic variant change.
-12-17 08:19:03.688   827   827 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
-12-17 08:19:03.694  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=114035000000, downTime=114035000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 08:19:03.715  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=114035000000, downTime=114035000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 08:19:03.715  1078  1078 D TaplTarget: Opening options popup on key up
-12-17 08:19:03.752   827   827 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 08:19:03.773  1078  2135 D EGL_emulation: app_time_stats: avg=458.04ms min=5.67ms max=1757.89ms count=4
-12-17 08:19:04.141  5479  5501 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 08:19:04.301  5479  5501 I TestRunner: finished: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)
+12-17 13:36:47.138  5432  5513 I TestRunner: started: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)
+12-17 13:36:47.143  5432  5513 I UiAutomation: Initialized for user 0 on display 0
+12-17 13:36:47.170  1491  5481 I MS_Utils: version of com.google.android.apps.maps = 1066937505
+12-17 13:36:47.185  3828  3879 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 13:36:47.194  3828  5091 W .gms.persistent: Long monitor contention with owner netscheduler-queue-handler (3989) at void bytb.o(int)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4) waiters=0 in int bytb.r(byps) for 568ms
+12-17 13:36:47.204  1662  3600 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-17 13:36:47.205  1662  2114 I AiAiEcho: Predicting[0]:
+12-17 13:36:47.205  1662  2114 I AiAiEcho: EchoTargets:
+12-17 13:36:47.205  1662  2114 I AiAiEcho: Filtered by AiAi flag check:
+12-17 13:36:47.206  5432  5519 V UiAutomation: Init UiAutomation@3d0be92[id=1, displayId=0, flags=0]
+12-17 13:36:47.207  1662  2114 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-17 13:36:47.209  1662  2114 I AiAiEcho: Predicting[0]:
+12-17 13:36:47.211  1662  2114 I AiAiEcho: EchoTargets:
+12-17 13:36:47.211  1662  2114 I AiAiEcho: Filtered by AiAi flag check:
+12-17 13:36:47.211  1662  2114 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-17 13:36:47.212  1662  2114 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-17 13:36:47.213  1662  2114 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-17 13:36:47.223  2142  5520 D DownloadManager: [7] Starting
+12-17 13:36:47.231  1801  2351 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-17 13:36:47.231  1801  2351 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+12-17 13:36:47.244  1692  2236 I A       : Unsubscribed to apa or classic variant change.
+12-17 13:36:47.310  1692  2236 I A       : [Memory] eligibility: StashEligibility{4}
+12-17 13:36:47.350  1692  5195 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+12-17 13:36:47.376  2142  5520 D TrafficStats: tagSocket(80) with statsTag=0xffffff01, statsUid=10130
+12-17 13:36:47.389  3828  5316 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 13:36:47.395   835   835 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-17 13:36:47.417  1105  1105 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=163419000000, downTime=163419000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 13:36:47.422  1105  1105 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=163419000000, downTime=163419000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 13:36:47.423  1105  1105 D TaplTarget: Opening options popup on key up
+12-17 13:36:47.434  1491  5075 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-17 13:36:47.503   835   835 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-17 13:36:47.519  1491  5075 I Icing   : Indexing done com.google.android.gms-apps
+12-17 13:36:47.519  1491  5075 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-17 13:36:47.529  1491  5075 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-17 13:36:47.629  3828  5516 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 13:36:47.635  3828  5317 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-17 13:36:47.647   837  5079 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-17 13:36:47.649   837  5079 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-17 13:36:47.649   837  5079 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-17 13:36:47.650   837  5079 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-17 13:36:47.680  3828  5460 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction init
+12-17 13:36:47.705  1491  5075 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-17 13:36:47.713  1491  5075 I Icing   : Indexing done com.google.android.gms-apps
+12-17 13:36:47.715  1491  5482 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:47.720  1491  5481 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:47.733  1491  5481 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:47.747  1491  5482 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-17 13:36:47.752  1491  5481 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-17 13:36:47.753  3828  4623 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-17 13:36:47.763  3828  4623 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-17 13:36:47.770  3828  5467 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 13:36:47.789  1491  5320 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-17 13:36:47.790  1491  5320 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-17 13:36:47.790  1491  5320 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_api_phone [CONTEXT service_id=340 ]
+12-17 13:36:47.806  1491  3230 E enyj    : *~*~*~ Previous channel {0} was not shutdown properly!!! ~*~*~*
+12-17 13:36:47.806  1491  3230 E enyj    :     Make sure to call shutdown()/shutdownNow() and wait until awaitTermination() returns true.
+12-17 13:36:47.806  1491  3230 E enyj    : java.lang.RuntimeException: ManagedChannel allocation site
+12-17 13:36:47.806  1491  3230 E enyj    : 	at enyi.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at enyj.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at enyh.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at enqe.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at abxw.H(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at abxw.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at cdbp.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at cdav.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at cdav.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at zcr.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-17 13:36:47.806  1491  3230 E enyj    : 	at java.lang.Thread.run(Thread.java:1012)
+12-17 13:36:47.807  1491  5075 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-17 13:36:47.809  1491  5075 I Icing   : Indexing done com.google.android.gms-apps
+12-17 13:36:47.809  1491  5075 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-17 13:36:47.811  1491  5075 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-17 13:36:47.812  3828  4623 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 13:36:47.812  3828  4623 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-17 13:36:47.813  3828  5467 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 13:36:47.813  3828  4623 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-17 13:36:47.813  1491  5075 I Icing   : Indexing done com.google.android.gms-apps
+12-17 13:36:47.814  3828  5460 I GCoreUlr: WorldUpdater:init: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-17 13:36:47.816  1491  5075 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-17 13:36:47.817  3828  4643 W ChimeraUtils: Module com.google.android.gms.location__nonwearable missing resource location_module_display_name(0)
+12-17 13:36:47.818  3828  4623 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-17 13:36:47.830  5432  5513 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 13:36:47.833  1491  5481 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:47.835  1491  5484 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-17 13:36:47.869  1491  5481 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-17 13:36:47.869  1491  5481 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-17 13:36:47.869  1491  5481 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-17 13:36:47.906  3828  4623 I NamespaceManager: Package 1 name not found! Using module version.
+12-17 13:36:47.912  3828  5539 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_api_phone
+12-17 13:36:47.928  3828  4623 I NamespaceManager: Package rkpd name not found! Using module version.
+12-17 13:36:47.952  1052  1052 D CarrierSvcBindHelper: onPackageModified: com.google.android.contacts
+12-17 13:36:47.953  1028  1028 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 13:36:47.953  1028  1028 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 13:36:47.965   523   625 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-17 13:36:47.968  1028  1028 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 13:36:47.968  1028  1028 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-17 13:36:47.977   837  3335 I PermissionControllerServiceImpl: Updating user sensitive for uid 10155
+12-17 13:36:47.978   523   625 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-17 13:36:47.989   837  3335 I PermissionControllerServiceImpl: Updating user sensitive for uid 10131
+12-17 13:36:48.014  3828  5460 I GCoreUlr: Unbound from all signal providers.
+12-17 13:36:48.033   835   907 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-17 13:36:48.044  1052  1052 D CarrierSvcBindHelper: No carrier app for: 0
+12-17 13:36:48.045   835   835 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-17 13:36:48.060   835   907 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-17 13:36:48.061   523   613 I RoleService: Granting default roles...
+12-17 13:36:48.061  3828  4623 I NamespaceManager: Package android.companion name not found! Using module version.
+12-17 13:36:48.062  3828  4623 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-17 13:36:48.063  3828  4623 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-17 13:36:48.064  3828  4623 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-17 13:36:48.064   835   907 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-17 13:36:48.065  3828  4623 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-17 13:36:48.067  3828  4623 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-17 13:36:48.067  3828  4623 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-17 13:36:48.068  3828  4623 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-17 13:36:48.068  3828  4623 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-17 13:36:48.068  3828  4623 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-17 13:36:48.069  3828  4623 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-17 13:36:48.070  3828  4623 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-17 13:36:48.070  3828  4623 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-17 13:36:48.073  3828  5555 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-17 13:36:48.076  3828  4623 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.auth.proximity [CONTEXT service_id=204 ]
+12-17 13:36:48.076  3828  4623 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.auth.proximity
+12-17 13:36:48.076  3828  4623 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-17 13:36:48.076  3828  4623 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 13:36:48.076  3828  4623 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-17 13:36:48.076  3828  4623 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 13:36:48.076  3828  4623 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-17 13:36:48.076  3828  4623 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-17 13:36:48.076  3828  4623 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-17 13:36:48.076  3828  4623 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-17 13:36:48.076  3828  4623 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-17 13:36:48.076  3828  4623 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-17 13:36:48.076  3828  4623 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-17 13:36:48.076   835   907 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-17 13:36:48.080   835   907 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-17 13:36:48.089  5432  5513 I TestRunner: finished: silentSettingUsesTheSilentChannel(com.edjo.reminder.ApprovalFlowTest)

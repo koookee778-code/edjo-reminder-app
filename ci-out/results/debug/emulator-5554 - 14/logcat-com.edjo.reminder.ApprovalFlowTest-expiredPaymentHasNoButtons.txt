@@ -1,33 +1,61 @@
-12-17 08:19:04.980  5479  5501 I TestRunner: started: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)
-12-17 08:19:05.092  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=115438000000, downTime=115438000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 08:19:05.120  1078  1078 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=115438000000, downTime=115438000000, deviceId=-1, source=0x0, displayId=-1 }
-12-17 08:19:05.121  1078  1078 D TaplTarget: Opening options popup on key up
-12-17 08:19:05.148   827   827 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
-12-17 08:19:05.177   517   517 D FlashNotifController: requestStartFlashNotification
-12-17 08:19:05.186   517   517 I FlashNotifController: startFlashNotification: type=1, tag=android
-12-17 08:19:05.186   517   517 D FlashNotifController: Flash notification is disabled
-12-17 08:19:05.212  1687  2212 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
-12-17 08:19:05.212  1687  2212 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
-12-17 08:19:05.330   468  4688 D NuPlayerDriver: NuPlayerDriver(0x7a184d8b1350) created, clientPid(827)
-12-17 08:19:05.333   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
-12-17 08:19:05.333   468  4688 D MediaPlayerService: OMX service is not available
-12-17 08:19:05.369   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:19:05.421   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:19:05.437   827   898 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
-12-17 08:19:05.521  5479  5501 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 08:19:05.648  5140  5140 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.findmydevice.spot.service.management.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
-12-17 08:19:05.653   332  2165 W resolv  : SSL_connect ssl error =5, mark 0xf0064: Connection refused
-12-17 08:19:05.655   332  2165 W resolv  : TLS Handshake failed
-12-17 08:19:05.655   332  2165 W resolv  : query failed
-12-17 08:19:05.655   332  2165 W resolv  : validateDnsTlsServer returned 0 for 10.0.2.3
-12-17 08:19:05.655   332  2165 W resolv  : Validation failed
-12-17 08:19:05.656  5140  5140 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.findmydevice.spot.service.locationreport.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
-12-17 08:19:05.729   468  5579 D GenericSource: FileSource remote
-12-17 08:19:05.740   827   827 W TouchableRegionManager: onHeadsUpPinnedModeChanged
-12-17 08:19:05.747   827   827 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
-12-17 08:19:05.747   827   827 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
-12-17 08:19:05.747   827   827 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
-12-17 08:19:05.776  5140  5237 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
-12-17 08:19:05.811  1078  2135 D EGL_emulation: app_time_stats: avg=53.44ms min=26.24ms max=186.02ms count=19
-12-17 08:19:05.811  5140  5237 I Icing   : Indexing done com.google.android.gms-apps
-12-17 08:19:05.876  5479  5501 I TestRunner: finished: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)
+12-17 13:36:49.235  5432  5513 I TestRunner: started: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)
+12-17 13:36:49.271   523   523 D FlashNotifController: requestStartFlashNotification
+12-17 13:36:49.277   523   523 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-17 13:36:49.277   523   523 D FlashNotifController: Flash notification is disabled
+12-17 13:36:49.381  3828  5516 I PhenotypeIntentOp: Blockstore feature flags are updated. [CONTEXT service_id=258 ]
+12-17 13:36:49.382  3828  5516 I PhenotypeIntentOp: Scheduling periodic backup task to reflect the config changes from feature flags. [CONTEXT service_id=258 ]
+12-17 13:36:49.382  3828  5516 I CloudSyncBpTkSvc: scheduling a periodic backup task. [CONTEXT service_id=258 ]
+12-17 13:36:49.394  1662  2169 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-17 13:36:49.440  1662  2169 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-17 13:36:49.442  1105  1105 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=165396000000, downTime=165396000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 13:36:49.507  1105  1842 D EGL_emulation: app_time_stats: avg=52.90ms min=11.97ms max=123.35ms count=19
+12-17 13:36:49.511  3828  5336 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-17 13:36:49.550  1105  1105 D TaplEvents: Main / Key event: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=165396000000, downTime=165396000000, deviceId=-1, source=0x0, displayId=-1 }
+12-17 13:36:49.551  1105  1105 D TaplTarget: Opening options popup on key up
+12-17 13:36:49.574  1491  5579 I MlBenchmarkInstaller: Device sampled out, skipping. [CONTEXT service_id=340 ]
+12-17 13:36:49.574  1491  5483 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.mlbenchmark.installer.service.MlBenchmarkInstallerModuleInitIntentOperation for action com.google.android.gms.phenotype.com.google.android.gms.mlbenchmark#com.google.android.gms.COMMITTED (5579) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 410ms
+12-17 13:36:49.577  1491  5483 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-17 13:36:49.608  3828  5460 E NanoAppLogging: Failed to begin contexthub communication
+12-17 13:36:49.613  1491  5483 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.family [CONTEXT service_id=340 ]
+12-17 13:36:49.628  1662  1662 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-17 13:36:49.662  1662  2759 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-17 13:36:49.663  1662  2759 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-17 13:36:49.670   835   908 D EGL_emulation: app_time_stats: avg=536.15ms min=165.09ms max=907.20ms count=2
+12-17 13:36:49.734  1491  5483 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:49.739  1491  5489 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:49.740  1491  5489 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-17 13:36:49.740  1491  5320 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:49.747  1491  5489 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-17 13:36:49.747  1491  5489 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-17 13:36:49.748  1491  5489 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.smart_profile [CONTEXT service_id=340 ]
+12-17 13:36:49.752  1491  5483 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-17 13:36:49.753  1491  5483 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:49.754  1491  5483 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-17 13:36:49.771   835   907 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 13:36:49.774  1491  5535 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-17 13:36:49.774  1491  5535 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-17 13:36:49.804  5432  5513 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 13:36:49.812  1491  5320 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-17 13:36:49.818   835   907 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 13:36:49.824   835   907 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 13:36:49.918  2142  2149 I d.process.media: Background young concurrent copying GC freed 10831(565KB) AllocSpace objects, 0(0B) LOS objects, 12% free, 3784KB/4313KB, paused 64.268ms,14us total 181.552ms
+12-17 13:36:49.937   523   600 W system_server: Long monitor contention with owner CachedAppOptimizerThread (612) at void com.android.server.am.CachedAppOptimizer$FreezeHandler.handleMessage(android.os.Message)(CachedAppOptimizer.java:2144) waiters=4 in android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String) for 251ms
+12-17 13:36:49.952   523  2291 W system_server: Long monitor contention with owner CachedAppOptimizerThread (612) at void com.android.server.am.CachedAppOptimizer$FreezeHandler.handleMessage(android.os.Message)(CachedAppOptimizer.java:2144) waiters=5 in android.content.Intent com.android.server.am.ActivityManagerService.registerReceiverWithFeature(android.app.IApplicationThread, java.lang.String, java.lang.String, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int) for 263ms
+12-17 13:36:49.982  1491  5320 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-17 13:36:49.985  1491  5320 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-17 13:36:49.999  1491  1491 I MlBenchmarkInstaller: Feature unrequest success = true [CONTEXT service_id=340 ]
+12-17 13:36:50.070  1491  5489 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:50.070  1491  5489 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:50.070  1491  5489 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:50.070  1491  5489 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-17 13:36:50.071  1491  5489 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-17 13:36:50.080  1491  5487 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-17 13:36:50.081  1491  5486 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-17 13:36:50.081  1491  5486 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.location [CONTEXT service_id=340 ]
+12-17 13:36:50.082  1491  5486 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-17 13:36:50.083  1491  5486 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-17 13:36:50.084  1491  5487 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-17 13:36:50.089  1491  5486 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-17 13:36:50.126  1491  5486 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-17 13:36:50.167   470  3115 D NuPlayerDriver: NuPlayerDriver(0x744e80964810) created, clientPid(835)
+12-17 13:36:50.183  5432  5513 I TestRunner: finished: expiredPaymentHasNoButtons(com.edjo.reminder.ApprovalFlowTest)

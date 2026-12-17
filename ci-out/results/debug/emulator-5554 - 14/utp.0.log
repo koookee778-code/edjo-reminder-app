@@ -40,3 +40,7 @@ INFO: Execute com.edjo.reminder.DownloadFlowTest.anMp4DownloadsAndLands: PASSED
 INFO: Execute com.edjo.reminder.DownloadFlowTest.aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued: PASSED
 INFO: Execute com.edjo.reminder.DownloadFlowTest.anEmptyBodyIsNotReportedAsAFinishedFile: PASSED
 INFO: Execute com.edjo.reminder.DownloadFlowTest.anMp3DownloadsAndLands: PASSED
+INFO: Execute com.edjo.reminder.SplashFramesTest.theSplashHandsOffToTheApp: PASSED
+INFO: Execute com.edjo.reminder.SplashFramesTest.theEyesShakeWithJoy: PASSED
+INFO: Execute com.edjo.reminder.SplashFramesTest.theEyesBlink: PASSED
+INFO: Execute com.edjo.reminder.SplashFramesTest.theEyesArriveAndSettle: PASSED

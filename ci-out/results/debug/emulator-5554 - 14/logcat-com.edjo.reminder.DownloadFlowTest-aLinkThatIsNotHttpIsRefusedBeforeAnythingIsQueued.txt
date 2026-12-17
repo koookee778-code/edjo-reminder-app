@@ -1,4 +1,8 @@
-12-17 08:19:48.516  5479  5501 I TestRunner: started: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
-12-17 08:19:48.518  5479  5501 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
-12-17 08:19:48.519  5479  5501 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
-12-17 08:19:48.540  5479  5501 I TestRunner: finished: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
+12-17 13:37:43.503  5432  5513 I TestRunner: started: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)
+12-17 13:37:43.509  5432  5513 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-17 13:37:43.531   835   835 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-17 13:37:43.535   835   907 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 13:37:43.538   835   907 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-17 13:37:43.543   336  6726 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
+12-17 13:37:43.543  5432  5513 D TrafficStats: tagSocket(112) with statsTag=0xffffffff, statsUid=-1
+12-17 13:37:43.549  5432  5513 I TestRunner: finished: aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued(com.edjo.reminder.DownloadFlowTest)

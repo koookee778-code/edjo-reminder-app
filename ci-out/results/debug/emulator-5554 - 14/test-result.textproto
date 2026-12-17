@@ -1,6 +1,6 @@
-# 2026-12-17T08:19:50.918174238Z:
+# 2026-12-17T13:38:05.559618772Z:
 test_suite_meta_data {
-  scheduled_test_case_count: 18
+  scheduled_test_case_count: 22
 }
 test_status: PASSED
 test_result {
@@ -9,12 +9,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "silentSettingUsesTheSilentChannel"
     start_time {
-      seconds: 1797495543
-      nanos: 792000000
+      seconds: 1797514607
+      nanos: 379000000
     }
     end_time {
-      seconds: 1797495544
-      nanos: 521000000
+      seconds: 1797514608
+      nanos: 327000000
     }
   }
   test_status: PASSED
@@ -61,12 +61,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "paymentNotificationHasTwoActionsAndASound"
     start_time {
-      seconds: 1797495544
-      nanos: 563000000
+      seconds: 1797514608
+      nanos: 431000000
     }
     end_time {
-      seconds: 1797495545
-      nanos: 171000000
+      seconds: 1797514609
+      nanos: 449000000
     }
   }
   test_status: PASSED
@@ -113,12 +113,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "expiredPaymentHasNoButtons"
     start_time {
-      seconds: 1797495545
-      nanos: 200000000
+      seconds: 1797514609
+      nanos: 481000000
     }
     end_time {
-      seconds: 1797495546
-      nanos: 136000000
+      seconds: 1797514610
+      nanos: 421000000
     }
   }
   test_status: PASSED
@@ -165,12 +165,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "approveWithoutPinRecordsTheApprovalAndSuggestsAPin"
     start_time {
-      seconds: 1797495546
-      nanos: 140000000
+      seconds: 1797514610
+      nanos: 427000000
     }
     end_time {
-      seconds: 1797495546
-      nanos: 800000000
+      seconds: 1797514611
+      nanos: 372000000
     }
   }
   test_status: PASSED
@@ -217,12 +217,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "wrongPinIsRejectedAndRightPinRecordsTheApproval"
     start_time {
-      seconds: 1797495546
-      nanos: 807000000
+      seconds: 1797514611
+      nanos: 401000000
     }
     end_time {
-      seconds: 1797495552
-      nanos: 477000000
+      seconds: 1797514620
+      nanos: 62000000
     }
   }
   test_status: PASSED
@@ -269,12 +269,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "theDownloadsScreenDraws"
     start_time {
-      seconds: 1797495552
-      nanos: 733000000
+      seconds: 1797514620
+      nanos: 146000000
     }
     end_time {
-      seconds: 1797495559
-      nanos: 340000000
+      seconds: 1797514628
+      nanos: 898000000
     }
   }
   test_status: PASSED
@@ -321,12 +321,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "theChatScreenDrawsEdjosFaceInCyan"
     start_time {
-      seconds: 1797495559
-      nanos: 342000000
+      seconds: 1797514628
+      nanos: 901000000
     }
     end_time {
-      seconds: 1797495566
-      nanos: 346000000
+      seconds: 1797514637
+      nanos: 414000000
     }
   }
   test_status: PASSED
@@ -373,12 +373,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "thePaymentNotificationCarriesEdjosMarkAndCyan"
     start_time {
-      seconds: 1797495566
-      nanos: 428000000
+      seconds: 1797514637
+      nanos: 444000000
     }
     end_time {
-      seconds: 1797495567
-      nanos: 160000000
+      seconds: 1797514638
+      nanos: 639000000
     }
   }
   test_status: PASSED
@@ -425,12 +425,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "theVoicesScreenDraws"
     start_time {
-      seconds: 1797495567
-      nanos: 168000000
+      seconds: 1797514638
+      nanos: 646000000
     }
     end_time {
-      seconds: 1797495575
-      nanos: 894000000
+      seconds: 1797514648
+      nanos: 56000000
     }
   }
   test_status: PASSED
@@ -477,12 +477,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "theHomeScreenDrawsOnADevice"
     start_time {
-      seconds: 1797495575
-      nanos: 922000000
+      seconds: 1797514648
+      nanos: 570000000
     }
     end_time {
-      seconds: 1797495580
-      nanos: 879000000
+      seconds: 1797514656
+      nanos: 419000000
     }
   }
   test_status: PASSED
@@ -529,12 +529,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "anApkDownloadsAndLands"
     start_time {
-      seconds: 1797495580
-      nanos: 908000000
+      seconds: 1797514656
+      nanos: 425000000
     }
     end_time {
-      seconds: 1797495583
-      nanos: 373000000
+      seconds: 1797514656
+      nanos: 832000000
     }
   }
   test_status: PASSED
@@ -581,12 +581,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "aTwoMegabyteFileDownloadsWhole"
     start_time {
-      seconds: 1797495583
-      nanos: 429000000
+      seconds: 1797514656
+      nanos: 833000000
     }
     end_time {
-      seconds: 1797495584
-      nanos: 705000000
+      seconds: 1797514658
+      nanos: 425000000
     }
   }
   test_status: PASSED
@@ -633,12 +633,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "aPdfDownloadsAndLands"
     start_time {
-      seconds: 1797495584
-      nanos: 732000000
+      seconds: 1797514658
+      nanos: 477000000
     }
     end_time {
-      seconds: 1797495587
-      nanos: 141000000
+      seconds: 1797514660
+      nanos: 905000000
     }
   }
   test_status: PASSED
@@ -685,12 +685,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "aMissingFileFailsAndIsRecordedAsASourceProblem"
     start_time {
-      seconds: 1797495587
-      nanos: 143000000
+      seconds: 1797514660
+      nanos: 958000000
     }
     end_time {
-      seconds: 1797495587
-      nanos: 985000000
+      seconds: 1797514662
+      nanos: 96000000
     }
   }
   test_status: PASSED
@@ -737,12 +737,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "anMp4DownloadsAndLands"
     start_time {
-      seconds: 1797495587
-      nanos: 991000000
+      seconds: 1797514662
+      nanos: 103000000
     }
     end_time {
-      seconds: 1797495588
-      nanos: 728000000
+      seconds: 1797514663
+      nanos: 719000000
     }
   }
   test_status: PASSED
@@ -789,12 +789,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "aLinkThatIsNotHttpIsRefusedBeforeAnythingIsQueued"
     start_time {
-      seconds: 1797495588
-      nanos: 732000000
+      seconds: 1797514663
+      nanos: 730000000
     }
     end_time {
-      seconds: 1797495588
-      nanos: 758000000
+      seconds: 1797514663
+      nanos: 784000000
     }
   }
   test_status: PASSED
@@ -841,12 +841,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "anEmptyBodyIsNotReportedAsAFinishedFile"
     start_time {
-      seconds: 1797495588
-      nanos: 762000000
+      seconds: 1797514663
+      nanos: 800000000
     }
     end_time {
-      seconds: 1797495589
-      nanos: 249000000
+      seconds: 1797514664
+      nanos: 181000000
     }
   }
   test_status: PASSED
@@ -893,12 +893,12 @@ test_result {
     test_package: "com.edjo.reminder"
     test_method: "anMp3DownloadsAndLands"
     start_time {
-      seconds: 1797495589
-      nanos: 256000000
+      seconds: 1797514664
+      nanos: 189000000
     }
     end_time {
-      seconds: 1797495589
-      nanos: 611000000
+      seconds: 1797514664
+      nanos: 571000000
     }
   }
   test_status: PASSED
@@ -909,6 +909,214 @@ test_result {
     }
     source_path {
       path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.DownloadFlowTest-anMp3DownloadsAndLands.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SplashFramesTest"
+    test_package: "com.edjo.reminder"
+    test_method: "theSplashHandsOffToTheApp"
+    start_time {
+      seconds: 1797514664
+      nanos: 575000000
+    }
+    end_time {
+      seconds: 1797514669
+      nanos: 964000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.SplashFramesTest-theSplashHandsOffToTheApp.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SplashFramesTest"
+    test_package: "com.edjo.reminder"
+    test_method: "theEyesShakeWithJoy"
+    start_time {
+      seconds: 1797514669
+      nanos: 979000000
+    }
+    end_time {
+      seconds: 1797514674
+      nanos: 234000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.SplashFramesTest-theEyesShakeWithJoy.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SplashFramesTest"
+    test_package: "com.edjo.reminder"
+    test_method: "theEyesBlink"
+    start_time {
+      seconds: 1797514674
+      nanos: 396000000
+    }
+    end_time {
+      seconds: 1797514679
+      nanos: 260000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.SplashFramesTest-theEyesBlink.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SplashFramesTest"
+    test_package: "com.edjo.reminder"
+    test_method: "theEyesArriveAndSettle"
+    start_time {
+      seconds: 1797514679
+      nanos: 343000000
+    }
+    end_time {
+      seconds: 1797514682
+      nanos: 989000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-com.edjo.reminder.SplashFramesTest-theEyesArriveAndSettle.txt"
     }
   }
   output_artifact {

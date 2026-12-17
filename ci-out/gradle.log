@@ -14,30 +14,30 @@ Daemon will be stopped at the end of the build
 > Task :app:parseDebugLocalResources
 > Task :app:processDebugMainManifest
 > Task :app:processDebugManifest
-> Task :app:processDebugManifestForPackage
-> Task :app:javaPreCompileDebug
 > Task :app:preDebugAndroidTestBuild SKIPPED
-> Task :app:generateDebugAndroidTestResValues
+> Task :app:javaPreCompileDebug
 > Task :app:checkDebugAndroidTestAarMetadata
+> Task :app:generateDebugAndroidTestResValues
 > Task :app:mapDebugAndroidTestSourceSetPaths
 > Task :app:generateDebugAndroidTestResources
 > Task :app:mergeDebugAndroidTestResources
 > Task :app:processDebugAndroidTestManifest
+> Task :app:processDebugManifestForPackage
 > Task :app:javaPreCompileDebugAndroidTest
 > Task :app:mergeDebugShaders
+> Task :app:processDebugAndroidTestResources
 > Task :app:compileDebugShaders NO-SOURCE
 > Task :app:generateDebugAssets UP-TO-DATE
-> Task :app:processDebugAndroidTestResources
 > Task :app:mergeDebugAssets
-> Task :app:processDebugResources
-> Task :app:compressDebugAssets
 > Task :app:desugarDebugFileDependencies
 > Task :app:mergeDebugStartupProfile
 > Task :app:mergeDebugJniLibFolders
 > Task :app:checkDebugDuplicateClasses
+> Task :app:compressDebugAssets
 > Task :app:mergeDebugNativeLibs NO-SOURCE
-> Task :app:stripDebugDebugSymbols NO-SOURCE
+> Task :app:processDebugResources
 > Task :app:mergeLibDexDebug
+> Task :app:stripDebugDebugSymbols NO-SOURCE
 > Task :app:validateSigningDebug
 > Task :app:writeDebugAppMetadata
 > Task :app:writeDebugSigningConfigVersions
@@ -59,10 +59,10 @@ Daemon will be stopped at the end of the build
 > Task :app:compileDebugKotlin
 w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/CallActivity.kt:166:25 'var isSpeakerphoneOn: Boolean' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/GentleAudio.kt:115:17 'var isSpeakerphoneOn: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt:580:68 '@property:Deprecated(...) val Icons.Rounded.Chat: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.Chat.
-w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt:1728:39 '@property:Deprecated(...) val Icons.Rounded.Send: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.Send.
-w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt:1820:62 '@property:Deprecated(...) val Icons.Rounded.VolumeUp: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.VolumeUp.
-w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt:1821:39 '@property:Deprecated(...) val Icons.Rounded.InsertDriveFile: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.InsertDriveFile.
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt:597:68 '@property:Deprecated(...) val Icons.Rounded.Chat: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.Chat.
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt:1745:39 '@property:Deprecated(...) val Icons.Rounded.Send: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.Send.
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt:1837:62 '@property:Deprecated(...) val Icons.Rounded.VolumeUp: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.VolumeUp.
+w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt:1838:39 '@property:Deprecated(...) val Icons.Rounded.InsertDriveFile: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.InsertDriveFile.
 w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/OverlayReminderService.kt:418:59 '@Deprecated(...) static field SOFT_INPUT_ADJUST_RESIZE: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/RingingService.kt:151:23 '@Deprecated(...) fun stopForeground(p0: Boolean): Unit' is deprecated. Deprecated in Java.
 
@@ -87,26 +87,37 @@ w: file:///home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/
 [EmulatorConsole]: Failed to start Emulator console for 5554
 
 > Task :app:connectedDebugAndroidTest
-Starting 18 tests on emulator-5554 - 14
+Starting 22 tests on emulator-5554 - 14
 
-emulator-5554 - 14 Tests 5/18 completed. (0 skipped) (0 failed)
-emulator-5554 - 14 Tests 6/18 completed. (0 skipped) (0 failed)
-emulator-5554 - 14 Tests 8/18 completed. (0 skipped) (0 failed)
-emulator-5554 - 14 Tests 11/18 completed. (0 skipped) (0 failed)
-Finished 18 tests on emulator-5554 - 14
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__reactivecircus_android-emulator-runner-1797495466625.json
+emulator-5554 - 14 Tests 4/22 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 5/22 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 7/22 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 8/22 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 11/22 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 18/22 completed. (0 skipped) (0 failed)
+emulator-5554 - 14 Tests 20/22 completed. (0 skipped) (0 failed)
+Finished 22 tests on emulator-5554 - 14
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__reactivecircus_android-emulator-runner-1797514491005.json
 
-BUILD SUCCESSFUL in 2m 11s
+BUILD SUCCESSFUL in 3m 22s
 62 actionable tasks: 62 executed
-/sdcard/Download/: 4 files pulled, 0 skipped. 126.1 MB/s (1027161 bytes in 0.008s)
+/sdcard/Download/: 8 files pulled, 0 skipped. 18.3 MB/s (1328795 bytes in 0.069s)
 --- frames pulled
-total 1008
--rw-r--r-- 1 runner runner 235137 Dec 17 08:19 01-home.png
--rw-r--r-- 1 runner runner 326757 Dec 17 08:19 02-chat.png
--rw-r--r-- 1 runner runner 249452 Dec 17 08:19 03-voices.png
--rw-r--r-- 1 runner runner 215815 Dec 17 08:19 04-downloads.png
-total 1024
--rwxrwx--- 1 u0_a174 media_rw 235137 2026-12-17 08:19 edjo-01-home.png
--rwxrwx--- 1 u0_a174 media_rw 326757 2026-12-17 08:19 edjo-02-chat.png
--rwxrwx--- 1 u0_a174 media_rw 249452 2026-12-17 08:19 edjo-03-voices.png
--rwxrwx--- 1 u0_a174 media_rw 215815 2026-12-17 08:19 edjo-04-downloads.png
+total 1312
+-rw-r--r-- 1 runner runner 234627 Dec 17 13:38 01-home.png
+-rw-r--r-- 1 runner runner 326733 Dec 17 13:38 02-chat.png
+-rw-r--r-- 1 runner runner 249452 Dec 17 13:38 03-voices.png
+-rw-r--r-- 1 runner runner 215289 Dec 17 13:38 04-downloads.png
+-rw-r--r-- 1 runner runner  24828 Dec 17 13:38 splash-1150.png
+-rw-r--r-- 1 runner runner  24015 Dec 17 13:38 splash-320.png
+-rw-r--r-- 1 runner runner  19204 Dec 17 13:38 splash-540.png
+-rw-r--r-- 1 runner runner 234647 Dec 17 13:38 splash-handoff.png
+total 1344
+-rwxrwx--- 1 u0_a189 media_rw 234627 2026-12-17 13:37 edjo-01-home.png
+-rwxrwx--- 1 u0_a189 media_rw 326733 2026-12-17 13:37 edjo-02-chat.png
+-rwxrwx--- 1 u0_a189 media_rw 249452 2026-12-17 13:37 edjo-03-voices.png
+-rwxrwx--- 1 u0_a189 media_rw 215289 2026-12-17 13:37 edjo-04-downloads.png
+-rwxrwx--- 1 u0_a189 media_rw  24828 2026-12-17 13:37 edjo-splash-1150.png
+-rwxrwx--- 1 u0_a189 media_rw  24015 2026-12-17 13:38 edjo-splash-320.png
+-rwxrwx--- 1 u0_a189 media_rw  19204 2026-12-17 13:37 edjo-splash-540.png
+-rwxrwx--- 1 u0_a189 media_rw 234647 2026-12-17 13:37 edjo-splash-handoff.png
