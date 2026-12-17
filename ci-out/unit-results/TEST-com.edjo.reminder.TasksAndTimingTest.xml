@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.TasksAndTimingTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-17T05:12:08" hostname="runnervm5g69j" time="0.133">
+<testsuite name="com.edjo.reminder.TasksAndTimingTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:04:43" hostname="runnervm5g69j" time="0.14">
   <properties/>
-  <testcase name="aRunningDownloadShowsUpAsATaskAndFinishesItself" classname="com.edjo.reminder.TasksAndTimingTest" time="0.026"/>
-  <testcase name="aCancelledTaskIsDroppedFromTheLine" classname="com.edjo.reminder.TasksAndTimingTest" time="0.019"/>
-  <testcase name="timingRecordsTheFirstSoundOnlyOnce" classname="com.edjo.reminder.TasksAndTimingTest" time="0.018"/>
-  <testcase name="cancelOnlyWorksOnAnActiveCancellableTask" classname="com.edjo.reminder.TasksAndTimingTest" time="0.022"/>
+  <testcase name="aRunningDownloadShowsUpAsATaskAndFinishesItself" classname="com.edjo.reminder.TasksAndTimingTest" time="0.025"/>
+  <testcase name="aCancelledTaskIsDroppedFromTheLine" classname="com.edjo.reminder.TasksAndTimingTest" time="0.021"/>
+  <testcase name="timingRecordsTheFirstSoundOnlyOnce" classname="com.edjo.reminder.TasksAndTimingTest" time="0.02"/>
+  <testcase name="cancelOnlyWorksOnAnActiveCancellableTask" classname="com.edjo.reminder.TasksAndTimingTest" time="0.014"/>
   <testcase name="activeTasksHeadlineCountsProgressAndTheRest" classname="com.edjo.reminder.TasksAndTimingTest" time="0.014"/>
-  <testcase name="finishedTasksLeaveTheHeadlineButStayInTheList" classname="com.edjo.reminder.TasksAndTimingTest" time="0.011"/>
-  <testcase name="timingKeepsOnlyTheLastTwentyTurns" classname="com.edjo.reminder.TasksAndTimingTest" time="0.012"/>
-  <testcase name="aTaskSurvivesTheJsonRoundTrip" classname="com.edjo.reminder.TasksAndTimingTest" time="0.011"/>
+  <testcase name="finishedTasksLeaveTheHeadlineButStayInTheList" classname="com.edjo.reminder.TasksAndTimingTest" time="0.014"/>
+  <testcase name="timingKeepsOnlyTheLastTwentyTurns" classname="com.edjo.reminder.TasksAndTimingTest" time="0.016"/>
+  <testcase name="aTaskSurvivesTheJsonRoundTrip" classname="com.edjo.reminder.TasksAndTimingTest" time="0.016"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.DownloadsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T05:10:56" hostname="runnervm5g69j" time="0.135">
+<testsuite name="com.edjo.reminder.DownloadsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:03:04" hostname="runnervm5g69j" time="0.126">
   <properties/>
-  <testcase name="theDownloadNotificationShowsRealProgressOnAHeadsUpChannel" classname="com.edjo.reminder.DownloadsTest" time="0.043"/>
-  <testcase name="aBrokenSourceSwitchesToTheAlternativeEdjoOffered" classname="com.edjo.reminder.DownloadsTest" time="0.025"/>
-  <testcase name="aDownloadIsRememberedWithItsStateAndSize" classname="com.edjo.reminder.DownloadsTest" time="0.03"/>
-  <testcase name="aFailureIsRetriedAndThenGivesUpHonestly" classname="com.edjo.reminder.DownloadsTest" time="0.023"/>
-  <testcase name="theDeviceFactsAreRealValues" classname="com.edjo.reminder.DownloadsTest" time="0.014"/>
+  <testcase name="theDownloadNotificationShowsRealProgressOnAHeadsUpChannel" classname="com.edjo.reminder.DownloadsTest" time="0.025"/>
+  <testcase name="aBrokenSourceSwitchesToTheAlternativeEdjoOffered" classname="com.edjo.reminder.DownloadsTest" time="0.022"/>
+  <testcase name="aDownloadIsRememberedWithItsStateAndSize" classname="com.edjo.reminder.DownloadsTest" time="0.022"/>
+  <testcase name="aFailureIsRetriedAndThenGivesUpHonestly" classname="com.edjo.reminder.DownloadsTest" time="0.029"/>
+  <testcase name="theDeviceFactsAreRealValues" classname="com.edjo.reminder.DownloadsTest" time="0.026"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

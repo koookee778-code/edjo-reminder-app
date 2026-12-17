@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.FaceCompareRenderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T05:10:56" hostname="runnervm5g69j" time="66.528">
+<testsuite name="com.edjo.reminder.FaceCompareRenderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T06:03:04" hostname="runnervm5g69j" time="93.995">
   <properties/>
-  <testcase name="renderTheRestingFace" classname="com.edjo.reminder.FaceCompareRenderTest" time="66.528"/>
+  <testcase name="renderTheRestingFace" classname="com.edjo.reminder.FaceCompareRenderTest" time="93.995"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[Exception in thread "SDK 33 Main Thread @coroutine#4" java.lang.OutOfMemoryError: Java heap space
 	at _COROUTINE._BOUNDARY._(CoroutineDebugging.kt:42)
@@ -10,7 +10,7 @@
 	at androidx.compose.runtime.Recomposer$recompositionRunner$2$3.invokeSuspend(Recomposer.kt:1004)
 	at androidx.compose.runtime.Recomposer$recompositionRunner$2.invokeSuspend(Recomposer.kt:1003)
 	at androidx.compose.ui.platform.WindowRecomposer_androidKt$createLifecycleAwareWindowRecomposer$2$onStateChanged$1.invokeSuspend(WindowRecomposer.android.kt:394)
-	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.runtime.PausableMonotonicFrameClock@733e7df8, androidx.compose.ui.platform.MotionDurationScaleImpl@f794d3f, CoroutineId(1), "coroutine#1":StandaloneCoroutine{Cancelling}@69182bff, AndroidUiDispatcher@35da91ca]
+	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.runtime.PausableMonotonicFrameClock@30c95a3d, androidx.compose.ui.platform.MotionDurationScaleImpl@4abe1075, CoroutineId(1), "coroutine#1":StandaloneCoroutine{Cancelling}@edbd762, AndroidUiDispatcher@3f347182]
 Caused by: java.lang.OutOfMemoryError: Java heap space
 	at java.base/java.util.Arrays.copyOf(Arrays.java:3481)
 	at java.base/java.util.ArrayDeque.grow(ArrayDeque.java:149)
@@ -19,10 +19,10 @@ Caused by: java.lang.OutOfMemoryError: Java heap space
 	at java.base/java.util.ArrayDeque.offer(ArrayDeque.java:508)
 	at org.robolectric.shadows.ShadowTrace.endSection(ShadowTrace.java:75)
 	at java.base/java.lang.invoke.DirectMethodHandle$Holder.invokeStatic(DirectMethodHandle$Holder)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f086825c400.guardWithCatch(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007d4cbc25c400.guardWithCatch(LambdaForm$MH)
 	at java.base/java.lang.invoke.DelegatingMethodHandle$Holder.delegate(DelegatingMethodHandle$Holder)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f086825d400.guard(LambdaForm$MH)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f086825d800.linkToCallSite(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007d4cbc25d400.guard(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007d4cbc25d800.linkToCallSite(LambdaForm$MH)
 	at android.os.Trace.endSection(Trace.java)
 	at androidx.compose.runtime.Trace.endSection(ActualAndroid.android.kt:36)
 	at androidx.compose.runtime.CompositionImpl.applyChangesInLocked(Composition.kt:1916)
@@ -34,15 +34,15 @@ Caused by: java.lang.OutOfMemoryError: Java heap space
 	at androidx.compose.ui.platform.AndroidUiDispatcher.access$performFrameDispatch(AndroidUiDispatcher.android.kt:41)
 	at androidx.compose.ui.platform.AndroidUiDispatcher$dispatchCallback$1.doFrame(AndroidUiDispatcher.android.kt:69)
 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1229)
-	at java.base/java.lang.invoke.LambdaForm$DMH/0x00007f086826bc00.invokeSpecial(LambdaForm$DMH)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f086834e400.guardWithCatch(LambdaForm$MH)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f0868327000.delegate(LambdaForm$MH)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f086834fc00.guard(LambdaForm$MH)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f0868350000.linkToCallSite(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$DMH/0x00007d4cbc26bc00.invokeSpecial(LambdaForm$DMH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007d4cbc34dc00.guardWithCatch(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007d4cbc327000.delegate(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007d4cbc34f400.guard(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007d4cbc34f800.linkToCallSite(LambdaForm$MH)
 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java)
 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1239)
-	at java.base/java.lang.invoke.LambdaForm$DMH/0x00007f086818d400.invokeSpecial(LambdaForm$DMH)
-	at java.base/java.lang.invoke.LambdaForm$MH/0x00007f08681a2400.guardWithCatch(LambdaForm$MH)
+	at java.base/java.lang.invoke.LambdaForm$DMH/0x00007d4cbc18d400.invokeSpecial(LambdaForm$DMH)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x00007d4cbc1a2400.guardWithCatch(LambdaForm$MH)
 	at java.base/java.lang.invoke.DelegatingMethodHandle$Holder.delegate(DelegatingMethodHandle$Holder)
 ]]></system-err>
 </testsuite>
