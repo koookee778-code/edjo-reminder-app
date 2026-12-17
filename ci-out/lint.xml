@@ -133,7 +133,7 @@
         errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt"
-            line="275"
+            line="292"
             column="43"/>
     </issue>
 
@@ -505,7 +505,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt"
-            line="255"
+            line="272"
             column="13"/>
     </issue>
 
@@ -581,7 +581,7 @@
         errorLine2="                                 ~~~~~~~~~~~~~~">
         <location
             file="/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt"
-            line="1428"
+            line="1445"
             column="34"/>
     </issue>
 
@@ -597,7 +597,7 @@
         errorLine2="                                    ~~~~~~~~~~~~~~">
         <location
             file="/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt"
-            line="1429"
+            line="1446"
             column="37"/>
     </issue>
 
@@ -613,7 +613,7 @@
         errorLine2="                                     ~~~~~~~~~~~~~~">
         <location
             file="/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt"
-            line="1430"
+            line="1447"
             column="38"/>
     </issue>
 
@@ -629,7 +629,7 @@
         errorLine2="                                ~~~~~~~~~~~~~~">
         <location
             file="/home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/src/main/java/com/edjo/reminder/MainActivity.kt"
-            line="1434"
+            line="1451"
             column="33"/>
     </issue>
 

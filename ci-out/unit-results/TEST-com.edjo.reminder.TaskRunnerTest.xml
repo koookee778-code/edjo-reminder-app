@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.TaskRunnerTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-17T08:14:52" hostname="runnervmee2he" time="0.041">
+<testsuite name="com.edjo.reminder.TaskRunnerTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-17T13:31:32" hostname="runnervm5g69j" time="0.049">
   <properties/>
-  <testcase name="aThirdJobWaitsInLineAndThenRuns" classname="com.edjo.reminder.TaskRunnerTest" time="0.041"/>
-  <testcase name="theCeilingIsTwoForBothKinds" classname="com.edjo.reminder.TaskRunnerTest" time="0.0"/>
+  <testcase name="aThirdJobWaitsInLineAndThenRuns" classname="com.edjo.reminder.TaskRunnerTest" time="0.048"/>
+  <testcase name="theCeilingIsTwoForBothKinds" classname="com.edjo.reminder.TaskRunnerTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
