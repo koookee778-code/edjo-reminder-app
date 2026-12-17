@@ -71,6 +71,13 @@ class DeviceScreensTest {
         val bmp = instrument.uiAutomation.takeScreenshot()
         assertNotNull("the device returned no frame for $name", bmp)
         FileOutputStream(File(outDir(), "$name.png")).use { bmp!!.compress(Bitmap.CompressFormat.PNG, 100, it) }
+        // Also put it where the CI job can simply `adb pull` it: the shell user can read the app's
+        // own folder through run-as, and /sdcard/Download is readable from outside.
+        runCatching {
+            instrument.uiAutomation
+                .executeShellCommand("run-as ${ctx.packageName} cp files/screens/$name.png /sdcard/Download/edjo-$name.png")
+                .close()
+        }
         return bmp!!
     }
 
