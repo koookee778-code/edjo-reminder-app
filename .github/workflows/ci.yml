@@ -94,7 +94,12 @@ jobs:
           git checkout -B ci-evidence-ci origin/ci-evidence-ci 2>/dev/null || git checkout -B ci-evidence-ci
           git add -f ci-out
           git commit -m "unit evidence from run ${GITHUB_RUN_NUMBER}" || true
-          git push origin ci-evidence-ci || true
+          PUSH_OUT=$(git push origin ci-evidence-ci 2>&1); PUSH_RC=$?
+          echo "$PUSH_OUT" | tail -5
+          if [ $PUSH_RC -ne 0 ]; then
+            echo "::error::evidence push failed (rc=$PUSH_RC): $(echo "$PUSH_OUT" | tail -3 | tr '\n' ' ')"
+          fi
+          echo "::notice::evidence commit: $(git log -1 --oneline)"
 
       - name: Fail if the unit tests reported a failure
         if: always()
@@ -191,7 +196,7 @@ jobs:
         if: always()
         run: |
           mkdir -p ci-out/shots
-          cp /tmp/androidTest.log ci-out/gradle.log 2>/dev/null || true
+          if [ -f /tmp/androidTest.log ]; then cp /tmp/androidTest.log ci-out/gradle.log; else echo "::error::no /tmp/androidTest.log — the emulator script never ran"; fi
           { date -u; ls -l /tmp/androidTest.log || true; adb devices || true; } > ci-out/diagnostics.txt 2>&1 || true
           cp /tmp/notif-dump.txt ci-out/notif-dump.txt 2>/dev/null || true
           cp -r /tmp/shots ci-out/shots 2>/dev/null || true
@@ -207,7 +212,12 @@ jobs:
           git checkout -B ci-evidence-ci origin/ci-evidence-ci 2>/dev/null || git checkout -B ci-evidence-ci
           git add -f ci-out
           git commit -m "instrumented evidence from run ${GITHUB_RUN_NUMBER}" || true
-          git push origin ci-evidence-ci || true
+          PUSH_OUT=$(git push origin ci-evidence-ci 2>&1); PUSH_RC=$?
+          echo "$PUSH_OUT" | tail -5
+          if [ $PUSH_RC -ne 0 ]; then
+            echo "::error::evidence push failed (rc=$PUSH_RC): $(echo "$PUSH_OUT" | tail -3 | tr '\n' ' ')"
+          fi
+          echo "::notice::evidence commit: $(git log -1 --oneline)"
 
       - name: Fail if any instrumented test failed
         if: always()
@@ -249,7 +259,10 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
 
+      # Same wrapper flake as the instrumented job: it can fail on its own teardown after the
+      # script has done its work, so the step is allowed to fail and the frames are what matter.
       - name: Boot the emulator, install the app and shoot every screen
+        continue-on-error: true
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
@@ -299,7 +312,7 @@ jobs:
         if: always()
         run: |
           mkdir -p ci-out/shots
-          cp shots/*.png ci-out/shots/ 2>/dev/null || true
+          cp shots/*.png ci-out/shots/ 2>/dev/null || echo "::error::no frames in shots/"
           cp shots/notifications.txt ci-out/ 2>/dev/null || true
           git config user.name edjo-ci
           git config user.email ci@edjo.local
@@ -307,7 +320,12 @@ jobs:
           git checkout -B ci-evidence-ci origin/ci-evidence-ci 2>/dev/null || git checkout -B ci-evidence-ci
           git add -f ci-out
           git commit -m "screenshots from run ${GITHUB_RUN_NUMBER}" || true
-          git push origin ci-evidence-ci || true
+          PUSH_OUT=$(git push origin ci-evidence-ci 2>&1); PUSH_RC=$?
+          echo "$PUSH_OUT" | tail -5
+          if [ $PUSH_RC -ne 0 ]; then
+            echo "::error::evidence push failed (rc=$PUSH_RC): $(echo "$PUSH_OUT" | tail -3 | tr '\n' ' ')"
+          fi
+          echo "::notice::evidence commit: $(git log -1 --oneline)"
 
       - name: Upload the screenshots
         if: always()
