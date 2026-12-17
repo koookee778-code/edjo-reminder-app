@@ -136,7 +136,11 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
 
+      # The wrapper also fails on its own emulator teardown, which has nothing to do with the app.
+      # So this step is allowed to fail, and the JUnit XML gate below is what decides the job: it
+      # fails on any failed or errored test, and on zero tests. A red test can never slip through.
       - name: Run the instrumented tests
+        continue-on-error: true
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
@@ -186,8 +190,9 @@ jobs:
       - name: Publish the evidence to the ci-evidence-ci branch
         if: always()
         run: |
-          mkdir -p ci-out
+          mkdir -p ci-out/shots
           cp /tmp/androidTest.log ci-out/gradle.log 2>/dev/null || true
+          { date -u; ls -l /tmp/androidTest.log || true; adb devices || true; } > ci-out/diagnostics.txt 2>&1 || true
           cp /tmp/notif-dump.txt ci-out/notif-dump.txt 2>/dev/null || true
           cp -r /tmp/shots ci-out/shots 2>/dev/null || true
           cp -r android-app/app/build/outputs/androidTest-results/connected ci-out/results 2>/dev/null || true
