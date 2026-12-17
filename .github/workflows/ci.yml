@@ -190,28 +190,10 @@ jobs:
             adb shell svc power stayon true || true
             adb shell input keyevent KEYCODE_WAKEUP || true
             adb shell wm dismiss-keyguard || true
-            # `|| RC=$?` is not cosmetic: the emulator action aborts the whole script when a command
-            # returns non-zero, even with `set +e`, so a failing test used to kill the frame pull below.
-            RC=0
-            gradle -p android-app connectedDebugAndroidTest --no-daemon --stacktrace > /tmp/androidTest.log 2>&1 || RC=$?
-            echo "gradle rc=$RC"
-            tail -120 /tmp/androidTest.log
-            adb shell dumpsys notification --noredact > /tmp/notif-dump.txt || true
-            # the frames the device test captured, read out of the app's own folder
-            mkdir -p /tmp/shots
-            # The frames are written by the test under known names, so ask for them by name and log
-            # exactly what came back into the log the job publishes.
-            for n in 01-home 02-chat 03-voices 04-downloads; do
-              adb exec-out run-as com.edjo.reminder cat "files/screens/$n.png" > "/tmp/shots/$n.png" 2>>/tmp/androidTest.log || true
-            done
-            adb pull /sdcard/Download /tmp/dl >> /tmp/androidTest.log 2>&1 || true
-            for f in /tmp/dl/edjo-*.png; do
-              [ -f "$f" ] && cp "$f" "/tmp/shots/$(basename "$f" | sed 's/^edjo-//')"
-            done
-            { echo "--- frames pulled"; ls -l /tmp/shots 2>&1;
-              adb shell run-as com.edjo.reminder ls -l files/screens 2>&1;
-              adb shell ls -l /sdcard/Download 2>&1; } >> /tmp/androidTest.log
-            ls -l /tmp/shots || true
+            # One line on purpose: the emulator action aborts the rest of the script as soon as a
+            # command returns non-zero, and a multi-line block let a failing test kill the frame pull
+            # before it ran. Everything after gradle lives on this single line and ends with `true`.
+            gradle -p android-app connectedDebugAndroidTest --no-daemon --stacktrace > /tmp/androidTest.log 2>&1; RC=$?; mkdir -p /tmp/shots; for n in 01-home 02-chat 03-voices 04-downloads; do adb exec-out run-as com.edjo.reminder cat "files/screens/$n.png" > "/tmp/shots/$n.png" 2>>/tmp/androidTest.log; done; adb pull /sdcard/Download /tmp/dl >> /tmp/androidTest.log 2>&1; for f in /tmp/dl/edjo-*.png; do cp "$f" "/tmp/shots/$(basename "$f" | sed 's/^edjo-//')"; done; { echo "--- frames pulled"; ls -l /tmp/shots; adb shell run-as com.edjo.reminder ls -l files/screens; } >> /tmp/androidTest.log 2>&1; true
             echo "gradle rc=$RC (the JUnit XML step below is the gate: it fails the job when any test failed)"
             # The emulator action treats this script's exit code as its own result, and gradle can
             # return non-zero for reasons outside the tests (the emulator console, a build scan).
