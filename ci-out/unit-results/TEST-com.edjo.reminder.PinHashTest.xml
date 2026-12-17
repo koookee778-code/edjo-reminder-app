@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.PinHashTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T13:55:02" hostname="ip-10-0-135-180" time="0.205">
+<testsuite name="com.edjo.reminder.PinHashTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-17T14:16:16" hostname="runnervm5g69j" time="0.163">
   <properties/>
   <testcase name="acceptsFourToEightDigitsOnly" classname="com.edjo.reminder.PinHashTest" time="0.0"/>
-  <testcase name="hashIsStableForSameSaltAndDifferentAcrossSalts" classname="com.edjo.reminder.PinHashTest" time="0.098"/>
-  <testcase name="verifyAcceptsOnlyTheRightPin" classname="com.edjo.reminder.PinHashTest" time="0.07"/>
-  <testcase name="emptySaltOrHashNeverVerifies" classname="com.edjo.reminder.PinHashTest" time="0.017"/>
-  <testcase name="hashNeverEqualsThePin" classname="com.edjo.reminder.PinHashTest" time="0.019"/>
+  <testcase name="hashIsStableForSameSaltAndDifferentAcrossSalts" classname="com.edjo.reminder.PinHashTest" time="0.065"/>
+  <testcase name="verifyAcceptsOnlyTheRightPin" classname="com.edjo.reminder.PinHashTest" time="0.065"/>
+  <testcase name="emptySaltOrHashNeverVerifies" classname="com.edjo.reminder.PinHashTest" time="0.016"/>
+  <testcase name="hashNeverEqualsThePin" classname="com.edjo.reminder.PinHashTest" time="0.017"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
