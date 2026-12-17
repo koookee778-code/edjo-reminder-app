@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.SplashRenderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T14:16:20" hostname="runnervm5g69j" time="0.176">
+<testsuite name="com.edjo.reminder.SplashRenderTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-17T15:01:18" hostname="runnervm5g69j" time="0.361">
   <properties/>
-  <testcase name="drawTheLoadingScreen" classname="com.edjo.reminder.SplashRenderTest" time="0.176"/>
+  <testcase name="drawTheLoadingScreen" classname="com.edjo.reminder.SplashRenderTest" time="0.361"/>
   <system-out><![CDATA[wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/splash-1-settle.png
 wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/splash-2-blink.png
-wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/splash-3-happy.png
-wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/splash-4-held.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/splash-3-look-right.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/splash-4-look-left.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/splash-5-happy.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/splash-6-hop.png
+wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/splash-7-held.png
 ]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

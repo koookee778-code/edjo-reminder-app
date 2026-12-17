@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.DesignPreviewTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-17T14:13:52" hostname="runnervm5g69j" time="3.003">
+<testsuite name="com.edjo.reminder.DesignPreviewTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-17T14:58:19" hostname="runnervm5g69j" time="3.103">
   <properties/>
-  <testcase name="renderThePaymentNotification" classname="com.edjo.reminder.DesignPreviewTest" time="2.872"/>
-  <testcase name="renderTheFloatingEdjo" classname="com.edjo.reminder.DesignPreviewTest" time="0.131"/>
+  <testcase name="renderThePaymentNotification" classname="com.edjo.reminder.DesignPreviewTest" time="2.917"/>
+  <testcase name="renderTheFloatingEdjo" classname="com.edjo.reminder.DesignPreviewTest" time="0.186"/>
   <system-out><![CDATA[wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/20-notification.png
 wrote /home/runner/work/edjo-reminder-app/edjo-reminder-app/android-app/app/build/screenshots/21-floating.png
 ]]></system-out>

@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.ApprovalRobolectricTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-17T14:13:48" hostname="runnervm5g69j" time="3.493">
+<testsuite name="com.edjo.reminder.ApprovalRobolectricTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-17T14:58:16" hostname="runnervm5g69j" time="3.169">
   <properties/>
-  <testcase name="confirmingWithoutAPinAsksHimToSetOneNextTime" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.058"/>
-  <testcase name="paymentNotificationIsPostedWithTwoActionsAndASoundChannel" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.126"/>
-  <testcase name="confirmingWithAPinDoesNotNagAgain" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.118"/>
-  <testcase name="pinScreenRejectsAWrongPinAndAcceptsTheRightOne" classname="com.edjo.reminder.ApprovalRobolectricTest" time="1.526"/>
-  <testcase name="silentSettingSwitchesToTheSilentChannel" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.04"/>
-  <testcase name="aTypedDirectionIsRecordedAsANoteAgainstTheEvent" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.048"/>
-  <testcase name="theChoicesTheEventCarriesAreTheOnesShown" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.087"/>
-  <testcase name="aDownloadRequestGoesToThePhonesDownloadManager" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.058"/>
-  <testcase name="theProviderLinkOpensAKeyScreenAndRefusesWhenNotPaired" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.442"/>
-  <testcase name="aDownloadWithNoUsableLinkIsRefusedInsteadOfQueued" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.482"/>
-  <testcase name="theDirectionBoxIsOnTheNotificationAndAnswersWithoutOpeningTheApp" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.203"/>
-  <testcase name="whenThePhoneHasAFingerprintTheGateAsksForItFirst" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.181"/>
-  <testcase name="withoutAFingerprintOrAPinTheTypedCodeScreenIsTheGate" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.12"/>
+  <testcase name="confirmingWithoutAPinAsksHimToSetOneNextTime" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.076"/>
+  <testcase name="paymentNotificationIsPostedWithTwoActionsAndASoundChannel" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.177"/>
+  <testcase name="confirmingWithAPinDoesNotNagAgain" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.138"/>
+  <testcase name="pinScreenRejectsAWrongPinAndAcceptsTheRightOne" classname="com.edjo.reminder.ApprovalRobolectricTest" time="1.863"/>
+  <testcase name="silentSettingSwitchesToTheSilentChannel" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.046"/>
+  <testcase name="aTypedDirectionIsRecordedAsANoteAgainstTheEvent" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.051"/>
+  <testcase name="theChoicesTheEventCarriesAreTheOnesShown" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.04"/>
+  <testcase name="aDownloadRequestGoesToThePhonesDownloadManager" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.041"/>
+  <testcase name="theProviderLinkOpensAKeyScreenAndRefusesWhenNotPaired" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.34"/>
+  <testcase name="aDownloadWithNoUsableLinkIsRefusedInsteadOfQueued" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.055"/>
+  <testcase name="theDirectionBoxIsOnTheNotificationAndAnswersWithoutOpeningTheApp" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.044"/>
+  <testcase name="whenThePhoneHasAFingerprintTheGateAsksForItFirst" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.188"/>
+  <testcase name="withoutAFingerprintOrAPinTheTypedCodeScreenIsTheGate" classname="com.edjo.reminder.ApprovalRobolectricTest" time="0.108"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[System.logW: A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
 java.lang.Throwable: Explicit termination method 'AbstractCursor.close' not called

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.edjo.reminder.StorageAdvisorTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-17T14:16:20" hostname="runnervm5g69j" time="0.178">
+<testsuite name="com.edjo.reminder.StorageAdvisorTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-17T15:01:18" hostname="runnervm5g69j" time="0.131">
   <properties/>
-  <testcase name="theReportShowsThePhonesOwnSpace" classname="com.edjo.reminder.StorageAdvisorTest" time="0.119"/>
-  <testcase name="anAppIsOnlyEverSuggestedAndOpenedInTheSystemSettings" classname="com.edjo.reminder.StorageAdvisorTest" time="0.023"/>
-  <testcase name="sizesAreReadableForAPerson" classname="com.edjo.reminder.StorageAdvisorTest" time="0.017"/>
-  <testcase name="withoutUsageAccessItSaysSoInsteadOfInventingAList" classname="com.edjo.reminder.StorageAdvisorTest" time="0.019"/>
+  <testcase name="theReportShowsThePhonesOwnSpace" classname="com.edjo.reminder.StorageAdvisorTest" time="0.08"/>
+  <testcase name="anAppIsOnlyEverSuggestedAndOpenedInTheSystemSettings" classname="com.edjo.reminder.StorageAdvisorTest" time="0.019"/>
+  <testcase name="sizesAreReadableForAPerson" classname="com.edjo.reminder.StorageAdvisorTest" time="0.014"/>
+  <testcase name="withoutUsageAccessItSaysSoInsteadOfInventingAList" classname="com.edjo.reminder.StorageAdvisorTest" time="0.017"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
