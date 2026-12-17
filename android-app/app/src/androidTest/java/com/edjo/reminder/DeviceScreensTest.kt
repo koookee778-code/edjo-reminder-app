@@ -59,10 +59,11 @@ class DeviceScreensTest {
         Prefs.savePairing(ctx, "http://127.0.0.1:9", "test-token", "إدجو")
     }
 
-    private fun outDir(): File {
-        val dir = File(ctx.getExternalFilesDir(null) ?: ctx.filesDir, "screens").apply { mkdirs() }
-        return dir
-    }
+    /**
+     * The app's own files directory. `adb shell run-as <pkg> cat files/screens/x.png` can read it,
+     * which is how CI gets the frames out; the external files dir cannot be reached that way.
+     */
+    private fun outDir(): File = File(ctx.filesDir, "screens").apply { mkdirs() }
 
     /** The frame as the device really shows it, after letting Compose settle. */
     private fun capture(name: String): Bitmap {
@@ -70,9 +71,6 @@ class DeviceScreensTest {
         val bmp = instrument.uiAutomation.takeScreenshot()
         assertNotNull("the device returned no frame for $name", bmp)
         FileOutputStream(File(outDir(), "$name.png")).use { bmp!!.compress(Bitmap.CompressFormat.PNG, 100, it) }
-        // a copy the CI job can pull with adb without a package path
-        val shared = File("/sdcard/Pictures/edjo").apply { mkdirs() }
-        runCatching { FileOutputStream(File(shared, "$name.png")).use { bmp!!.compress(Bitmap.CompressFormat.PNG, 100, it) } }
         return bmp!!
     }
 
